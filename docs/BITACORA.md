@@ -5,6 +5,16 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: "EN ESTE PUEBLO SE ROBAN LOS DOMINGOS!!!" (video completo)
+- Guion condensado a 335 palabras (30 líneas) con todas las pistas; voz 205 ppm, 1:38. Alcalde con su propia voz.
+- **Sticky es el protagonista, calvo** (gafas, bufanda, esmoquin) + reloj digital en la muñeca. El dueño lo pidió
+  explícitamente: el pelo orgánico es solo para secundarios.
+- `projects/domingos/make_story.py` = helpers de vigilante + `tomas.py` (escenas nuevas: escuela, torre de día/noche,
+  sótano con máquina y cadena, sótano con hojas volando, calendario gigante con X gruesas, llave dorada brillante).
+  50 tomas, 97 sonidos (bip, clic, papel, clank, campana, latido), música: misterio, cómico, tensión, triste, cálido.
+- sfx nuevos en el estudio: `bip`, `clank` (sintéticos) y copias de `papel`, `campana`, `boom_grave`, `latido`, `golpe`.
+
+
 ## 2026-11-30: "Se roban los domingos": voz, motor y prueba de 4 cuadros
 - `blocky-studio/projects/domingos/`: guion aprobado (43 líneas, 508 palabras), voz por línea (alcalde con su voz),
   203 ppm, pausas 0.36 s, ~2:30 min. `prueba4.py` arma 4 cuadros clave en `projects/domingos_prueba/`.

@@ -97,8 +97,8 @@ export class Avatar {
       const arm = this.shoulder.L;
       const band = new THREE.Mesh(new THREE.BoxGeometry(1.06, 0.3, 1.06), mat({ color: ex.watch }));
       band.position.set(0.5, -1.55, 0); arm.add(band);
-      const screen = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.26, 0.05), new THREE.MeshBasicMaterial({ color: new THREE.Color("#7dff9a").multiplyScalar(1.4) }));
-      screen.position.set(0.5, -1.55, 0.54); arm.add(screen);
+      const screen = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.18, 0.04), new THREE.MeshBasicMaterial({ color: new THREE.Color("#5fd47a").multiplyScalar(0.85) }));
+      screen.position.set(0.5, -1.55, 0.535); arm.add(screen);
     }
     if (ex.clockHands) { // dos manecillas gigantes en la espalda (Hombre del Calendario)
       const hm = mat({ color: ex.clockHands, roughness: 0.4, metalness: 0.4 });
