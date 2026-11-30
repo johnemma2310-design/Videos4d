@@ -5,6 +5,14 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: render de "Se roban los domingos" listo
+- `blocky-studio/out/domingos.mp4` (1:38). Subtítulos en orden, en bloques de 2-3 palabras.
+- Puntaje medido 63.1 (final ~63.7). Bajo por: cámara 32 (17 % de cuadros quietos: las tomas con cámara escrita a mano
+  no tienen giro ni cortes extra), ritmo 67 (tomas de 2 s), detalle 39, subtítulos 74 (bajados al 75 % a pedido).
+- Pendiente v2: pasar las cámaras manuales por `cam()` o darles giro y que `partir()` también las corte; los grupos de
+  subtítulos no deberían cruzar de una frase a otra (cortar en pausas largas).
+
+
 ## 2026-11-30: "EN ESTE PUEBLO SE ROBAN LOS DOMINGOS!!!" (video completo)
 - Guion condensado a 335 palabras (30 líneas) con todas las pistas; voz 205 ppm, 1:38. Alcalde con su propia voz.
 - **Sticky es el protagonista, calvo** (gafas, bufanda, esmoquin) + reloj digital en la muñeca. El dueño lo pidió
