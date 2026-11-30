@@ -93,6 +93,22 @@ export class Avatar {
       }
       const knot = new THREE.Mesh(new THREE.SphereGeometry(0.06, 16, 10), mm); knot.position.set(0, 0.34, 0.63); this.head.add(knot);
     }
+    if (ex.watch) {      // reloj digital en la muñeca izquierda, con pantalla verde encendida
+      const arm = this.shoulder.L;
+      const band = new THREE.Mesh(new THREE.BoxGeometry(1.06, 0.3, 1.06), mat({ color: ex.watch }));
+      band.position.set(0.5, -1.55, 0); arm.add(band);
+      const screen = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.26, 0.05), new THREE.MeshBasicMaterial({ color: new THREE.Color("#7dff9a").multiplyScalar(1.4) }));
+      screen.position.set(0.5, -1.55, 0.54); arm.add(screen);
+    }
+    if (ex.clockHands) { // dos manecillas gigantes en la espalda (Hombre del Calendario)
+      const hm = mat({ color: ex.clockHands, roughness: 0.4, metalness: 0.4 });
+      const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.2, 20), hm); hub.rotation.x = Math.PI / 2; hub.position.set(0, 3.3, -0.62); this.lean.add(hub);
+      for (const [len, ang, w] of [[2.6, 0.5, 0.22], [1.8, -1.9, 0.3]] as const) {
+        const hand = new THREE.Mesh(new THREE.BoxGeometry(w, len, 0.08), hm);
+        hand.geometry.translate(0, len / 2, 0); hand.position.set(0, 3.3, -0.66); hand.rotation.z = ang; this.lean.add(hand);
+        const tip = new THREE.Mesh(new THREE.ConeGeometry(w * 1.1, 0.45, 4), hm); tip.position.set(0, len + 0.2, 0); hand.add(tip);
+      }
+    }
     if (ex.sash) {       // banda cruzada (del hombro derecho a la cadera izquierda), con franja central
       for (const z of [0.53, -0.53]) {
         box(0.36, 2.75, 0.05, ex.sash, 0, 3.0, z, this.lean, -0.785);

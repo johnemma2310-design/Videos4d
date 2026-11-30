@@ -114,9 +114,9 @@ export const buildSuburb = (scene: THREE.Scene, p: SuburbParams) => {
   for (const z of Array.from({ length: Math.ceil((L + 60) / 6) }, (_, i) => 30 - i * 6))   // dashed centre line
     mesh(scene, new THREE.PlaneGeometry(0.22, 2.6).rotateX(-Math.PI / 2), std("#f2e6b0"), [3, 0.03, z], 0, false);
   for (const [cx, w] of [[-3.5, 5], [8.5, 3]] as const) {
-    mesh(scene, new THREE.BoxGeometry(w, 0.3, L + 60), std(p.pavement), [cx, 0.15, zMid], 0, false);
+    mesh(scene, new THREE.BoxGeometry(w, 0.06, L + 60), std(p.pavement), [cx, 0.03, zMid], 0, false);   // fina: los pies quedan en Y=0
     for (let z = 30; z > -L - 30; z -= 2.5)   // paving joints
-      mesh(scene, new THREE.BoxGeometry(w, 0.02, 0.06), std("#a8a298"), [cx, 0.31, z], 0, false);
+      mesh(scene, new THREE.BoxGeometry(w, 0.02, 0.06), std("#a8a298"), [cx, 0.065, z], 0, false);
   }
   // houses on both sides, alternating colours
   let k = 0;

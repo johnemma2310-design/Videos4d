@@ -62,10 +62,22 @@ export const buildCrowd = (spec: CrowdSpec) => {
   const faces = MOODS[spec.mood ?? ((spec.cheer ?? 0) > 0.4 ? "cheer" : "calm")] ?? MOODS.calm;
   const baseYaw = ((spec.facing ?? 0) * Math.PI) / 180, walkYaw = ((spec.walkDir ?? spec.facing ?? 0) * Math.PI) / 180;
   const speed = spec.speed ?? (spec.run ? 0.42 : 0.2), stride = spec.run ? 6.5 : 4.6;
+  // stick3DD: posiciones con separación mínima (2.6 studs) para que nadie se atraviese
+  const spots: [number, number][] = [];
+  for (let i = 0; i < n; i++) {
+    let best: [number, number] = [x0 + r() * W, z0 + r() * D], bestD = -1;
+    for (let t = 0; t < 12; t++) {
+      const c: [number, number] = [x0 + r() * W, z0 + r() * D];
+      const d = spots.reduce((m, q) => Math.min(m, Math.hypot(q[0] - c[0], q[1] - c[1])), 1e9);
+      if (d > bestD) { best = c; bestD = d; }
+      if (d >= 2.6) break;
+    }
+    spots.push(best);
+  }
   const who = Array.from({ length: n }, (_, i) => {
     const walking = r() < (spec.walk ?? 0), back = !!spec.bothWays && r() < 0.5;
     return {
-      x: x0 + r() * W, z: z0 + r() * D, yaw: baseYaw + (r() - 0.5) * 0.5, walking, travel: walkYaw + (back ? Math.PI : 0),
+      x: spots[i][0], z: spots[i][1], yaw: baseYaw + (r() - 0.5) * 0.5, walking, travel: walkYaw + (back ? Math.PI : 0),
       cheer: !walking && r() < (spec.cheer ?? 0.15), spear: r() < (spec.spears ?? 0), phase: r() * 12, rate: 0.8 + r() * 0.45, i,
       skin: Math.floor(r() * SKINS.length), face: Math.floor(r() * faces.length), slot: 0,
     };

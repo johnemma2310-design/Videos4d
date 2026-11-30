@@ -8,6 +8,7 @@ export type TorsoPrint =
   | { kind: "stripes"; color: string; color2: string; bands?: number }
   | { kind: "plaid"; color: string; color2: string }
   | { kind: "coat"; color: string; trim: string } // buttoned, belted coat with a collar and pockets: trim = buttons, belt, seams
+  | { kind: "paper"; color: string; crease: string } // stick3DD: hojas de papel arrugado
   | { kind: "tuxedo"; color: string; shirt: string; lapel: string; square?: string }; // stick3DD: esmoquin de Sticky
 
 export type Outfit = {
@@ -39,6 +40,19 @@ const hem = (g: CanvasRenderingContext2D, S: number, trim: string, u0 = 0, u1 = 
 
 const body = (g: CanvasRenderingContext2D, S: number, p: TorsoPrint) => {
   g.fillStyle = p.color; g.fillRect(0, 0, S, S);
+  if (p.kind === "paper") {   // stick3DD: hojas superpuestas con bordes, pliegues y renglones
+    let seed = 7; const r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    for (let i = 0; i < 9; i++) {
+      const x = r() * S * 0.8, y = r() * S * 0.8, w = S * (0.3 + r() * 0.35), h = S * (0.25 + r() * 0.3);
+      g.save(); g.translate(x + w / 2, y + h / 2); g.rotate((r() - 0.5) * 0.5);
+      g.fillStyle = i % 2 ? "#ffffff" : p.color; g.fillRect(-w / 2, -h / 2, w, h);
+      g.strokeStyle = p.crease; g.lineWidth = S * 0.006; g.strokeRect(-w / 2, -h / 2, w, h);
+      g.strokeStyle = "rgba(90,120,170,0.35)"; for (let k = 1; k < 5; k++) { g.beginPath(); g.moveTo(-w / 2 + 4, -h / 2 + (k * h) / 5); g.lineTo(w / 2 - 4, -h / 2 + (k * h) / 5); g.stroke(); }
+      g.restore();
+    }
+    g.strokeStyle = p.crease; g.lineWidth = S * 0.008;
+    for (let i = 0; i < 7; i++) { g.beginPath(); g.moveTo(r() * S, r() * S); g.lineTo(r() * S, r() * S); g.lineTo(r() * S, r() * S); g.stroke(); }
+  }
   if (p.kind === "tuxedo" || p.kind === "coat") {   // stick3DD: tejido sutil (trama diagonal) para que la tela no sea un plano liso
     g.strokeStyle = "rgba(255,255,255,0.07)"; g.lineWidth = S * 0.004;
     for (let i = -S; i < S * 2; i += S * 0.028) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i + S, S); g.stroke(); }

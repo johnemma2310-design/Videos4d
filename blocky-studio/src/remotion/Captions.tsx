@@ -31,9 +31,21 @@ export const Captions: React.FC<{ captions: Caption[] }> = ({ captions }) => {
   const frame = useCurrentFrame();
   const { height, width } = useVideoConfig();
   const ready = useCaptionFont();
-  let word: string | null = null;
-  for (const c of captions) if (c.f <= frame) word = c.w; else break;
-  if (!ready || word === null) return null;
+  // stick3DD: bloques de 2-3 palabras (nunca una sola suelta), con la palabra que suena en amarillo
+  const groups = React.useMemo(() => {
+    const out: number[][] = []; let cur: number[] = [];
+    captions.forEach((c, i) => {
+      const len = cur.reduce((n, k) => n + captions[k].w.length + 1, 0) + c.w.length;
+      if (cur.length >= 3 || (cur.length >= 2 && len > 15)) { out.push(cur); cur = []; }
+      cur.push(i);
+    });
+    if (cur.length) { if (cur.length === 1 && out.length && out[out.length - 1].length < 3) out[out.length - 1].push(cur[0]); else out.push(cur); }
+    return out;
+  }, [captions]);
+  let idx = -1;
+  for (let i = 0; i < captions.length; i++) if (captions[i].f <= frame) idx = i; else break;
+  if (!ready || idx < 0) return null;
+  const grp = groups.find((g) => g.includes(idx)) ?? [idx];
   const k = height / 960, size = CAPTION_TUNE.xHeight * EM_PER_XHEIGHT * k;
   const base: React.CSSProperties = {
     position: "absolute", left: 0, width, textAlign: "center", whiteSpace: "nowrap",
@@ -43,8 +55,10 @@ export const Captions: React.FC<{ captions: Caption[] }> = ({ captions }) => {
   const s = CAPTION_TUNE.shadow * k;
   return (
     <>
-      <div style={{ ...base, color: "#000", transform: `translate(${s}px, ${s}px)` }}>{word}</div>
-      <div style={{ ...base, color: "#FCFCFC" }}>{word}</div>
+      <div style={{ ...base, color: "#000", transform: `translate(${s}px, ${s}px)` }}>{grp.map((k) => captions[k].w).join(" ")}</div>
+      <div style={{ ...base, color: "#FCFCFC" }}>
+        {grp.map((k, j) => <span key={k} style={{ color: k === idx ? "#FFD84A" : "#FCFCFC" }}>{(j ? " " : "") + captions[k].w}</span>)}
+      </div>
     </>
   );
 };

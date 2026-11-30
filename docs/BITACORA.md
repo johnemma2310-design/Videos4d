@@ -5,6 +5,16 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: "Se roban los domingos": voz, motor y prueba de 4 cuadros
+- `blocky-studio/projects/domingos/`: guion aprobado (43 líneas, 508 palabras), voz por línea (alcalde con su voz),
+  203 ppm, pausas 0.36 s, ~2:30 min. `prueba4.py` arma 4 cuadros clave en `projects/domingos_prueba/`.
+- Motor: subtítulos en bloques de 2-3 palabras con la palabra actual en amarillo (`Captions.tsx`); multitudes con
+  separación mínima de 2.6 studs (`crowd.ts`); aceras planas en `suburb` (pies en Y=0); torso `paper` (hojas
+  arrugadas), extras `watch` (reloj digital de muñeca) y `clockHands` (manecillas en la espalda); props `sphere` y `torus`.
+- Reparto: Tomi (protagonista, flequillo + reloj), Nico, alcalde, Hombre del Calendario (papel, escala 1.9), panadero.
+- Pendiente: llave dorada más visible, X del calendario más grandes, director completo (make_story.py) y render.
+
+
 ## 2026-11-30: dos agentes, Opus para dirigir y Haiku para renderizar
 - `orchestrator.py`: el ejecutor se separa en `director` (Opus: proyecto, storyboard, correcciones, sin render) y
   `render` (Haiku: mezcla, render y verificación). Variables `CLAUDE_MODEL_DIRECTOR` y `CLAUDE_MODEL_RENDER`.
