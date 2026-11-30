@@ -14,6 +14,10 @@ export interface SkyParams {
   cloudCover: number;
   cloudScale: number;
   cloudSeed: number;
+  /** stick3DD: night extras. stars 0..1 (density/brightness); moon = direction [x, y, z] it is seen in */
+  stars?: number;
+  moon?: [number, number, number];
+  moonSize?: number;
 }
 
 /** Procedural sky dome: vertical gradient + horizon haze + fBm clouds projected on a flat cloud layer. */
@@ -33,6 +37,10 @@ export function buildSky(p: SkyParams, radius = 9000): THREE.Mesh {
       uCover: { value: p.cloudCover },
       uScale: { value: p.cloudScale },
       uSeed: { value: p.cloudSeed },
+      uStars: { value: p.stars ?? 0 },
+      uMoonDir: { value: new THREE.Vector3(...(p.moon ?? [0, -1, 0])).normalize() },
+      uMoonOn: { value: p.moon ? 1 : 0 },
+      uMoonSize: { value: p.moonSize ?? 0.045 },
     },
     vertexShader: /* glsl */ `
       varying vec3 vDir;
@@ -45,7 +53,8 @@ export function buildSky(p: SkyParams, radius = 9000): THREE.Mesh {
     fragmentShader: /* glsl */ `
       varying vec3 vDir;
       uniform vec3 uTop, uHorizon, uHaze, uCloudLight, uCloudDark;
-      uniform float uGradientHeight, uHazeHeight, uCover, uScale, uSeed;
+      uniform float uGradientHeight, uHazeHeight, uCover, uScale, uSeed, uStars, uMoonOn, uMoonSize;
+      uniform vec3 uMoonDir;
       float hash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
       float noise(vec2 p) {
         vec2 i = floor(p), f = fract(p);
@@ -61,6 +70,21 @@ export function buildSky(p: SkyParams, radius = 9000): THREE.Mesh {
         vec3 d = normalize(vDir);
         float h = max(d.y, 0.0);
         vec3 col = mix(uHorizon, uTop, smoothstep(0.0, uGradientHeight, h));
+        if (uStars > 0.0) {                       // stars: sparse twinkle-free points, fading toward the horizon
+          vec2 sp = d.xz / (d.y + 0.35) * 260.0;
+          float s = hash(floor(sp));
+          vec2 f = fract(sp) - 0.5;
+          float star = step(1.0 - 0.014 * uStars, s) * smoothstep(0.42, 0.0, length(f));
+          col += vec3(0.95, 0.97, 1.0) * star * (0.6 + 0.8 * hash(floor(sp) + 3.1)) * smoothstep(0.05, 0.3, h);
+        }
+        if (uMoonOn > 0.5) {                      // moon disc with a soft glow and two faint craters
+          float a = acos(clamp(dot(d, uMoonDir), -1.0, 1.0));
+          float disc = smoothstep(uMoonSize, uMoonSize * 0.93, a);
+          float crater = smoothstep(uMoonSize * 0.3, uMoonSize * 0.22, length(d.xz - uMoonDir.xz - vec2(0.012, 0.008)) )
+                       + smoothstep(uMoonSize * 0.22, uMoonSize * 0.15, length(d.xz - uMoonDir.xz + vec2(0.014, 0.004)));
+          col += vec3(0.55, 0.62, 0.8) * exp(-a / (uMoonSize * 2.5)) * 0.5;
+          col = mix(col, vec3(0.97, 0.96, 0.88) - crater * 0.08, disc);
+        }
         if (uCover > 0.0) {
           vec2 p = d.xz / (d.y + 0.12) * uScale + uSeed;
           float n = fbm(p);

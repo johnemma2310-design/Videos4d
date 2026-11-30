@@ -11,7 +11,7 @@ export type Caption = { w: string; f: number }; // text as displayed, first fram
 const FONT = "CaptionFont";
 // Poppins metrics (units per em 1000): ascender 1050, x-height 548
 const EM_PER_XHEIGHT = 1 / 0.548, ASCENT = 1.05;
-export const CAPTION_TUNE = { xHeight: 36, baseline: 682, outline: 4, shadow: 2 }; // at 960 px frame height
+export const CAPTION_TUNE = { xHeight: 36, baseline: 722, /* stick3DD: más abajo (≈72 % al centro de las letras) para no tapar torsos; antes 682 */ outline: 4, shadow: 2 }; // at 960 px frame height
 
 export const useCaptionFont = () => {
   const [ready, setReady] = useState(false);

@@ -5,6 +5,13 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: noche azul con estrellas y luna, subtítulos más abajo
+- Look `NIGHT_NAVY` (`looks/index.ts`): cielo azul marino, estrellas y luna (`stars`, `moon`, `moonSize` nuevos en `sky.ts`).
+- Subtítulos: `CAPTION_TUNE.baseline` 682 -> 722 (centro de letras ~72 %), pedido del dueño para no tapar torsos;
+  el puntaje de "captions" puede bajar un poco (el objetivo medido era 0.709).
+- `prueba_pueblo`: mamá y niño separados.
+
+
 ## 2026-11-30: pueblo suburbano, pelo orgánico y alcalde nuevo (motor blocky-studio)
 - Voz de `projects/vigilante` ahora a 1.06x con pausas ~0.28 s: 203 ppm, pasa `voice_check` (se descartó la versión 1.12x).
 - `src/engine/avatar/hair.ts`: pelo sin cajas (domos suaves, esferas, cápsulas y mechones curvos con punta,
