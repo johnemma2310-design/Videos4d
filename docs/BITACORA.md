@@ -5,6 +5,15 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: "El Vigilante" v5 en el pueblo suburbano (listo para renderizar)
+- `projects/vigilante/make_story.py`: calles, plaza y recuerdos ahora en el set `suburb` (cielo azul con nubes de día,
+  `NIGHT_NAVY` de noche); el campo de noche con luz desde la cámara para que se vea el Vigilante. Don Bigotes es el
+  alcalde nuevo (galera, traje azul marino, banda, bigote), el niño tiene flequillo y la mamá coleta. 61 tomas, 76 s.
+- Storyboard revisado (`out/vig_storyboard5.jpg`); detalle bajó a 43 porque ahora hay más cielo: lo visual manda.
+- `orchestrator.py`: `CLAUDE_MODEL` (por defecto `haiku`) pasa `--model` a `claude -p`.
+- Pendiente: render final v5 (el dueño lo corre con Haiku) y puntaje.
+
+
 ## 2026-11-30: noche azul con estrellas y luna, subtítulos más abajo
 - Look `NIGHT_NAVY` (`looks/index.ts`): cielo azul marino, estrellas y luna (`stars`, `moon`, `moonSize` nuevos en `sky.ts`).
 - Subtítulos: `CAPTION_TUNE.baseline` 682 -> 722 (centro de letras ~72 %), pedido del dueño para no tapar torsos;

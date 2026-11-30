@@ -9,6 +9,7 @@ Flujo:
 Requisitos:
   - GEMINI_API_KEY en el entorno o en un archivo .env en la raíz (ya está en .gitignore: no se sube).
   - Claude Code CLI ("claude") en el PATH, o su ruta en la variable CLAUDE_BIN.
+  - CLAUDE_MODEL elige el modelo del ejecutor (por defecto "haiku"; "opus" para guiones o cambios de motor).
   - pip install google-genai python-dotenv  (ya instalados en el Python del sistema)
 
 Uso:  python orchestrator.py
@@ -30,6 +31,8 @@ PLAN = ROOT / "current_plan.md"
 MAX_ITERATIONS = 4
 MODELO = os.environ.get("GEMINI_MODEL", "gemini-2.5-pro")
 CLAUDE_TOOLS = "Bash,Edit,Write,Read,Glob,Grep"
+# modelo de Claude Code para el ejecutor: "haiku" (barato, por defecto), "sonnet" u "opus" (mejor dirección)
+CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "haiku")
 
 
 # ------------------------------------------------------------------ configuración
@@ -112,8 +115,8 @@ def gemini_director_script(idea: str) -> str:
 
 # ------------------------------------------------------------------ 2. ejecutor
 def run_claude(prompt: str) -> int:
-    cmd = [claude_bin(), "-p", prompt, "--allowedTools", CLAUDE_TOOLS]
-    print("[claude] trabajando... (puede tardar; el render de 90 s toma ~12 min)")
+    cmd = [claude_bin(), "-p", prompt, "--model", CLAUDE_MODEL, "--allowedTools", CLAUDE_TOOLS]
+    print(f"[claude:{CLAUDE_MODEL}] trabajando... (puede tardar; el render de 90 s toma ~12 min)")
     proc = subprocess.run(cmd, cwd=ROOT, text=True, encoding="utf-8", errors="replace")
     print(f"[claude] terminó con código {proc.returncode}")
     return proc.returncode

@@ -94,13 +94,19 @@ CALLE_PROPS = {"type": "props", "items": [
     {"shape": "box", "pos": [2.5, 6.2, -20], "size": [0.8, 0.8, 0.8], "color": "#ffe090", "glow": 1.0},
 ]}
 
-ESC = {
-    "calle_dia": dict(set="fireStreet", look="DAY_SUN", lookOverrides=HAZE,
-                      shadow={"focus": [-3, 0, -8], "extent": 40}, setParams={"houses": {"lit": 0.1}}, props=CALLE_PROPS),
-    "calle_noche": dict(set="fireStreet", look="NIGHT_GLOW", shadow={"focus": [-3, 0, -8], "extent": 40},
-                        setParams={"houses": {"lit": 0.7}}, props=CALLE_PROPS),
-    "plaza": dict(set="tabletPlaza", look="DAY_COOL", shadow={"focus": [0, 0, -4], "extent": 30}),
-    "campo_noche": dict(set="nightField", look="NIGHT_GLOW", shadow={"focus": [0, 0, -6], "extent": 40},
+SKY_DIA = {"top": "#5ea0e6", "horizon": "#cfe2f4", "gradientHeight": 0.35, "haze": "#dbe8f4", "hazeHeight": 0.03,
+           "cloudLight": "#ffffff", "cloudDark": "#c6d2e2", "cloudCover": 0.35, "cloudScale": 1.2, "cloudSeed": 3}
+DIA = {"fog": {"color": "#cfdcee", "density": 0.006}, "sky": SKY_DIA}
+SUB_SHADOW = {"focus": [-3, 0, -8], "extent": 45}
+
+ESC = {   # v5: el pueblo es el set "suburb" (casas de colores, aceras, árboles, farolas, colinas)
+    "calle_dia": dict(set="suburb", look="DAY_SUN", lookOverrides=DIA, shadow=SUB_SHADOW, setParams={"lit": 0.05}),
+    "calle_noche": dict(set="suburb", look="NIGHT_NAVY", shadow=SUB_SHADOW, setParams={"lit": 0.75}),
+    "plaza": dict(set="suburb", look="DAY_SUN", lookOverrides=DIA, shadow={"focus": [0, 0, -6], "extent": 45},
+                  setParams={"lit": 0.05, "seed": 21}),
+    "campo_noche": dict(set="nightField", look="NIGHT_NAVY", shadow={"focus": [0, 0, -6], "extent": 40},
+                        lookOverrides={"lights": {"hemi": {"sky": "#8a9ad8", "ground": "#2a2a40", "intensity": 1.7},
+                                                  "key": {"color": "#d8e0ff", "intensity": 3.2, "from": [0.2, 0.5, 1.0], "shadow": True}}},
                         setParams={"houses": {"z": -70, "count": 34, "spanX": 200, "lit": 0.6}},
                         props={"type": "props", "items": [{"shape": "box", "pos": [x, 0.9, -16], "size": [0.3, 1.8, 0.3],
                                                             "color": "#5a3a24"} for x in range(-20, 22, 2)]
@@ -111,8 +117,8 @@ ESC = {
     "cuarto": dict(set="kitchen", look="INTERIOR_NIGHT",
                    shadow={"focus": [-4, 3, -3], "extent": 26}, setParams={"chairs": [], "table": None},
                    props=CUARTO_PROPS),
-    "recuerdo": dict(set="waterStreet", look="PEACH_HIGHKEY", shadow={"focus": [-3, 0, -8], "extent": 40}),
-    "recuerdo_tarde": dict(set="waterStreet", look="DUSK_MAGENTA", shadow={"focus": [-3, 0, -8], "extent": 40}),
+    "recuerdo": dict(set="suburb", look="PEACH_HIGHKEY", shadow=SUB_SHADOW, setParams={"lit": 0, "seed": 33}),
+    "recuerdo_tarde": dict(set="suburb", look="DUSK_MAGENTA", shadow=SUB_SHADOW, setParams={"lit": 0.3, "seed": 33}),
 }
 
 # dónde se para el protagonista y desde qué ángulo mira bien la cámara en cada lugar

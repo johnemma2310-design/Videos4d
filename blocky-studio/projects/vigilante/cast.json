@@ -30,7 +30,7 @@
  "mama": {
   "skin": "#e8b892",
   "hair": {
-   "style": "long",
+   "style": "ponytail",
    "color": "#5a3420"
   },
   "outfit": {
@@ -49,21 +49,31 @@
   }
  },
  "bigotes": {
-  "skin": "#e0a882",
+  "skin": "#e8b48e",
   "hair": {
-   "style": "sidePart",
-   "color": "#2a1e18"
+   "style": "topHat",
+   "color": "#16161c"
   },
   "outfit": {
    "torso": {
-    "kind": "coat",
-    "color": "#5a6a3a",
-    "trim": "#d8b040"
+    "kind": "tuxedo",
+    "color": "#1e2a4e",
+    "shirt": "#f6f6f0",
+    "lapel": "#2c3a66",
+    "square": "#e8c040"
+   },
+   "sleeves": {
+    "color": "#1e2a4e"
    },
    "legs": {
-    "color": "#3a3530",
-    "shoes": "#1a1412"
+    "color": "#1a2444",
+    "shoes": "#14100c"
    }
+  },
+  "extras": {
+   "mustache": "#3a2416",
+   "sash": "#f2c230",
+   "sash2": "#c8202a"
   }
  },
  "vigilante": {
@@ -151,7 +161,7 @@
  "nino": {
   "skin": "#f0c8a0",
   "hair": {
-   "style": "spikyTop",
+   "style": "fringe",
    "color": "#e0a030"
   },
   "outfit": {
