@@ -5,6 +5,17 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: Capítulo 2 v3 (ajustes puntuales)
+- Inicio sin ramas: `tools/parche_roblox_shorts.py` (paso 5) oculta los árboles de la calle a menos de 26 studs de
+  donde actúan los personajes (parche en `lib/blocky/director.js`; volver a correr el parche tras actualizar la skill).
+- Planos limpios: Bruno en "del Chef Bruno" con cámara `left` (antes cara cortada / hombro de Sticky tapando);
+  clientes con `two` + `wide`; la hamburguesa como plano medio sostenida (no inserto que cortaba la cabeza);
+  "alguien la probaba" con cámara `left`. Lección: dentro del comedor `front`/`low` se meten en la mesa; usar `two`/`left`/`right`.
+- Escape coherente: en "Todos escaparon" los clientes empiezan sentados y se levantan en "instante" (bloqueo por toma).
+  "Me fui sin pagar": Sticky camina por la vereda alejándose (sin auto ni cruce peatonal).
+- Se mantuvo: diseño de Sticky, audio, ritmo, cartel CUENTA x2, frase de cierre y cierre con `???` + contador.
+- Respaldo del guion anterior: `roblox-shorts/story.v2.json` (local). Video: `roblox-shorts/out/capitulo2_restaurante_v3.mp4` (no se sube).
+
 ## 2026-11-30: Capítulo 2 corregido (v2)
 - Truco clave de v3.8: poner `"subject"` y `"camera"` (front|left|right|low|wide|two|over) en cada toma activa la cámara
   dirigida del motor (cara siempre legible, sin obstrucciones, sin cabezas cortadas) aunque la historia no sea `directed`.

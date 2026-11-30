@@ -215,14 +215,14 @@
         },
         {
           "on": "Chef",
-          "frame": "wide",
+          "frame": "medium",
           "who": [
             "bruno"
           ],
           "does": "Bruno flexes, proud and smug",
           "face": "smirk",
           "subject": "bruno",
-          "camera": "wide"
+          "camera": "left"
         }
       ],
       "blocking": {
@@ -257,22 +257,30 @@
           "does": "the customers sit at the table and eat burgers",
           "face": "smile",
           "has": [],
-          "subject": "cliente2",
-          "camera": "wide"
+          "subject": "cliente1",
+          "camera": "two"
         },
         {
           "on": "felices",
-          "frame": "insert",
+          "frame": "medium",
           "who": [
-            "thing"
+            "cliente1",
+            "cliente2"
           ],
-          "thing": "burger",
-          "owner": "cliente1",
-          "does": "a juicy burger on the plate"
+          "does": "cliente1 eats a juicy burger with a frozen smile",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "burger",
+              "hold": true
+            }
+          ],
+          "subject": "cliente1",
+          "camera": "right"
         },
         {
           "on": "porque",
-          "frame": "face",
+          "frame": "medium",
           "who": [
             "cliente1"
           ],
@@ -284,7 +292,7 @@
         },
         {
           "on": "ayuda",
-          "frame": "face",
+          "frame": "medium",
           "who": [
             "cliente2"
           ],
@@ -535,7 +543,7 @@
             }
           ],
           "subject": "bruno",
-          "camera": "front"
+          "camera": "two"
         },
         {
           "on": "hamburguesas",
@@ -573,11 +581,11 @@
           "face": "scared",
           "has": [],
           "subject": "cliente1",
-          "camera": "wide"
+          "camera": "two"
         },
         {
           "on": "probaba",
-          "frame": "wide",
+          "frame": "medium",
           "who": [
             "cliente2",
             "cliente1"
@@ -585,11 +593,11 @@
           "does": "Cliente2 recoils, shocked",
           "has": [],
           "subject": "cliente2",
-          "camera": "wide"
+          "camera": "left"
         },
         {
           "on": "silla",
-          "frame": "face",
+          "frame": "medium",
           "who": [
             "cliente1"
           ],
@@ -821,42 +829,46 @@
             "cliente1",
             "cliente2"
           ],
-          "does": "the customers jump up from the chairs and cheer",
-          "face": "laugh",
+          "does": "the customers, still seated, feel the chairs unlock and look at each other, surprised",
+          "face": "shock",
           "subject": "cliente1",
-          "camera": "wide"
+          "camera": "two"
         },
         {
           "on": "instante",
           "frame": "medium",
           "who": [
-            "sticky",
-            "cliente1"
+            "cliente1",
+            "cliente2"
           ],
-          "does": "cliente1 hugs sticky",
-          "face": "happy",
-          "subject": "sticky",
-          "camera": "two"
+          "does": "the customers jump up from the chairs and cheer",
+          "face": "laugh",
+          "subject": "cliente1",
+          "camera": "two",
+          "blocking": {
+            "cliente1": {
+              "at": "dining#2:a",
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "cliente2": {
+              "at": "dining#2:c",
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
         }
       ],
       "blocking": {
         "cliente1": {
-          "at": [
-            26.5,
-            -7.5
-          ],
-          "pose": "stand"
+          "at": "dining#2:a",
+          "pose": "sit",
+          "facing": "camera"
         },
         "cliente2": {
           "at": "dining#2:c",
-          "pose": "stand"
-        },
-        "sticky": {
-          "at": [
-            31,
-            -7.5
-          ],
-          "pose": "stand"
+          "pose": "sit",
+          "facing": "camera"
         }
       }
     },
@@ -873,37 +885,25 @@
             "sticky"
           ],
           "subject": "sticky",
-          "camera": "wide",
-          "does": "Sticky walks from the diner to his parked car, gets in and drives off smiling",
+          "camera": "front",
+          "does": "Sticky walks along the pavement away from the diner, grinning and smug",
           "face": "grin",
           "move": {
             "sticky": {
-              "to": "car",
-              "speed": "run"
-            }
-          },
-          "has": [
-            {
-              "thing": "car",
-              "from": [
-                5.3,
-                -4
-              ],
               "to": [
-                5.3,
-                80
+                -9,
+                3
               ],
-              "speed": "drive",
-              "after": 0.5
+              "speed": "walk"
             }
-          ]
+          }
         }
       ],
       "blocking": {
         "sticky": {
           "at": [
-            3.4,
-            -2.5
+            -1,
+            3
           ]
         }
       }

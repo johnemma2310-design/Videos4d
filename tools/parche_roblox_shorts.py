@@ -60,6 +60,13 @@ const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }""",
            "const lines = [], parts = []; let t = 0",
            "const lines = [], parts = []; let t = 0; const SPEED0 = speed",
            "const SPEED0 = speed")
+    print("5. calle sin árboles frente al lugar de la historia")
+    parche("lib/blocky/director.js",
+           "      globalThis.FK_WORLDMAP = () => worldMap(S, SPOT)",
+           """      // stick3DD: ningún árbol de la calle a menos de 26 studs de donde actúan los personajes (las ramas tapaban a Sticky)
+      if (S.C) { S.C.root.updateMatrixWorld(true); const v = new T.Vector3(); for (const q of Object.values(SPOT)) if (q.city) S.C.root.traverse((o) => { if (!o.userData.tree && !o.userData.photoTree) return; o.getWorldPosition(v); if (Math.abs(v.x - q.x) < 26 && Math.abs(v.z - q.z) < 26) o.visible = false }) }
+      globalThis.FK_WORLDMAP = () => worldMap(S, SPOT)""",
+           "stick3DD: ningún árbol de la calle")
     print("4. biblioteca local")
     mus, sfx = RS / "audio" / "local" / "musica", RS / "audio" / "local" / "sfx"
     mus.mkdir(parents=True, exist_ok=True); sfx.mkdir(parents=True, exist_ok=True)
