@@ -123,22 +123,20 @@
           "who": [
             "sticky"
           ],
-          "does": "Sticky drives up the street in his car and brakes in front of the diner",
+          "does": "Sticky's car pulls up and parks in front of the bright diner; Sticky steps out",
           "face": "smile",
           "has": [
             {
               "thing": "car",
-              "from": [
-                10.5,
-                -20
-              ],
-              "to": [
-                10.5,
+              "at": [
+                5.3,
                 -4
-              ],
-              "speed": "fast"
+              ]
             }
-          ]
+          ],
+          "subject": "sticky",
+          "camera": "wide",
+          "sfx": "hit"
         },
         {
           "on": "hasta",
@@ -148,23 +146,9 @@
           ],
           "does": "Sticky stands next to his car and looks at the diner, curious",
           "face": "smirk",
-          "blocking": {
-            "sticky": {
-              "at": [
-                3,
-                6
-              ]
-            }
-          },
-          "has": [
-            {
-              "thing": "car",
-              "at": [
-                10.5,
-                -4
-              ]
-            }
-          ]
+          "has": [],
+          "subject": "sticky",
+          "camera": "front"
         },
         {
           "on": "nadie",
@@ -173,15 +157,21 @@
             "sticky"
           ],
           "does": "Sticky looks through the window, shocked",
-          "face": "shock"
+          "face": "shock",
+          "subject": "sticky",
+          "camera": "front",
+          "has": []
         },
         {
           "on": "levantarse",
-          "frame": "low",
+          "frame": "face",
           "who": [
             "sticky"
           ],
-          "does": "Sticky points, sure of it"
+          "does": "Sticky points, sure of it",
+          "subject": "sticky",
+          "camera": "front",
+          "has": []
         },
         {
           "on": "silla",
@@ -190,12 +180,18 @@
             "sticky"
           ],
           "does": "Sticky walks toward the diner door, nervous",
-          "face": "worried"
+          "face": "worried",
+          "subject": "sticky",
+          "camera": "front",
+          "has": []
         }
       ],
       "blocking": {
         "sticky": {
-          "at": "car"
+          "at": [
+            -1,
+            8
+          ]
         }
       }
     },
@@ -213,7 +209,9 @@
             "bruno"
           ],
           "does": "Sticky walks in, hungry, while Bruno waves behind the counter",
-          "face": "happy"
+          "face": "happy",
+          "subject": "sticky",
+          "camera": "wide"
         },
         {
           "on": "Chef",
@@ -222,7 +220,9 @@
             "bruno"
           ],
           "does": "Bruno flexes, proud and smug",
-          "face": "smirk"
+          "face": "smirk",
+          "subject": "bruno",
+          "camera": "wide"
         }
       ],
       "blocking": {
@@ -230,12 +230,14 @@
           "at": "counter:front"
         },
         "cliente1": {
-          "at": "dining:a",
-          "pose": "sit"
+          "at": "dining#2:a",
+          "pose": "sit",
+          "facing": "camera"
         },
         "cliente2": {
-          "at": "dining:d",
-          "pose": "sit"
+          "at": "dining#2:c",
+          "pose": "sit",
+          "facing": "camera"
         }
       }
     },
@@ -254,7 +256,9 @@
           ],
           "does": "the customers sit at the table and eat burgers",
           "face": "smile",
-          "has": []
+          "has": [],
+          "subject": "cliente2",
+          "camera": "wide"
         },
         {
           "on": "felices",
@@ -274,7 +278,9 @@
           ],
           "does": "cliente1 eats with a frozen smile, nervous",
           "face": "sweat",
-          "has": []
+          "has": [],
+          "subject": "cliente1",
+          "camera": "front"
         },
         {
           "on": "ayuda",
@@ -284,17 +290,21 @@
           ],
           "does": "cliente2 sits stuck in the chair, scared",
           "face": "sweat",
-          "has": []
+          "has": [],
+          "subject": "cliente2",
+          "camera": "front"
         }
       ],
       "blocking": {
         "cliente1": {
-          "at": "dining:a",
-          "pose": "sit"
+          "at": "dining#2:a",
+          "pose": "sit",
+          "facing": "camera"
         },
         "cliente2": {
-          "at": "dining:d",
-          "pose": "sit"
+          "at": "dining#2:c",
+          "pose": "sit",
+          "facing": "camera"
         }
       }
     },
@@ -312,18 +322,22 @@
           ],
           "does": "Sticky sits at the table in front of a huge burger",
           "face": "happy",
-          "has": []
+          "has": [],
+          "subject": "sticky",
+          "camera": "wide"
         },
         {
           "on": "vecino",
-          "frame": "wide",
+          "frame": "medium",
           "who": [
             "vecino",
             "sticky"
           ],
           "does": "vecino leans toward Sticky without turning his head",
           "face": "sweat",
-          "has": []
+          "has": [],
+          "subject": "vecino",
+          "camera": "two"
         },
         {
           "on": "cabeza",
@@ -333,18 +347,23 @@
           ],
           "does": "vecino whispers, scared, looking straight ahead",
           "face": "scared",
-          "has": []
+          "has": [],
+          "subject": "vecino",
+          "camera": "over",
+          "over": "sticky"
         },
         {
           "on": "pepinillo",
-          "frame": "wide",
+          "frame": "medium",
           "who": [
             "vecino",
             "sticky"
           ],
           "does": "vecino whispers to Sticky, nervous",
           "face": "worried",
-          "has": []
+          "has": [],
+          "subject": "vecino",
+          "camera": "two"
         },
         {
           "on": "quedas",
@@ -354,7 +373,10 @@
           ],
           "does": "vecino whispers, scared",
           "face": "scared",
-          "has": []
+          "has": [],
+          "subject": "vecino",
+          "camera": "over",
+          "over": "sticky"
         },
         {
           "on": "siempre",
@@ -364,7 +386,9 @@
           ],
           "does": "Sticky freezes, shocked",
           "face": "shock",
-          "has": []
+          "has": [],
+          "subject": "sticky",
+          "camera": "front"
         }
       ],
       "blocking": {
@@ -393,7 +417,9 @@
             "sticky"
           ],
           "does": "Sticky looks at his watch and thinks",
-          "face": "determined"
+          "face": "determined",
+          "subject": "sticky",
+          "camera": "front"
         },
         {
           "on": "comida",
@@ -408,7 +434,9 @@
               "at": "dining#3:d",
               "pose": "stand"
             }
-          }
+          },
+          "subject": "sticky",
+          "camera": "front"
         }
       ],
       "blocking": {
@@ -431,15 +459,19 @@
             "sticky"
           ],
           "does": "Sticky sneaks into the kitchen",
-          "face": "nervous"
+          "face": "nervous",
+          "subject": "sticky",
+          "camera": "wide"
         },
         {
           "on": "intacto",
-          "frame": "low",
+          "frame": "medium",
           "who": [
             "sticky"
           ],
-          "does": "Sticky points, sure of it"
+          "does": "Sticky points, sure of it",
+          "subject": "sticky",
+          "camera": "low"
         },
         {
           "on": "cocina",
@@ -447,16 +479,20 @@
           "who": [
             "sticky"
           ],
-          "does": "Sticky points, sure of it"
+          "does": "Sticky points, sure of it",
+          "subject": "sticky",
+          "camera": "front"
         },
         {
           "on": "cajas",
-          "frame": "face",
+          "frame": "medium",
           "who": [
             "sticky"
           ],
           "does": "Sticky peeks out from behind the crates",
-          "face": "worried"
+          "face": "worried",
+          "subject": "sticky",
+          "camera": "left"
         }
       ],
       "blocking": {
@@ -473,25 +509,22 @@
       "shots": [
         {
           "on": 0,
-          "frame": "wide",
+          "frame": "face",
           "who": [
-            "bruno",
             "sticky"
           ],
-          "does": "Bruno laughs at the stove and pours a glowing green sauce on the burgers",
-          "face": "laugh",
-          "has": [
-            {
-              "thing": "jar",
-              "hold": true
-            }
-          ]
+          "does": "Sticky peeks from behind the crates, shocked",
+          "face": "shock",
+          "has": [],
+          "subject": "sticky",
+          "camera": "front"
         },
         {
           "on": "salsa",
           "frame": "medium",
           "who": [
-            "bruno"
+            "bruno",
+            "sticky"
           ],
           "does": "Bruno pours the glowing sauce, laughing",
           "face": "laugh",
@@ -500,16 +533,21 @@
               "thing": "jar",
               "hold": true
             }
-          ]
+          ],
+          "subject": "bruno",
+          "camera": "front"
         },
         {
           "on": "hamburguesas",
-          "frame": "face",
+          "frame": "medium",
           "who": [
-            "sticky"
+            "sticky",
+            "bruno"
           ],
           "does": "Sticky watches from behind the crates, shocked",
-          "face": "shock"
+          "face": "shock",
+          "subject": "sticky",
+          "camera": "left"
         }
       ],
       "blocking": {
@@ -533,17 +571,21 @@
           ],
           "does": "cliente1 tastes the burger and tries to stand up",
           "face": "scared",
-          "has": []
+          "has": [],
+          "subject": "cliente1",
+          "camera": "wide"
         },
         {
           "on": "probaba",
-          "frame": "medium",
+          "frame": "wide",
           "who": [
             "cliente2",
             "cliente1"
           ],
           "does": "Cliente2 recoils, shocked",
-          "has": []
+          "has": [],
+          "subject": "cliente2",
+          "camera": "wide"
         },
         {
           "on": "silla",
@@ -553,7 +595,9 @@
           ],
           "does": "cliente1 pulls but the chair stays stuck, scared",
           "face": "scared",
-          "has": []
+          "has": [],
+          "subject": "cliente1",
+          "camera": "front"
         },
         {
           "on": "cuenta",
@@ -570,17 +614,21 @@
               "label": "CUENTA",
               "value": "x2"
             }
-          ]
+          ],
+          "subject": "cliente2",
+          "camera": "wide"
         }
       ],
       "blocking": {
         "cliente1": {
-          "at": "dining:a",
-          "pose": "sit"
+          "at": "dining#2:a",
+          "pose": "sit",
+          "facing": "camera"
         },
         "cliente2": {
-          "at": "dining:d",
-          "pose": "sit"
+          "at": "dining#2:c",
+          "pose": "sit",
+          "facing": "camera"
         }
       }
     },
@@ -603,7 +651,9 @@
               "thing": "jar",
               "gone": true
             }
-          ]
+          ],
+          "subject": "bruno",
+          "camera": "wide"
         },
         {
           "on": "cambié",
@@ -629,7 +679,9 @@
               "at": "front",
               "hold": false
             }
-          ]
+          ],
+          "subject": "sticky",
+          "camera": "wide"
         },
         {
           "on": "por",
@@ -637,7 +689,9 @@
           "who": [
             "bruno"
           ],
-          "does": "Bruno points, sure of it"
+          "does": "Bruno points, sure of it",
+          "subject": "bruno",
+          "camera": "front"
         },
         {
           "on": "fuerte",
@@ -646,7 +700,9 @@
             "sticky"
           ],
           "does": "Sticky grins, sneaky",
-          "face": "grin"
+          "face": "grin",
+          "subject": "sticky",
+          "camera": "front"
         }
       ],
       "blocking": {
@@ -674,7 +730,9 @@
               "thing": "burger",
               "hold": true
             }
-          ]
+          ],
+          "subject": "bruno",
+          "camera": "wide"
         },
         {
           "on": "propia",
@@ -683,7 +741,9 @@
             "sticky",
             "bruno"
           ],
-          "does": "Sticky recoils, shocked"
+          "does": "Sticky recoils, shocked",
+          "subject": "sticky",
+          "camera": "front"
         },
         {
           "on": "presumir",
@@ -692,7 +752,9 @@
             "bruno"
           ],
           "does": "Bruno's mouth is on fire, he screams",
-          "face": "scream"
+          "face": "scream",
+          "subject": "bruno",
+          "camera": "front"
         },
         {
           "on": "corriendo",
@@ -710,7 +772,9 @@
               ],
               "speed": "run"
             }
-          }
+          },
+          "subject": "bruno",
+          "camera": "wide"
         },
         {
           "on": "agua",
@@ -722,7 +786,9 @@
           "face": "shock",
           "move": {
             "bruno": "faint"
-          }
+          },
+          "subject": "bruno",
+          "camera": "wide"
         },
         {
           "on": "sillas",
@@ -731,7 +797,9 @@
             "sticky"
           ],
           "does": "Sticky laughs, behind the crates",
-          "face": "laugh"
+          "face": "laugh",
+          "subject": "sticky",
+          "camera": "front"
         }
       ],
       "blocking": {
@@ -754,30 +822,41 @@
             "cliente2"
           ],
           "does": "the customers jump up from the chairs and cheer",
-          "face": "laugh"
+          "face": "laugh",
+          "subject": "cliente1",
+          "camera": "wide"
         },
         {
           "on": "instante",
-          "frame": "two",
+          "frame": "medium",
           "who": [
-            "cliente1",
-            "sticky"
+            "sticky",
+            "cliente1"
           ],
-          "does": "cliente1 runs over to sticky and hugs sticky",
-          "face": "happy"
+          "does": "cliente1 hugs sticky",
+          "face": "happy",
+          "subject": "sticky",
+          "camera": "two"
         }
       ],
       "blocking": {
         "cliente1": {
-          "at": "dining:a",
+          "at": [
+            26.5,
+            -7.5
+          ],
           "pose": "stand"
         },
         "cliente2": {
-          "at": "dining:d",
+          "at": "dining#2:c",
           "pose": "stand"
         },
         "sticky": {
-          "at": "dining#3:c"
+          "at": [
+            31,
+            -7.5
+          ],
+          "pose": "stand"
         }
       }
     },
@@ -793,7 +872,9 @@
           "who": [
             "sticky"
           ],
-          "does": "Sticky gets in his car and drives off down the street, smiling",
+          "subject": "sticky",
+          "camera": "wide",
+          "does": "Sticky walks from the diner to his parked car, gets in and drives off smiling",
           "face": "grin",
           "move": {
             "sticky": {
@@ -805,15 +886,15 @@
             {
               "thing": "car",
               "from": [
-                10.5,
+                5.3,
                 -4
               ],
               "to": [
-                10.5,
+                5.3,
                 80
               ],
               "speed": "drive",
-              "after": 0.6
+              "after": 0.5
             }
           ]
         }
@@ -821,8 +902,8 @@
       "blocking": {
         "sticky": {
           "at": [
-            6.5,
-            -1
+            3.4,
+            -2.5
           ]
         }
       }
@@ -840,7 +921,9 @@
             "bruno"
           ],
           "does": "Bruno sits stuck in a chair and waves his arms asking for water",
-          "face": "cry"
+          "face": "cry",
+          "subject": "bruno",
+          "camera": "front"
         },
         {
           "on": "atrapado",
@@ -849,13 +932,16 @@
             "bruno"
           ],
           "does": "Bruno cries, stuck in the chair",
-          "face": "cry"
+          "face": "cry",
+          "subject": "bruno",
+          "camera": "front"
         }
       ],
       "blocking": {
         "bruno": {
-          "at": "dining:a",
-          "pose": "sit"
+          "at": "dining#3:d",
+          "pose": "sit",
+          "facing": "camera"
         }
       }
     },
@@ -876,8 +962,15 @@
           "has": [
             {
               "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
             }
-          ]
+          ],
+          "subject": "aldeano",
+          "camera": "wide"
         },
         {
           "on": "creativo",
@@ -890,8 +983,15 @@
           "has": [
             {
               "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
             }
-          ]
+          ],
+          "subject": "aldeano",
+          "camera": "front"
         },
         {
           "on": "sale",
@@ -904,12 +1004,19 @@
           "has": [
             {
               "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
             }
-          ]
+          ],
+          "subject": "aldeano",
+          "camera": "front"
         },
         {
           "on": "en",
-          "frame": "low",
+          "frame": "medium",
           "who": [
             "aldeano"
           ],
@@ -918,9 +1025,16 @@
           "has": [
             {
               "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
             }
           ],
-          "sfx": "ting"
+          "sfx": "ting",
+          "subject": "aldeano",
+          "camera": "low"
         }
       ],
       "speed": 1.55

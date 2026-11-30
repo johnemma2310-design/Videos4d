@@ -5,6 +5,16 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: Capítulo 2 corregido (v2)
+- Truco clave de v3.8: poner `"subject"` y `"camera"` (front|left|right|low|wide|two|over) en cada toma activa la cámara
+  dirigida del motor (cara siempre legible, sin obstrucciones, sin cabezas cortadas) aunque la historia no sea `directed`.
+- Sticky lejos del árbol ([-1, 8]), vecino en plano sobre el hombro, clientes lejos del refrigerador de vidrio,
+  abrazo con los dos juntos, el auto estacionado en el carril de estacionamiento (x 5.3, fuera del tráfico) y
+  salida limpia hasta el auto; cierre con `???` + `comment counter`. Lección: las palabras con acento no sirven de `on`.
+- `roblox-shorts/out/capitulo2_restaurante_v2.mp4` (55 s, -14.3 LUFS). El PC se reinició durante el render: se relanzó.
+- Pendiente: el motor aún deja notas de lectura (40, la mayoría leves); el primer plano de la llegada no muestra a Sticky al volante.
+
+
 ## 2026-11-30: Capítulo 2 "El restaurante del que nadie puede salir" (motor v3.8)
 - Sticky guardado como personaje fijo de v3.8 (`roblox-shorts-personajes/sticky.look.json` -> `node character.mjs save sticky ...`):
   calvo, blanco, gafas `nerd` negras, bufanda azul, `suit` negro con corbatín y `bracelet` verde brillante (el reloj).
