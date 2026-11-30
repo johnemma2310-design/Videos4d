@@ -5,6 +5,15 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: orchestrator.py (Gemini director/auditor <-> Claude Code ejecutor)
+- `orchestrator.py` en la raíz: Gemini (`gemini-2.5-pro`, cambiable con `GEMINI_MODEL`) escribe guion + plan plano por
+  plano en `current_plan.md`; `claude -p` lo produce con blocky-studio y renderiza `blocky-studio/out/orquestado.mp4`;
+  Gemini revisa el video (APROBADO o hasta 5 correcciones) y Claude corrige, máx. 4 rondas.
+- Clave en `.env` (`GEMINI_API_KEY=...`, ignorado por git). El CLI `claude` no está en el PATH de este PC: instalarlo o
+  definir `CLAUDE_BIN`. No hay modelos `.glb` en `./assets/`: el ejecutor usa los avatares del motor hasta que existan.
+- Aún sin probar (el dueño pondrá su clave antes).
+
+
 ## 2026-11-27: mejoras al motor blocky-studio y "El Vigilante" v4
 - Looks nuevos `NIGHT_GLOW`, `INTERIOR_DAY`, `INTERIOR_NIGHT` (más luminosos; luma media 92 vs 83).
 - Torso `tuxedo` (solapas de satín, camisa en V, botones, bolsillos, pañuelo y trama de tela) para Sticky elegante.

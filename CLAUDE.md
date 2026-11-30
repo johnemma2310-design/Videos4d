@@ -76,6 +76,11 @@ storyboard → sonido → render → puntaje → lecciones (`blocky-studio/lab/l
 - Extensiones nuestras al motor: `scale` en actores, torso `tuxedo`, `extras` (bufanda, corbatín, gafas) y looks
   `NIGHT_GLOW`, `INTERIOR_DAY`, `INTERIOR_NIGHT`. Puntajes de cada video en `blocky-studio/lab/scores.csv`.
 
+## Orquestador Gemini + Claude (`orchestrator.py`)
+`python orchestrator.py` pide una idea; Gemini hace guion y plan (`current_plan.md`), Claude Code (`claude -p`) produce y
+renderiza `blocky-studio/out/orquestado.mp4`, y Gemini lo audita hasta 4 rondas. Necesita `GEMINI_API_KEY` en `.env`
+(no se sube a git) y el CLI `claude` en el PATH (o `CLAUDE_BIN`).
+
 ## Instalación en un dispositivo nuevo (Windows)
 
 ```powershell

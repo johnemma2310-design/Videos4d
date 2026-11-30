@@ -20,3 +20,7 @@ Thumbs.db
 
 # paquetes descargados por el dueño (zips grandes)
 Skills/
+
+# claves locales (GEMINI_API_KEY)
+.env
+current_plan.md
