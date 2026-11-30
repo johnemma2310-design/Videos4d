@@ -176,6 +176,55 @@ def gemini_review_video(video_path: Path, iteration: int) -> str:
             print(f"[gemini] aviso: no pude borrar el archivo temporal ({e})")
 
 
+# ------------------------------------------------------------------ 4. SEO y próximas ideas
+SEO = """Eres el estratega de YouTube del canal "Curiosidades con Sticky" (Shorts en español para niños, historias
+"Reglas del pueblo" con muñecos de bloques de juguete: animación propia, NO es un juego ni contenido de Roblox o Minecraft).
+Este es el plan del Short que se acaba de aprobar:
+
+{plan}
+
+Entrega en texto plano, con estos cuatro apartados y sus encabezados:
+
+1. TÍTULOS
+Los 5 mejores títulos con el formato viral del género (como los de @Gelo2MC: MAYÚSCULAS, regla absurda, "!!!"),
+pero originales y fieles a esta historia. Cada uno de menos de 50 caracteres (cuéntalos). Marca el ganador con ★ y
+explica en una línea por qué gana.
+
+2. DESCRIPCIÓN
+Una descripción corta (2-3 líneas, con gancho en la primera) y 6 hashtags: #shorts #animacion #historias #animacion3d
+y 2 del tema de esta historia. No uses #roblox ni #minecraft: el video no es de esos juegos y YouTube lo trata como
+metadatos engañosos.
+
+3. TAGS
+Tags separados por comas, menos de 450 caracteres en total, listos para pegar en YouTube Studio. Nada de marcas ajenas.
+
+4. PRÓXIMOS SHORTS
+3 propuestas para el siguiente Short. Cada una con: título, gancho de los primeros 3 segundos (la frase exacta),
+tipo de giro (A = la entidad era incomprendida y el culpable era otro; B = la regla tenía un motivo bueno y oculto),
+y el elemento visual clave que lo hará reconocible. Historias originales y aptas para niños.
+"""
+
+
+def gemini_generate_seo_and_next_ideas(plan_path: Path, output_dir: Path) -> Path | None:
+    """Lee el plan aprobado y guarda youtube_metadata.txt junto al video (títulos, descripción, tags, próximas ideas)."""
+    if not plan_path.exists():
+        print(f"[gemini] no encuentro {plan_path}; no genero metadatos.")
+        return None
+    client = cliente()
+    print(f"[gemini] generando títulos, descripción, tags y próximas ideas con {MODELO}...")
+    r = client.models.generate_content(model=MODELO, contents=SEO.format(plan=plan_path.read_text(encoding="utf-8")))
+    texto = (r.text or "").strip()
+    out = Path(output_dir) / "youtube_metadata.txt"
+    out.write_text(texto + "\n", encoding="utf-8")
+    # aviso si los tags pasan el límite de YouTube Studio (450 caracteres)
+    bloque = texto.split("TAGS", 1)[-1].split("4.", 1)[0] if "TAGS" in texto else ""
+    linea = max((l.strip() for l in bloque.splitlines()), key=len, default="")
+    if len(linea) > 450:
+        print(f"[gemini] ojo: la lista de tags tiene {len(linea)} caracteres (límite 450); recórtala antes de pegarla.")
+    print(f"[gemini] metadatos guardados en {out}")
+    return out
+
+
 # ------------------------------------------------------------------ flujo
 def main():
     cargar_env()
@@ -194,6 +243,7 @@ def main():
         print(f"\n[gemini] ronda {it}:\n{veredicto}\n")
         if veredicto.strip().strip(".").upper() == "APROBADO":
             print(f"[orquestador] APROBADO en la ronda {it}: {OUTPUT_VIDEO}")
+            gemini_generate_seo_and_next_ideas(PLAN, OUTPUT_VIDEO.parent)
             return
         if it == MAX_ITERATIONS:
             break

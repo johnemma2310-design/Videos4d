@@ -5,6 +5,13 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: metadatos de YouTube al aprobar (orchestrator.py)
+- Al recibir `APROBADO`, `gemini_generate_seo_and_next_ideas()` lee `current_plan.md` y guarda
+  `blocky-studio/out/youtube_metadata.txt`: 5 títulos (<50 caracteres, ganador marcado), descripción + 6 hashtags,
+  tags (<450 caracteres, avisa si se pasa) y 3 ideas para el próximo Short (gancho, giro A/B, elemento visual).
+- Se cambió `#roblox` por `#animacion3d`: el video no es de Roblox y YouTube lo cuenta como metadatos engañosos.
+
+
 ## 2026-11-30: "El Vigilante" v5 en el pueblo suburbano (listo para renderizar)
 - `projects/vigilante/make_story.py`: calles, plaza y recuerdos ahora en el set `suburb` (cielo azul con nubes de día,
   `NIGHT_NAVY` de noche); el campo de noche con luz desde la cámara para que se vea el Vigilante. Don Bigotes es el
