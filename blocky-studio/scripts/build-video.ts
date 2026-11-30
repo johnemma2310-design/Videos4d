@@ -42,7 +42,7 @@ const captionText = (spoken: string) => {
   if (low === "i" || low.startsWith("i'")) return "I" + low.slice(1);
   return low;
 };
-const captions = words.map((w, i) => ({ w: captionText(w.w), f: frameOf(i) })).filter((c) => c.w);
+const captions: { w: string; f: number; end?: boolean }[] = words.map((w, i) => ({ w: captionText(w.w), f: frameOf(i), ...(/[.,;:!?…]["»”)]*$/.test(w.w) ? { end: true } : {}) })).filter((c) => c.w); // stick3DD: end = fin de frase
 if (captions.length && captions[0].f > 0) captions[0].f = Math.min(captions[0].f, 2); // nothing blank at the start
 
 // caption-only sound words sit in the pause after a spoken word

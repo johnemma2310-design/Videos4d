@@ -5,6 +5,19 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: "Se roban los domingos" v2 + reglas de animación y audio
+- Motor: clips `scribble`, `shakeHands`, `swingStrike`, `lookBack`, `flinch`; `walk` con rebote y cabeza que se mece;
+  actores `lie` (acostados en la cama, respirando); micro-movimiento en reposo y torso que acompaña al hablar; prop `bar`.
+- Subtítulos cortados por puntuación (`end` en cada caption; 4 palabras = 2+2, nunca una suelta al final de un bloque).
+- Director: cámaras a mano con giro y contraplano automático; partido hasta 2 s por toma (77 tomas). Sticky dormido en
+  la cama, panadero tachando, golpe con barra en arco, alcalde de espaldas con el reloj en la espalda frente a las casas.
+- Audio: `mix_audio.py` nivela por RMS (efectos -12 dB, ambientes -20 dB, música -24 dB) + `loudnorm` -14 LUFS / -1.5 dBTP.
+  Música por acto desde `assets/musica` (misterio_suspenso, lofi_vlog, sax_oscuro, piano_triste_lluvia, storytime_trap_inspirador).
+  Memes: `m_silencio_incomodo` y `m_bruh` (🟡); 🟢: `m_comer_caricatura`, `m_revelacion`.
+- Inventario de `assets/musica`: 15 pistas (5 sintéticas .wav + 10 mp3 de Pixabay sin Content ID); `assets/sfx_drive`: 37 efectos
+  (15 🟢, 16 🟡, 6 🔴 que no se usan).
+
+
 ## 2026-11-30: render de "Se roban los domingos" listo
 - `blocky-studio/out/domingos.mp4` (1:38). Subtítulos en orden, en bloques de 2-3 palabras.
 - Puntaje medido 63.1 (final ~63.7). Bajo por: cámara 32 (17 % de cuadros quietos: las tomas con cámara escrita a mano

@@ -339,12 +339,14 @@ S("00_pueblo", c, "calle_dia", [A(SK, st, 15, F("smug", (wi(0, 5), "worried")), 
 # 1 "El sábado te duermes y cuando abres los ojos ya es lunes."
 c = wi(1)
 S("01_lunes", c, "cuarto",
-  [A(SK, (-7.5, -6), 70, F("eyesClosedTalk", (wi(1, 6), "hollowShock")), clips=[{"clip": "shrugOut", "word": wi(1, 7)}])],
-  cam((-7.5, -6), "med", 60, dist=11), sfx=[{"type": "bip", "word": wi(1, 9)}])
+  [dict(A(SK, (-9, -3.0), 0, F("deadpan", (wi(1, 6), "hollowShock")), look=[0, -0.03]), lie=1.75, blink=False)],
+  {"fov": 46, "keys": [{"u": 0, "pos": [-3.2, 7.2, -1.0], "target": [-9, 2.2, -5.6]},
+                       {"u": 1, "pos": [-4.0, 6.6, -2.0], "target": [-9, 2.2, -5.6], "ease": "linear"}]},
+  sfx=[{"type": "bip", "word": wi(1, 9)}])
 # 2 "El panadero tacha los domingos de todos los calendarios con una X negra."
 c = wi(2)
 S("02_calendario", c, "calle_dia",
-  [A("panadero", (-4.0, -3.2), -70, F("deadpan", (wi(2, 3), "grittedAngry")), clips=[{"clip": "reachForward", "word": wi(2, 2)}])],
+  [A("panadero", (-4.0, -3.2), -70, F("deadpan", (wi(2, 3), "grittedAngry")), clips=[{"clip": "scribble", "at": -100}])],
   {"fov": 45, "keys": [{"u": 0, "pos": [0.6, 4.6, 7.2], "target": [-5.2, 3.4, -4.1]},
                        {"u": 1, "pos": [0.0, 4.5, 6.0], "target": [-5.2, 3.4, -4.1], "ease": "linear"}]},
   vfx=[{"type": "props", "items": calendario()}], sfx=[{"type": "papel", "word": wi(2, 11), "gain": -2}])
@@ -361,7 +363,7 @@ S("04_ojeras", c, "calle_dia",
 c = wi(5)
 S("05_bebe", c, "cocina",
   [A("bebe", (-2.2, -1.4), 70, F("deadpan", (wi(5, 4), "nervous")), scale=0.5, clips=[{"clip": "presentPlate", "word": wi(5, 3)}])],
-  cam((-2.2, -1.4), "close", 70, s=0.5, dist=17),
+  cam((-2.2, -1.4), "close", 70, s=0.5, dist=17), sfx=[{"type": "m_comer_caricatura", "word": wi(5, 4), "gain": -2}],
   vfx=[{"type": "props", "items": [Cy([-1.7, 1.3, -0.9], 0.18, 0.35, "#f6f2ea"), Cy([-1.7, 1.52, -0.9], 0.16, 0.05, "#5a3420")]}])
 # 6 "Y hay una regla: si te quedas despierto el sábado a medianoche, te lleva el Hombre del Calendario."
 c = wi(6)
@@ -421,7 +423,7 @@ c = wi(15)
 S("15_raras", c, "escuela",
   [A("alcalde", (-3.5, -1), 10, F("angryTalk", (wi(15, 4), "angryFrown")), talk=True,
      clips=[{"clip": "reachForward", "word": wi(15, 3)}])],
-  cam((-3.5, -1), "low", 10, push=0.25))
+  cam((-3.5, -1), "low", 10, push=0.25), sfx=[{"type": "m_silencio_incomodo", "word": wi(15, 6), "gain": -3}])
 # 16 "Pero alcancé a ver una llave dorada en su bolsillo."  (la llave asoma por el costado derecho del saco)
 c = wi(16)
 S("16_llave", c, "escuela",
@@ -442,11 +444,15 @@ c = wi(18)
 S("18_sale", c, "torre",
   [A("calendario", (-11, -18), None, F("hollowShock"), scale=GIGANTE, clips=[{"clip": "walk", "at": -100}],
      path=[{"u": 0, "pos": [-13, -20]}, {"u": 1, "pos": [-8, -15]}]),
-   A(SK, (-4, -12), 200, F("scream"), clips=[{"clip": "armsUp", "word": wi(18, 4)}])],
+   A(SK, (-4, -12), 200, F("worried", (wi(18, 4), "scream")), clips=[{"clip": "flinch", "word": wi(18, 4)}])],
   {"fov": 47, "keys": [{"u": 0, "pos": [2, 3.5, 2], "target": [-11, 7, -18]},
                        {"u": 1, "pos": [0.5, 3.5, 0], "target": [-9, 7, -16], "ease": "linear"}]},
-  sound="hit", sfx=[{"type": "knock", "word": wi(18, 3)}, {"type": "papel", "word": wi(18, 12), "gain": 2},
-                    {"type": "papel", "word": wi(18, 13), "gain": 2}])
+  sound="hit", sfx=[{"type": "knock", "word": wi(18, 3)}])
+c = wi(18, 7)   # v2: segunda mitad de la toma larga: el Hombre del Calendario de cerca, Sticky retrocede
+S("18b_crack", c, "torre",
+  [A("calendario", (-8, -15), 30, F("hollowShock"), scale=GIGANTE, clips=[{"clip": "reachForward", "at": -100}])],
+  cam((-8, -15), "low", 30, s=GIGANTE, push=0.25, shake=[miedo(lf(wi(18, 12), c), 25)]),
+  sfx=[{"type": "papel", "word": wi(18, 12), "gain": 2}, {"type": "papel", "word": wi(18, 13), "gain": 2}])
 # 19 "Llevaba una bolsa llena de sol, risas y horas libres robadas."
 c = wi(19)
 S("19_saco", c, "torre",
@@ -481,7 +487,7 @@ S("24_tinta", c, "sotano", [A("calendario", (-4.6, -6.4), 50, F("worried"), scal
 # 25 "Agarré una barra de hierro y rompí el candado. ¡Clank!"
 c = wi(25)
 S("25_clank", c, "sotano",
-  [A(SK, (0.2, -3.6), -110, F("grittedAngry"), clips=[{"clip": "castForward", "word": wi(25, 6)}]),
+  [dict(A(SK, (0.2, -3.6), -110, F("grittedAngry"), clips=[{"clip": "swingStrike", "word": wi(25, 4)}]), prop="bar"),
    A("calendario", (-4.6, -6.4), 60, F("worried", (wi(25, 9), "bigHappy")), scale=1.5)],
   cam((-2, -5), "med", 60, dist=15, shake=[impacto(lf(wi(25, 9), c))]), sound="hit",
   sfx=[{"type": "clank", "word": wi(25, 9), "gain": 3}])
@@ -491,7 +497,7 @@ S("26_hojas", c, "sotano_boom",
   [A(SK, (0.8, -3.2), -110, F("scream", (wi(26, 3), "laugh")), clips=[{"clip": "armsUp", "at": 0}]),
    A("calendario", (-5.5, -6.5), 60, F("bigHappy"), scale=1.5, clips=[{"clip": "castUpBoth", "at": 0}])],
   cam((-2, -5), "med", 60, dist=16, shake=[impacto(0)]), sound="hit",
-  sfx=[{"type": "boom_grave", "at": 0}, {"type": "papel", "word": wi(26, 4), "gain": 3}])
+  sfx=[{"type": "boom_grave", "at": 0}, {"type": "papel", "word": wi(26, 4), "gain": 3}, {"type": "m_revelacion", "word": wi(26, 6), "gain": -4}])
 # 27 "Todas las ventanas se abrieron y la gente salió en pijama a disfrutar el sol del domingo."
 c = wi(27)
 S("27_domingo", c, "calle_dia",
@@ -502,12 +508,14 @@ S("27_domingo", c, "calle_dia",
 # 28 "¿Y el alcalde? Ahora tiene un reloj pegado a la espalda que suena cada cinco minutos."
 c = wi(28)
 S("28_alcalde", c, "calle_dia",
-  [A("alcalde", st, 200, F("nervous", (wi(28, 9), "scream")), clips=[{"clip": "armsUp", "word": wi(28, 12)}])],
-  cam(st, "med", 200, dist=11),
-  vfx=[{"type": "props", "items": [Cy([st[0], 3.4, st[1] - 0.62], 0.7, 0.15, "#f4f0dc", rotX=90),
-                                   B([st[0], 3.6, st[1] - 0.72], [0.1, 0.5, 0.04], "#111"),
-                                   B([st[0] + 0.15, 3.4, st[1] - 0.72], [0.3, 0.08, 0.04], "#111")]}],
-  sfx=[{"type": "clock_tick", "at": 0, "dur": "shot", "gain": -4}, {"type": "campana", "word": wi(28, 13), "gain": -4}])
+  [A("alcalde", st, 195, F("nervous", (wi(28, 9), "scream")), clips=[{"clip": "lookBack", "at": -100}])],
+  cam(st, "med", 15, dist=12),
+  vfx=[{"type": "props", "items": [Cy([st[0] + 0.2, 3.3, st[1] + 0.78], 0.72, 0.15, "#f4f0dc", rotX=90, rotY=15, glow=0.1),
+                                   Cy([st[0] + 0.19, 3.3, st[1] + 0.7], 0.8, 0.1, "#c8a040", rotX=90, rotY=15),
+                                   B([st[0] + 0.22, 3.5, st[1] + 0.88], [0.1, 0.5, 0.04], "#111"),
+                                   B([st[0] + 0.34, 3.3, st[1] + 0.88], [0.3, 0.08, 0.04], "#111")]}],
+  sfx=[{"type": "clock_tick", "at": 0, "dur": "shot", "gain": -4}, {"type": "campana", "word": wi(28, 13), "gain": -4},
+       {"type": "m_bruh", "word": wi(28, 15), "gain": -2}])
 # 29 "Dale like y suscríbete, o este lunes llega antes de que te duermas."
 c = wi(29)
 S("29_suscribete", c, "calle_dia",
@@ -527,7 +535,8 @@ def partir(shots):
         t1 = W[shots[i + 1]["cue"]]["t"] if i + 1 < len(shots) else END
         gen = s.pop("_gen", None)
         moving = any("path" in a for a in s["actors"])
-        if not gen or moving or t1 - t0 < 1.75:
+        if moving or t1 - t0 < 1.75:
+            if gen is not None: s["_gen"] = gen
             out.append(s); continue
         nxt = shots[i + 1]["cue"] if i + 1 < len(shots) else len(W)
         cand = [w for w in range(s["cue"] + 1, nxt) if W[w]["t"] - t0 >= 0.7 and t1 - W[w]["t"] >= 0.7]
@@ -536,12 +545,17 @@ def partir(shots):
         w = min(cand, key=lambda k: abs(W[k]["t"] - (t0 + t1) / 2))
         b = json.loads(json.dumps(s))
         b["id"] = s["id"] + "_b"; b["cue"] = w
-        g = dict(gen)
-        if g["s"] == 1 and g["dist"] is None:
-            g["kind"] = ALT[g["kind"]]
         lado = 1 if i % 2 else -1
-        g["ang"] = g["ang"] + 25 * lado
-        b["camera"] = cam(whip=6 * lado, **g); b["camera"].pop("_gen", None)
+        if gen:
+            g = dict(gen)
+            if g["s"] == 1 and g["dist"] is None:
+                g["kind"] = ALT[g["kind"]]
+            g["ang"] = g["ang"] + 25 * lado
+            b["camera"] = cam(whip=6 * lado, **g); b["camera"].pop("_gen", None)
+        else:   # v2: cámara a mano -> contraplano: más cerca (35 %) y girado 20° alrededor del mismo objetivo
+            b["camera"] = json.loads(json.dumps(s["camera"]))
+            for k in b["camera"]["keys"]:
+                k["pos"] = orbita(acercar(k["pos"], k["target"], 0.35), k["target"], 20 * lado)
         # el sonido de palabras posteriores pasa a la segunda parte; capas de fondo en las dos
         s["sfx"] = [x for x in s.get("sfx", []) if x.get("word", -1) < w]
         b["sfx"] = [x for x in b.get("sfx", []) if x.get("word", -1) >= w or x.get("dur") == "shot"]
@@ -558,7 +572,32 @@ def partir(shots):
     return out
 
 
-shots = partir(shots)
+def acercar(pos, tgt, k):
+    return [round(p + (t - p) * k, 2) for p, t in zip(pos, tgt)]
+
+
+def orbita(pos, tgt, deg):
+    b = math.radians(deg); dx, dz = pos[0] - tgt[0], pos[2] - tgt[2]
+    return [round(tgt[0] + dx * math.cos(b) + dz * math.sin(b), 2), pos[1], round(tgt[2] - dx * math.sin(b) + dz * math.cos(b), 2)]
+
+
+def girar_manuales(shots):
+    """v2: las cámaras a mano también se mueven: el último cuadro gira 12° y se acerca un 10 %"""
+    for i, s in enumerate(shots):
+        if s.get("_gen") is not None:
+            continue
+        ks = s["camera"]["keys"]
+        last = ks[-1]
+        if last.get("u") == 1:
+            last["pos"] = orbita(acercar(last["pos"], last["target"], 0.10), last["target"], 12 * (1 if i % 2 else -1))
+    return shots
+
+
+shots = girar_manuales(shots)
+for _ in range(3):          # v2: se parte hasta que (casi) ninguna toma pase de 2 s
+    shots = partir(shots)
+for s in shots:
+    s.pop("_gen", None)
 
 
 def whip_out(shots):
@@ -587,6 +626,9 @@ print(len(shots), "tomas")
 ACTOS = [(0, "misterio"), (5, "comico"), (6, "tension"), (8, "misterio"), (17, "tension"), (22, "triste"), (25, "tension"), (26, "calido")]
 SR = 48000
 MUS = HERE.parents[2] / "assets" / "musica"
+# regla del canal: priorizar la biblioteca local (Pixabay, sin Content ID) sobre las pistas sintéticas
+PISTA = {"misterio": "misterio_suspenso.mp3", "tension": "sax_oscuro.mp3", "triste": "piano_triste_lluvia.mp3",
+         "calido": "storytime_trap_inspirador.mp3", "comico": "lofi_vlog.mp3"}
 
 
 def dec(p):
@@ -602,7 +644,7 @@ for k, (line, acto) in enumerate(ACTOS):
     b = (W[L[ACTOS[k + 1][0]]]["t"] if k + 1 < len(ACTOS) else total)
     if acto == "silencio":
         continue
-    m = dec(MUS / f"{acto}.wav")
+    m = dec(MUS / PISTA.get(acto, f"{acto}.wav"))
     n = int((b - a + 0.5) * SR)
     seg = np.tile(m, n // len(m) + 1)[:n].copy()
     fi = int(0.3 * SR)

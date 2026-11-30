@@ -31,8 +31,10 @@ export const actorSpec = z.object({
   contactShadow: z.number().min(0).max(1).optional(),
   /** stick3DD: tamaño del personaje (1 = normal; 1.6 = gigante como el Vigilante, 0.6 = niño) */
   scale: z.number().min(0.3).max(4).optional(),
+  /** stick3DD: acostado boca arriba a esa altura (colchón), cabeza hacia -Z, respirando */
+  lie: z.number().optional(),
   /** item carried in the right hand */
-  prop: z.enum(["spear"]).optional(),
+  prop: z.enum(["spear", "bar"]).optional(),
   propColor: z.string().optional(),
 }).strict();
 

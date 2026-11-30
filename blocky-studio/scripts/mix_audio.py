@@ -9,13 +9,13 @@ usage: python mix_audio.py <narration.wav> <words.json> <out.wav> [--music music
   A sound with "dur" is a background layer (rain, fire): the file is looped for that long, in step with the
   video's clock so it runs on unbroken across cuts. "gain" is in dB (0 = default level for its kind).
 Measured on the reference: bed about 6-8 dB under the voice, no detectable tempo, effectively mono, hard stop."""
-import argparse, json, subprocess, wave
+import argparse, json, os, subprocess, wave
 import numpy as np, imageio_ffmpeg
 
 SR = 48000
 ap = argparse.ArgumentParser()
 ap.add_argument("narration"); ap.add_argument("words"); ap.add_argument("out")
-ap.add_argument("--music"); ap.add_argument("--sounds"); ap.add_argument("--bed-db", type=float, default=7.0); ap.add_argument("--sfx-dir", default="sfx")
+ap.add_argument("--music"); ap.add_argument("--sounds"); ap.add_argument("--bed-db", type=float, default=24.0); ap.add_argument("--sfx-dir", default="sfx")  # stick3DD: música 22-26 dB bajo la voz
 a = ap.parse_args()
 
 def load(path):
@@ -65,7 +65,9 @@ if a.sounds:
             if not os.path.exists(path): raise SystemExit(f"sound '{kind}': no such built-in sound and no file {path}")
             files[kind] = load(path)
         return files[kind]
-    ONE_SHOT_PEAK, LAYER_RMS = 0.30, 0.25 * 10 ** (-16 / 20)        # one-shots peak a little under the voice; layers sit 16 dB under it
+    # stick3DD (regla del canal): todo se nivela por energía (RMS), no por pico, porque los archivos de memes vienen muy altos.
+    # efectos y memes ~12 dB bajo la voz (rango 10-14), ambientes 20 dB bajo la voz, con tope de pico para no reventar.
+    SFX_RMS, LAYER_RMS, PEAK_CAP = 0.25 * 10 ** (-12 / 20), 0.25 * 10 ** (-20 / 20), 0.35
     for s in json.load(open(a.sounds, encoding="utf-8")):
         i0 = int(s["t"] * SR); g = 10 ** (s.get("gain", 0) / 20)
         if i0 >= n: continue                                         # nothing sounds after the dead stop
@@ -75,12 +77,19 @@ if a.sounds:
             w = c[idx] * (LAYER_RMS / rms(c)) * g
             f = min(d // 2, int(0.04 * SR)); w[:f] *= np.linspace(0, 1, f); w[-f:] *= np.linspace(1, 0, f)
         else:
-            c = clip(s["type"]); w = c * (ONE_SHOT_PEAK / max(1e-6, np.abs(c).max())) * g
+            c = clip(s["type"]); w = c * (SFX_RMS / rms(c)) * g
+            pk = np.abs(w).max()
+            if pk > PEAK_CAP: w = w * (PEAK_CAP / pk)                  # limitador por sonido
         w = w[: n - i0]; fx[i0:i0 + len(w)] += w; count += 1
 fx = np.tanh(fx / 0.45) * 0.45                       # loud effects are squashed instead of pulling the whole mix down
 mix = voice + bed + fx
 over = np.abs(mix) > 0.7                              # untouched below 0.7; only the rare peaks above it are rounded off, so the voice keeps its level
 mix[over] = np.sign(mix[over]) * (0.7 + 0.27 * np.tanh((np.abs(mix[over]) - 0.7) / 0.27))
-with wave.open(a.out, "wb") as w:
+tmp = a.out + ".pre.wav"
+with wave.open(tmp, "wb") as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
+# stick3DD: volumen final de Shorts: -14 LUFS integrado, picos <= -1.5 dBTP (la voz manda; nada satura)
+subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-y", "-i", tmp, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+                "-ar", str(SR), "-ac", "1", a.out], check=True)
+os.remove(tmp)
 print(f"wrote {a.out}: {n / SR:.2f} s, bed {a.bed_db} dB under the voice, {count} sounds, {'music file' if a.music else 'synthesised pad'}")

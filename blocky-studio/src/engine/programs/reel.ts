@@ -57,6 +57,11 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
       g.traverse((o) => { o.castShadow = true; });
       hand.add(g);
     }
+    if (a.prop === "bar") {   // stick3DD: barra de hierro sujeta en la mano derecha, apuntando hacia adelante
+      const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 2.8, 12), new THREE.MeshStandardMaterial({ color: "#6a6e78", roughness: 0.35, metalness: 0.6 }));
+      bar.rotation.x = Math.PI / 2; bar.position.set(0, -0.1, 1.1); bar.castShadow = true;
+      av.handAnchor("R").add(bar);
+    }
     const blob = contactShadow(3.4, a.contactShadow ?? 0.7);
     blob.position.set(a.pos[0], 0.02, a.pos[1]);
     scene.add(blob);
@@ -92,6 +97,11 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
     actors.forEach(({ av, a, at, blob, path }, ai) => {
       const [x, z, dist, heading] = at(local);
       av.root.position.set(x, 0, z); av.root.rotation.y = heading; blob.position.set(x, 0.02, z);
+      if (a.lie !== undefined) {   // stick3DD: acostado boca arriba sobre el colchón, con respiración leve
+        av.root.rotation.set(-Math.PI / 2, 0, 0);
+        av.root.position.y = a.lie + 0.5 + 0.035 * Math.sin(local * 0.21);
+        blob.visible = false;
+      }
       const pose: Pose = {};
       for (const c of [...(a.clips ?? [])].sort((p, q) => p.at - q.at)) if (local >= c.at) {
         // a walker's steps follow the ground: the loop advances with the distance covered, not with time
@@ -102,6 +112,11 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
       const word = (a.talk ?? []).find(([f0, f1]) => k >= f0 && k < f1);
       const mouth = word ? TALK[(Math.floor((k - word[0]) / 3) + (word[1] - word[0] > 9 ? 0 : 1)) % TALK.length] : undefined;
       if (word && k - word[0] < 3) pose.headPitch = (pose.headPitch ?? 0) + 4;   // a small nod on each word
+      // stick3DD: nadie queda tieso — respiración y cabeza que se mueve un poco; al hablar el torso acompaña
+      const ph = local * 0.11 + ai * 1.7;
+      pose.headYaw = (pose.headYaw ?? 0) + 3 * Math.sin(ph * 0.7);
+      pose.headRoll = (pose.headRoll ?? 0) + 2 * Math.sin(ph * 0.5 + 1);
+      pose.torsoPitch = (pose.torsoPitch ?? 0) + 1.2 * Math.sin(ph) + (word ? 3 : 0);
       const period = 78 + Math.floor(hash01(ai * 17 + 3, seed) * 44), off = Math.floor(hash01(ai * 29 + 11, seed) * period);
       const blink = a.blink !== false && ((k + off) % period) < 3;
       av.setPose(pose);

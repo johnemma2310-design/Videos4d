@@ -76,6 +76,17 @@ storyboard → sonido → render → puntaje → lecciones (`blocky-studio/lab/l
 - Extensiones nuestras al motor: `scale` en actores, torso `tuxedo`, `extras` (bufanda, corbatín, gafas) y looks
   `NIGHT_GLOW`, `INTERIOR_DAY`, `INTERIOR_NIGHT`. Puntajes de cada video en `blocky-studio/lab/scores.csv`.
 
+## Reglas permanentes de Sticky 3D (todos los episodios)
+- **Sticky es el protagonista y siempre es calvo**, con gafas de lectura y bufanda azul (en bloques también esmoquin y corbatín).
+  El pelo orgánico (`fringe`, `ponytail`, `topHat`…) es solo para secundarios. Accesorios de la historia van como `extras` (p. ej. `watch`).
+- **Nadie queda tieso:** dormir = acostado en la cama (`"lie": altura_colchón`), y cada verbo del guion con su clip articulado:
+  `walk` (con balanceo), `scribble` (tachar/escribir), `shakeHands` (sacudir), `swingStrike` + `"prop": "bar"` (golpe en arco),
+  `flinch` (susto), `lookBack` (mirar atrás). Lo que está en la espalda se muestra de espaldas, nunca en el pecho.
+- **Tomas de 2 s como máximo**, también las de cámara a mano (`partir()` y `girar_manuales()` en `projects/domingos/make_story.py`).
+- **Subtítulos** de 2-3 palabras al 72 %, cortados en la puntuación (nunca juntan dos frases).
+- **Audio:** música y efectos de la biblioteca local (`assets/musica`, `assets/sfx`, `assets/sfx_drive`), memes máx. 2-3 por Short
+  (solo 🟢/🟡), mezcla nivelada: voz -14 LUFS, efectos ~12 dB abajo, música 24 dB abajo, sin saturar (`scripts/mix_audio.py`).
+
 ## Orquestador Gemini + Claude (`orchestrator.py`)
 `python orchestrator.py` pide una idea; Gemini hace guion y plan (`current_plan.md`), Claude Code (`claude -p`) produce y
 renderiza `blocky-studio/out/orquestado.mp4`, y Gemini lo audita hasta 4 rondas. Necesita `GEMINI_API_KEY` en `.env`

@@ -6,7 +6,7 @@
 import React, { useEffect, useState } from "react";
 import { continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 
-export type Caption = { w: string; f: number }; // text as displayed, first frame
+export type Caption = { w: string; f: number; end?: boolean }; // text as displayed, first frame; end = punctuation after it
 
 const FONT = "CaptionFont";
 // Poppins metrics (units per em 1000): ascender 1050, x-height 548
@@ -33,13 +33,22 @@ export const Captions: React.FC<{ captions: Caption[] }> = ({ captions }) => {
   const ready = useCaptionFont();
   // stick3DD: bloques de 2-3 palabras (nunca una sola suelta), con la palabra que suena en amarillo
   const groups = React.useMemo(() => {
-    const out: number[][] = []; let cur: number[] = [];
-    captions.forEach((c, i) => {
-      const len = cur.reduce((n, k) => n + captions[k].w.length + 1, 0) + c.w.length;
-      if (cur.length >= 3 || (cur.length >= 2 && len > 15)) { out.push(cur); cur = []; }
-      cur.push(i);
-    });
-    if (cur.length) { if (cur.length === 1 && out.length && out[out.length - 1].length < 3) out[out.length - 1].push(cur[0]); else out.push(cur); }
+    // stick3DD: cada frase se parte en bloques de 2-3 palabras (nunca cruza un punto o una coma);
+    // si sobraría una palabra suelta se reparte 2+2, y un bloque de 3 muy largo pasa a 2
+    const sentences: number[][] = []; let cur: number[] = [];
+    captions.forEach((c, i) => { cur.push(i); if (c.end) { sentences.push(cur); cur = []; } });
+    if (cur.length) sentences.push(cur);
+    const out: number[][] = [];
+    for (const sn of sentences) {
+      let k = 0;
+      while (k < sn.length) {
+        const left = sn.length - k;
+        let take = left <= 3 ? left : left === 4 ? 2 : 3;
+        if (take === 3 && sn.slice(k, k + 3).reduce((n, q) => n + captions[q].w.length + 1, 0) > 18) take = 2;
+        if (left - take === 1 && take === 3) take = 2;
+        out.push(sn.slice(k, k + take)); k += take;
+      }
+    }
     return out;
   }, [captions]);
   let idx = -1;

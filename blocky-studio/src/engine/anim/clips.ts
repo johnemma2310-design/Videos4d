@@ -47,6 +47,52 @@ clips.add("walk", {
     "R.shoulderPitch": [{ f: 0, v: 30 }, { f: 10, v: -30, ease: "sine" }, { f: 20, v: 30, ease: "sine" }],
     "L.hipPitch": [{ f: 0, v: 35 }, { f: 10, v: -35, ease: "sine" }, { f: 20, v: 35, ease: "sine" }],
     "R.hipPitch": [{ f: 0, v: -35 }, { f: 10, v: 35, ease: "sine" }, { f: 20, v: -35, ease: "sine" }],
+    // stick3DD: balanceo real al caminar (rebote, cabeza que se mece, torso apenas inclinado)
+    rootY: [{ f: 0, v: 0 }, { f: 5, v: 0.12, ease: "sine" }, { f: 10, v: 0, ease: "sine" }, { f: 15, v: 0.12, ease: "sine" }, { f: 20, v: 0, ease: "sine" }],
+    headRoll: [{ f: 0, v: -4 }, { f: 10, v: 4, ease: "sine" }, { f: 20, v: -4, ease: "sine" }],
+    torsoPitch: [{ f: 0, v: 4 }],
+  },
+});
+// stick3DD (2026-11-30): acciones con brazos, cabeza y torso articulados
+clips.add("scribble", {   // tachar / escribir: el brazo va y viene sobre la superficie, la cabeza mira
+  loop: true, period: 8,
+  tracks: {
+    "R.shoulderPitch": [{ f: 0, v: 80 }, { f: 4, v: 100, ease: "sine" }, { f: 8, v: 80, ease: "sine" }],
+    "R.shoulderRoll": [{ f: 0, v: 10 }, { f: 2, v: 35, ease: "sine" }, { f: 6, v: 5, ease: "sine" }, { f: 8, v: 10, ease: "sine" }],
+    headPitch: [{ f: 0, v: 12 }], headYaw: [{ f: 0, v: -10 }], torsoPitch: [{ f: 0, v: 8 }],
+  },
+});
+clips.add("shakeHands", {   // sacudir a alguien con las dos manos
+  loop: true, period: 6,
+  tracks: {
+    ...both("shoulderPitch", [{ f: 0, v: 80 }, { f: 3, v: 98, ease: "sine" }, { f: 6, v: 80, ease: "sine" }]),
+    ...both("shoulderRoll", [{ f: 0, v: 8 }]), torsoPitch: [{ f: 0, v: 10 }, { f: 3, v: 16, ease: "sine" }, { f: 6, v: 10, ease: "sine" }],
+    headPitch: [{ f: 0, v: 6 }],
+  },
+});
+clips.add("swingStrike", {   // golpe con barra en arco: sube por encima de la cabeza y baja de golpe
+  tracks: {
+    ...both("shoulderPitch", [{ f: 0, v: 0 }, { f: 8, v: 175, ease: "smooth" }, { f: 12, v: 178 }, { f: 15, v: 45, ease: "snap" }, { f: 30, v: 40 }]),
+    ...both("shoulderRoll", [{ f: 0, v: 0 }, { f: 8, v: 12 }, { f: 15, v: 4, ease: "snap" }]),
+    torsoPitch: [{ f: 0, v: 0 }, { f: 8, v: -12, ease: "smooth" }, { f: 15, v: 22, ease: "snap" }, { f: 30, v: 14, ease: "settle" }],
+    headPitch: [{ f: 0, v: 0 }, { f: 8, v: -12 }, { f: 15, v: 14, ease: "snap" }],
+  },
+});
+clips.add("lookBack", {   // mira hacia atrás desesperado tratando de alcanzar algo en su espalda
+  loop: true, period: 16,
+  tracks: {
+    headYaw: [{ f: 0, v: 60 }, { f: 8, v: 75, ease: "sine" }, { f: 16, v: 60, ease: "sine" }], headPitch: [{ f: 0, v: -8 }],
+    "L.shoulderPitch": [{ f: 0, v: 150 }, { f: 8, v: 165, ease: "sine" }, { f: 16, v: 150, ease: "sine" }],
+    "R.shoulderPitch": [{ f: 0, v: -40 }, { f: 8, v: -55, ease: "sine" }, { f: 16, v: -40, ease: "sine" }],
+    "L.shoulderRoll": [{ f: 0, v: 40 }], "R.shoulderRoll": [{ f: 0, v: 25 }],
+    torsoPitch: [{ f: 0, v: -6 }, { f: 8, v: -2, ease: "sine" }, { f: 16, v: -6, ease: "sine" }],
+  },
+});
+clips.add("flinch", {   // susto: echa el torso y la cabeza hacia atrás, brazos al pecho
+  tracks: {
+    torsoPitch: [{ f: 0, v: 0 }, { f: 3, v: -14, ease: "snap" }, { f: 12, v: -8, ease: "settle" }],
+    headPitch: [{ f: 0, v: 0 }, { f: 3, v: -12, ease: "snap" }],
+    ...both("shoulderPitch", [{ f: 0, v: 0 }, { f: 3, v: 70, ease: "snap" }]), ...both("shoulderRoll", [{ f: 0, v: 0 }, { f: 3, v: -10, ease: "snap" }]),
   },
 });
 clips.add("runLeaning", {
