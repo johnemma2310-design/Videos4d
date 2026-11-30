@@ -76,6 +76,21 @@ storyboard → sonido → render → puntaje → lecciones (`blocky-studio/lab/l
 - Extensiones nuestras al motor: `scale` en actores, torso `tuxedo`, `extras` (bufanda, corbatín, gafas) y looks
   `NIGHT_GLOW`, `INTERIOR_DAY`, `INTERIOR_NIGHT`. Puntajes de cada video en `blocky-studio/lab/scores.csv`.
 
+## Motor principal desde el Capítulo 2: roblox-shorts v3.8
+Skill `roblox-shorts` (`.claude/skills/roblox-shorts/`, del paquete `roblox-shorts-v3.8.zip`). **Workspace en
+`stick3DDoblox-shorts`** (no en la carpeta de usuario, como dice la skill). Trae kits 3D (`kaykit-furniture`,
+`kaykit-restaurant`…), pelo `.glb`, caras con lip-sync por fonemas, autos, animaciones reales y `custom/`
+(`question-marks.js`, `comment-counter.js`…).
+- **Instalar en otro PC o después de actualizar la skill:** copiar `.claude/skills/roblox-shorts/template/*` a
+  `roblox-shorts/` (sin pisar `story.json`, `.env`, `history.json`, `scenes/`, `voice/`, `out/`, `stills/`, `models/`),
+  luego `cd roblox-shorts; node setup.mjs` (debe decir READY) y **siempre** `python tools/parche_roblox_shorts.py`
+  (aplica nuestra mezcla y copia la biblioteca de audio normalizada a `roblox-shorts/audio/local/`).
+- **Sticky en v3.8:** `Classic({ name: 'Sticky', skin: '#f4f4f4', hair: { style: 'none' }, top: { kind: 'suit',
+  color: '#1c1c26', tie: '#101014' }, pants: { kind: 'plain', color: '#15151b', shoes: '#08080a' } })` +
+  `wear('nerd', '#111111')` (gafas negras) + `wear('scarf', '#2a7af2')` + `wear('bowtie', '#101014')` + `wear('bracelet', '#26262c')` (reloj).
+- Voz: sin llaves de Fish/ElevenLabs por ahora; se usa la voz gratis (`"voice": { "provider": "free" }`).
+- `blocky-studio/` queda como motor anterior (episodios El Vigilante y Se roban los domingos).
+
 ## Reglas permanentes de Sticky 3D (todos los episodios)
 - **Sticky es el protagonista y siempre es calvo**, con gafas de lectura y bufanda azul (en bloques también esmoquin y corbatín).
   El pelo orgánico (`fringe`, `ponytail`, `topHat`…) es solo para secundarios. Accesorios de la historia van como `extras` (p. ej. `watch`).
@@ -87,6 +102,14 @@ storyboard → sonido → render → puntaje → lecciones (`blocky-studio/lab/l
 - **Cierre fijo de cada Short** (sin pedir likes): justo después de la última frase, en ≤3.5 s, "El comentario más creativo
   de este video... ¡sale como personaje en el próximo capítulo!", con un aldeano mirando a cámara con un cartel "?" y un
   SFX de moneda (`money`). Plantilla: toma `29_cierre` y `cartel()` en `blocky-studio/projects/domingos/make_story.py`.
+- **Elenco variado:** los secundarios y antagonistas cambian en cada capítulo (pelo `.glb`, outfits y presets de v3.8,
+  `someone(seed)` para extras); no repetir siempre el mismo alcalde ni el mismo pueblo. NPCs con acciones con sentido
+  (caminar a un lugar, sentarse, manejar), nunca dando vueltas.
+- **Precisión 1:1:** todo lo que dice el guion se ve en cámara (si dice "detrás de la torre", está detrás de la torre;
+  si dice "una X negra", la X se ve). Cámara a distancia mínima: la nuca o la bufanda de Sticky nunca tapan el lente.
+- **Cero onomatopeyas en la voz:** nada de "crack", "clank", "boom", "bip", "clic", "toc toc" en el texto del TTS;
+  esos sonidos van como SFX reales (kit de v3.8 o `assets/sfx_drive`).
+- **Cierre en v3.8:** usar `custom/question-marks.js` (o `comment-counter.js`) en la última toma del aldeano.
 - **Audio:** música y efectos de la biblioteca local (`assets/musica`, `assets/sfx`, `assets/sfx_drive`), memes máx. 2-3 por Short
   (solo 🟢/🟡), mezcla nivelada: voz -14 LUFS, efectos ~12 dB abajo, música 24 dB abajo, sin saturar (`scripts/mix_audio.py`).
 

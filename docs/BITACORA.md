@@ -5,6 +5,19 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: instalada la skill roblox-shorts v3.8 (motor para el Capítulo 2)
+- El zip estaba en Descargas (`roblox-shorts-v3.8.zip`), no dentro de stick3DD. Revisado antes de instalar: solo conecta a
+  nodejs.org, polyfork.dev / shuriken.studio (kits 3D gratis) y Fish/ElevenLabs (si hay llave); borra solo sus temporales.
+- No había versión anterior: instalación nueva. Skill en `.claude/skills/roblox-shorts` (con nota local del workspace) y
+  workspace en `roblox-shorts/` (fuera de git salvo historias). `node setup.mjs` -> READY con foto de prueba.
+- `tools/parche_roblox_shorts.py`: efectos 10-14 dB bajo la voz (antes impacto -1 y transición -7), música -24 dB (antes -10),
+  biblioteca local registrada (43 sonidos: 12 del kit + 31 nuestros 🟢/🟡; los 6 🔴 excluidos) y música de
+  `assets/musica` normalizada a -14 LUFS. Repetirlo tras cada actualización.
+- Escaneo de `assets/musica` y `sfx_drive` (LUFS integrados): música de -9.7 (lofi_vlog, sax_noche_lluvia) a -28.5
+  (storytime_podcast); memes de -2.6 (yeet, muy alto) y -5.6 (augh_grito) a -27 (spiderman3, faaah): por eso se normaliza.
+- Sin llaves de voz (Fish/ElevenLabs): se usa la voz gratis. Pendiente: Capítulo 2.
+
+
 ## 2026-11-30: cierre fijo del canal + render "Se roban los domingos" v2
 - Regla del dueño: cada Short cierra (≤3.5 s, sin pedir likes) con "El comentario más creativo de este video... ¡sale como
   personaje en el próximo capítulo!" + un aldeano mirando a cámara con un cartel "?" + SFX `money`. Plantilla: toma

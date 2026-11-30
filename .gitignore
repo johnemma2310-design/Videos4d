@@ -24,3 +24,13 @@ Skills/
 # claves locales (GEMINI_API_KEY)
 .env
 current_plan.md
+
+# roblox-shorts v3.8: el workspace se reconstruye desde .claude/skills/roblox-shorts/template + setup + parche;
+# solo se suben las historias (story.json, scenes/ y done/<capitulo>/ sin videos)
+roblox-shorts/*
+!roblox-shorts/story.json
+!roblox-shorts/scenes/
+!roblox-shorts/done/
+roblox-shorts/done/**/*.mp4
+roblox-shorts/done/**/*.wav
+roblox-shorts/done/**/*.mp3
