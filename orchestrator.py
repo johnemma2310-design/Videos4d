@@ -9,7 +9,7 @@ Flujo:
 Requisitos:
   - GEMINI_API_KEY en el entorno o en un archivo .env en la raíz (ya está en .gitignore: no se sube).
   - Claude Code CLI ("claude") en el PATH, o su ruta en la variable CLAUDE_BIN.
-  - CLAUDE_MODEL elige el modelo del ejecutor (por defecto "haiku"; "opus" para guiones o cambios de motor).
+  - Dos agentes: director (CLAUDE_MODEL_DIRECTOR, por defecto "opus") y render (CLAUDE_MODEL_RENDER, por defecto "haiku").
   - pip install google-genai python-dotenv  (ya instalados en el Python del sistema)
 
 Uso:  python orchestrator.py
@@ -31,8 +31,11 @@ PLAN = ROOT / "current_plan.md"
 MAX_ITERATIONS = 4
 MODELO = os.environ.get("GEMINI_MODEL", "gemini-2.5-pro")
 CLAUDE_TOOLS = "Bash,Edit,Write,Read,Glob,Grep"
-# modelo de Claude Code para el ejecutor: "haiku" (barato, por defecto), "sonnet" u "opus" (mejor dirección)
-CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "haiku")
+# Dos agentes de Claude Code con modelo propio:
+#   director (criterio: armar el video, storyboard, correcciones)  -> Opus por defecto
+#   render   (mecánico: mezclar audio, renderizar, verificar)       -> Haiku por defecto
+DIRECTOR_MODEL = os.environ.get("CLAUDE_MODEL_DIRECTOR", "opus")
+RENDER_MODEL = os.environ.get("CLAUDE_MODEL_RENDER", "haiku")
 
 
 # ------------------------------------------------------------------ configuración
@@ -99,12 +102,13 @@ MAYÚSCULAS + "!!!": "EN ESTE PUEBLO, SI [regla], [consecuencia]!!!"
 ## Plan técnico plano por plano (un plano cada ~2 s)
 Tabla con columnas: # | tiempo | frase | escenario | iluminación (día / atardecer / noche / interior) | acción y pose |
 cámara (contrapicado, crash zoom, whip, plano medio, primer plano, sobre el hombro...) | expresión facial | música (acto) | SFX
-Escenarios disponibles en el motor: calle de pueblo de día y de noche, plaza, cocina, cuarto (cocina con cama),
+Escenarios disponibles en el motor: pueblo suburbano de casas de colores (día, atardecer y noche azul con estrellas),
+cocina, cuarto (cocina con cama),
 campo de noche, calle del recuerdo (flashback cálido). Actos de música: misterio, comico, tension, silencio, triste, calido.
 
 ## Reparto
-Cada personaje con colores de ropa y pelo (bun, long, ponytail, curly, spikyTop, sidePart, bald, beanie, rainHat).
-El alcalde: sombrero de copa y banda, nada militar.
+Cada personaje con colores de ropa y pelo (fringe, bun, long, ponytail, curly, spikyTop, sidePart, bald, beanie,
+rainHat, topHat). El alcalde: galera (topHat), traje azul marino, banda y bigote, nada militar.
 """
 
 
@@ -119,9 +123,9 @@ def gemini_director_script(idea: str) -> str:
 
 
 # ------------------------------------------------------------------ 2. ejecutor
-def run_claude(prompt: str) -> int:
-    cmd = [claude_bin(), "-p", prompt, "--model", CLAUDE_MODEL, "--allowedTools", CLAUDE_TOOLS]
-    print(f"[claude:{CLAUDE_MODEL}] trabajando... (puede tardar; el render de 90 s toma ~12 min)")
+def run_claude(prompt: str, model: str = DIRECTOR_MODEL) -> int:
+    cmd = [claude_bin(), "-p", prompt, "--model", model, "--allowedTools", CLAUDE_TOOLS]
+    print(f"[claude:{model}] trabajando... (puede tardar)")
     proc = subprocess.run(cmd, cwd=ROOT, text=True, encoding="utf-8", errors="replace")
     print(f"[claude] terminó con código {proc.returncode}")
     return proc.returncode
@@ -135,9 +139,16 @@ skill blocky-3d-story-video y copiando los helpers de blocky-studio/projects/vig
    ALIGN_LANG=es scripts/align.py y revisa con voice_check.py.
 3. Si existen modelos .glb en ./assets/, úsalos; si no hay, usa los avatares del motor (no inventes archivos).
 4. Música por actos (assets/musica) y SFX del estudio; mezcla con scripts/mix_audio.py.
-5. Storyboard, revísalo y corrige; luego renderiza exactamente a blocky-studio/out/{PROYECTO}.mp4 con
-   npx remotion render src/index.ts Final out/{PROYECTO}.mp4 --props=projects/{PROYECTO}/final.json --gl=angle --crf=16 --concurrency=2 --timeout=180000
-No copies historias ni personajes de otros canales. Al final, agrega una entrada en docs/BITACORA.md."""
+5. Genera el storyboard, míralo y corrige hasta que te guste (build-video.ts deja projects/{PROYECTO}/final.json).
+NO renderices el video final: de eso se encarga otro agente. Termina cuando final.json y el audio mezclado
+(public/audio/{PROYECTO}.wav) estén listos. No copies historias ni personajes de otros canales.
+Al final, agrega una entrada en docs/BITACORA.md."""
+
+PROMPT_RENDER = f"""Eres el agente de render. No cambies código, guiones ni personajes. En la carpeta blocky-studio:
+1. Si falta public/audio/{PROYECTO}.wav, mézclalo con .venv/Scripts/python scripts/mix_audio.py (narración, words.json,
+   sounds.json, sfx y música de projects/{PROYECTO}/).
+2. Renderiza: npx remotion render src/index.ts Final out/{PROYECTO}.mp4 --props=projects/{PROYECTO}/final.json --gl=angle --crf=16 --concurrency=2 --timeout=180000
+3. Verifica que out/{PROYECTO}.mp4 existe y dura lo esperado (ffprobe). Si el render falla, informa el error tal cual."""
 
 
 def prompt_corregir(feedback: str, it: int) -> str:
@@ -146,7 +157,7 @@ def prompt_corregir(feedback: str, it: int) -> str:
 {feedback}
 
 Aplica las correcciones en blocky-studio/projects/{PROYECTO}/ (make_story.py, cast.json, audio) o en el motor si hace
-falta, vuelve a generar storyboard y mezcla, y re-renderiza a blocky-studio/out/{PROYECTO}.mp4 con el mismo comando.
+falta, vuelve a generar storyboard, final.json y la mezcla. NO renderices: lo hace el agente de render.
 Si una corrección pide algo que el motor no puede hacer, haz lo más cercano y anótalo en docs/BITACORA.md."""
 
 
@@ -238,11 +249,12 @@ def main():
     if not idea:
         sys.exit("Sin idea no hay video.")
     gemini_director_script(idea)
-    run_claude(PROMPT_CREAR)
+    run_claude(PROMPT_CREAR, DIRECTOR_MODEL)
+    run_claude(PROMPT_RENDER, RENDER_MODEL)
     for it in range(1, MAX_ITERATIONS + 1):
         if not OUTPUT_VIDEO.exists():
             print(f"[orquestador] no existe {OUTPUT_VIDEO}; le pido a Claude que lo renderice.")
-            run_claude(PROMPT_CREAR)
+            run_claude(PROMPT_RENDER, RENDER_MODEL)
             continue
         veredicto = gemini_review_video(OUTPUT_VIDEO, it)
         print(f"\n[gemini] ronda {it}:\n{veredicto}\n")
@@ -252,7 +264,8 @@ def main():
             return
         if it == MAX_ITERATIONS:
             break
-        run_claude(prompt_corregir(veredicto, it))
+        run_claude(prompt_corregir(veredicto, it), DIRECTOR_MODEL)
+        run_claude(PROMPT_RENDER, RENDER_MODEL)
     print(f"[orquestador] se acabaron las {MAX_ITERATIONS} rondas sin APROBADO. Último video: {OUTPUT_VIDEO}")
 
 

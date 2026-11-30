@@ -80,6 +80,8 @@ storyboard → sonido → render → puntaje → lecciones (`blocky-studio/lab/l
 `python orchestrator.py` pide una idea; Gemini hace guion y plan (`current_plan.md`), Claude Code (`claude -p`) produce y
 renderiza `blocky-studio/out/orquestado.mp4`, y Gemini lo audita hasta 4 rondas. Necesita `GEMINI_API_KEY` en `.env`
 (no se sube a git) y el CLI `claude` en el PATH (o `CLAUDE_BIN`).
+Hay dos agentes: `director-video` (Opus: guion, storyboard, correcciones) y `render-video` (Haiku: mezcla, render,
+puntaje), en `.claude/agents/`. El orquestador los usa igual (`CLAUDE_MODEL_DIRECTOR` / `CLAUDE_MODEL_RENDER`).
 
 ## Instalación en un dispositivo nuevo (Windows)
 

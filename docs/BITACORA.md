@@ -5,6 +5,12 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: dos agentes, Opus para dirigir y Haiku para renderizar
+- `orchestrator.py`: el ejecutor se separa en `director` (Opus: proyecto, storyboard, correcciones, sin render) y
+  `render` (Haiku: mezcla, render y verificación). Variables `CLAUDE_MODEL_DIRECTOR` y `CLAUDE_MODEL_RENDER`.
+- Agentes de Claude Code para usar desde la app: `.claude/agents/director-video.md` (opus) y `render-video.md` (haiku).
+
+
 ## 2026-11-30: Claude Code CLI instalado para el orquestador
 - `npm install -g @anthropic-ai/claude-code` (2.1.332). En Windows npm crea `claude.cmd`, que corta los prompts de
   varias líneas; `orchestrator.py` ahora usa el ejecutable real (`node_modules/@anthropic-ai/claude-code/bin/claude.exe`).
