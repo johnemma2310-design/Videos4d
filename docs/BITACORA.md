@@ -5,6 +5,13 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: voz a 1.12x y pausas de 0.15 s (El Vigilante, narración)
+- `projects/vigilante/audio/narration.wav` reescrito: pausas recortadas (mediana 0.24 s) y acelerado a 1.12x; alineado de nuevo.
+  Original guardado como `narration_antes_112.wav`. Ritmo 230 ppm (más rápido de lo que marca la skill: aceptado).
+- Pendiente: renderizar con la nueva voz; packs CC0 de Kenney (la descarga automática no funciona desde aquí); pelo y
+  sombrero .glb; pueblo suburbano; alcalde con traje azul marino y galera.
+
+
 ## 2026-11-30: orchestrator.py (Gemini director/auditor <-> Claude Code ejecutor)
 - `orchestrator.py` en la raíz: Gemini (`gemini-2.5-pro`, cambiable con `GEMINI_MODEL`) escribe guion + plan plano por
   plano en `current_plan.md`; `claude -p` lo produce con blocky-studio y renderiza `blocky-studio/out/orquestado.mp4`;
