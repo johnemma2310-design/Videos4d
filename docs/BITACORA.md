@@ -5,6 +5,20 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: Capítulo 2 "El restaurante del que nadie puede salir" (motor v3.8)
+- Sticky guardado como personaje fijo de v3.8 (`roblox-shorts-personajes/sticky.look.json` -> `node character.mjs save sticky ...`):
+  calvo, blanco, gafas `nerd` negras, bufanda azul, `suit` negro con corbatín y `bracelet` verde brillante (el reloj).
+- `roblox-shorts/story.json`: guion del dueño palabra por palabra (la última línea partida en dos para mostrar a Bruno atrapado
+  dentro), 14 líneas, 49 tomas; calle con el auto de Sticky (`city:diner`), comedor con mesas pedidas (`pieces`) y cocina
+  (`building:diner`). Voz gratis es-MX-JorgeNeural a 212 ppm; cierre a 3.39 s (velocidad por línea: `beat.speed`, nuevo en
+  `parche_roblox_shorts.py`). Subtítulos `caption: {words: 3, y: 0.72}`. Mezcla final -14.3 LUFS, pico -1.4 dB.
+- Video: `roblox-shorts/out/capitulo2_restaurante.mp4` (55 s, ~16 min de render).
+- Lo que falta (24 notas del motor): varias tomas muy cerradas (torsos, la cabeza de Sticky cortada al sentarse, el vecino
+  de espaldas), el auto llega sin verse a Sticky adentro, las palabras con acento no sirven como punto de corte, y el
+  "pueblo costero" quedó como calle soleada (el mundo `beach` no tiene calle para autos). Mezcla de caras (sonrisa + ojos de
+  miedo) no existe: se usó `sweat`.
+
+
 ## 2026-11-30: instalada la skill roblox-shorts v3.8 (motor para el Capítulo 2)
 - El zip estaba en Descargas (`roblox-shorts-v3.8.zip`), no dentro de stick3DD. Revisado antes de instalar: solo conecta a
   nodejs.org, polyfork.dev / shuriken.studio (kits 3D gratis) y Fish/ElevenLabs (si hay llave); borra solo sus temporales.

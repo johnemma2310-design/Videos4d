@@ -52,6 +52,14 @@ const LOCAL = path.join(path.dirname(fileURLToPath(import.meta.url)), 'local', '
 if (fs.existsSync(LOCAL)) for (const f of fs.readdirSync(LOCAL)) if (f.endsWith('.wav')) SOUNDS[f.slice(0, -4)] ??= [path.join('..', 'local', 'sfx', f), 'kit']
 const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }""",
            "stick3DD: la biblioteca local")
+    parche("voice.mjs",
+           "const text = clean(beat.line), voice = beat.voice || main",
+           "const text = clean(beat.line), voice = beat.voice || main, speed = beat.speed ?? SPEED0   // stick3DD: velocidad por línea (el cierre de 3.5 s)",
+           "stick3DD: velocidad por línea")
+    parche("voice.mjs",
+           "const lines = [], parts = []; let t = 0",
+           "const lines = [], parts = []; let t = 0; const SPEED0 = speed",
+           "const SPEED0 = speed")
     print("4. biblioteca local")
     mus, sfx = RS / "audio" / "local" / "musica", RS / "audio" / "local" / "sfx"
     mus.mkdir(parents=True, exist_ok=True); sfx.mkdir(parents=True, exist_ok=True)

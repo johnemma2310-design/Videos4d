@@ -1,0 +1,35 @@
+{
+ "preset": "businessman",
+ "skin": "#f4f4f4",
+ "hair": {
+  "style": "none"
+ },
+ "face": "smile",
+ "top": {
+  "kind": "suit",
+  "color": "#1c1c26",
+  "tie": "#101014"
+ },
+ "pants": {
+  "kind": "plain",
+  "color": "#15151b"
+ },
+ "wear": [
+  [
+   "nerd",
+   "#111111"
+  ],
+  [
+   "scarf",
+   "#2a7af2"
+  ],
+  [
+   "bowtie",
+   "#101014"
+  ],
+  [
+   "bracelet",
+   "#39ff6a"
+  ]
+ ]
+}
