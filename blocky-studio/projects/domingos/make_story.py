@@ -516,11 +516,26 @@ S("28_alcalde", c, "calle_dia",
                                    B([st[0] + 0.34, 3.3, st[1] + 0.88], [0.3, 0.08, 0.04], "#111")]}],
   sfx=[{"type": "clock_tick", "at": 0, "dur": "shot", "gain": -4}, {"type": "campana", "word": wi(28, 13), "gain": -4},
        {"type": "m_bruh", "word": wi(28, 15), "gain": -2}])
-# 29 "Dale like y suscríbete, o este lunes llega antes de que te duermas."
+# 29 CIERRE (regla del canal): "El comentario más creativo de este video... ¡sale como personaje en el próximo capítulo!"
+#    un aldeano mira a cámara con un cartel "?" y suena una moneda/destello
+def cartel(x, y, z):
+    tinta = "#141414"
+    it = [B([x, y, z], [1.7, 2.1, 0.12], "#fbf6e6"), B([x, y - 1.6, z - 0.05], [0.14, 1.4, 0.14], "#7a5232")]
+    for (dx, dy, w, h) in [(-0.05, 0.62, 0.75, 0.18), (0.32, 0.36, 0.18, 0.6), (0.05, 0.06, 0.55, 0.18),
+                           (-0.12, -0.2, 0.18, 0.4)]:
+        it.append(B([x + dx, y + dy, z + 0.08], [w, h, 0.05], tinta))
+    it.append(B([x - 0.12, y - 0.62, z + 0.08], [0.2, 0.2, 0.05], tinta))
+    return it
+
+
 c = wi(29)
-S("29_suscribete", c, "calle_dia",
-  [A(SK, st, 15, F("bigHappy", (wi(29, 6), "smug")), talk=True, clips=[{"clip": "wave", "at": 0}])],
-  cam(st, "close", 15), sfx=[{"type": "bell_pop", "at": 0}])
+S("29_cierre", c, "calle_dia",
+  [A("aldeano", st, 0, F("smug", (wi(29, 6), "bigHappy")), look=[0, 0], clips=[{"clip": "handUpQuick", "at": -100}])],
+  {"fov": 44, "keys": [{"f": -1, "pos": [st[0] - 0.4, 5.0, st[1] + 9.8], "target": [st[0] + 7, 4.4, st[1]]},
+                       {"f": 4, "pos": [st[0] - 0.4, 5.0, st[1] + 9.8], "target": [st[0] - 0.7, 4.6, st[1]], "ease": "easeOutCubic"},
+                       {"u": 1, "pos": [st[0] - 0.5, 4.9, st[1] + 8.4], "target": [st[0] - 0.7, 4.6, st[1]], "ease": "linear"}]},
+  vfx=[{"type": "props", "items": cartel(st[0] - 1.6, 5.6, st[1] + 0.3)}],
+  sfx=[{"type": "money", "at": 2, "gain": -2}, {"type": "whoosh_quick", "at": 0}])
 
 
 # ------------------------------------------- v2: cortes extra en tomas largas
@@ -535,7 +550,7 @@ def partir(shots):
         t1 = W[shots[i + 1]["cue"]]["t"] if i + 1 < len(shots) else END
         gen = s.pop("_gen", None)
         moving = any("path" in a for a in s["actors"])
-        if moving or t1 - t0 < 1.75:
+        if moving or t1 - t0 < 1.75 or s["id"].startswith("29_cierre"):   # el cierre (CTA) va en una sola toma
             if gen is not None: s["_gen"] = gen
             out.append(s); continue
         nxt = shots[i + 1]["cue"] if i + 1 < len(shots) else len(W)
@@ -584,7 +599,7 @@ def orbita(pos, tgt, deg):
 def girar_manuales(shots):
     """v2: las cámaras a mano también se mueven: el último cuadro gira 12° y se acerca un 10 %"""
     for i, s in enumerate(shots):
-        if s.get("_gen") is not None:
+        if s.get("_gen") is not None or s["id"].startswith("29_cierre"):
             continue
         ks = s["camera"]["keys"]
         last = ks[-1]

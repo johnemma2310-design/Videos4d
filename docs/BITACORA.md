@@ -5,6 +5,15 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: cierre fijo del canal + render "Se roban los domingos" v2
+- Regla del dueño: cada Short cierra (≤3.5 s, sin pedir likes) con "El comentario más creativo de este video... ¡sale como
+  personaje en el próximo capítulo!" + un aldeano mirando a cámara con un cartel "?" + SFX `money`. Plantilla: toma
+  `29_cierre` y `cartel()` en `projects/domingos/make_story.py` (fuera de `partir()`). La línea va a edge-tts +38 % (3.46 s).
+- `blocky-studio/out/domingos_v2.mp4` (1:39, 78 tomas). Puntaje medido 67.3 (v1 63.1): cámara 32 -> 56, ritmo 67 -> 81.
+  Subtítulos 58 (bajados al 75 % a pedido y en bloques por frase). Pendiente: detalle (39) y que las frases cortas no queden
+  en una sola palabra.
+
+
 ## 2026-11-30: "Se roban los domingos" v2 + reglas de animación y audio
 - Motor: clips `scribble`, `shakeHands`, `swingStrike`, `lookBack`, `flinch`; `walk` con rebote y cabeza que se mece;
   actores `lie` (acostados en la cama, respirando); micro-movimiento en reposo y torso que acompaña al hablar; prop `bar`.

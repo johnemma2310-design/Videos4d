@@ -185,5 +185,27 @@
     "shoes": "#f8f8f8"
    }
   }
+ },
+ "aldeano": {
+  "skin": "#d8a07a",
+  "hair": {
+   "style": "tufts",
+   "color": "#3a2414"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#3a9a5a",
+    "color2": "#1f5a34"
+   },
+   "sleeves": {
+    "color": "#3a9a5a",
+    "length": 0.45
+   },
+   "legs": {
+    "color": "#4a3a2a",
+    "shoes": "#1a1410"
+   }
+  }
  }
 }

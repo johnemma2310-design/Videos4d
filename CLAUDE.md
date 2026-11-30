@@ -84,6 +84,9 @@ storyboard → sonido → render → puntaje → lecciones (`blocky-studio/lab/l
   `flinch` (susto), `lookBack` (mirar atrás). Lo que está en la espalda se muestra de espaldas, nunca en el pecho.
 - **Tomas de 2 s como máximo**, también las de cámara a mano (`partir()` y `girar_manuales()` en `projects/domingos/make_story.py`).
 - **Subtítulos** de 2-3 palabras al 72 %, cortados en la puntuación (nunca juntan dos frases).
+- **Cierre fijo de cada Short** (sin pedir likes): justo después de la última frase, en ≤3.5 s, "El comentario más creativo
+  de este video... ¡sale como personaje en el próximo capítulo!", con un aldeano mirando a cámara con un cartel "?" y un
+  SFX de moneda (`money`). Plantilla: toma `29_cierre` y `cartel()` en `blocky-studio/projects/domingos/make_story.py`.
 - **Audio:** música y efectos de la biblioteca local (`assets/musica`, `assets/sfx`, `assets/sfx_drive`), memes máx. 2-3 por Short
   (solo 🟢/🟡), mezcla nivelada: voz -14 LUFS, efectos ~12 dB abajo, música 24 dB abajo, sin saturar (`scripts/mix_audio.py`).
 
