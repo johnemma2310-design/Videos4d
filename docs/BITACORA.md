@@ -5,6 +5,17 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: pueblo suburbano, pelo orgánico y alcalde nuevo (motor blocky-studio)
+- Voz de `projects/vigilante` ahora a 1.06x con pausas ~0.28 s: 203 ppm, pasa `voice_check` (se descartó la versión 1.12x).
+- `src/engine/avatar/hair.ts`: pelo sin cajas (domos suaves, esferas, cápsulas y mechones curvos con punta,
+  `lock()`); estilos nuevos `fringe` (niño con flequillo) y `topHat` (galera con cinta y ala curva).
+- Extras nuevos en el reparto: `mustache` (bigote de manubrio con tubos curvos) y `sash`/`sash2` (banda cruzada).
+- Set nuevo `suburb` (`src/engine/sets/suburb.ts`): casas pastel con techo a dos aguas, ventanas con marco blanco,
+  porche, cerca, aceras con juntas, calle con línea, árboles redondos, farolas y colinas en el horizonte; `lit` enciende
+  ventanas y farolas de noche. Cielo azul con nubes por `lookOverrides.sky` (DAY_SUN solo sale gris).
+- Prueba: `blocky-studio/projects/prueba_pueblo` (4 tomas fijas). Pendiente: pasar "El Vigilante" a este set y renderizar.
+
+
 ## 2026-11-30: voz a 1.12x y pausas de 0.15 s (El Vigilante, narración)
 - `projects/vigilante/audio/narration.wav` reescrito: pausas recortadas (mediana 0.24 s) y acelerado a 1.12x; alineado de nuevo.
   Original guardado como `narration_antes_112.wav`. Ritmo 230 ppm (más rápido de lo que marca la skill: aceptado).

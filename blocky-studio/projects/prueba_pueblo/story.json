@@ -1,0 +1,379 @@
+{
+ "audio": "audio/prueba_pueblo.wav",
+ "names": [],
+ "sfx": [],
+ "shots": [
+  {
+   "id": "1_pueblo",
+   "cue": 0,
+   "set": "suburb",
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "fog": {
+     "color": "#cfdcee",
+     "density": 0.006
+    },
+    "sky": {
+     "top": "#5ea0e6",
+     "horizon": "#cfe2f4",
+     "gradientHeight": 0.35,
+     "haze": "#dbe8f4",
+     "hazeHeight": 0.03,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#c6d2e2",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 3
+    }
+   },
+   "shadow": {
+    "focus": [
+     -3,
+     0,
+     -8
+    ],
+    "extent": 45
+   },
+   "actors": [
+    {
+     "character": "sticky",
+     "pos": [
+      -3,
+      -2
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "nino",
+     "pos": [
+      -4.5,
+      -6
+     ],
+     "yaw": 40,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      }
+     ],
+     "scale": 0.75
+    },
+    {
+     "character": "mama",
+     "pos": [
+      -2,
+      -7
+     ],
+     "yaw": -20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      }
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "palette": "water",
+     "count": 14,
+     "area": [
+      -6,
+      -60,
+      9,
+      -20
+     ],
+     "facing": 0,
+     "walk": 0.5,
+     "bothWays": true,
+     "mood": "calm",
+     "seed": 3
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       6,
+       7.5,
+       20
+      ],
+      "target": [
+       -2,
+       3.6,
+       -8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       5,
+       7,
+       17
+      ],
+      "target": [
+       -2,
+       3.6,
+       -8
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2_alcalde",
+   "cue": 9,
+   "set": "suburb",
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "fog": {
+     "color": "#cfdcee",
+     "density": 0.006
+    },
+    "sky": {
+     "top": "#5ea0e6",
+     "horizon": "#cfe2f4",
+     "gradientHeight": 0.35,
+     "haze": "#dbe8f4",
+     "hazeHeight": 0.03,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#c6d2e2",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 3
+    }
+   },
+   "shadow": {
+    "focus": [
+     -3,
+     0,
+     -8
+    ],
+    "extent": 45
+   },
+   "actors": [
+    {
+     "character": "alcalde",
+     "pos": [
+      -3,
+      -2
+     ],
+     "yaw": 10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "angryTalk"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "pointUp",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.2,
+       4.9,
+       7.5
+      ],
+      "target": [
+       -3,
+       4.4,
+       -2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.3,
+       4.9,
+       6.9
+      ],
+      "target": [
+       -3,
+       4.4,
+       -2
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "3_familia",
+   "cue": 18,
+   "set": "suburb",
+   "look": "DAY_SUN",
+   "lookOverrides": {
+    "fog": {
+     "color": "#cfdcee",
+     "density": 0.006
+    },
+    "sky": {
+     "top": "#5ea0e6",
+     "horizon": "#cfe2f4",
+     "gradientHeight": 0.35,
+     "haze": "#dbe8f4",
+     "hazeHeight": 0.03,
+     "cloudLight": "#ffffff",
+     "cloudDark": "#c6d2e2",
+     "cloudCover": 0.35,
+     "cloudScale": 1.2,
+     "cloudSeed": 3
+    }
+   },
+   "shadow": {
+    "focus": [
+     -3,
+     0,
+     -8
+    ],
+    "extent": 45
+   },
+   "actors": [
+    {
+     "character": "nino",
+     "pos": [
+      -4,
+      -2
+     ],
+     "yaw": 25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      }
+     ],
+     "scale": 0.75
+    },
+    {
+     "character": "mama",
+     "pos": [
+      -1.8,
+      -2.8
+     ],
+     "yaw": -15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.5,
+       4.3,
+       8.5
+      ],
+      "target": [
+       -2.9,
+       3.4,
+       -2.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.3,
+       4.3,
+       7.6
+      ],
+      "target": [
+       -2.9,
+       3.4,
+       -2.4
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "4_noche",
+   "cue": 26,
+   "set": "suburb",
+   "setParams": {
+    "lit": 0.75
+   },
+   "look": "NIGHT_GLOW",
+   "shadow": {
+    "focus": [
+     -3,
+     0,
+     -8
+    ],
+    "extent": 45
+   },
+   "actors": [
+    {
+     "character": "alcalde",
+     "pos": [
+      -3,
+      -2
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       6,
+       6,
+       18
+      ],
+      "target": [
+       -2,
+       3.8,
+       -10
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       5.5,
+       6,
+       16
+      ],
+      "target": [
+       -2,
+       3.8,
+       -10
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  }
+ ]
+}

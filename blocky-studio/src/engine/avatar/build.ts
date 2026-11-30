@@ -6,7 +6,7 @@ import * as THREE from "three";
 import type { CharacterDef } from "../../schema/cast";
 import type { Pose } from "../anim/clips";
 import { faceKey, type FaceOpts } from "./faces";
-import { buildHair } from "./hair";
+import { buildHair, lock } from "./hair";
 import { armSide, headTexture, legSide, torsoFront, torsoSide } from "./outfits";
 
 const HEAD_PROFILE: [number, number][] = [[0, 0], [0.36, 0], [0.52, 0.06], [0.59, 0.18], [0.6, 0.3], [0.6, 0.92], [0.57, 1.06], [0.48, 1.16], [0.32, 1.2], [0, 1.2]];
@@ -84,6 +84,20 @@ export class Avatar {
     if (ex.bowtie) {
       for (const sx of [-1, 1]) box(0.24, 0.2, 0.06, ex.bowtie, sx * 0.14, 3.74, 0.53, this.lean, sx * 0.15);
       box(0.08, 0.1, 0.08, ex.bowtie, 0, 3.74, 0.54, this.lean);
+    }
+    if (ex.mustache) {   // bigote de manubrio: dos mechones curvos que suben a los lados
+      const mm = mat({ color: ex.mustache, roughness: 0.6 });
+      for (const sx of [-1, 1]) {
+        const m = new THREE.Mesh(lock([[sx * 0.02, 0.34, 0.63], [sx * 0.16, 0.3, 0.63], [sx * 0.3, 0.32, 0.6], [sx * 0.38, 0.42, 0.55]], 0.06, 0.85), mm);
+        m.castShadow = true; this.head.add(m);
+      }
+      const knot = new THREE.Mesh(new THREE.SphereGeometry(0.06, 16, 10), mm); knot.position.set(0, 0.34, 0.63); this.head.add(knot);
+    }
+    if (ex.sash) {       // banda cruzada (del hombro derecho a la cadera izquierda), con franja central
+      for (const z of [0.53, -0.53]) {
+        box(0.36, 2.75, 0.05, ex.sash, 0, 3.0, z, this.lean, -0.785);
+        if (ex.sash2) box(0.1, 2.75, 0.06, ex.sash2, 0, 3.0, z + Math.sign(z) * 0.005, this.lean, -0.785);
+      }
     }
     if (ex.glasses) {
       const gm = mat({ color: ex.glasses, roughness: 0.4 });

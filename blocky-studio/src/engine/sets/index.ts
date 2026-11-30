@@ -11,6 +11,7 @@ import { buildCourtyard, FIRE_COURTYARD, WATER_COURTYARD, type CourtyardParams }
 import { buildVolcano, VOLCANO_DEFAULTS, type VolcanoParams } from "./volcano";
 import { buildKitchen, KITCHEN_DEFAULTS, type KitchenParams } from "./kitchen";
 import { buildNightField, NIGHT_FIELD_DEFAULTS, type NightFieldParams } from "./nightField";
+import { buildSuburb, SUBURB_DEFAULTS, type SuburbParams } from "./suburb";
 
 /** a set may return effects it placed itself (e.g. flames on its fire bowls); the shot updates them every frame */
 export type SetBuilder = (scene: THREE.Scene, params: Record<string, unknown>, seed: number) => void | Vfx[];
@@ -38,6 +39,7 @@ const street = (base: TownStreetParams): SetBuilder => (scene, p, seed) => {
     return f;
   });
 };
+sets.add("suburb", (scene, p) => buildSuburb(scene, { ...SUBURB_DEFAULTS, ...(p as Partial<SuburbParams>) }));   // stick3DD
 sets.add("fireStreet", street(FIRE_STREET));
 sets.add("waterStreet", street(WATER_STREET));
 sets.add("kitchen", (scene, p) => {

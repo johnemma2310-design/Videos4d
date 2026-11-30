@@ -2,7 +2,7 @@
 import { z } from "zod";
 
 const hex = z.string().regex(/^#[0-9a-fA-F]{6}$/, "expected a #rrggbb colour");
-export const HAIR_STYLES = ["sidePart", "bob", "long", "ponytail", "tufts", "bun", "curly", "spikyTop", "bald", "beanie", "rainHat"] as const;
+export const HAIR_STYLES = ["sidePart", "bob", "long", "ponytail", "tufts", "bun", "curly", "spikyTop", "bald", "beanie", "rainHat", "fringe", "topHat"] as const;
 
 const torso = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("plain"), color: hex }).strict(),
@@ -22,7 +22,8 @@ export const characterDef = z.object({
     legs: z.object({ color: hex, length: z.number().min(0).max(1).optional(), shoes: hex.optional() }).strict(),
   }).strict(),
   // stick3DD: accesorios de Sticky (bufanda, corbatín, gafas de lectura de media luna)
-  extras: z.object({ scarf: hex.optional(), bowtie: hex.optional(), glasses: hex.optional() }).strict().optional(),
+  extras: z.object({ scarf: hex.optional(), bowtie: hex.optional(), glasses: hex.optional(),
+    mustache: hex.optional(), sash: hex.optional(), sash2: hex.optional() }).strict().optional(),
 }).strict();
 
 export const castFile = z.record(z.string().regex(/^[a-z][a-zA-Z0-9_]*$/), characterDef);
