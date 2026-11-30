@@ -64,6 +64,11 @@ def cliente():
 
 def claude_bin():
     exe = os.environ.get("CLAUDE_BIN") or shutil.which("claude")
+    if exe and exe.lower().endswith((".cmd", ".bat", ".ps1")):
+        # en Windows npm instala un claude.cmd; cmd.exe corta los prompts de varias líneas, así que se usa el .exe real
+        nativo = Path(exe).parent / "node_modules" / "@anthropic-ai" / "claude-code" / "bin" / "claude.exe"
+        if nativo.exists():
+            exe = str(nativo)
     if not exe:
         sys.exit("No encuentro el comando 'claude'. Instala Claude Code CLI (npm install -g @anthropic-ai/claude-code) "
                  "o define CLAUDE_BIN con la ruta del ejecutable.")

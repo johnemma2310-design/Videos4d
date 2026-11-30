@@ -5,6 +5,12 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: Claude Code CLI instalado para el orquestador
+- `npm install -g @anthropic-ai/claude-code` (2.1.332). En Windows npm crea `claude.cmd`, que corta los prompts de
+  varias líneas; `orchestrator.py` ahora usa el ejecutable real (`node_modules/@anthropic-ai/claude-code/bin/claude.exe`).
+- Probado: `claude -p ... --model haiku` responde con la sesión del dueño.
+
+
 ## 2026-11-30: metadatos de YouTube al aprobar (orchestrator.py)
 - Al recibir `APROBADO`, `gemini_generate_seo_and_next_ideas()` lee `current_plan.md` y guarda
   `blocky-studio/out/youtube_metadata.txt`: 5 títulos (<50 caracteres, ganador marcado), descripción + 6 hashtags,
