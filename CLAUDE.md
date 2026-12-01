@@ -78,7 +78,8 @@ storyboard → sonido → render → puntaje → lecciones (`blocky-studio/lab/l
 
 ## Motor principal desde el Capítulo 2: roblox-shorts v3.8
 Skill `roblox-shorts` (`.claude/skills/roblox-shorts/`, del paquete `roblox-shorts-v3.8.zip`). **Workspace en
-`stick3DDoblox-shorts`** (no en la carpeta de usuario, como dice la skill). Trae kits 3D (`kaykit-furniture`,
+`stick3DD
+oblox-shorts`** (no en la carpeta de usuario, como dice la skill). Trae kits 3D (`kaykit-furniture`,
 `kaykit-restaurant`…), pelo `.glb`, caras con lip-sync por fonemas, autos, animaciones reales y `custom/`
 (`question-marks.js`, `comment-counter.js`…).
 - **Instalar en otro PC o después de actualizar la skill:** copiar `.claude/skills/roblox-shorts/template/*` a
@@ -109,6 +110,10 @@ Skill `roblox-shorts` (`.claude/skills/roblox-shorts/`, del paquete `roblox-shor
   `city:hotel`), calle sin árboles junto a los personajes, y `"scenery": true` en un `has` (decorado que se ve pero la
   cámara no persigue). Piezas propias en `roblox-shorts/custom/`: `hotel-door` (con `brick`/`change`), `bath-door`,
   `haunted-tv`, `rusty-key`, `red-notebook`, `receipt`, `suitcase`, `digital-watch` (pantalla con la hora).
+- **Ritmo con suspenso y cámara calmada (desde el Capítulo 3 v2):** partir el guion en tramos con `"pause"` antes de cada
+  giro, `"genre": "horror"`, `"taste": {"camera": {"shake": 0, "push": 0.2}, "pace": {"shot": 2.4, "gap": 1.0}}` (con
+  push < 0.6 el parche quita la inclinación y el zoom/deslizamiento de cada plano), insertos de los objetos clave y
+  reacciones de Sticky en planos medios; sin cámaras `low` ni `face`. Duración 75–95 s si la historia lo pide.
 - Cada capítulo se genera con un script en `roblox-shorts-personajes/` (p. ej. `hacer_cap3.py`), y el `story.json` de los
   capítulos anteriores se guarda en `roblox-shorts/done/capituloN/`.
 - **Salida final:** cada video terminado se copia a `C:\Users\cit\Desktop\Videos para subir\<Capitulo N - Título>\`, con

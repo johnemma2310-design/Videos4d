@@ -89,6 +89,20 @@ const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }""",
            "const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }",
            "const RANK = { impact: 4, transition: 3, soft: 2, kit: 5, subtle: 1 }   // stick3DD: kit = SFX reales pedidos por el guion, nunca descartados",
            "stick3DD: kit = SFX reales pedidos")
+    print("10. cámara calmada: el zoom, deslizamiento, giro e inclinación de cada plano siguen a taste.camera.push")
+    parche("lib/blocky/direct.js",
+           "        fov = fov / (1 + zoom * e)",
+           "        const CK = globalThis.FK_STYLE?.push ?? 1   // stick3DD: cámara calmada (push < 1 = menos zoom, deslizamiento y giro; < 0.6 = sin inclinación)\n"
+           "        fov = fov / (1 + zoom * CK * e)",
+           "stick3DD: cámara calmada")
+    parche("lib/blocky/direct.js",
+           "        pos = [pos[0] + px * tr, pos[1] + lift, pos[2] + pz * tr]; look = [look[0] + px * tr * 0.6, look[1], look[2] + pz * tr * 0.6]\n"
+           "        const dutch = h(5) < 0.4 ? flip * (4 + 4 * h(6)) : 0\n"
+           "        roll = (dutch + flip * (1 + 2.5 * h(7)) * e) * Math.PI / 180 }",
+           "        pos = [pos[0] + px * tr * CK, pos[1] + lift * CK, pos[2] + pz * tr * CK]; look = [look[0] + px * tr * 0.6 * CK, look[1], look[2] + pz * tr * 0.6 * CK]\n"
+           "        const dutch = CK >= 0.6 && h(5) < 0.4 ? flip * (4 + 4 * h(6)) : 0   // stick3DD: sin inclinación holandesa en cámara calmada\n"
+           "        roll = (dutch + flip * (1 + 2.5 * h(7)) * e * CK) * Math.PI / 180 }",
+           "sin inclinación holandesa en cámara calmada")
     print("4. biblioteca local")
     mus, sfx = RS / "audio" / "local" / "musica", RS / "audio" / "local" / "sfx"
     mus.mkdir(parents=True, exist_ok=True); sfx.mkdir(parents=True, exist_ok=True)

@@ -5,6 +5,20 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-01: Capítulo 3 v2 — suspenso, foco en la acción y cámara calmada
+- Guion partido en 19 tramos con `"pause"` por línea (0.35–1.4 s de silencio antes de cada giro): dura ~83 s.
+  Voz gratis a `--speed 1.08 --pause 0.3` (154 palabras/min).
+- `"genre": "horror"` y `"taste": {"camera": {"shake": 0, "push": 0.2}, "pace": {"shot": 2.4, "gap": 1.0, "hold": 2.5}}`:
+  42 planos en 83 s (~2 s cada uno, antes 1 s); nada de cámaras `low` ni `face`.
+- Insertos de lo que pasa (`"subject": "<cosa>", "who": []`): la puerta 404 que se vuelve ladrillo, la tele con estática
+  y con los huéspedes, la maleta en la cama y el comprobante en el piso bajo la puerta del baño. Los objetos en la mano
+  (llave, libreta, comprobante) van en plano medio de Sticky sosteniéndolos (el inserto "en la mano" metía el brazo delante).
+- Parche 10: el motor imitaba la cámara "OG" (zoom, deslizamiento, giro y 40 % de planos con inclinación holandesa
+  de 4-8°): ahora todo eso se escala con `taste.camera.push` y con push < 0.6 no hay inclinación. Otros episodios sin
+  taste siguen igual (push = 1).
+- Vestíbulo: con `"only": true` el mostrador se movió a x 20.8; recepcionista y Sticky lado a lado mirando a cámara
+  delante del mostrador (frente a frente siempre dejaba a uno de espaldas o con el brazo delante del lente).
+
 ## 2026-11-30: Capítulo 3 "El hotel donde nadie puede salir de su habitación" + SFX reales conectados
 - Guion del dueño, 12 líneas (59.5 s, voz gratis a 1.22). Script generador: `roblox-shorts-personajes/hacer_cap3.py`;
   el `story.json` del Capítulo 2 quedó en `roblox-shorts/done/capitulo2/`.
