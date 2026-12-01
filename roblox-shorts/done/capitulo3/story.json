@@ -1,0 +1,3140 @@
+{
+  "title": "El hotel donde nadie puede salir de su habitación",
+  "kind": "own",
+  "format": "vertical",
+  "fps": 30,
+  "language": "es",
+  "genre": "horror",
+  "taste": {
+    "camera": {
+      "shake": 0,
+      "push": 0.2,
+      "lens": 0.82
+    },
+    "pace": {
+      "shot": 2.4,
+      "gap": 1,
+      "hold": 2.5
+    }
+  },
+  "gestures": {
+    "st_mira_reloj": {
+      "why": "looks down at the wristwatch on the raised left forearm",
+      "armL": [
+        95,
+        -55
+      ],
+      "head": [
+        28,
+        0,
+        0
+      ],
+      "torso": [
+        6,
+        0,
+        0
+      ]
+    },
+    "st_bolsillos": {
+      "why": "both hands digging in the trouser pockets, looking down",
+      "armL": [
+        -12,
+        -18
+      ],
+      "armR": [
+        -12,
+        -18
+      ],
+      "torso": [
+        12,
+        0,
+        0
+      ],
+      "head": [
+        22,
+        0,
+        0
+      ]
+    },
+    "st_golpe_lado": {
+      "why": "knocking sideways on a wall next to him with the right fist",
+      "snap": true,
+      "armR": [
+        90,
+        80
+      ]
+    },
+    "st_golpe": {
+      "why": "fist raised to knock on a wall",
+      "snap": true,
+      "armR": [
+        100,
+        0
+      ],
+      "torso": [
+        6,
+        0,
+        0
+      ]
+    },
+    "st_bajo_cama": {
+      "why": "down on the knees peering under the bed",
+      "drop": 1.6,
+      "torso": [
+        55,
+        0,
+        0
+      ],
+      "head": [
+        -25,
+        0,
+        0
+      ],
+      "armL": [
+        60,
+        10
+      ],
+      "armR": [
+        60,
+        10
+      ],
+      "legL": [
+        80,
+        0
+      ],
+      "legR": [
+        80,
+        0
+      ]
+    },
+    "st_leer": {
+      "why": "holding an open notebook with both hands, reading it",
+      "armL": [
+        95,
+        -25
+      ],
+      "armR": [
+        95,
+        -25
+      ],
+      "head": [
+        18,
+        0,
+        0
+      ]
+    },
+    "st_estirarse": {
+      "why": "a relaxed stretch, arms up and back",
+      "armL": [
+        170,
+        40
+      ],
+      "armR": [
+        170,
+        40
+      ],
+      "torso": [
+        -8,
+        0,
+        0
+      ],
+      "head": [
+        -10,
+        0,
+        0
+      ]
+    },
+    "st_retroceder": {
+      "why": "steps back in fright, arms up in front",
+      "snap": true,
+      "armL": [
+        85,
+        30
+      ],
+      "armR": [
+        85,
+        30
+      ],
+      "torso": [
+        -12,
+        0,
+        0
+      ],
+      "head": [
+        -6,
+        0,
+        0
+      ]
+    },
+    "st_recibir": {
+      "why": "reaching out to take something",
+      "armR": [
+        80,
+        5
+      ],
+      "torso": [
+        6,
+        0,
+        0
+      ]
+    },
+    "st_manos_pared": {
+      "why": "both palms flat on a wall, pushing",
+      "armL": [
+        95,
+        -5
+      ],
+      "armR": [
+        95,
+        -5
+      ],
+      "torso": [
+        10,
+        0,
+        0
+      ]
+    }
+  },
+  "loops": {
+    "st_rebuscar": {
+      "ch": "armR",
+      "axis": 1,
+      "amp": 14,
+      "hz": 5,
+      "why": "rummaging in a pocket"
+    },
+    "st_tocar": {
+      "ch": "armR",
+      "axis": 0,
+      "amp": 16,
+      "hz": 3.2,
+      "why": "knocking on a door or a wall"
+    },
+    "st_temblar": {
+      "ch": "torso",
+      "axis": 2,
+      "amp": 3,
+      "hz": 9,
+      "head": true,
+      "why": "trembling with fear"
+    },
+    "st_leer_cabeza": {
+      "ch": "head",
+      "axis": 1,
+      "amp": 6,
+      "hz": 1.2,
+      "why": "eyes running along the lines while reading"
+    }
+  },
+  "sequences": {
+    "st_deslizar": [
+      {
+        "t": 0,
+        "drop": 1.6,
+        "pose": {
+          "torso": [
+            55,
+            0,
+            0
+          ],
+          "legL": [
+            80,
+            0
+          ],
+          "legR": [
+            80,
+            0
+          ],
+          "armR": [
+            30,
+            0
+          ],
+          "head": [
+            -10,
+            0,
+            0
+          ]
+        },
+        "ease": "smooth"
+      },
+      {
+        "t": 0.6,
+        "drop": 1.6,
+        "slide": [
+          0,
+          0.5
+        ],
+        "pose": {
+          "armR": [
+            75,
+            0
+          ]
+        },
+        "ease": "smooth"
+      },
+      {
+        "t": 1.3,
+        "drop": 1.6,
+        "pose": {
+          "armR": [
+            40,
+            0
+          ]
+        },
+        "ease": "smooth"
+      }
+    ]
+  },
+  "narrator": "sticky",
+  "seed": 730404,
+  "voice": {
+    "provider": "free",
+    "id": "es-MX-JorgeNeural"
+  },
+  "keys": [
+    "hotel",
+    "llave",
+    "medianoche",
+    "reloj",
+    "ladrillo",
+    "televisión",
+    "libreta",
+    "regla",
+    "comprobante",
+    "puerta"
+  ],
+  "music": "audio/local/musica/misterio.mp3",
+  "sound": {
+    "music": -24
+  },
+  "cast": [
+    {
+      "name": "sticky",
+      "character": "sticky",
+      "why": "el protagonista del canal, que cuenta lo que le pasó"
+    },
+    {
+      "name": "recepcionista",
+      "preset": "old man",
+      "why": "el recepcionista que entrega la llave 404 y advierte de la medianoche"
+    },
+    {
+      "name": "aldeano",
+      "preset": "mailman",
+      "why": "el vecino del cierre que mira a cámara"
+    }
+  ],
+  "places": [
+    {
+      "name": "la calle del hotel",
+      "build": "city:hotel",
+      "theme": "night",
+      "lines": [
+        1,
+        18,
+        19
+      ]
+    },
+    {
+      "name": "el vestíbulo",
+      "build": "building:hotel:reception",
+      "pieces": [
+        "reception",
+        "plant",
+        "plant"
+      ],
+      "only": true,
+      "lines": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "la habitación 404",
+      "build": "building:hotel:bedroom",
+      "pieces": [
+        "bed"
+      ],
+      "only": true,
+      "lines": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "Me registré en el hotel más barato de la ciudad",
+      "place": "la calle del hotel",
+      "time": "night",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -9,
+            1.5
+          ]
+        }
+      },
+      "pause": 0.35,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky walks along the empty night street toward the cheap hotel, carrying his suitcase",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "neutral",
+          "has": [
+            {
+              "thing": "suitcase",
+              "hold": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:52",
+              "corner": true
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                -1,
+                6.5
+              ],
+              "speed": "walk"
+            }
+          },
+          "sfx": "pasos",
+          "talk": ""
+        },
+        {
+          "on": "barato",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky stops at the hotel door and looks up at the old HOTEL sign",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "confused",
+          "has": [
+            {
+              "thing": "suitcase",
+              "hold": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:52",
+              "corner": true
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                -1,
+                6.5
+              ]
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "peek",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "sin saber que nadie había logrado salir de ahí.",
+      "place": "el vestíbulo",
+      "time": "evening",
+      "blocking": {
+        "sticky": {
+          "at": [
+            21,
+            4
+          ]
+        },
+        "recepcionista": {
+          "at": [
+            13,
+            -12.2
+          ],
+          "facing": "camera"
+        }
+      },
+      "pause": 0.9,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky",
+            "recepcionista"
+          ],
+          "does": "Sticky walks into the empty lobby to the front desk while the receptionist waits, arms crossed",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "neutral",
+          "has": [
+            {
+              "thing": "suitcase",
+              "hold": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:53",
+              "corner": true
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                18,
+                -11
+              ],
+              "speed": "walk"
+            }
+          },
+          "act": {
+            "recepcionista": [
+              {
+                "pose": "arms_crossed",
+                "look": "sticky",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "salir",
+          "frame": "medium",
+          "who": [
+            "sticky",
+            "recepcionista"
+          ],
+          "does": "Sticky hugs his suitcase, uneasy, while the receptionist stares at him without blinking",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "suitcase",
+              "hold": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:53",
+              "corner": true
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                18,
+                -11
+              ],
+              "facing": "camera"
+            },
+            "recepcionista": {
+              "at": [
+                13,
+                -12.2
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "recepcionista": [
+              {
+                "pose": "cute_lean",
+                "look": "sticky",
+                "on": 0
+              }
+            ],
+            "sticky": [
+              {
+                "pose": "hug_self",
+                "look": "recepcionista",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "Al llegar al mostrador, el recepcionista me entregó una llave oxidada con el número cuatro cero cuatro",
+      "place": "el vestíbulo",
+      "blocking": {
+        "sticky": {
+          "at": [
+            18,
+            -11
+          ],
+          "facing": "camera"
+        },
+        "recepcionista": {
+          "at": [
+            13,
+            -12.2
+          ],
+          "facing": "camera"
+        }
+      },
+      "pause": 0.6,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "recepcionista",
+            "sticky"
+          ],
+          "does": "the receptionist hands the rusty key to Sticky; Sticky reaches out and takes it",
+          "subject": "recepcionista",
+          "camera": "wide",
+          "face": "neutral",
+          "has": [
+            {
+              "thing": "rusty key",
+              "hold": true,
+              "owner": "recepcionista"
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:54",
+              "corner": true
+            }
+          ],
+          "act": {
+            "recepcionista": [
+              {
+                "pose": "give",
+                "reach": {
+                  "armR": "sticky"
+                },
+                "look": "sticky",
+                "on": 0
+              }
+            ],
+            "sticky": [
+              {
+                "on": 0.5,
+                "pose": "st_recibir",
+                "reach": {
+                  "armR": "recepcionista"
+                },
+                "look": "recepcionista"
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "llave",
+          "frame": "medium",
+          "who": [
+            "sticky",
+            "recepcionista"
+          ],
+          "does": "Sticky holds the rusty key up to the light; the receptionist watches him",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "confused",
+          "has": [
+            {
+              "thing": "rusty key",
+              "hold": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:54",
+              "corner": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "hold_up",
+                "ease": "smooth",
+                "on": 0
+              }
+            ],
+            "recepcionista": [
+              {
+                "pose": "arms_crossed",
+                "look": "sticky",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "cuatro",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky turns the key and reads the wooden 404 tag",
+          "subject": "sticky",
+          "camera": "right",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "rusty key",
+              "hold": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:54",
+              "corner": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "hold_up",
+                "on": 0
+              },
+              {
+                "on": 0.4,
+                "loop": "nod"
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "y me advirtió que por ningún motivo abriera la puerta después de medianoche.",
+      "place": "el vestíbulo",
+      "blocking": {
+        "sticky": {
+          "at": [
+            18,
+            -11
+          ],
+          "facing": "camera"
+        },
+        "recepcionista": {
+          "at": [
+            13,
+            -12.2
+          ],
+          "facing": "camera"
+        }
+      },
+      "pause": 1,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "recepcionista",
+            "sticky"
+          ],
+          "does": "the receptionist points a finger at Sticky, serious, shaking it slowly",
+          "subject": "recepcionista",
+          "camera": "front",
+          "face": "angry",
+          "has": [
+            {
+              "thing": "digital watch",
+              "time": "11:55",
+              "corner": true
+            }
+          ],
+          "act": {
+            "recepcionista": [
+              {
+                "pose": "point_accuse",
+                "look": "sticky",
+                "on": 0
+              },
+              {
+                "on": 0.3,
+                "loop": "shake"
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "medianoche",
+          "frame": "wide",
+          "who": [
+            "sticky",
+            "recepcionista"
+          ],
+          "does": "Sticky backs away from the desk clutching the key, scared",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "scared",
+          "has": [
+            {
+              "thing": "rusty key",
+              "hold": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:55",
+              "corner": true
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                20.5,
+                -6
+              ],
+              "speed": "sneak"
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "clutch",
+                "on": 0
+              }
+            ],
+            "recepcionista": [
+              {
+                "pose": "arms_crossed",
+                "look": "sticky",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "Subí por las escaleras, entré a la habitación y dejé mi maleta sobre la cama.",
+      "place": "la habitación 404",
+      "time": "night",
+      "blocking": {
+        "sticky": {
+          "at": [
+            6.5,
+            3.5
+          ]
+        }
+      },
+      "pause": 0.7,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky walks into the old room carrying his suitcase",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "neutral",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:57",
+              "corner": true
+            },
+            {
+              "thing": "suitcase",
+              "hold": true
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                -4.5,
+                -2.5
+              ],
+              "speed": "walk"
+            }
+          },
+          "sfx": "pasos",
+          "talk": ""
+        },
+        {
+          "on": "la",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky looks around the room as he walks to the bed",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "confused",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:57",
+              "corner": true
+            },
+            {
+              "thing": "suitcase",
+              "hold": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "peek",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "maleta",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky leans over and drops his suitcase on the bed",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:57",
+              "corner": true
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                -4.5,
+                -2.5
+              ]
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "reach_down",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "Todo parecía normal...",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -4.5,
+            -2.5
+          ]
+        }
+      },
+      "pause": 1.1,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky stretches, relaxed, in the quiet room; the door, the bathroom door and the old TV are all calm",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "happy",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "11:58",
+              "corner": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_estirarse",
+                "ease": "smooth",
+                "on": 0
+              },
+              {
+                "on": 1.6,
+                "pose": "rest",
+                "ease": "smooth"
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "hasta que miré mi reloj digital: eran las doce en punto.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -4.5,
+            -2.5
+          ]
+        }
+      },
+      "pause": 1.4,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky raises his left arm and looks down at his digital watch",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "neutral",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:00",
+              "from": "11:59"
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_mira_reloj",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "reloj_tictac",
+          "talk": ""
+        },
+        {
+          "on": "doce",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky freezes with his arm still up, staring at the watch",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:00",
+              "corner": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_mira_reloj",
+                "on": 0
+              },
+              {
+                "on": 0.3,
+                "loop": "st_temblar"
+              }
+            ]
+          },
+          "sfx": "campana",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "En ese instante, la puerta principal desapareció por completo",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            1.2,
+            -3.2
+          ]
+        }
+      },
+      "pause": 0.5,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky slowly looks back over his shoulder toward the door",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:00",
+              "corner": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "seq": "look_back",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "principal",
+          "frame": "wide",
+          "who": [],
+          "does": "the room door flashes and turns into a solid brick wall",
+          "subject": "hotel door",
+          "camera": "front",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "change": "to-brick",
+              "at_s": 0.8,
+              "scenery": false
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:00",
+              "corner": true
+            }
+          ],
+          "sfx": "boom_grave",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "y en su lugar quedó una pared lisa de ladrillo.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            1.2,
+            -3.2
+          ]
+        }
+      },
+      "pause": 1,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky grabs his head with one hand and points back at the brick wall",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:00",
+              "corner": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "head_grab_point",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "ladrillo",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky walks slowly up to the brick wall where the door was",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "scared",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:00",
+              "corner": true
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                8.7,
+                -7.3
+              ],
+              "speed": "sneak"
+            }
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "Intenté golpear la pared, pero sonaba completamente sólida.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            8.7,
+            -7.3
+          ],
+          "facing": "camera"
+        }
+      },
+      "pause": 1.2,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "does": "the brick wall where the door was; Sticky's fist knocks on its edge again and again",
+          "subject": "hotel door",
+          "camera": "front",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": false
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:00",
+              "corner": true
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                8.7,
+                -7.3
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_golpe_lado",
+                "on": 0
+              },
+              {
+                "on": 0.2,
+                "loop": "st_tocar"
+              }
+            ]
+          },
+          "sfx": "golpe",
+          "talk": ""
+        },
+        {
+          "on": "sonaba",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky turns away from the solid wall, scared, hands up, trembling",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": false
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:00",
+              "corner": true
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                8.7,
+                -7.3
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_retroceder",
+                "on": 0
+              },
+              {
+                "on": 0.2,
+                "loop": "st_temblar"
+              }
+            ]
+          },
+          "sfx": "punetazo",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "De pronto, la televisión antigua de la esquina se encendió sola",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            8.7,
+            -7.3
+          ]
+        }
+      },
+      "pause": 0.8,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky backs away from the wall into the dark room",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:01",
+              "corner": true
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                6.2,
+                0.8
+              ],
+              "speed": "sneak"
+            }
+          },
+          "talk": ""
+        },
+        {
+          "on": "antigua",
+          "frame": "wide",
+          "who": [],
+          "does": "the old TV in the corner turns on by itself with static",
+          "subject": "haunted tv",
+          "camera": "front",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "turn_on": true,
+              "scenery": false
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:01",
+              "corner": true
+            }
+          ],
+          "sfx": "glitch",
+          "blocking": {
+            "sticky": {
+              "at": [
+                6.2,
+                0.8
+              ]
+            }
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "y mostró a tres huéspedes anteriores atrapados en habitaciones idénticas, pidiendo ayuda.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            6.2,
+            0.8
+          ]
+        }
+      },
+      "pause": 1.2,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "does": "the TV screen: three trapped guests in identical rooms waving for help",
+          "subject": "haunted tv",
+          "camera": "front",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": false
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:01",
+              "corner": true
+            }
+          ],
+          "talk": ""
+        },
+        {
+          "on": "atrapados",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky steps back from the TV, trembling",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "scared",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:01",
+              "corner": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_retroceder",
+                "on": 0
+              },
+              {
+                "on": 0.2,
+                "loop": "st_temblar"
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "pidiendo",
+          "frame": "medium",
+          "who": [],
+          "does": "the trapped guests on the TV wave for help",
+          "subject": "haunted tv",
+          "camera": "front",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": false
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:01",
+              "corner": true
+            }
+          ],
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "Miré debajo de la cama y encontré una libreta vieja",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            6.2,
+            0.8
+          ]
+        }
+      },
+      "pause": 0.6,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky hurries to the bed and kneels down to look under it",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "determined",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:02",
+              "corner": true
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                -4.5,
+                -2.5
+              ],
+              "speed": "hurry"
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "on": 1.4,
+                "pose": "st_bajo_cama",
+                "ease": "smooth"
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "libreta",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky, still kneeling, pulls an old red notebook out from under the bed",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:02",
+              "corner": true
+            },
+            {
+              "thing": "red notebook",
+              "hold": true
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                -4.5,
+                -2.5
+              ]
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "kneel",
+                "on": 0
+              },
+              {
+                "on": 0.5,
+                "pose": "hold_up"
+              }
+            ]
+          },
+          "sfx": "revelacion",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "con una sola regla escrita en rojo: el hotel solo libera a quien entregue algo que nunca haya usado.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -4.5,
+            -2.5
+          ]
+        }
+      },
+      "pause": 1.4,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky opens the notebook with both hands and reads the rule written in red",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:02",
+              "corner": true
+            },
+            {
+              "thing": "red notebook",
+              "hold": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_leer",
+                "ease": "smooth",
+                "on": 0
+              },
+              {
+                "on": 0.3,
+                "loop": "st_leer_cabeza"
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "libera",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky reads on, standing by the bed with the notebook",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "determined",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:02",
+              "corner": true
+            },
+            {
+              "thing": "red notebook",
+              "hold": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_leer",
+                "on": 0
+              },
+              {
+                "on": 0.2,
+                "loop": "st_leer_cabeza"
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "nunca",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky lowers the notebook and thinks hard, hand on his chin",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "confused",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:02",
+              "corner": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "think",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "Revisé mis bolsillos desesperado, saqué el comprobante del pago que nunca firmé",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -4.5,
+            -2.5
+          ]
+        }
+      },
+      "pause": 0.6,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky digs through his tuxedo pockets, desperate",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:03",
+              "corner": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_bolsillos",
+                "on": 0
+              },
+              {
+                "on": 0.1,
+                "loop": "st_rebuscar"
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "comprobante",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky pulls a white receipt out of his pocket and holds it up",
+          "subject": "sticky",
+          "camera": "right",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:03",
+              "corner": true
+            },
+            {
+              "thing": "receipt",
+              "hold": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_bolsillos",
+                "on": 0
+              },
+              {
+                "on": 0.4,
+                "pose": "hold_up",
+                "ease": "quick"
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "nunca",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky shows the empty signature line of the receipt",
+          "subject": "sticky",
+          "camera": "right",
+          "face": "determined",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:03",
+              "corner": true
+            },
+            {
+              "thing": "receipt",
+              "hold": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "hold_up",
+                "on": 0
+              },
+              {
+                "on": 0.3,
+                "loop": "nod"
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "y lo deslicé por debajo de la puerta del baño.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -4.5,
+            -2.5
+          ]
+        }
+      },
+      "pause": 1.4,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky walks to the bathroom door, crouches and slides the receipt under it",
+          "subject": "sticky",
+          "camera": "right",
+          "face": "determined",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": false
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:03",
+              "corner": true
+            },
+            {
+              "thing": "receipt",
+              "hold": true
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                -2.5,
+                -5.8
+              ],
+              "speed": "hurry"
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "on": 1,
+                "seq": "st_deslizar"
+              }
+            ]
+          },
+          "sfx": "papel",
+          "talk": ""
+        },
+        {
+          "on": "puerta",
+          "frame": "medium",
+          "who": [],
+          "does": "the receipt lies on the floor at the foot of the bathroom door, half under it",
+          "subject": "receipt",
+          "camera": "front",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:03",
+              "corner": true
+            },
+            {
+              "thing": "receipt",
+              "at": [
+                -2.5,
+                -8
+              ]
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                -8.5,
+                -0.5
+              ]
+            }
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "Al segundo siguiente, la pared volvió a convertirse en puerta",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -8.5,
+            -0.5
+          ]
+        }
+      },
+      "pause": 0.7,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [],
+          "does": "the brick wall flashes and turns back into the room door",
+          "subject": "hotel door",
+          "camera": "front",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "change": "to-door",
+              "at_s": 0.7,
+              "scenery": false
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:04",
+              "corner": true
+            }
+          ],
+          "sfx": "puerta",
+          "talk": ""
+        },
+        {
+          "on": "puerta",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky cheers and runs for the door",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "laugh",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:04",
+              "corner": true
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                5.5,
+                -6.5
+              ],
+              "speed": "run"
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "arms_up",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "y salí corriendo del edificio antes de que volviera a cerrarse.",
+      "place": "la calle del hotel",
+      "blocking": {
+        "sticky": {
+          "at": [
+            0,
+            7
+          ]
+        }
+      },
+      "pause": 0.5,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky bursts out of the hotel door and runs down the empty street at night",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "scream",
+          "has": [
+            {
+              "thing": "digital watch",
+              "time": "12:05",
+              "corner": true
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                -8,
+                2
+              ],
+              "speed": "run"
+            }
+          },
+          "sfx": "pasos",
+          "talk": ""
+        },
+        {
+          "on": "cerrarse",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky stops on the pavement, out of breath, and looks back at the hotel",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "happy",
+          "has": [
+            {
+              "thing": "digital watch",
+              "time": "12:05",
+              "corner": true
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                -8,
+                2
+              ]
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "slump",
+                "on": 0
+              },
+              {
+                "on": 0.5,
+                "seq": "look_back"
+              }
+            ]
+          },
+          "sfx": "portazo",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    },
+    {
+      "line": "El comentario más creativo de este video... ¡sale como personaje en el próximo capítulo!",
+      "place": "la calle del hotel",
+      "speed": 1.55,
+      "blocking": {
+        "aldeano": {
+          "at": [
+            -3,
+            3
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "aldeano"
+          ],
+          "does": "aldeano looks straight at the camera and points up",
+          "subject": "aldeano",
+          "camera": "wide",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
+            }
+          ],
+          "act": {
+            "aldeano": [
+              {
+                "pose": "point_accuse",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "sale",
+          "frame": "medium",
+          "who": [
+            "aldeano"
+          ],
+          "does": "aldeano cheers at the camera",
+          "subject": "aldeano",
+          "camera": "front",
+          "face": "happy",
+          "has": [
+            {
+              "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
+            }
+          ],
+          "act": {
+            "aldeano": [
+              {
+                "pose": "arms_up",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "ting",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "take": false
+    }
+  ],
+  "caption": {
+    "words": 3,
+    "keyColors": [
+      "#ffd21f"
+    ],
+    "keyCase": "lower",
+    "y": 0.72
+  }
+}

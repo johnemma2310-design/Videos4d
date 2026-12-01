@@ -31,6 +31,12 @@ dirigir es nuestra. Ejemplo completo: `roblox-shorts-personajes/hacer_cap3.py` (
 - Partir el guion en tramos y poner `"pause"` (0.35–1.4 s) antes de cada giro; 75–95 s si la historia lo pide.
 - `"genre": "horror"` para historias de misterio; `"take": false` en cada línea (sin plano secuencia automático).
 
+## 3b. Diálogos (desde el Capítulo 4)
+- Cada frase dicha por un personaje es su propia línea con `"voice"` (y `"pitch"` si hace falta) y `"talk": "<nombre>"`
+  en los planos donde se le ve hablar. La narración sigue sin boca.
+- Palabras de corte (`"on"`) sin tilde ni ñ; con ~1 s entre cortes. Exteriores: gente a ≤ 8 studs del centro y sin
+  autos estacionados entre la cámara y ellos (parque o `"view": "road"`).
+
 ## 4. Lo que no cambia
 Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, SFX reales de `assets/`, mezcla a
 -14 LUFS, cierre fijo con `???` y contador, salida en `Videos para subir`.

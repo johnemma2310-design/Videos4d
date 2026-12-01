@@ -41,6 +41,14 @@ roblox-shorts/custom/*
 !roblox-shorts/custom/receipt.js
 !roblox-shorts/custom/suitcase.js
 !roblox-shorts/custom/digital-watch.js
+!roblox-shorts/custom/rule-sign.js
+!roblox-shorts/custom/truth-scanner.js
+!roblox-shorts/custom/lie-meter.js
+!roblox-shorts/custom/short-circuit.js
+!roblox-shorts/custom/neon-sign.js
+!roblox-shorts/custom/town-gate.js
+!roblox-shorts/custom/white-line.js
+!roblox-shorts/custom/notification.js
 roblox-shorts/done/**/*.mp4
 roblox-shorts/done/**/*.wav
 roblox-shorts/done/**/*.mp3

@@ -5,6 +5,28 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-01: Capítulo 4 — En este pueblo NADIE puede decir la VERDAD (~57 s)
+- Pedido del dueño (guion pegado de 7 escenas, 56–58 s). No existen `episodes/` ni `render_episode.py`: se hizo en el
+  motor v3.8 con `roblox-shorts-personajes/hacer_cap4.py` (story.json del Cap. 3 guardado en `roblox-shorts/done/capitulo3/`).
+- 4 lugares: plaza (mediodía, cartel "REGLA #1"), parque (guardia calvo + chica; antes calle vieja, pero los autos
+  estacionados tapaban la cámara), callejón de noche (`world:downtown`, `"view": "road"`, neón rojo, portón SALIDA) y
+  la salida al amanecer (`world:hills`, línea blanca). `"life": {"people": 0, "cars": 0}` (un extra quedaba dentro de una piedra).
+- Diálogos con voz propia por línea (`"voice"`): narrador es-US-Alonso, Sticky es-MX-Jorge, ciudadano es-AR-Tomas,
+  chica es-MX-Dalia, guardia es-ES-Alvaro con `"pitch": "-18%"` (-30 % en "Error... paradoja"), alcalde es-CO-Gonzalo.
+  La boca solo se mueve con `"talk"` en el plano.
+- Piezas nuevas en `custom/`: `rule-sign` (cartel LED que parpadea), `truth-scanner` (linterna roja → verde),
+  `lie-meter` (✔ MENTIRA / ESCANEANDO / ⚠ ERROR sobre la cabeza), `short-circuit` (chispas y humo azul, dibujado en pantalla sobre los collares: como pieza 3D el motor la escondía dentro de la gente), `neon-sign`,
+  `town-gate`, `white-line`, `notification` ("PUEBLO #2: PROHIBIDO PARPADEAR"). `digital-watch` acepta `"until"`:
+  cuenta regresiva en vivo que llega a 00:00 cuando Sticky mira su reloj en la salida (el script la calcula de timing.json).
+- Parche 11: subtítulos con margen seguro del 12 % a cada lado (la letra se achica si no cabe). Parche 12: `"pitch"` por línea.
+- Gestos nuevos: `st_gafas`, `st_corbatin`, `st_dedo`, `st_cielo`, `st_calva`, `st_aplauso`, `st_bloquear`; bucles
+  `st_aplaudir`, `st_sudar`, `st_salsa`.
+- Lecciones: las palabras de corte con tilde ("además", "desaparecería", "débil") se descartan solas: usar otra palabra.
+  Si dos cortes quedan a menos de ~1 s, el planificador quita uno.
+- Cierre: "¿Tú qué habrías respondido? El comentario más creativo... ¡sale como personaje en el próximo capítulo!" con la
+  notificación, `???` y el contador.
+- Pendiente: en "¡Es... el mejor peinado" y "Tú, el del esmoquin" el guardia queda de tres cuartos de espaldas.
+
 ## 2026-12-01: Capítulo 3 v3 — Sticky hace las acciones, cámara abierta y guía propia
 - Pedido del dueño: "solo se ve Sticky parado hablando". Ahora cada toma tiene `act` (gestos `st_*` propios: mirar el
   reloj, bolsillos, golpe de lado, bajo la cama, leer, deslizar, retroceder, temblar) o `move` (camina por la calle,

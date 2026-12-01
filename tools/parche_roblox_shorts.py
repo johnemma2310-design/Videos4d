@@ -103,6 +103,29 @@ const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }""",
            "        const dutch = CK >= 0.6 && h(5) < 0.4 ? flip * (4 + 4 * h(6)) : 0   // stick3DD: sin inclinación holandesa en cámara calmada\n"
            "        roll = (dutch + flip * (1 + 2.5 * h(7)) * e * CK) * Math.PI / 180 }",
            "sin inclinación holandesa en cámara calmada")
+    print("11. subtítulos seguros: el texto se achica para dejar 12 % libre a cada lado (nunca toca los bordes)")
+    parche("lib/blocky/direct.js",
+           "const size = Math.round(W * 0.085 * Math.min(1.4, Math.max(0.5, cs.size ?? 1))), text = parts.map((q) => q.text).join(' '); ctx.font = `${size}px \"Lilita One\", Montserrat`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'",
+           "let size = Math.round(W * 0.085 * Math.min(1.4, Math.max(0.5, cs.size ?? 1))), text = parts.map((q) => q.text).join(' '); ctx.font = `${size}px \"Lilita One\", Montserrat`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'\n"
+           "      { const lim = W * (1 - 2 * (cs.margin ?? 0.12)), tw0 = ctx.measureText(text).width + size * 0.25; if (tw0 > lim) { size = Math.floor(size * lim / tw0); ctx.font = `${size}px \"Lilita One\", Montserrat` } }   // stick3DD: margen seguro",
+           "stick3DD: margen seguro")
+    print("12. tono de voz por línea (\"pitch\": \"-20%\" en un beat; voz gratis)")
+    parche("voice.mjs",
+           "async function freeTts(text, voice, speed = 1) {",
+           "async function freeTts(text, voice, speed = 1, pitch = null) {   // stick3DD: tono por línea",
+           "stick3DD: tono por línea")
+    parche("voice.mjs",
+           "await tts.toStream(text, rate)",
+           "await tts.toStream(text, pitch ? { ...(rate ?? {}), pitch } : rate)",
+           "pitch ? { ...(rate ?? {}), pitch } : rate")
+    parche("voice.mjs",
+           ".update([p, process.env.FISH_MODEL || '', voice, speed, spoken].join('|'))",
+           ".update([p, process.env.FISH_MODEL || '', voice, speed, spoken].concat(beat.pitch ? [beat.pitch] : []).join('|'))",
+           "concat(beat.pitch ? [beat.pitch] : [])")
+    parche("voice.mjs",
+           "await TTS[p](spoken, voice, speed)",
+           "await TTS[p](spoken, voice, speed, beat.pitch)",
+           "TTS[p](spoken, voice, speed, beat.pitch)")
     print("4. biblioteca local")
     mus, sfx = RS / "audio" / "local" / "musica", RS / "audio" / "local" / "sfx"
     mus.mkdir(parents=True, exist_ok=True); sfx.mkdir(parents=True, exist_ok=True)
