@@ -6,6 +6,7 @@ Uso (desde stick3DD):
 Revisa:
   1. Resolución: vertical 9:16 (p. ej. 1080x1920).
   2. Duración: 52-59.5 s es PASS; 50-52 s o 59.5-60 s es WARN; menos de 50 s o más de 60 s es FAIL (Shorts).
+     Un capítulo largo pone su rango en qa.json junto al story.json: {\"dur\": [85, 150]} (hacer_capN.py lo escribe).
   3. Audio: loudness integrado entre -16 y -12 LUFS, true peak <= -0.5 dBTP y nada de silencio total (ebur128 de ffmpeg).
   4. Fotogramas: extrae 8 (0.5, 5, 12, 22, 32, 42, 50 s y 2 s antes del final) en qa_frames/<nombre>/, con una hoja de
      contacto 4x2 con los tiempos (contact_sheet.jpg), y en cada uno mira:
@@ -142,12 +143,16 @@ def main():
     vertical = H > W and abs(W / H - 9 / 16) < 0.01
     R["Resolución"] = {"estado": "PASS" if vertical else "FAIL", "valor": f"{W}x{H}", "nota": "" if vertical else "no es vertical 9:16"}
 
-    if 52 <= dur <= 59.5:
+    lo, hi = 52.0, 59.5          # Short normal; un capítulo largo (formato de ~2 min) lo cambia con qa.json junto al story
+    qaj = Path(o.story).with_name("qa.json") if o.story else None
+    if qaj and qaj.exists():
+        lo, hi = json.loads(qaj.read_text(encoding="utf-8")).get("dur", [lo, hi])
+    if lo <= dur <= hi:
         est, nota = "PASS", ""
-    elif 50 <= dur <= 60.0:
-        est, nota = "WARN", "fuera de 52-59.5 s pero dentro de 50-60 s"
+    elif lo - 2 <= dur <= hi + 0.5:
+        est, nota = "WARN", f"fuera de {lo}-{hi} s por poco"
     else:
-        est, nota = "FAIL", "más de 60 s (límite de Shorts del canal)" if dur > 60 else "menos de 50 s"
+        est, nota = "FAIL", f"más de {hi} s" if dur > hi else f"menos de {lo} s"
     R["Duración"] = {"estado": est, "valor": round(dur, 2), "nota": nota}
 
     I, P = loudness(mp4) if tiene_audio else (None, None)

@@ -57,6 +57,15 @@ roblox-shorts/custom/*
 !roblox-shorts/custom/watch-holo.js
 !roblox-shorts/custom/giant-pillow.js
 !roblox-shorts/custom/town-sign.js
+!roblox-shorts/custom/head-number.js
+!roblox-shorts/custom/head-number-b.js
+!roblox-shorts/custom/head-number-c.js
+!roblox-shorts/custom/head-number-d.js
+!roblox-shorts/custom/memory-tint.js
+!roblox-shorts/custom/flashlight.js
+!roblox-shorts/custom/old-photo.js
+!roblox-shorts/custom/bread-basket.js
+!roblox-shorts/qa.json
 roblox-shorts/done/**/*.mp4
 roblox-shorts/done/**/*.wav
 roblox-shorts/done/**/*.mp3

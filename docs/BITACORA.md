@@ -5,6 +5,25 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-01: Capítulo 6 — EN ESTE MUNDO, UN NÚMERO SOBRE TU CABEZA DICE CUÁNTAS PERSONAS TE EXTRAÑAN!!! (111.8 s)
+- Al dueño no le gustó el Cap. 5 ("no tiene sentido, las animaciones no me gustan") y pidió que Claude escriba el guion
+  con el estilo de Gelo (Short de referencia: "EN ESTE MUNDO, UN NÚMERO TE DICE DÓNDE ESTÁ TU ALMA GEMELA!!!", 136 s).
+  Se tomó **solo la fórmula** (regla del mundo + número gigante sobre la cabeza que cambia, 2-3 ejemplos rápidos, el
+  misterio del protagonista, investigación de noche con linterna, giro emocional, cierre cálido, narración en primera
+  persona, planos medios); la historia, el título y los personajes son nuestros (Don Tito y el pan). El dueño aprobó el guion.
+- `roblox-shorts-personajes/hacer_cap6.py`: 28 líneas, 57 tomas, 9 lugares (plaza, hospital, frente de casa con camión,
+  casa de Sticky, bosque de noche con fogata, calle de noche, casa de la colina, sala de Don Tito, recuerdo en sepia).
+- Piezas nuevas: `head-number` (+ copias b/c/d para varios en una toma; número sobre la cabeza y gigante arriba, cuenta
+  animada `from`/`to`, flecha), `memory-tint` (recuerdo sepia, sin teñir subtítulos), `flashlight` (luz real), `old-photo`,
+  `bread-basket`. Voz de Sticky narrando (es-MX-JorgeNeural), música `piano_emotivo.mp3`.
+- QA: `qa.json` junto al story fija el rango de duración de un capítulo largo (`{"dur": [85, 150]}`); resultado PASS en
+  todo (1080x1920, 111.83 s, -14.3 LUFS, pico -1.4 dB).
+- Lecciones: (1) en este motor el texto con `*asteriscos*` sale literal en el subtítulo: las palabras clave van en
+  `"keys"`. (2) Al llegar a un lugar nuevo el primer plano debe ser `wide`. (3) `building:house:bedroom` es muy chico para
+  la cámara; el hospital (`hbed`) sí sirve. (4) Autos estacionados de `world:suburb` tapan a la gente: mejor `city:house`.
+  (5) El navegador del render se cerró una vez a mitad (63 %): se volvió a lanzar y salió bien.
+- Pendiente: la calle de noche queda muy oscura y en el bosque Sticky sale de espaldas en una toma.
+
 ## 2026-12-01: QA automático de videos (`tools/qa_check.py`)
 - Pedido del dueño: auditar cada video antes de publicarlo. No existen `render_episode.py` ni `episodes/`/`outputs/`;
   se conectó al motor real: parche 13 de `tools/parche_roblox_shorts.py` hace que `node render.mjs video` corra el QA al
