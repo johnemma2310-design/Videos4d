@@ -109,6 +109,13 @@
         0,
         0
       ]
+    },
+    "st_bloquear_izq": {
+      "why": "left arm stretched out sideways toward the person next to him, blocking the way",
+      "armL": [
+        90,
+        78
+      ]
     }
   },
   "loops": {
@@ -615,14 +622,14 @@
             0.5,
             -1
           ],
-          "facing": "chica"
+          "facing": "camera"
         },
         "chica": {
           "at": [
-            -4.4,
-            0
+            -3.7,
+            0.6
           ],
-          "facing": "guardia"
+          "facing": "camera"
         },
         "sticky": {
           "at": [
@@ -695,14 +702,14 @@
       "shots": [
         {
           "on": 0,
-          "frame": "medium",
+          "frame": "wide",
           "who": [
             "chica",
             "guardia"
           ],
           "does": "the girl sweats and forces a big smile; her collar blinks green",
           "subject": "chica",
-          "camera": "two",
+          "camera": "front",
           "face": {
             "chica": "sweat",
             "guardia": "happy"
@@ -744,14 +751,14 @@
         },
         {
           "on": "mundo",
-          "frame": "wide",
+          "frame": "medium",
           "who": [
             "chica",
             "guardia"
           ],
           "does": "the guard lets her pass and the girl hurries away down the street",
           "subject": "chica",
-          "camera": "wide",
+          "camera": "left",
           "face": {
             "chica": "nervous",
             "guardia": "smile"
@@ -804,7 +811,7 @@
           ],
           "does": "the guard steps in front of Sticky, blocking the way out of town",
           "subject": "guardia",
-          "camera": "profile-left",
+          "camera": "wide",
           "face": {
             "guardia": "angry",
             "sticky": "worried"
@@ -823,20 +830,27 @@
             }
           ],
           "talk": "guardia",
-          "move": {
+          "blocking": {
             "guardia": {
-              "to": [
+              "at": [
                 0.6,
                 -4
               ],
-              "speed": "walk"
+              "facing": "camera"
+            },
+            "sticky": {
+              "at": [
+                5.2,
+                -4
+              ],
+              "facing": "camera"
             }
           },
           "act": {
             "guardia": [
               {
                 "on": 0.9,
-                "pose": "st_bloquear"
+                "pose": "st_bloquear_izq"
               }
             ]
           },
@@ -881,7 +895,6 @@
                 "reach": {
                   "armR": "sticky"
                 },
-                "look": "sticky",
                 "on": 0
               }
             ]

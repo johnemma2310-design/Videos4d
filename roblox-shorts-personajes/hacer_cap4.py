@@ -22,7 +22,7 @@ V_ALCALDE = "es-CO-GonzaloNeural"
 P_CARTEL = [-8.0, -14.0]       # el cartel de la regla, al fondo de la plaza
 P_STICKY = [3.0, -3.0]         # Sticky mirando el cartel
 P_CIUDADANO = [-4.0, -4.0]
-C_GUARDIA, C_CHICA, C_STICKY_PASA, C_STICKY = [0.5, -1.0], [-4.4, 0.0], [9.0, -7.0], [5.2, -4.0]
+C_GUARDIA, C_CHICA, C_STICKY_PASA, C_STICKY = [0.5, -1.0], [-3.7, 0.6], [9.0, -7.0], [5.2, -4.0]
 A_GATE, A_ALCALDE, A_G1, A_G2, A_STICKY, A_ENTRA = [0.0, -14.0], [0.0, -6.0], [-3.4, -9.5], [3.4, -9.5], [0.0, 3.0], [0.0, 11.0]
 S_LINEA, S_ANTES, S_DESPUES, S_ALDEANO = [0.0, -2.0], [0.0, -9.0], [0.0, 3.0], [-3.0, 0.0]
 
@@ -35,6 +35,7 @@ GESTOS = {
  "st_calva": {"why": "rubs the top of his bald head, proud of the 'haircut'", "armR": [172, -30], "head": [6, 0, 0]},
  "st_aplauso": {"why": "both hands together in front of the chest, clapping", "armL": [88, -42], "armR": [88, -42]},
  "st_bloquear": {"why": "arm stretched out sideways, blocking the way", "armR": [90, 78], "torso": [0, 0, 0]},
+ "st_bloquear_izq": {"why": "left arm stretched out sideways toward the person next to him, blocking the way", "armL": [90, 78]},
 }
 BUCLES = {
  "st_aplaudir": {"ch": "armR", "axis": 1, "amp": 12, "hz": 1.6, "why": "slow claps"},
@@ -116,25 +117,25 @@ beats = [
               CARTEL() + reloj(), act=act(K(pose="st_mira_reloj", ease="smooth"), K(on=1.2, pose="shock", ease="quick")))]},
  # --- 2. la regla en acción: el guardia y la chica ---------------------------------------------------------------------
  {"line": "¿Te gusta mi nuevo corte de pelo?", "place": CALLE, "time": "day", "voice": V_GUARDIA, "pitch": "-18%", "pause": 0.15,
-  "blocking": {"guardia": {"at": C_GUARDIA, "facing": "chica"}, "chica": {"at": C_CHICA, "facing": "guardia"}, "sticky": {"at": C_STICKY_PASA}},
+  "blocking": {"guardia": {"at": C_GUARDIA, "facing": "camera"}, "chica": {"at": C_CHICA, "facing": "camera"}, "sticky": {"at": C_STICKY_PASA}},
   "shots": [S(0, "wide", ["guardia", "chica", "sticky"], "a bald guard with a red visor stops a girl with a backpack while Sticky walks by in the back", "guardia", "wide",
               {"guardia": "smirk", "chica": "scared", "sticky": "worried"}, reloj(), talk="guardia",
               act={"guardia": [K(pose="st_calva", ease="smooth")], "chica": [K(pose="hug_self")]}, move=walk("sticky", C_STICKY, "sneak"), sfx="pasos")]},
  {"line": "¡Es... el mejor peinado del mundo!", "place": CALLE, "voice": V_CHICA, "pause": 0.35,
-  "shots": [S(0, "medium", ["chica", "guardia"], "the girl sweats and forces a big smile; her collar blinks green", "chica", "two",
+  "shots": [S(0, "wide", ["chica", "guardia"], "the girl sweats and forces a big smile; her collar blinks green", "chica", "front",
               {"chica": "sweat", "guardia": "happy"}, MEDIDOR("lie", from_="scan") + reloj(), talk="chica",
               act={"chica": [K(pose="tada", ease="quick"), K(on=0.3, loop="st_sudar")], "guardia": [K(pose="hands_on_hips", look="chica")]}, sfx="ding"),
-            S("mundo", "wide", ["chica", "guardia"], "the guard lets her pass and the girl hurries away down the street", "chica", "wide",
+            S("mundo", "medium", ["chica", "guardia"], "the guard lets her pass and the girl hurries away down the street", "chica", "left",
               {"chica": "nervous", "guardia": "smile"}, reloj(), move=walk("chica", [-14.0, 10.0], "hurry"),
               act={"guardia": [K(pose="wave", look="chica")]})]},
  # --- 3. la primera trampa de Sticky -----------------------------------------------------------------------------------
  {"line": "Tú, el del esmoquin. ¿Tienes miedo ahora mismo?", "place": CALLE, "voice": V_GUARDIA, "pitch": "-18%", "pause": 0.3,
-  "shots": [S(0, "wide", ["guardia", "sticky"], "the guard steps in front of Sticky, blocking the way out of town", "guardia", "profile-left",
+  "shots": [S(0, "wide", ["guardia", "sticky"], "the guard steps in front of Sticky, blocking the way out of town", "guardia", "wide",
               {"guardia": "angry", "sticky": "worried"}, ESCANER("red") + reloj(), talk="guardia",
-              move=walk("guardia", [0.6, -4.0]), act={"guardia": [K(on=0.9, pose="st_bloquear")]}, sfx="pasos"),
+              blocking={"guardia": {"at": [0.6, -4.0], "facing": "camera"}, "sticky": {"at": C_STICKY, "facing": "camera"}}, act={"guardia": [K(on=0.9, pose="st_bloquear_izq")]}, sfx="pasos"),
             S("miedo", "medium", ["guardia", "sticky"], "the guard points his red scanner light at Sticky's blue scarf", "sticky", "two",
               {"guardia": "sharp", "sticky": "worried"}, ESCANER("red") + MEDIDOR("scan") + reloj(), talk="guardia",
-              act={"guardia": [K(pose="hold_up", reach={"armR": "sticky"}, look="sticky")]}, sfx="glitch")]},
+              act={"guardia": [K(pose="hold_up", reach={"armR": "sticky"})]}, sfx="glitch")]},
  {"line": "Para nada. Estoy pensando en bailar salsa.", "place": CALLE, "voice": V_STICKY, "pause": 0.8,
   "shots": [S(0, "medium", ["sticky", "guardia"], "Sticky calmly adjusts his black glasses with one finger and smiles", "sticky", "front",
               {"sticky": "cool", "guardia": "sharp"}, ESCANER("scan", at_s=1.6) + MEDIDOR("scan") + reloj(), talk="sticky",

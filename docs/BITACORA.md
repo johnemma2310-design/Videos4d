@@ -25,7 +25,10 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
   Si dos cortes quedan a menos de ~1 s, el planificador quita uno.
 - Cierre: "¿Tú qué habrías respondido? El comentario más creativo... ¡sale como personaje en el próximo capítulo!" con la
   notificación, `???` y el contador.
-- Pendiente: en "¡Es... el mejor peinado" y "Tú, el del esmoquin" el guardia queda de tres cuartos de espaldas.
+- v2 (mismo día): arregladas las tomas del parque donde el guardia quedaba de espaldas: guardia y chica con
+  `"facing": "camera"`, chica más cerca (plano general), y el guardia ya plantado junto a Sticky (sin caminar hacia el
+  fondo) bloqueándolo con `st_bloquear_izq`. Lección: un `"look"` en el act gira todo el cuerpo hacia el otro; para que
+  alguien hable de frente junto a otro, sin `look`.
 
 ## 2026-12-01: Capítulo 3 v3 — Sticky hace las acciones, cámara abierta y guía propia
 - Pedido del dueño: "solo se ve Sticky parado hablando". Ahora cada toma tiene `act` (gestos `st_*` propios: mirar el
