@@ -5,6 +5,16 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-01: Capítulo 3 v3 — Sticky hace las acciones, cámara abierta y guía propia
+- Pedido del dueño: "solo se ve Sticky parado hablando". Ahora cada toma tiene `act` (gestos `st_*` propios: mirar el
+  reloj, bolsillos, golpe de lado, bajo la cama, leer, deslizar, retroceder, temblar) o `move` (camina por la calle,
+  entra al vestíbulo y al cuarto, va a la pared, a la cama, a la puerta del baño, sale corriendo). Narración sin boca.
+- La llave se ve pasar de la mano del recepcionista a la de Sticky (`give` + `reach`).
+- Lente 0.82 (más ambiente), mayoría de planos generales; el reloj de la esquina es el contador (11:52 → 12:05).
+- Nueva llegada: Sticky camina de noche por la calle hasta el hotel (línea 1).
+- Guía propia: `docs/GUIA_DIRECCION.md` (manda sobre DIRECTING.md de la skill). Lección: con un personaje mirando
+  una pared, la cámara "front" se mete en la pared; se resolvió con el inserto de la pared y él golpeándola.
+
 ## 2026-12-01: Capítulo 3 v2 — suspenso, foco en la acción y cámara calmada
 - Guion partido en 19 tramos con `"pause"` por línea (0.35–1.4 s de silencio antes de cada giro): dura ~83 s.
   Voz gratis a `--speed 1.08 --pause 0.3` (154 palabras/min).

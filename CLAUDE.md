@@ -110,6 +110,7 @@ oblox-shorts`** (no en la carpeta de usuario, como dice la skill). Trae kits 3D 
   `city:hotel`), calle sin árboles junto a los personajes, y `"scenery": true` en un `has` (decorado que se ve pero la
   cámara no persigue). Piezas propias en `roblox-shorts/custom/`: `hotel-door` (con `brick`/`change`), `bath-door`,
   `haunted-tv`, `rusty-key`, `red-notebook`, `receipt`, `suitcase`, `digital-watch` (pantalla con la hora).
+- **Guía de dirección propia: `docs/GUIA_DIRECCION.md`** (manda sobre la de la skill): Sticky narra pero HACE cada acción en pantalla, cámara abierta.
 - **Ritmo con suspenso y cámara calmada (desde el Capítulo 3 v2):** partir el guion en tramos con `"pause"` antes de cada
   giro, `"genre": "horror"`, `"taste": {"camera": {"shake": 0, "push": 0.2}, "pace": {"shot": 2.4, "gap": 1.0}}` (con
   push < 0.6 el parche quita la inclinación y el zoom/deslizamiento de cada plano), insertos de los objetos clave y

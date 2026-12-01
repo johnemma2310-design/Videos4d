@@ -1,0 +1,40 @@
+# Guía de dirección de Sticky 3D (nuestra)
+
+Esta guía manda sobre la guía de la skill (`roblox-shorts/DIRECTING.md`). El motor gráfico es el mismo; la forma de
+dirigir es nuestra. Ejemplo completo: `roblox-shorts-personajes/hacer_cap3.py` (Capítulo 3, versión 3).
+
+## 1. Sticky narra, pero en pantalla HACE lo que cuenta
+- La voz es narración en primera persona; en pantalla **nadie mueve la boca** (`"talk": ""` en cada toma).
+- Cada toma de un personaje lleva una **acción** (`"act"`) o una **caminata** (`"move"`). Nunca alguien parado sin hacer
+  nada mientras suena la voz: en modo dirigido el motor no agrega gestos solo.
+- Verbo del guion = acción en cámara: "miré el reloj" → `st_mira_reloj`; "revisé mis bolsillos" → `st_bolsillos` +
+  bucle `st_rebuscar`; "golpeé la pared" → `st_golpe_lado` + `st_tocar`; "miré debajo de la cama" → `st_bajo_cama`;
+  "lo deslicé" → secuencia `st_deslizar`; "me entregó" → `give` con `reach` hacia el otro y `st_recibir` del que recibe;
+  "me advirtió" → `point_accuse` + bucle `shake`; miedo → `st_retroceder` + `st_temblar`; leer → `st_leer` + `st_leer_cabeza`.
+- Los gestos propios van con prefijo `st_` en `"gestures"`, `"loops"` y `"sequences"` del story.json (quedan en la
+  biblioteca del motor para los próximos capítulos).
+- Los secundarios también actúan (brazos cruzados esperando, señalan, miran al otro con `"look"`).
+- Llegar a un lugar = caminar hasta ahí (`move`), y la cámara lo acompaña.
+
+## 2. Cámara abierta y calmada (que se vea el ambiente)
+- `"taste": {"camera": {"shake": 0, "push": 0.2, "lens": 0.82}, "pace": {"shot": 2.4, "gap": 1.0, "hold": 2.5}}`:
+  lente más abierto, sin temblor ni inclinación, empuje lento y suave, planos de ~2 s.
+- Mayoría de planos `wide`; `medium` solo para el detalle (reloj, objeto en la mano). **Nunca `face` ni `low`.**
+- Para que el planificador no rechace: no más de 2 `wide` seguidos ni 4 `medium` seguidos (alternar).
+- Objetos clave en **inserto** (`"subject": "<cosa>"`, `"who": []`), con el personaje cerca haciendo la acción.
+- Personaje mirando una pared: no pedir cámara de frente (se mete en la pared); usar el inserto de la pared o un plano
+  general desde atrás.
+- Dos personajes en un mostrador o mesa: lado a lado mirando a cámara, no frente a frente (uno queda de espaldas).
+- Un contador en pantalla que acompaña toda la historia (el reloj de la esquina en el Capítulo 3).
+
+## 3. Ritmo con suspenso
+- Partir el guion en tramos y poner `"pause"` (0.35–1.4 s) antes de cada giro; 75–95 s si la historia lo pide.
+- `"genre": "horror"` para historias de misterio; `"take": false` en cada línea (sin plano secuencia automático).
+
+## 4. Lo que no cambia
+Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, SFX reales de `assets/`, mezcla a
+-14 LUFS, cierre fijo con `???` y contador, salida en `Videos para subir`.
+
+## Referencia de estilo (solo estilo, nunca copiar)
+Canales de historias en mundo de bloques (p. ej. GELO): personajes siempre haciendo algo, la cámara los sigue al caminar,
+planos generales del lugar, un contador en pantalla. Nunca copiar sus personajes, títulos ni historias.
