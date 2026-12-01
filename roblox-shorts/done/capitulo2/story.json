@@ -1,0 +1,1051 @@
+{
+  "title": "El restaurante del que nadie puede salir",
+  "kind": "own",
+  "format": "vertical",
+  "fps": 30,
+  "language": "es",
+  "narrator": "sticky",
+  "seed": 482117,
+  "voice": {
+    "provider": "free",
+    "id": "es-MX-JorgeNeural"
+  },
+  "keys": [
+    "hamburguesa",
+    "Bruno",
+    "pepinillo",
+    "salsa",
+    "picante",
+    "agua",
+    "silla"
+  ],
+  "music": "audio/local/musica/misterio_suspenso.mp3",
+  "sound": {
+    "music": -24
+  },
+  "cast": [
+    {
+      "name": "sticky",
+      "character": "sticky",
+      "why": "el protagonista del canal, que cuenta lo que le pasó"
+    },
+    {
+      "name": "bruno",
+      "preset": "chef",
+      "wear": [
+        "moustache"
+      ],
+      "why": "Chef Bruno, el dueño del restaurante que atrapa a sus clientes"
+    },
+    {
+      "name": "vecino",
+      "preset": "businessman",
+      "why": "el cliente de la mesa de al lado que le advierte en secreto"
+    },
+    {
+      "name": "cliente1",
+      "preset": "cozy girl",
+      "why": "una clienta atrapada en su silla"
+    },
+    {
+      "name": "cliente2",
+      "preset": "flannel dad",
+      "why": "un cliente atrapado que pide ayuda con los ojos"
+    },
+    {
+      "name": "aldeano",
+      "preset": "straw hat kid",
+      "why": "el aldeano del cierre que mira a cámara"
+    }
+  ],
+  "places": [
+    {
+      "name": "la calle del restaurante",
+      "lines": [
+        1,
+        12,
+        14
+      ],
+      "build": "city:diner",
+      "theme": "sunny"
+    },
+    {
+      "name": "el comedor",
+      "lines": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        11,
+        13
+      ],
+      "build": "building:diner:diner",
+      "pieces": [
+        "counter",
+        "booth",
+        "booth",
+        "dining",
+        "dining",
+        "dining",
+        "plant",
+        "plant"
+      ]
+    },
+    {
+      "name": "la cocina",
+      "lines": [
+        6,
+        7,
+        9,
+        10
+      ],
+      "build": "building:diner:kitchen",
+      "pieces": [
+        "stove",
+        "counter",
+        "counter",
+        "fridge",
+        "sink"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "Me sirvieron la mejor hamburguesa de mi vida... hasta que noté que nadie en el restaurante podía levantarse de su silla.",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "la calle del restaurante",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky's car pulls up and parks in front of the bright diner; Sticky steps out",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "car",
+              "at": [
+                5.3,
+                -4
+              ]
+            }
+          ],
+          "subject": "sticky",
+          "camera": "wide",
+          "sfx": "hit"
+        },
+        {
+          "on": "hasta",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky stands next to his car and looks at the diner, curious",
+          "face": "smirk",
+          "has": [],
+          "subject": "sticky",
+          "camera": "front"
+        },
+        {
+          "on": "nadie",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky looks through the window, shocked",
+          "face": "shock",
+          "subject": "sticky",
+          "camera": "front",
+          "has": []
+        },
+        {
+          "on": "levantarse",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it",
+          "subject": "sticky",
+          "camera": "front",
+          "has": []
+        },
+        {
+          "on": "silla",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky walks toward the diner door, nervous",
+          "face": "worried",
+          "subject": "sticky",
+          "camera": "front",
+          "has": []
+        }
+      ],
+      "blocking": {
+        "sticky": {
+          "at": [
+            -1,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "line": "Llegué muerto de hambre al restaurante del Chef Bruno.",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "el comedor",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky",
+            "bruno"
+          ],
+          "does": "Sticky walks in, hungry, while Bruno waves behind the counter",
+          "face": "happy",
+          "subject": "sticky",
+          "camera": "wide"
+        },
+        {
+          "on": "Chef",
+          "frame": "medium",
+          "who": [
+            "bruno"
+          ],
+          "does": "Bruno flexes, proud and smug",
+          "face": "smirk",
+          "subject": "bruno",
+          "camera": "left"
+        }
+      ],
+      "blocking": {
+        "bruno": {
+          "at": "counter:front"
+        },
+        "cliente1": {
+          "at": "dining#2:a",
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "cliente2": {
+          "at": "dining#2:c",
+          "pose": "sit",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Todos comían felices... o al menos eso parecía, porque sus ojos pedían ayuda.",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "el comedor",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "cliente1",
+            "cliente2"
+          ],
+          "does": "the customers sit at the table and eat burgers",
+          "face": "smile",
+          "has": [],
+          "subject": "cliente1",
+          "camera": "two"
+        },
+        {
+          "on": "felices",
+          "frame": "medium",
+          "who": [
+            "cliente1",
+            "cliente2"
+          ],
+          "does": "cliente1 eats a juicy burger with a frozen smile",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "burger",
+              "hold": true
+            }
+          ],
+          "subject": "cliente1",
+          "camera": "right"
+        },
+        {
+          "on": "porque",
+          "frame": "medium",
+          "who": [
+            "cliente1"
+          ],
+          "does": "cliente1 eats with a frozen smile, nervous",
+          "face": "sweat",
+          "has": [],
+          "subject": "cliente1",
+          "camera": "front"
+        },
+        {
+          "on": "ayuda",
+          "frame": "medium",
+          "who": [
+            "cliente2"
+          ],
+          "does": "cliente2 sits stuck in the chair, scared",
+          "face": "sweat",
+          "has": [],
+          "subject": "cliente2",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "cliente1": {
+          "at": "dining#2:a",
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "cliente2": {
+          "at": "dining#2:c",
+          "pose": "sit",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Me senté a comer, pero el vecino de al lado me susurró sin mover la cabeza: \"no te comas el pepinillo... o te quedas aquí para siempre.\"",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "el comedor",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky sits at the table in front of a huge burger",
+          "face": "happy",
+          "has": [],
+          "subject": "sticky",
+          "camera": "wide"
+        },
+        {
+          "on": "vecino",
+          "frame": "medium",
+          "who": [
+            "vecino",
+            "sticky"
+          ],
+          "does": "vecino leans toward Sticky without turning his head",
+          "face": "sweat",
+          "has": [],
+          "subject": "vecino",
+          "camera": "two"
+        },
+        {
+          "on": "cabeza",
+          "frame": "medium",
+          "who": [
+            "vecino"
+          ],
+          "does": "vecino whispers, scared, looking straight ahead",
+          "face": "scared",
+          "has": [],
+          "subject": "vecino",
+          "camera": "over",
+          "over": "sticky"
+        },
+        {
+          "on": "pepinillo",
+          "frame": "medium",
+          "who": [
+            "vecino",
+            "sticky"
+          ],
+          "does": "vecino whispers to Sticky, nervous",
+          "face": "worried",
+          "has": [],
+          "subject": "vecino",
+          "camera": "two"
+        },
+        {
+          "on": "quedas",
+          "frame": "medium",
+          "who": [
+            "vecino"
+          ],
+          "does": "vecino whispers, scared",
+          "face": "scared",
+          "has": [],
+          "subject": "vecino",
+          "camera": "over",
+          "over": "sticky"
+        },
+        {
+          "on": "siempre",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky freezes, shocked",
+          "face": "shock",
+          "has": [],
+          "subject": "sticky",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "sticky": {
+          "at": "dining#3:d",
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "vecino": {
+          "at": "dining#3:a",
+          "pose": "sit",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Algo olía mal, y no era la comida.",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "el comedor",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky looks at his watch and thinks",
+          "face": "determined",
+          "subject": "sticky",
+          "camera": "front"
+        },
+        {
+          "on": "comida",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky pushes the burger away and stands up",
+          "face": "smirk",
+          "blocking": {
+            "sticky": {
+              "at": "dining#3:d",
+              "pose": "stand"
+            }
+          },
+          "subject": "sticky",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "sticky": {
+          "at": "dining#3:d",
+          "pose": "sit"
+        }
+      }
+    },
+    {
+      "line": "Dejé el plato intacto, me metí a la cocina y me escondí detrás de las cajas de ingredientes.",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "la cocina",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky sneaks into the kitchen",
+          "face": "nervous",
+          "subject": "sticky",
+          "camera": "wide"
+        },
+        {
+          "on": "intacto",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it",
+          "subject": "sticky",
+          "camera": "low"
+        },
+        {
+          "on": "cocina",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it",
+          "subject": "sticky",
+          "camera": "front"
+        },
+        {
+          "on": "cajas",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky peeks out from behind the crates",
+          "face": "worried",
+          "subject": "sticky",
+          "camera": "left"
+        }
+      ],
+      "blocking": {
+        "sticky": {
+          "at": "counter#6:front"
+        }
+      }
+    },
+    {
+      "line": "Ahí vi al Chef Bruno echando una salsa brillante en las hamburguesas.",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "la cocina",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky peeks from behind the crates, shocked",
+          "face": "shock",
+          "has": [],
+          "subject": "sticky",
+          "camera": "front"
+        },
+        {
+          "on": "salsa",
+          "frame": "medium",
+          "who": [
+            "bruno",
+            "sticky"
+          ],
+          "does": "Bruno pours the glowing sauce, laughing",
+          "face": "laugh",
+          "has": [
+            {
+              "thing": "jar",
+              "hold": true
+            }
+          ],
+          "subject": "bruno",
+          "camera": "two"
+        },
+        {
+          "on": "hamburguesas",
+          "frame": "medium",
+          "who": [
+            "sticky",
+            "bruno"
+          ],
+          "does": "Sticky watches from behind the crates, shocked",
+          "face": "shock",
+          "subject": "sticky",
+          "camera": "left"
+        }
+      ],
+      "blocking": {
+        "bruno": {
+          "at": "stove:front"
+        }
+      }
+    },
+    {
+      "line": "Cada vez que alguien la probaba, su silla quedaba bloqueada y la cuenta se duplicaba sola.",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "el comedor",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "cliente1",
+            "cliente2"
+          ],
+          "does": "cliente1 tastes the burger and tries to stand up",
+          "face": "scared",
+          "has": [],
+          "subject": "cliente1",
+          "camera": "two"
+        },
+        {
+          "on": "probaba",
+          "frame": "medium",
+          "who": [
+            "cliente2",
+            "cliente1"
+          ],
+          "does": "Cliente2 recoils, shocked",
+          "has": [],
+          "subject": "cliente2",
+          "camera": "left"
+        },
+        {
+          "on": "silla",
+          "frame": "medium",
+          "who": [
+            "cliente1"
+          ],
+          "does": "cliente1 pulls but the chair stays stuck, scared",
+          "face": "scared",
+          "has": [],
+          "subject": "cliente1",
+          "camera": "front"
+        },
+        {
+          "on": "cuenta",
+          "frame": "wide",
+          "who": [
+            "cliente2",
+            "cliente1"
+          ],
+          "does": "cliente2 stares at the bill doubling, shocked",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "stat badge",
+              "label": "CUENTA",
+              "value": "x2"
+            }
+          ],
+          "subject": "cliente2",
+          "camera": "wide"
+        }
+      ],
+      "blocking": {
+        "cliente1": {
+          "at": "dining#2:a",
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "cliente2": {
+          "at": "dining#2:c",
+          "pose": "sit",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Apenas se dio la vuelta, le cambié su salsa secreta por el picante más fuerte de la cocina.",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "la cocina",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "bruno"
+          ],
+          "does": "Bruno turns around to get plates",
+          "face": "neutral",
+          "has": [
+            {
+              "thing": "jar",
+              "gone": true
+            }
+          ],
+          "subject": "bruno",
+          "camera": "wide"
+        },
+        {
+          "on": "cambié",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky runs out from behind the crates and swaps the sauce for a big red hot sauce bottle on the cutting board",
+          "face": "smirk",
+          "move": {
+            "sticky": {
+              "to": "counter#3:front",
+              "speed": "hurry"
+            }
+          },
+          "has": [
+            {
+              "thing": "ketchup",
+              "hold": true
+            },
+            {
+              "thing": "cutting board",
+              "at": "front",
+              "hold": false
+            }
+          ],
+          "subject": "sticky",
+          "camera": "wide"
+        },
+        {
+          "on": "por",
+          "frame": "medium",
+          "who": [
+            "bruno"
+          ],
+          "does": "Bruno points, sure of it",
+          "subject": "bruno",
+          "camera": "front"
+        },
+        {
+          "on": "fuerte",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky grins, sneaky",
+          "face": "grin",
+          "subject": "sticky",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "bruno": {
+          "at": "stove:front"
+        }
+      }
+    },
+    {
+      "line": "El Chef probó su propia hamburguesa para presumir, salió corriendo a buscar agua y sin querer apagó el seguro de las sillas.",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "la cocina",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "bruno"
+          ],
+          "does": "Bruno bites his own burger to show off",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "burger",
+              "hold": true
+            }
+          ],
+          "subject": "bruno",
+          "camera": "wide"
+        },
+        {
+          "on": "propia",
+          "frame": "medium",
+          "who": [
+            "sticky",
+            "bruno"
+          ],
+          "does": "Sticky recoils, shocked",
+          "subject": "sticky",
+          "camera": "front"
+        },
+        {
+          "on": "presumir",
+          "frame": "face",
+          "who": [
+            "bruno"
+          ],
+          "does": "Bruno's mouth is on fire, he screams",
+          "face": "scream",
+          "subject": "bruno",
+          "camera": "front"
+        },
+        {
+          "on": "corriendo",
+          "frame": "wide",
+          "who": [
+            "bruno"
+          ],
+          "does": "Bruno runs off screaming, looking for water",
+          "face": "scream",
+          "move": {
+            "bruno": {
+              "to": [
+                18,
+                6
+              ],
+              "speed": "run"
+            }
+          },
+          "subject": "bruno",
+          "camera": "wide"
+        },
+        {
+          "on": "agua",
+          "frame": "wide",
+          "who": [
+            "bruno"
+          ],
+          "does": "Bruno trips and falls on the floor",
+          "face": "shock",
+          "move": {
+            "bruno": "faint"
+          },
+          "subject": "bruno",
+          "camera": "wide"
+        },
+        {
+          "on": "sillas",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky laughs, behind the crates",
+          "face": "laugh",
+          "subject": "sticky",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "bruno": {
+          "at": "stove:front"
+        }
+      }
+    },
+    {
+      "line": "Todos escaparon al instante.",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "el comedor",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "cliente1",
+            "cliente2"
+          ],
+          "does": "the customers, still seated, feel the chairs unlock and look at each other, surprised",
+          "face": "shock",
+          "subject": "cliente1",
+          "camera": "two"
+        },
+        {
+          "on": "instante",
+          "frame": "medium",
+          "who": [
+            "cliente1",
+            "cliente2"
+          ],
+          "does": "the customers jump up from the chairs and cheer",
+          "face": "laugh",
+          "subject": "cliente1",
+          "camera": "two",
+          "blocking": {
+            "cliente1": {
+              "at": "dining#2:a",
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "cliente2": {
+              "at": "dining#2:c",
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
+        }
+      ],
+      "blocking": {
+        "cliente1": {
+          "at": "dining#2:a",
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "cliente2": {
+          "at": "dining#2:c",
+          "pose": "sit",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "Me fui sin pagar...",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "la calle del restaurante",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "subject": "sticky",
+          "camera": "front",
+          "does": "Sticky walks along the pavement away from the diner, grinning and smug",
+          "face": "grin",
+          "move": {
+            "sticky": {
+              "to": [
+                -9,
+                3
+              ],
+              "speed": "walk"
+            }
+          }
+        }
+      ],
+      "blocking": {
+        "sticky": {
+          "at": [
+            -1,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "line": "y el Chef terminó atrapado en su propia silla.",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "el comedor",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "bruno"
+          ],
+          "does": "Bruno sits stuck in a chair and waves his arms asking for water",
+          "face": "cry",
+          "subject": "bruno",
+          "camera": "front"
+        },
+        {
+          "on": "atrapado",
+          "frame": "face",
+          "who": [
+            "bruno"
+          ],
+          "does": "Bruno cries, stuck in the chair",
+          "face": "cry",
+          "subject": "bruno",
+          "camera": "front"
+        }
+      ],
+      "blocking": {
+        "bruno": {
+          "at": "dining#3:d",
+          "pose": "sit",
+          "facing": "camera"
+        }
+      }
+    },
+    {
+      "line": "El comentario más creativo de este video... ¡sale como personaje en el próximo capítulo!",
+      "style": "town",
+      "scene": "capitulo2",
+      "place": "la calle del restaurante",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "aldeano"
+          ],
+          "does": "aldeano looks straight at the camera and points up, sly",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
+            }
+          ],
+          "subject": "aldeano",
+          "camera": "wide"
+        },
+        {
+          "on": "creativo",
+          "frame": "face",
+          "who": [
+            "aldeano"
+          ],
+          "does": "aldeano grins at the camera",
+          "face": "grin",
+          "has": [
+            {
+              "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
+            }
+          ],
+          "subject": "aldeano",
+          "camera": "front"
+        },
+        {
+          "on": "sale",
+          "frame": "medium",
+          "who": [
+            "aldeano"
+          ],
+          "does": "aldeano points up at the question marks",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
+            }
+          ],
+          "subject": "aldeano",
+          "camera": "front"
+        },
+        {
+          "on": "en",
+          "frame": "medium",
+          "who": [
+            "aldeano"
+          ],
+          "does": "aldeano cheers at the camera",
+          "face": "happy",
+          "has": [
+            {
+              "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
+            }
+          ],
+          "sfx": "ting",
+          "subject": "aldeano",
+          "camera": "low"
+        }
+      ],
+      "speed": 1.55
+    }
+  ],
+  "caption": {
+    "words": 3,
+    "keyColors": [
+      "#ffd21f"
+    ],
+    "keyCase": "lower",
+    "y": 0.72
+  }
+}

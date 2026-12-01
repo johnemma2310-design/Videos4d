@@ -67,6 +67,28 @@ const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }""",
       if (S.C) { S.C.root.updateMatrixWorld(true); const v = new T.Vector3(); for (const q of Object.values(SPOT)) if (q.city) S.C.root.traverse((o) => { if (!o.userData.tree && !o.userData.photoTree) return; o.getWorldPosition(v); if (Math.abs(v.x - q.x) < 26 && Math.abs(v.z - q.z) < 26) o.visible = false }) }
       globalThis.FK_WORLDMAP = () => worldMap(S, SPOT)""",
            "stick3DD: ningún árbol de la calle")
+    print("6. edificio hotel (vestíbulo con recepción, habitación 404 y baño)")
+    parche("lib/blocky/building.js",
+           "  diner: { layout: 'hall', main: 'diner', side: ['kitchen'],",
+           "  hotel: { layout: 'hall', main: 'reception:lobby', side: ['bedroom:room 404', 'bathroom'], facade: ['#7a3b2e', '#e8d9c0'], roof: 'flat', sign: 'HOTEL' },   // stick3DD: Capítulo 3\n"
+           "  diner: { layout: 'hall', main: 'diner', side: ['kitchen'],",
+           "stick3DD: Capítulo 3")
+    print("7. story.json acepta por nombre los SFX reales de la biblioteca local en \"sfx\" de cada toma")
+    parche("plan-scene.mjs",
+           "const SFX_NAMES = ['whoosh', 'whoosh2', 'swoosh', 'click', 'tick', 'pop', 'ting', 'camera', 'snap', 'break', 'hit', 'drop']",
+           "const SFX_NAMES = ['whoosh', 'whoosh2', 'swoosh', 'click', 'tick', 'pop', 'ting', 'camera', 'snap', 'break', 'hit', 'drop']\n"
+           "{ const L = path.join(ROOT, 'audio', 'local', 'sfx'); if (fs.existsSync(L)) for (const f of fs.readdirSync(L)) if (f.endsWith('.wav') && !SFX_NAMES.includes(f.slice(0, -4))) SFX_NAMES.push(f.slice(0, -4)) }   // stick3DD: SFX reales de audio/local/sfx (copiados de assets/sfx y assets/sfx_drive)",
+           "stick3DD: SFX reales de audio/local/sfx")
+    print("8. \"scenery\": true en un has = decorado que se ve pero la cámara no persigue")
+    parche("plan-scene.mjs",
+           "S.named = [...new Set(thingsIn(s, '').map((t) => t.word))]",
+           "S.named = [...new Set(thingsIn(s, '').filter((t) => !t.opts?.scenery).map((t) => t.word))]   /* stick3DD: scenery = decorado */",
+           "stick3DD: scenery = decorado")
+    print("9. los SFX pedidos por nombre en story.json ganan a los automáticos (pop, whoosh) si caen juntos")
+    parche("audio/sfx-plan.mjs",
+           "const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }",
+           "const RANK = { impact: 4, transition: 3, soft: 2, kit: 5, subtle: 1 }   // stick3DD: kit = SFX reales pedidos por el guion, nunca descartados",
+           "stick3DD: kit = SFX reales pedidos")
     print("4. biblioteca local")
     mus, sfx = RS / "audio" / "local" / "musica", RS / "audio" / "local" / "sfx"
     mus.mkdir(parents=True, exist_ok=True); sfx.mkdir(parents=True, exist_ok=True)
@@ -79,6 +101,16 @@ const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }""",
     n = 0
     for f in sorted((ROOT / "assets" / "sfx_drive").iterdir()):
         if f.stem in ROJOS or f.suffix.lower() not in (".mp3", ".wav", ".m4a"):
+            continue
+        dst = sfx / (f.stem + ".wav")
+        if not dst.exists():
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(f), "-ac", "2", "-ar", "44100",
+                            "-af", "silenceremove=start_periods=1:start_threshold=-50dB,alimiter=limit=0.89", str(dst)], check=True)
+        n += 1
+    # efectos propios de assets/sfx (campana, pasos, puerta, portazo, golpe, boom_grave...): los mismos nombres del catálogo.
+    # pop y whoosh ya existen en el kit de la skill (ganan los del kit).
+    for f in sorted((ROOT / "assets" / "sfx").iterdir()):
+        if f.suffix.lower() not in (".mp3", ".wav") or f.stem in ("pop", "whoosh"):
             continue
         dst = sfx / (f.stem + ".wav")
         if not dst.exists():

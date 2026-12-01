@@ -1,25 +1,28 @@
 {
-  "title": "El restaurante del que nadie puede salir",
+  "title": "El hotel donde nadie puede salir de su habitación",
   "kind": "own",
   "format": "vertical",
   "fps": 30,
   "language": "es",
   "narrator": "sticky",
-  "seed": 482117,
+  "seed": 730404,
   "voice": {
     "provider": "free",
     "id": "es-MX-JorgeNeural"
   },
   "keys": [
-    "hamburguesa",
-    "Bruno",
-    "pepinillo",
-    "salsa",
-    "picante",
-    "agua",
-    "silla"
+    "hotel",
+    "llave",
+    "medianoche",
+    "reloj",
+    "ladrillo",
+    "televisión",
+    "libreta",
+    "regla",
+    "comprobante",
+    "puerta"
   ],
-  "music": "audio/local/musica/misterio_suspenso.mp3",
+  "music": "audio/local/musica/misterio.mp3",
   "sound": {
     "music": -24
   },
@@ -30,926 +33,1838 @@
       "why": "el protagonista del canal, que cuenta lo que le pasó"
     },
     {
-      "name": "bruno",
-      "preset": "chef",
-      "wear": [
-        "moustache"
-      ],
-      "why": "Chef Bruno, el dueño del restaurante que atrapa a sus clientes"
-    },
-    {
-      "name": "vecino",
-      "preset": "businessman",
-      "why": "el cliente de la mesa de al lado que le advierte en secreto"
-    },
-    {
-      "name": "cliente1",
-      "preset": "cozy girl",
-      "why": "una clienta atrapada en su silla"
-    },
-    {
-      "name": "cliente2",
-      "preset": "flannel dad",
-      "why": "un cliente atrapado que pide ayuda con los ojos"
+      "name": "recepcionista",
+      "preset": "old man",
+      "why": "el recepcionista que entrega la llave 404 y advierte de la medianoche"
     },
     {
       "name": "aldeano",
-      "preset": "straw hat kid",
-      "why": "el aldeano del cierre que mira a cámara"
+      "preset": "mailman",
+      "why": "el vecino del cierre que mira a cámara"
     }
   ],
   "places": [
     {
-      "name": "la calle del restaurante",
+      "name": "el vestíbulo",
+      "build": "building:hotel:reception",
+      "pieces": [
+        "reception",
+        "plant",
+        "waitchair",
+        "waitchair"
+      ],
       "lines": [
         1,
-        12,
-        14
-      ],
-      "build": "city:diner",
-      "theme": "sunny"
-    },
-    {
-      "name": "el comedor",
-      "lines": [
-        2,
-        3,
-        4,
-        5,
-        8,
-        11,
-        13
-      ],
-      "build": "building:diner:diner",
-      "pieces": [
-        "counter",
-        "booth",
-        "booth",
-        "dining",
-        "dining",
-        "dining",
-        "plant",
-        "plant"
+        2
       ]
     },
     {
-      "name": "la cocina",
+      "name": "la habitación 404",
+      "build": "building:hotel:bedroom",
+      "pieces": [
+        "bed"
+      ],
+      "only": true,
       "lines": [
+        3,
+        4,
+        5,
         6,
         7,
+        8,
         9,
         10
-      ],
-      "build": "building:diner:kitchen",
-      "pieces": [
-        "stove",
-        "counter",
-        "counter",
-        "fridge",
-        "sink"
+      ]
+    },
+    {
+      "name": "la calle del hotel",
+      "build": "city:hotel",
+      "theme": "night",
+      "lines": [
+        11,
+        12
       ]
     }
   ],
   "beats": [
     {
-      "line": "Me sirvieron la mejor hamburguesa de mi vida... hasta que noté que nadie en el restaurante podía levantarse de su silla.",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "la calle del restaurante",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky's car pulls up and parks in front of the bright diner; Sticky steps out",
-          "face": "smile",
-          "has": [
-            {
-              "thing": "car",
-              "at": [
-                5.3,
-                -4
-              ]
-            }
-          ],
-          "subject": "sticky",
-          "camera": "wide",
-          "sfx": "hit"
-        },
-        {
-          "on": "hasta",
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky stands next to his car and looks at the diner, curious",
-          "face": "smirk",
-          "has": [],
-          "subject": "sticky",
-          "camera": "front"
-        },
-        {
-          "on": "nadie",
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky looks through the window, shocked",
-          "face": "shock",
-          "subject": "sticky",
-          "camera": "front",
-          "has": []
-        },
-        {
-          "on": "levantarse",
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky points, sure of it",
-          "subject": "sticky",
-          "camera": "front",
-          "has": []
-        },
-        {
-          "on": "silla",
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky walks toward the diner door, nervous",
-          "face": "worried",
-          "subject": "sticky",
-          "camera": "front",
-          "has": []
-        }
-      ],
+      "line": "Me registré en el hotel más barato de la ciudad sin saber que nadie había logrado salir de ahí.",
+      "place": "el vestíbulo",
+      "time": "evening",
       "blocking": {
         "sticky": {
           "at": [
-            -1,
-            8
+            -12.8,
+            -11.2
+          ],
+          "facing": "recepcionista"
+        },
+        "recepcionista": {
+          "at": [
+            -17.4,
+            -12.6
+          ],
+          "facing": "sticky"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky",
+            "recepcionista"
+          ],
+          "does": "Sticky walks up to the old hotel front desk carrying his suitcase",
+          "subject": "sticky",
+          "camera": "two",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "suitcase",
+              "hold": true
+            }
           ]
-        }
-      }
-    },
-    {
-      "line": "Llegué muerto de hambre al restaurante del Chef Bruno.",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "el comedor",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "sticky",
-            "bruno"
-          ],
-          "does": "Sticky walks in, hungry, while Bruno waves behind the counter",
-          "face": "happy",
-          "subject": "sticky",
-          "camera": "wide"
         },
         {
-          "on": "Chef",
-          "frame": "medium",
-          "who": [
-            "bruno"
-          ],
-          "does": "Bruno flexes, proud and smug",
-          "face": "smirk",
-          "subject": "bruno",
-          "camera": "left"
-        }
-      ],
-      "blocking": {
-        "bruno": {
-          "at": "counter:front"
-        },
-        "cliente1": {
-          "at": "dining#2:a",
-          "pose": "sit",
-          "facing": "camera"
-        },
-        "cliente2": {
-          "at": "dining#2:c",
-          "pose": "sit",
-          "facing": "camera"
-        }
-      }
-    },
-    {
-      "line": "Todos comían felices... o al menos eso parecía, porque sus ojos pedían ayuda.",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "el comedor",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "cliente1",
-            "cliente2"
-          ],
-          "does": "the customers sit at the table and eat burgers",
-          "face": "smile",
-          "has": [],
-          "subject": "cliente1",
-          "camera": "two"
-        },
-        {
-          "on": "felices",
-          "frame": "medium",
-          "who": [
-            "cliente1",
-            "cliente2"
-          ],
-          "does": "cliente1 eats a juicy burger with a frozen smile",
-          "face": "smile",
-          "has": [
-            {
-              "thing": "burger",
-              "hold": true
-            }
-          ],
-          "subject": "cliente1",
-          "camera": "right"
-        },
-        {
-          "on": "porque",
-          "frame": "medium",
-          "who": [
-            "cliente1"
-          ],
-          "does": "cliente1 eats with a frozen smile, nervous",
-          "face": "sweat",
-          "has": [],
-          "subject": "cliente1",
-          "camera": "front"
-        },
-        {
-          "on": "ayuda",
-          "frame": "medium",
-          "who": [
-            "cliente2"
-          ],
-          "does": "cliente2 sits stuck in the chair, scared",
-          "face": "sweat",
-          "has": [],
-          "subject": "cliente2",
-          "camera": "front"
-        }
-      ],
-      "blocking": {
-        "cliente1": {
-          "at": "dining#2:a",
-          "pose": "sit",
-          "facing": "camera"
-        },
-        "cliente2": {
-          "at": "dining#2:c",
-          "pose": "sit",
-          "facing": "camera"
-        }
-      }
-    },
-    {
-      "line": "Me senté a comer, pero el vecino de al lado me susurró sin mover la cabeza: \"no te comas el pepinillo... o te quedas aquí para siempre.\"",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "el comedor",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky sits at the table in front of a huge burger",
-          "face": "happy",
-          "has": [],
-          "subject": "sticky",
-          "camera": "wide"
-        },
-        {
-          "on": "vecino",
-          "frame": "medium",
-          "who": [
-            "vecino",
-            "sticky"
-          ],
-          "does": "vecino leans toward Sticky without turning his head",
-          "face": "sweat",
-          "has": [],
-          "subject": "vecino",
-          "camera": "two"
-        },
-        {
-          "on": "cabeza",
-          "frame": "medium",
-          "who": [
-            "vecino"
-          ],
-          "does": "vecino whispers, scared, looking straight ahead",
-          "face": "scared",
-          "has": [],
-          "subject": "vecino",
-          "camera": "over",
-          "over": "sticky"
-        },
-        {
-          "on": "pepinillo",
-          "frame": "medium",
-          "who": [
-            "vecino",
-            "sticky"
-          ],
-          "does": "vecino whispers to Sticky, nervous",
-          "face": "worried",
-          "has": [],
-          "subject": "vecino",
-          "camera": "two"
-        },
-        {
-          "on": "quedas",
-          "frame": "medium",
-          "who": [
-            "vecino"
-          ],
-          "does": "vecino whispers, scared",
-          "face": "scared",
-          "has": [],
-          "subject": "vecino",
-          "camera": "over",
-          "over": "sticky"
-        },
-        {
-          "on": "siempre",
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky freezes, shocked",
-          "face": "shock",
-          "has": [],
-          "subject": "sticky",
-          "camera": "front"
-        }
-      ],
-      "blocking": {
-        "sticky": {
-          "at": "dining#3:d",
-          "pose": "sit",
-          "facing": "camera"
-        },
-        "vecino": {
-          "at": "dining#3:a",
-          "pose": "sit",
-          "facing": "camera"
-        }
-      }
-    },
-    {
-      "line": "Algo olía mal, y no era la comida.",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "el comedor",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky looks at his watch and thinks",
-          "face": "determined",
-          "subject": "sticky",
-          "camera": "front"
-        },
-        {
-          "on": "comida",
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky pushes the burger away and stands up",
-          "face": "smirk",
-          "blocking": {
-            "sticky": {
-              "at": "dining#3:d",
-              "pose": "stand"
-            }
-          },
-          "subject": "sticky",
-          "camera": "front"
-        }
-      ],
-      "blocking": {
-        "sticky": {
-          "at": "dining#3:d",
-          "pose": "sit"
-        }
-      }
-    },
-    {
-      "line": "Dejé el plato intacto, me metí a la cocina y me escondí detrás de las cajas de ingredientes.",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "la cocina",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky sneaks into the kitchen",
-          "face": "nervous",
-          "subject": "sticky",
-          "camera": "wide"
-        },
-        {
-          "on": "intacto",
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky points, sure of it",
-          "subject": "sticky",
-          "camera": "low"
-        },
-        {
-          "on": "cocina",
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky points, sure of it",
-          "subject": "sticky",
-          "camera": "front"
-        },
-        {
-          "on": "cajas",
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky peeks out from behind the crates",
-          "face": "worried",
-          "subject": "sticky",
-          "camera": "left"
-        }
-      ],
-      "blocking": {
-        "sticky": {
-          "at": "counter#6:front"
-        }
-      }
-    },
-    {
-      "line": "Ahí vi al Chef Bruno echando una salsa brillante en las hamburguesas.",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "la cocina",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky peeks from behind the crates, shocked",
-          "face": "shock",
-          "has": [],
-          "subject": "sticky",
-          "camera": "front"
-        },
-        {
-          "on": "salsa",
-          "frame": "medium",
-          "who": [
-            "bruno",
-            "sticky"
-          ],
-          "does": "Bruno pours the glowing sauce, laughing",
-          "face": "laugh",
-          "has": [
-            {
-              "thing": "jar",
-              "hold": true
-            }
-          ],
-          "subject": "bruno",
-          "camera": "two"
-        },
-        {
-          "on": "hamburguesas",
+          "on": "barato",
           "frame": "medium",
           "who": [
             "sticky",
-            "bruno"
+            "recepcionista"
           ],
-          "does": "Sticky watches from behind the crates, shocked",
-          "face": "shock",
+          "does": "Sticky looks around the shabby lobby, a little unsure",
           "subject": "sticky",
-          "camera": "left"
-        }
-      ],
-      "blocking": {
-        "bruno": {
-          "at": "stove:front"
-        }
-      }
-    },
-    {
-      "line": "Cada vez que alguien la probaba, su silla quedaba bloqueada y la cuenta se duplicaba sola.",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "el comedor",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "cliente1",
-            "cliente2"
-          ],
-          "does": "cliente1 tastes the burger and tries to stand up",
-          "face": "scared",
-          "has": [],
-          "subject": "cliente1",
-          "camera": "two"
-        },
-        {
-          "on": "probaba",
-          "frame": "medium",
-          "who": [
-            "cliente2",
-            "cliente1"
-          ],
-          "does": "Cliente2 recoils, shocked",
-          "has": [],
-          "subject": "cliente2",
-          "camera": "left"
-        },
-        {
-          "on": "silla",
-          "frame": "medium",
-          "who": [
-            "cliente1"
-          ],
-          "does": "cliente1 pulls but the chair stays stuck, scared",
-          "face": "scared",
-          "has": [],
-          "subject": "cliente1",
-          "camera": "front"
-        },
-        {
-          "on": "cuenta",
-          "frame": "wide",
-          "who": [
-            "cliente2",
-            "cliente1"
-          ],
-          "does": "cliente2 stares at the bill doubling, shocked",
-          "face": "shock",
+          "camera": "front",
+          "face": "confused",
           "has": [
             {
-              "thing": "stat badge",
-              "label": "CUENTA",
-              "value": "x2"
+              "thing": "suitcase",
+              "hold": true
             }
+          ]
+        },
+        {
+          "on": "nadie",
+          "frame": "medium",
+          "who": [
+            "recepcionista",
+            "sticky"
           ],
-          "subject": "cliente2",
-          "camera": "wide"
+          "does": "the receptionist stares at Sticky without blinking",
+          "subject": "recepcionista",
+          "camera": "front",
+          "face": "smirk"
+        },
+        {
+          "on": "salir",
+          "frame": "medium",
+          "who": [
+            "sticky",
+            "recepcionista"
+          ],
+          "does": "Sticky gulps, nervous",
+          "subject": "sticky",
+          "camera": "two",
+          "face": "worried"
         }
       ],
-      "blocking": {
-        "cliente1": {
-          "at": "dining#2:a",
-          "pose": "sit",
-          "facing": "camera"
-        },
-        "cliente2": {
-          "at": "dining#2:c",
-          "pose": "sit",
-          "facing": "camera"
-        }
-      }
+      "style": "town",
+      "scene": "capitulo3"
     },
     {
-      "line": "Apenas se dio la vuelta, le cambié su salsa secreta por el picante más fuerte de la cocina.",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "la cocina",
+      "line": "Al llegar al mostrador, el recepcionista me entregó una llave oxidada con el número cuatro cero cuatro y me advirtió que por ningún motivo abriera la puerta después de medianoche.",
+      "place": "el vestíbulo",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -12.8,
+            -11.2
+          ],
+          "facing": "recepcionista"
+        },
+        "recepcionista": {
+          "at": [
+            -17.4,
+            -12.6
+          ],
+          "facing": "sticky"
+        }
+      },
       "shots": [
         {
           "on": 0,
-          "frame": "wide",
+          "frame": "medium",
           "who": [
-            "bruno"
+            "sticky",
+            "recepcionista"
           ],
-          "does": "Bruno turns around to get plates",
+          "does": "the receptionist gives Sticky a rusty key across the desk",
+          "subject": "recepcionista",
+          "camera": "two",
           "face": "neutral",
           "has": [
             {
-              "thing": "jar",
-              "gone": true
+              "thing": "rusty key",
+              "hold": true,
+              "owner": "recepcionista"
             }
-          ],
-          "subject": "bruno",
-          "camera": "wide"
+          ]
         },
         {
-          "on": "cambié",
-          "frame": "wide",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky runs out from behind the crates and swaps the sauce for a big red hot sauce bottle on the cutting board",
-          "face": "smirk",
-          "move": {
-            "sticky": {
-              "to": "counter#3:front",
-              "speed": "hurry"
-            }
-          },
-          "has": [
-            {
-              "thing": "ketchup",
-              "hold": true
-            },
-            {
-              "thing": "cutting board",
-              "at": "front",
-              "hold": false
-            }
-          ],
-          "subject": "sticky",
-          "camera": "wide"
-        },
-        {
-          "on": "por",
-          "frame": "medium",
-          "who": [
-            "bruno"
-          ],
-          "does": "Bruno points, sure of it",
-          "subject": "bruno",
-          "camera": "front"
-        },
-        {
-          "on": "fuerte",
+          "on": "recepcionista",
           "frame": "face",
           "who": [
+            "recepcionista"
+          ],
+          "does": "Recepcionista recoils, shocked"
+        },
+        {
+          "on": "llave",
+          "frame": "medium",
+          "who": [
+            "sticky",
+            "recepcionista"
+          ],
+          "does": "Sticky holds up the rusty key with the 404 tag, curious",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "confused",
+          "has": [
+            {
+              "thing": "rusty key",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "cuatro",
+          "frame": "medium",
+          "who": [
             "sticky"
           ],
-          "does": "Sticky grins, sneaky",
-          "face": "grin",
+          "does": "Sticky reads the 404 tag on the rusty key",
           "subject": "sticky",
-          "camera": "front"
+          "camera": "right",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "rusty key",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "que",
+          "frame": "low",
+          "who": [
+            "recepcionista"
+          ],
+          "does": "Recepcionista recoils, shocked"
+        },
+        {
+          "on": "puerta",
+          "frame": "medium",
+          "who": [
+            "recepcionista",
+            "sticky"
+          ],
+          "does": "the receptionist leans in and whispers the warning",
+          "subject": "recepcionista",
+          "camera": "two",
+          "face": "scared"
+        },
+        {
+          "on": "medianoche",
+          "frame": "medium",
+          "who": [
+            "sticky",
+            "recepcionista"
+          ],
+          "does": "Sticky freezes holding the key, scared",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "scared",
+          "has": [
+            {
+              "thing": "rusty key",
+              "hold": true
+            }
+          ]
         }
       ],
-      "blocking": {
-        "bruno": {
-          "at": "stove:front"
-        }
-      }
+      "style": "town",
+      "scene": "capitulo3"
     },
     {
-      "line": "El Chef probó su propia hamburguesa para presumir, salió corriendo a buscar agua y sin querer apagó el seguro de las sillas.",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "la cocina",
+      "line": "Subí por las escaleras, entré a la habitación y dejé mi maleta sobre la cama.",
+      "place": "la habitación 404",
+      "time": "night",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -4.5,
+            -2.5
+          ]
+        }
+      },
       "shots": [
         {
           "on": 0,
           "frame": "wide",
           "who": [
-            "bruno"
+            "sticky"
           ],
-          "does": "Bruno bites his own burger to show off",
-          "face": "smirk",
+          "does": "Sticky walks into the old room carrying his suitcase",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "neutral",
           "has": [
             {
-              "thing": "burger",
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
               "hold": true
             }
           ],
-          "subject": "bruno",
-          "camera": "wide"
+          "sfx": "pasos"
         },
         {
-          "on": "propia",
+          "on": "escaleras",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it"
+        },
+        {
+          "on": "entr",
+          "frame": "low",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it"
+        },
+        {
+          "on": "maleta",
           "frame": "medium",
           "who": [
-            "sticky",
-            "bruno"
+            "sticky"
+          ],
+          "does": "Sticky puts his suitcase down on the bed",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3"
+    },
+    {
+      "line": "Todo parecía normal hasta que miré mi reloj digital: eran las doce en punto.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -4.5,
+            -2.5
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky stretches, relaxed, next to the bed",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "happy",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
+        },
+        {
+          "on": "reloj",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky raises his arm and looks at his digital watch",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "neutral",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:00",
+              "from": "11:59"
+            }
+          ],
+          "sfx": "reloj_tictac"
+        },
+        {
+          "on": "doce",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky stares at his watch, shocked",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "time": "12:00"
+            }
+          ],
+          "sfx": "campana"
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3"
+    },
+    {
+      "line": "En ese instante, la puerta principal desapareció por completo y en su lugar quedó una pared lisa de ladrillo.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            1.2,
+            -3.2
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "the room door behind Sticky flashes and turns into a solid brick wall; Sticky turns, shocked",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "change": "to-brick",
+              "at_s": 0.5,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ],
+          "sfx": "boom_grave"
+        },
+        {
+          "on": "puerta",
+          "frame": "low",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it"
+        },
+        {
+          "on": "completo",
+          "frame": "medium",
+          "who": [
+            "sticky"
           ],
           "does": "Sticky recoils, shocked",
           "subject": "sticky",
-          "camera": "front"
+          "camera": "front",
+          "face": "scared",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
         },
         {
-          "on": "presumir",
-          "frame": "face",
-          "who": [
-            "bruno"
-          ],
-          "does": "Bruno's mouth is on fire, he screams",
-          "face": "scream",
-          "subject": "bruno",
-          "camera": "front"
-        },
-        {
-          "on": "corriendo",
+          "on": "pared",
           "frame": "wide",
           "who": [
-            "bruno"
+            "sticky"
           ],
-          "does": "Bruno runs off screaming, looking for water",
+          "does": "Sticky looks at the brick wall where the door was",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
+        },
+        {
+          "on": "ladrillo",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky grabs his head, scared",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "scream",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3"
+    },
+    {
+      "line": "Intenté golpear la pared, pero sonaba completamente sólida.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            5.5,
+            -5.2
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky knocks on the brick wall with his fist",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "angry",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": false
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ],
+          "sfx": "golpe"
+        },
+        {
+          "on": "pared",
+          "frame": "low",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it"
+        },
+        {
+          "on": "sonaba",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky knocks again, worried",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": false
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": false,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ],
+          "sfx": "punetazo"
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3"
+    },
+    {
+      "line": "De pronto, la televisión antigua de la esquina se encendió sola y mostró a tres huéspedes anteriores atrapados en habitaciones idénticas, pidiendo ayuda.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            10.2,
+            -2.6
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "the old TV in the corner behind Sticky turns on by itself; Sticky jumps, scared",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "turn_on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ],
+          "sfx": "glitch"
+        },
+        {
+          "on": "antigua",
+          "frame": "low",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it"
+        },
+        {
+          "on": "sola",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky stares at the TV, frozen",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "scared",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
+        },
+        {
+          "on": "tres",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it"
+        },
+        {
+          "on": "anteriores",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "the TV shows three trapped guests waving for help in identical rooms",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": false
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
+        },
+        {
+          "on": "habitaciones",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it"
+        },
+        {
+          "on": "pidiendo",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "the TV shows the three trapped guests in identical rooms waving for help",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "scared",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": false
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3"
+    },
+    {
+      "line": "Miré debajo de la cama y encontré una libreta vieja con una sola regla escrita en rojo: el hotel solo libera a quien entregue algo que nunca haya usado.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -4.5,
+            -2.5
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky kneels down beside the bed and looks under it",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "determined",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
+        },
+        {
+          "on": "cama",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it"
+        },
+        {
+          "on": "libreta",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky pulls an old red notebook from under the bed",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "red notebook",
+              "hold": true
+            }
+          ],
+          "sfx": "revelacion"
+        },
+        {
+          "on": "sola",
+          "frame": "low",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it"
+        },
+        {
+          "on": "rojo",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky holds up the open notebook and reads the red rule",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "confused",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "red notebook",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "libera",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky reads the rule in the notebook, thinking",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "determined",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "red notebook",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "nunca",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky taps his chin, thinking hard",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "confused",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3"
+    },
+    {
+      "line": "Revisé mis bolsillos desesperado, saqué el comprobante del pago que nunca firmé y lo deslicé por debajo de la puerta del baño.",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -4.5,
+            -2.5
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky searches his tuxedo pockets, desperate",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
+        },
+        {
+          "on": "desesperado",
+          "frame": "low",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it"
+        },
+        {
+          "on": "comprobante",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky pulls a white unsigned receipt out of his pocket",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "receipt",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "nunca",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky holds up the unsigned receipt, sure of it",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "determined",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            },
+            {
+              "thing": "receipt",
+              "hold": true
+            }
+          ]
+        },
+        {
+          "on": "debajo",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky kneels at the bathroom door and slides the receipt under it",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "determined",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": true,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": false
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ],
+          "sfx": "papel",
+          "blocking": {
+            "sticky": {
+              "at": [
+                -2.5,
+                -5.6
+              ]
+            }
+          }
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3",
+      "holds": 5
+    },
+    {
+      "line": "Al segundo siguiente, la pared volvió a convertirse en puerta",
+      "place": "la habitación 404",
+      "blocking": {
+        "sticky": {
+          "at": [
+            -2.5,
+            -5.6
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "behind Sticky the brick wall flashes and turns back into the room door",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "change": "to-door",
+              "at_s": 0.45,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ],
+          "sfx": "puerta"
+        },
+        {
+          "on": "pared",
+          "frame": "low",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky points, sure of it"
+        },
+        {
+          "on": "puerta",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky cheers, happy",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "laugh",
+          "has": [
+            {
+              "thing": "hotel door",
+              "at": [
+                5.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "brick": false,
+              "scenery": true
+            },
+            {
+              "thing": "bath door",
+              "at": [
+                -2.5,
+                -9.05
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "haunted tv",
+              "at": [
+                12.4,
+                -7.9
+              ],
+              "facing": "camera",
+              "on": true,
+              "scenery": true
+            },
+            {
+              "thing": "suitcase",
+              "at": "bed",
+              "scenery": true
+            }
+          ]
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo3"
+    },
+    {
+      "line": "y salí corriendo del edificio antes de que volviera a cerrarse.",
+      "place": "la calle del hotel",
+      "time": "night",
+      "blocking": {
+        "sticky": {
+          "at": [
+            0,
+            7
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky runs out of the hotel door onto the empty street at night",
+          "subject": "sticky",
+          "camera": "wide",
           "face": "scream",
           "move": {
-            "bruno": {
+            "sticky": {
               "to": [
-                18,
-                6
+                -8,
+                2
               ],
               "speed": "run"
             }
           },
-          "subject": "bruno",
-          "camera": "wide"
+          "sfx": "pasos"
         },
         {
-          "on": "agua",
-          "frame": "wide",
-          "who": [
-            "bruno"
-          ],
-          "does": "Bruno trips and falls on the floor",
-          "face": "shock",
-          "move": {
-            "bruno": "faint"
-          },
-          "subject": "bruno",
-          "camera": "wide"
-        },
-        {
-          "on": "sillas",
-          "frame": "face",
+          "on": "edificio",
+          "frame": "low",
           "who": [
             "sticky"
           ],
-          "does": "Sticky laughs, behind the crates",
-          "face": "laugh",
-          "subject": "sticky",
-          "camera": "front"
-        }
-      ],
-      "blocking": {
-        "bruno": {
-          "at": "stove:front"
-        }
-      }
-    },
-    {
-      "line": "Todos escaparon al instante.",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "el comedor",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "cliente1",
-            "cliente2"
-          ],
-          "does": "the customers, still seated, feel the chairs unlock and look at each other, surprised",
-          "face": "shock",
-          "subject": "cliente1",
-          "camera": "two"
+          "does": "Sticky points, sure of it"
         },
         {
-          "on": "instante",
+          "on": "cerrarse",
           "frame": "medium",
           "who": [
-            "cliente1",
-            "cliente2"
-          ],
-          "does": "the customers jump up from the chairs and cheer",
-          "face": "laugh",
-          "subject": "cliente1",
-          "camera": "two",
-          "blocking": {
-            "cliente1": {
-              "at": "dining#2:a",
-              "pose": "stand",
-              "facing": "camera"
-            },
-            "cliente2": {
-              "at": "dining#2:c",
-              "pose": "stand",
-              "facing": "camera"
-            }
-          }
-        }
-      ],
-      "blocking": {
-        "cliente1": {
-          "at": "dining#2:a",
-          "pose": "sit",
-          "facing": "camera"
-        },
-        "cliente2": {
-          "at": "dining#2:c",
-          "pose": "sit",
-          "facing": "camera"
-        }
-      }
-    },
-    {
-      "line": "Me fui sin pagar...",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "la calle del restaurante",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
             "sticky"
           ],
+          "does": "Sticky stops on the pavement, out of breath and relieved",
           "subject": "sticky",
           "camera": "front",
-          "does": "Sticky walks along the pavement away from the diner, grinning and smug",
-          "face": "grin",
-          "move": {
+          "face": "happy",
+          "blocking": {
             "sticky": {
-              "to": [
-                -9,
-                3
-              ],
-              "speed": "walk"
+              "at": [
+                -8,
+                2
+              ]
             }
-          }
+          },
+          "sfx": "portazo"
         }
       ],
-      "blocking": {
-        "sticky": {
-          "at": [
-            -1,
-            3
-          ]
-        }
-      }
-    },
-    {
-      "line": "y el Chef terminó atrapado en su propia silla.",
       "style": "town",
-      "scene": "capitulo2",
-      "place": "el comedor",
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "bruno"
-          ],
-          "does": "Bruno sits stuck in a chair and waves his arms asking for water",
-          "face": "cry",
-          "subject": "bruno",
-          "camera": "front"
-        },
-        {
-          "on": "atrapado",
-          "frame": "face",
-          "who": [
-            "bruno"
-          ],
-          "does": "Bruno cries, stuck in the chair",
-          "face": "cry",
-          "subject": "bruno",
-          "camera": "front"
-        }
-      ],
-      "blocking": {
-        "bruno": {
-          "at": "dining#3:d",
-          "pose": "sit",
-          "facing": "camera"
-        }
-      }
+      "scene": "capitulo3"
     },
     {
       "line": "El comentario más creativo de este video... ¡sale como personaje en el próximo capítulo!",
-      "style": "town",
-      "scene": "capitulo2",
-      "place": "la calle del restaurante",
+      "place": "la calle del hotel",
+      "speed": 1.55,
+      "blocking": {
+        "aldeano": {
+          "at": [
+            -3,
+            3
+          ],
+          "facing": "camera"
+        }
+      },
       "shots": [
         {
           "on": 0,
@@ -957,7 +1872,9 @@
           "who": [
             "aldeano"
           ],
-          "does": "aldeano looks straight at the camera and points up, sly",
+          "does": "aldeano looks straight at the camera and points up",
+          "subject": "aldeano",
+          "camera": "wide",
           "face": "smirk",
           "has": [
             {
@@ -968,17 +1885,17 @@
               "to": 1500,
               "label": "comentarios"
             }
-          ],
-          "subject": "aldeano",
-          "camera": "wide"
+          ]
         },
         {
           "on": "creativo",
-          "frame": "face",
+          "frame": "medium",
           "who": [
             "aldeano"
           ],
           "does": "aldeano grins at the camera",
+          "subject": "aldeano",
+          "camera": "front",
           "face": "grin",
           "has": [
             {
@@ -989,9 +1906,7 @@
               "to": 1500,
               "label": "comentarios"
             }
-          ],
-          "subject": "aldeano",
-          "camera": "front"
+          ]
         },
         {
           "on": "sale",
@@ -1000,6 +1915,8 @@
             "aldeano"
           ],
           "does": "aldeano points up at the question marks",
+          "subject": "aldeano",
+          "camera": "front",
           "face": "smirk",
           "has": [
             {
@@ -1010,9 +1927,7 @@
               "to": 1500,
               "label": "comentarios"
             }
-          ],
-          "subject": "aldeano",
-          "camera": "front"
+          ]
         },
         {
           "on": "en",
@@ -1021,6 +1936,8 @@
             "aldeano"
           ],
           "does": "aldeano cheers at the camera",
+          "subject": "aldeano",
+          "camera": "low",
           "face": "happy",
           "has": [
             {
@@ -1032,12 +1949,11 @@
               "label": "comentarios"
             }
           ],
-          "sfx": "ting",
-          "subject": "aldeano",
-          "camera": "low"
+          "sfx": "ting"
         }
       ],
-      "speed": 1.55
+      "style": "town",
+      "scene": "capitulo3"
     }
   ],
   "caption": {

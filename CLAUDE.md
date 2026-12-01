@@ -90,6 +90,29 @@ Skill `roblox-shorts` (`.claude/skills/roblox-shorts/`, del paquete `roblox-shor
   `wear('nerd', '#111111')` (gafas negras) + `wear('scarf', '#2a7af2')` + `wear('bowtie', '#101014')` + `wear('bracelet', '#26262c')` (reloj).
 - Voz: sin llaves de Fish/ElevenLabs por ahora; se usa la voz gratis (`"voice": { "provider": "free" }`).
 - `blocky-studio/` queda como motor anterior (episodios El Vigilante y Se roban los domingos).
+- **SFX reales (desde el Capítulo 3):** la carpeta de origen es `C:\Users\cit\Desktop\stick3DD\assets\`
+  (`assets/sfx/`, `assets/sfx_drive/` y la música en `assets/musica/`). `python tools/parche_roblox_shorts.py` los copia a
+  `roblox-shorts/audio/local/sfx/` (wav, sin silencio inicial, pico a -1 dBFS; los 🔴 nunca) y hace que `"sfx"` de cada
+  toma de `story.json` acepte su **nombre de archivo sin extensión** (además de los 12 del kit: whoosh, whoosh2, swoosh,
+  click, tick, pop, ting, camera, snap, break, hit, drop). La mezcla (`audio/sfx-mix.mjs`) nivela cada archivo por su
+  pico: 12 dB bajo la voz (rol "kit"), y el total queda en -14 LUFS. **Usa siempre estos sonidos reales; nunca sintéticos nuevos.**
+  - `assets/sfx/`: boing, boom, boom_grave, borrador, campana, clic, corte_seco, ding, golpe, lapiz, latido, papel, pasos,
+    portazo, puerta (rechina), risa_eco, riser, ronquido, sorpresa, tictac, tiza, transicion, triste, viento
+    (pop y whoosh: se usan los del kit).
+  - `assets/sfx_drive/` (🟢/🟡): angel, augh_grito, awww, bambu_golpe, bonk_anime, bruh, camara_foto, comer_caricatura,
+    confundido_reverb, corcho_botella, core, decepcion, faaah, flashback, glitch, nope, omg_meme, pato_juguete, pedo,
+    pop_drive, punetazo, reloj_tictac, revelacion, rizz, silbato_juguete, silencio_incomodo, silencio_incomodo2,
+    transicion_caricatura, what_bottom_text, whoosh_drive, yeet. Memes: máx. 2-3 por Short.
+  - Ejemplo (Capítulo 3): pasos al entrar, `reloj_tictac` y `campana` a medianoche, `boom_grave` cuando la puerta se vuelve
+    ladrillo, `golpe`/`punetazo` en la pared, `glitch` en la tele, `revelacion` en la libreta, `papel`, `puerta` y `portazo`.
+- **Extensiones nuestras al motor v3.8** (todas en el parche): edificio `hotel` (`building:hotel:reception|bedroom|bathroom`,
+  `city:hotel`), calle sin árboles junto a los personajes, y `"scenery": true` en un `has` (decorado que se ve pero la
+  cámara no persigue). Piezas propias en `roblox-shorts/custom/`: `hotel-door` (con `brick`/`change`), `bath-door`,
+  `haunted-tv`, `rusty-key`, `red-notebook`, `receipt`, `suitcase`, `digital-watch` (pantalla con la hora).
+- Cada capítulo se genera con un script en `roblox-shorts-personajes/` (p. ej. `hacer_cap3.py`), y el `story.json` de los
+  capítulos anteriores se guarda en `roblox-shorts/done/capituloN/`.
+- **Salida final:** cada video terminado se copia a `C:\Users\cit\Desktop\Videos para subir\<Capitulo N - Título>\`, con
+  ` (short)` al final del nombre si es Short (p. ej. `Capitulo 3 - El hotel donde nadie puede salir (short).mp4`).
 
 ## Reglas permanentes de Sticky 3D (todos los episodios)
 - **Sticky es el protagonista y siempre es calvo**, con gafas de lectura y bufanda azul (en bloques también esmoquin y corbatín).

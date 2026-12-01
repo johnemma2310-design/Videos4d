@@ -5,6 +5,23 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-11-30: Capítulo 3 "El hotel donde nadie puede salir de su habitación" + SFX reales conectados
+- Guion del dueño, 12 líneas (59.5 s, voz gratis a 1.22). Script generador: `roblox-shorts-personajes/hacer_cap3.py`;
+  el `story.json` del Capítulo 2 quedó en `roblox-shorts/done/capitulo2/`.
+- Elenco nuevo: recepcionista (`old man`) y aldeano del cierre (`mailman`). Lugares: vestíbulo y habitación 404 del nuevo
+  edificio `hotel` (agregado al motor por el parche) y la calle del hotel de noche.
+- Piezas propias en `roblox-shorts/custom/`: puerta 404 que se vuelve ladrillo con destello y vuelve a ser puerta,
+  puerta del baño, tele antigua con estática y tres huéspedes pidiendo ayuda, llave oxidada 404, libreta roja con la regla,
+  comprobante sin firmar, maleta y reloj digital "11:59 -> 12:00" en pantalla.
+- **SFX reales:** antes `story.json` solo aceptaba los 12 sonidos del kit y `assets/sfx` no se copiaba al motor. El parche
+  ahora copia `assets/sfx` + `assets/sfx_drive` (sin 🔴) a `audio/local/sfx` y `plan-scene` acepta esos nombres.
+  Ruta y lista documentadas en CLAUDE.md. (No existen `render_episode.py` ni `episodes/cap03.json` en este repo: el
+  equivalente es roblox-shorts + `story.json`.)
+- `"scenery": true` (parche): el decorado de cada toma se ve sin que la cámara lo persiga (antes la cámara apuntaba a la
+  puerta/tele y dejaba a Sticky fuera). Lección: el mostrador del vestíbulo tiene "front" y "back" en el mismo punto.
+- Salida final en `C:\Users\cit\Desktop\Videos para subir\Capitulo 3 - El hotel donde nadie puede salir\` con "(short)".
+- Pendiente: "Subí por las escaleras" no muestra escaleras (el hotel no tiene); una toma con la cabeza algo cortada (línea 7).
+
 ## 2026-11-30: Capítulo 2 v3 (ajustes puntuales)
 - Inicio sin ramas: `tools/parche_roblox_shorts.py` (paso 5) oculta los árboles de la calle a menos de 26 studs de
   donde actúan los personajes (parche en `lib/blocky/director.js`; volver a correr el parche tras actualizar la skill).
