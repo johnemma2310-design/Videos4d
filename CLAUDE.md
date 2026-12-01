@@ -119,6 +119,12 @@ oblox-shorts`** (no en la carpeta de usuario, como dice la skill). Trae kits 3D 
   capítulos anteriores se guarda en `roblox-shorts/done/capituloN/`.
 - **Salida final:** cada video terminado se copia a `C:\Users\cit\Desktop\Videos para subir\<Capitulo N - Título>\`, con
   ` (short)` al final del nombre si es Short (p. ej. `Capitulo 3 - El hotel donde nadie puede salir (short).mp4`).
+- **QA obligatorio antes de publicar (desde 2026-12-01):** `node render.mjs video` corre solo `tools/qa_check.py` al
+  terminar (parche 13). A mano: `python tools/qa_check.py <video.mp4> --story roblox-shorts/story.json --name capituloN`.
+  Revisa 9:16, duración (PASS 52–59.5 s; FAIL > 60 s o < 50 s), audio (-16 a -12 LUFS, true peak ≤ -0.5 dBTP, no mudo),
+  subtítulos en el 10 % lateral, lente tapado (un color > 65 % del cuadro) y el cierre (`???` + contador + frase).
+  Deja `qa_frames/<capitulo>/contact_sheet.jpg` (8 cuadros 4x2) y `qa_report.json`. **Solo se copia a "Videos para
+  subir" un video con resultado PASS**; si algo falla, se corrige y se vuelve a renderizar. Mira siempre la hoja de contacto.
 
 ## Reglas permanentes de Sticky 3D (todos los episodios)
 - **Sticky es el protagonista y siempre es calvo**, con gafas de lectura y bufanda azul (en bloques también esmoquin y corbatín).

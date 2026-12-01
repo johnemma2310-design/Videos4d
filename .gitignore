@@ -60,3 +60,6 @@ roblox-shorts/custom/*
 roblox-shorts/done/**/*.mp4
 roblox-shorts/done/**/*.wav
 roblox-shorts/done/**/*.mp3
+
+# QA de videos (fotogramas y reporte; se regeneran con tools/qa_check.py)
+qa_frames/

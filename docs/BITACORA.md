@@ -5,6 +5,20 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-01: QA automático de videos (`tools/qa_check.py`)
+- Pedido del dueño: auditar cada video antes de publicarlo. No existen `render_episode.py` ni `episodes/`/`outputs/`;
+  se conectó al motor real: parche 13 de `tools/parche_roblox_shorts.py` hace que `node render.mjs video` corra el QA al
+  terminar un video completo (nombre de la carpeta = `scene` del story, p. ej. `qa_frames/capitulo5/`).
+- Criterios: resolución 9:16; duración (PASS 52–59.5, WARN 50–52 y 59.5–60, FAIL fuera); audio con `ebur128`
+  (-16..-12 LUFS, true peak ≤ -0.5 dBTP, no mudo); márgenes (texto blanco/amarillo con contorno negro en el 10 % lateral,
+  solo en la franja de subtítulos `caption.y` ± 9 %, para que el decorado y el contador de la esquina no den falsos
+  positivos); lente tapado (color agrupado > 65 % del cuadro); cierre (última línea con "comentario más creativo",
+  `question marks` y `comment counter`, y los últimos 3.5 s con audio).
+- Salida: 8 cuadros + `contact_sheet.jpg` (4x2 con tiempos) + `qa_report.json`; código de salida 1 si algo falla.
+- Calibración: Cap. 4 da PASS en todo. Cap. 5 da **FAIL en duración (60.63 s)**; el resto PASS. Un texto cortado de prueba
+  en el borde se detecta (22 % de la franja) y una pared que tapa el 73 % del cuadro también; el pasto real da 22 %.
+- Pendiente: recortar el Capítulo 5 a ≤ 59.5 s (p. ej. menos pausas o voz del cierre más rápida) y volver a renderizar.
+
 ## 2026-12-01: Capítulo 5 — En este pueblo está PROHIBIDO PARPADEAR (60.6 s)
 - Pedido del dueño ("Episodio #4" de su guion, 7 escenas, 60–62 s); continúa el gancho del Cap. 4 (Pueblo #2). Hecho
   en v3.8 con `roblox-shorts-personajes/hacer_cap5.py`; story.json del Cap. 4 guardado en `roblox-shorts/done/capitulo4/`.
