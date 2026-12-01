@@ -1,0 +1,2465 @@
+{
+  "title": "En este pueblo está PROHIBIDO PARPADEAR",
+  "kind": "own",
+  "format": "vertical",
+  "fps": 30,
+  "language": "es",
+  "genre": "comedy",
+  "taste": {
+    "camera": {
+      "shake": 0,
+      "push": 0.2,
+      "lens": 0.82
+    },
+    "pace": {
+      "shot": 2.2,
+      "gap": 1,
+      "hold": 2.4
+    },
+    "life": {
+      "people": 0,
+      "cars": 0
+    }
+  },
+  "gestures": {
+    "st_ojos": {
+      "why": "holds both eyelids wide open with his fingers, trying not to blink",
+      "armL": [
+        150,
+        -36
+      ],
+      "armR": [
+        150,
+        -36
+      ],
+      "head": [
+        -4,
+        0,
+        0
+      ]
+    },
+    "st_bufanda": {
+      "why": "straightens the blue scarf around his neck with both hands",
+      "armL": [
+        118,
+        -46
+      ],
+      "armR": [
+        118,
+        -46
+      ],
+      "head": [
+        8,
+        0,
+        0
+      ]
+    },
+    "st_burbuja": {
+      "why": "both palms pressed against the inside of a giant bubble",
+      "armL": [
+        125,
+        38
+      ],
+      "armR": [
+        125,
+        38
+      ],
+      "head": [
+        -8,
+        0,
+        0
+      ]
+    }
+  },
+  "loops": {
+    "st_flotar": {
+      "ch": "torso",
+      "axis": 2,
+      "amp": 6,
+      "hz": 0.9,
+      "head": true,
+      "why": "drifts and rocks gently inside a floating bubble"
+    }
+  },
+  "sequences": {
+    "st_pirueta": [
+      {
+        "t": 0,
+        "slide": [
+          -3,
+          0
+        ],
+        "rise": 0,
+        "pose": {
+          "armL": [
+            165,
+            25
+          ],
+          "armR": [
+            165,
+            25
+          ]
+        }
+      },
+      {
+        "t": 0.4,
+        "slide": [
+          -1.5,
+          0
+        ],
+        "rise": 1.4,
+        "spin": 180
+      },
+      {
+        "t": 0.8,
+        "slide": [
+          0,
+          0
+        ],
+        "rise": 0,
+        "spin": 360
+      },
+      {
+        "t": 1.2,
+        "slide": [
+          1.5,
+          0
+        ],
+        "rise": 1.4,
+        "spin": 540
+      },
+      {
+        "t": 1.6,
+        "slide": [
+          3,
+          0
+        ],
+        "rise": 0,
+        "spin": 720
+      }
+    ]
+  },
+  "seed": 590505,
+  "voice": {
+    "provider": "free",
+    "id": "es-US-AlonsoNeural"
+  },
+  "keys": [
+    "parpadear",
+    "parpadeas",
+    "atrapado",
+    "turbo",
+    "sueño",
+    "gato",
+    "error",
+    "robot",
+    "reírse",
+    "comentario"
+  ],
+  "music": "audio/local/musica/misterio.mp3",
+  "sound": {
+    "music": -24
+  },
+  "cast": [
+    {
+      "name": "sticky",
+      "character": "sticky",
+      "why": "el protagonista del canal, que llega al Pueblo #2"
+    },
+    {
+      "name": "nino",
+      "preset": "gen alpha kid",
+      "why": "el niño de gorra de colores que parpadea y queda en una burbuja",
+      "look": {
+        "preset": "gen alpha kid",
+        "wear": [
+          [
+            "cap",
+            "#ff5fb0"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "nino2",
+      "preset": "school kid",
+      "why": "el niño de la mochila que aguanta el viento sin parpadear",
+      "look": {
+        "preset": "school kid",
+        "wear": [
+          [
+            "backpack",
+            "#2a7af2"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "vecina",
+      "preset": "old lady",
+      "why": "la vecina a la que el confeti hace parpadear"
+    },
+    {
+      "name": "pestaneo",
+      "why": "el Señor Pestañeo, Guardián del Sueño: pijama de estrellas, gorro de dormir y almohada gigante",
+      "face": "sleepy",
+      "look": {
+        "skin": "#f1d3b3",
+        "hair": {
+          "style": "none"
+        },
+        "top": {
+          "kind": "graphic",
+          "color": "#26307a",
+          "text": "★",
+          "ink": "#ffd21f"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#26307a"
+        },
+        "wear": [
+          [
+            "slouchy",
+            "#3a46a8"
+          ],
+          [
+            "moustache",
+            "#e8e8ea"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "gato",
+      "preset": "cat kid",
+      "why": "el gato gigante que hace piruetas para distraer a Sticky",
+      "look": {
+        "preset": "cat kid",
+        "scale": 1.4
+      }
+    },
+    {
+      "name": "aldeano",
+      "preset": "mailman",
+      "why": "el vecino del cierre que mira a cámara"
+    }
+  ],
+  "places": [
+    {
+      "name": "la entrada del pueblo",
+      "build": "world:market",
+      "theme": "sunny",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "la calle de las burbujas",
+      "build": "world:downtown",
+      "theme": "sunny",
+      "view": "road",
+      "lines": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "name": "la salida del pueblo",
+      "build": "world:hills",
+      "theme": "sunny",
+      "lines": [
+        13,
+        14
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "¡En este pueblo, si parpadeas una sola vez... quedas atrapado!",
+      "place": "la entrada del pueblo",
+      "time": "noon",
+      "voice": "es-US-AlonsoNeural",
+      "pause": 0.9,
+      "blocking": {
+        "nino": {
+          "at": [
+            -4,
+            -4
+          ],
+          "facing": "camera"
+        },
+        "sticky": {
+          "at": [
+            12,
+            3
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "nino"
+          ],
+          "does": "a kid in a colorful cap holds his eyes wide open with his fingers under a giant sign with a crossed-out eye",
+          "subject": "nino",
+          "camera": "wide",
+          "face": "stare",
+          "has": [
+            {
+              "thing": "rule sign",
+              "at": [
+                -6,
+                -13
+              ],
+              "facing": "camera",
+              "title": "REGLA #2",
+              "text": "PROHIBIDO|PARPADEAR",
+              "eye": true,
+              "scenery": false
+            }
+          ],
+          "act": {
+            "nino": [
+              {
+                "pose": "st_ojos",
+                "ease": "smooth",
+                "on": 0
+              },
+              {
+                "on": 0.3,
+                "loop": "st_sudar"
+              }
+            ]
+          },
+          "sfx": "reloj_tictac",
+          "talk": ""
+        },
+        {
+          "on": "parpadeas",
+          "frame": "medium",
+          "who": [
+            "nino"
+          ],
+          "does": "the kid blinks without wanting to and a giant bubble swallows him and lifts him up",
+          "subject": "nino",
+          "camera": "front",
+          "has": [
+            {
+              "thing": "rule sign",
+              "at": [
+                -6,
+                -13
+              ],
+              "facing": "camera",
+              "title": "REGLA #2",
+              "text": "PROHIBIDO|PARPADEAR",
+              "eye": true,
+              "scenery": true
+            },
+            {
+              "thing": "bubble trap",
+              "owner": "nino",
+              "at_s": 0.45
+            }
+          ],
+          "act": {
+            "nino": [
+              {
+                "pose": "st_ojos",
+                "face": "sleep",
+                "on": 0
+              },
+              {
+                "on": 0.4,
+                "face": "shock"
+              },
+              {
+                "on": 0.45,
+                "pose": "st_burbuja",
+                "rise": 2.6,
+                "ease": "smooth"
+              },
+              {
+                "on": 0.65,
+                "loop": "st_flotar"
+              }
+            ]
+          },
+          "sfx": "boing",
+          "talk": ""
+        },
+        {
+          "on": "atrapado",
+          "frame": "wide",
+          "who": [
+            "nino",
+            "sticky"
+          ],
+          "does": "the kid floats inside his bubble while Sticky walks into the colorful square",
+          "subject": "nino",
+          "camera": "wide",
+          "face": {
+            "sticky": "worried",
+            "nino": "cry"
+          },
+          "has": [
+            {
+              "thing": "rule sign",
+              "at": [
+                -6,
+                -13
+              ],
+              "facing": "camera",
+              "title": "REGLA #2",
+              "text": "PROHIBIDO|PARPADEAR",
+              "eye": true,
+              "scenery": true
+            },
+            {
+              "thing": "bubble trap",
+              "owner": "nino",
+              "at_s": 0
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                4.5,
+                0
+              ],
+              "speed": "walk"
+            }
+          },
+          "act": {
+            "nino": [
+              {
+                "pose": "st_burbuja",
+                "rise": 2.6,
+                "on": 0
+              },
+              {
+                "on": 0.05,
+                "loop": "st_flotar"
+              }
+            ]
+          },
+          "sfx": "pasos",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "¡Mantengan los ojos abiertos! Cero parpadeos.",
+      "place": "la entrada del pueblo",
+      "voice": "es-PE-AlexNeural",
+      "pitch": "-12%",
+      "pause": 0.2,
+      "blocking": {
+        "nino2": {
+          "at": [
+            -3.2,
+            -1
+          ],
+          "facing": "camera"
+        },
+        "vecina": {
+          "at": [
+            3.2,
+            -1
+          ],
+          "facing": "camera"
+        },
+        "sticky": {
+          "at": [
+            9,
+            -4
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "nino2",
+            "vecina"
+          ],
+          "does": "a floating robot shaped like a giant eye scans two neighbors standing in line",
+          "subject": "nino2",
+          "camera": "wide",
+          "face": {
+            "nino2": "nervous",
+            "vecina": "worried"
+          },
+          "has": [
+            {
+              "thing": "eye bot",
+              "at": [
+                0,
+                -6
+              ],
+              "facing": "camera",
+              "state": "scan",
+              "height": 6
+            }
+          ],
+          "act": {
+            "nino2": [
+              {
+                "pose": "hug_self",
+                "on": 0
+              }
+            ],
+            "vecina": [
+              {
+                "pose": "clutch",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "clic",
+          "talk": ""
+        },
+        {
+          "on": "cero",
+          "frame": "medium",
+          "who": [
+            "nino2",
+            "vecina"
+          ],
+          "does": "the eye robot floats in front of the two neighbors, its red pupil sweeping left and right",
+          "subject": "vecina",
+          "camera": "front",
+          "face": {
+            "nino2": "scared",
+            "vecina": "nervous"
+          },
+          "has": [
+            {
+              "thing": "eye bot",
+              "at": [
+                0,
+                -6
+              ],
+              "facing": "camera",
+              "state": "scan",
+              "height": 6
+            }
+          ],
+          "act": {
+            "nino2": [
+              {
+                "pose": "st_ojos",
+                "on": 0
+              }
+            ],
+            "vecina": [
+              {
+                "pose": "hug_self",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "¡No voy a parpadear, nunca jamás!",
+      "place": "la entrada del pueblo",
+      "voice": "es-CO-SalomeNeural",
+      "pitch": "+18%",
+      "pause": 0.3,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "nino2"
+          ],
+          "does": "a gust of wind blows into the boy's face; he trembles but keeps his eyes open",
+          "subject": "nino2",
+          "camera": "front",
+          "face": "stare",
+          "has": [
+            {
+              "thing": "eye bot",
+              "at": [
+                0,
+                -6
+              ],
+              "facing": "camera",
+              "state": "scan",
+              "height": 6
+            },
+            {
+              "thing": "wind gust",
+              "owner": "nino2",
+              "at_s": 0.1
+            }
+          ],
+          "act": {
+            "nino2": [
+              {
+                "pose": "st_ojos",
+                "on": 0
+              },
+              {
+                "on": 0.2,
+                "loop": "st_temblar"
+              }
+            ]
+          },
+          "sfx": "viento",
+          "talk": ""
+        },
+        {
+          "on": "nunca",
+          "frame": "medium",
+          "who": [
+            "nino2"
+          ],
+          "does": "the boy passes the test: a green sign pops over his head",
+          "subject": "nino2",
+          "camera": "left",
+          "face": "grin",
+          "has": [
+            {
+              "thing": "eye bot",
+              "at": [
+                0,
+                -6
+              ],
+              "facing": "camera",
+              "state": "watch",
+              "height": 6
+            },
+            {
+              "thing": "lie meter",
+              "state": "ok",
+              "owner": "nino2"
+            }
+          ],
+          "act": {
+            "nino2": [
+              {
+                "pose": "arms_up",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "ding",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "¡Ay, qué bonito confeti!",
+      "place": "la entrada del pueblo",
+      "voice": "es-CL-CatalinaNeural",
+      "pause": 0.6,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "vecina"
+          ],
+          "does": "the eye robot throws colorful confetti in the old lady's face; she blinks from the surprise",
+          "subject": "vecina",
+          "camera": "front",
+          "has": [
+            {
+              "thing": "eye bot",
+              "at": [
+                0,
+                -6
+              ],
+              "facing": "camera",
+              "state": "watch",
+              "height": 6
+            },
+            {
+              "thing": "confetti",
+              "owner": "vecina",
+              "at_s": 0
+            }
+          ],
+          "act": {
+            "vecina": [
+              {
+                "pose": "shock",
+                "face": "oh",
+                "on": 0
+              },
+              {
+                "on": 0.55,
+                "face": "sleep"
+              }
+            ]
+          },
+          "sfx": "corcho_botella",
+          "talk": ""
+        },
+        {
+          "on": "confeti",
+          "frame": "wide",
+          "who": [
+            "vecina",
+            "nino2"
+          ],
+          "does": "pop: a pink bubble-gum bubble wraps the old lady and lifts her up",
+          "subject": "vecina",
+          "camera": "wide",
+          "face": {
+            "vecina": "shock",
+            "nino2": "oh"
+          },
+          "has": [
+            {
+              "thing": "eye bot",
+              "at": [
+                0,
+                -6
+              ],
+              "facing": "camera",
+              "state": "watch",
+              "height": 6
+            },
+            {
+              "thing": "bubble trap",
+              "owner": "vecina",
+              "at_s": 0.15,
+              "gum": true
+            }
+          ],
+          "act": {
+            "vecina": [
+              {
+                "on": 0.15,
+                "pose": "st_burbuja",
+                "rise": 2.6,
+                "ease": "smooth"
+              },
+              {
+                "on": 0.35,
+                "loop": "st_flotar"
+              }
+            ],
+            "nino2": [
+              {
+                "pose": "hands_on_head",
+                "look": "vecina",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "pop",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "¿No parpadear? Fácil. Tengo el modo turbo activado.",
+      "place": "la entrada del pueblo",
+      "voice": "es-MX-JorgeNeural",
+      "pause": 0.3,
+      "blocking": {
+        "sticky": {
+          "at": [
+            0,
+            0
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky straightens his blue scarf, then adjusts his black glasses, confident",
+          "subject": "sticky",
+          "camera": "front",
+          "has": [
+            {
+              "thing": "rule sign",
+              "at": [
+                -6,
+                -13
+              ],
+              "facing": "camera",
+              "title": "REGLA #2",
+              "text": "PROHIBIDO|PARPADEAR",
+              "eye": true,
+              "scenery": true
+            }
+          ],
+          "talk": "sticky",
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_bufanda",
+                "ease": "smooth",
+                "face": "smirk",
+                "on": 0
+              },
+              {
+                "on": 1.6,
+                "pose": "st_gafas",
+                "ease": "smooth",
+                "face": "determined"
+              }
+            ]
+          }
+        },
+        {
+          "on": "tengo",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky checks his digital watch and stares straight ahead: the no-blink timer starts in the corner",
+          "subject": "sticky",
+          "camera": "wide",
+          "has": [
+            {
+              "thing": "rule sign",
+              "at": [
+                -6,
+                -13
+              ],
+              "facing": "camera",
+              "title": "REGLA #2",
+              "text": "PROHIBIDO|PARPADEAR",
+              "eye": true,
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "talk": "sticky",
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_mira_reloj",
+                "ease": "smooth",
+                "face": "squint",
+                "on": 0
+              },
+              {
+                "on": 0.9,
+                "face": "determined"
+              }
+            ]
+          },
+          "sfx": "reloj_tictac"
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "Pero Sticky todavía no conocía el truco del Guardián del Sueño...",
+      "place": "la calle de las burbujas",
+      "time": "evening",
+      "voice": "es-US-AlonsoNeural",
+      "pause": 0.8,
+      "blocking": {
+        "sticky": {
+          "at": [
+            0,
+            12
+          ]
+        },
+        "pestaneo": {
+          "at": [
+            0,
+            -14
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky walks down a street full of colorful lights and floating soap bubbles",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                0,
+                3
+              ],
+              "speed": "walk"
+            }
+          },
+          "sfx": "pasos",
+          "talk": ""
+        },
+        {
+          "on": "truco",
+          "frame": "wide",
+          "who": [
+            "pestaneo"
+          ],
+          "does": "a strange man in blue night pajamas with a giant pillow walks out between two eye robots",
+          "subject": "pestaneo",
+          "camera": "wide",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                -6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "watch",
+              "height": 6
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "watch",
+              "height": 6.5
+            },
+            {
+              "thing": "giant pillow",
+              "hold": true,
+              "owner": "pestaneo",
+              "size": 2
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "move": {
+            "pestaneo": {
+              "to": [
+                0,
+                -5
+              ],
+              "speed": "walk"
+            }
+          },
+          "sfx": "latido",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "¡Bienvenido al Pueblo número dos! Aquí nadie aguanta más de treinta segundos.",
+      "place": "la calle de las burbujas",
+      "voice": "es-CU-ManuelNeural",
+      "pitch": "+6%",
+      "pause": 0.3,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "pestaneo",
+            "sticky"
+          ],
+          "does": "Mister Blink opens his arms to welcome Sticky, his two eye robots floating behind him",
+          "subject": "pestaneo",
+          "camera": "wide",
+          "face": {
+            "pestaneo": "grin",
+            "sticky": "worried"
+          },
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                -6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "watch",
+              "height": 6
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "watch",
+              "height": 6.5
+            },
+            {
+              "thing": "giant pillow",
+              "hold": true,
+              "owner": "pestaneo",
+              "size": 2
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "talk": "pestaneo",
+          "act": {
+            "pestaneo": [
+              {
+                "pose": "tada",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "boom"
+        },
+        {
+          "on": "nadie",
+          "frame": "medium",
+          "who": [
+            "pestaneo"
+          ],
+          "does": "Mister Blink points at Sticky with a sleepy, sly smile",
+          "subject": "pestaneo",
+          "camera": "front",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "giant pillow",
+              "hold": true,
+              "owner": "pestaneo",
+              "size": 2
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "talk": "pestaneo",
+          "act": {
+            "pestaneo": [
+              {
+                "pose": "point_accuse",
+                "look": "sticky",
+                "on": 0
+              }
+            ]
+          }
+        },
+        {
+          "on": "treinta",
+          "frame": "wide",
+          "who": [
+            "sticky",
+            "pestaneo"
+          ],
+          "does": "Sticky and Mister Blink face each other in the street of lights",
+          "subject": "sticky",
+          "camera": "two",
+          "face": {
+            "sticky": "stare",
+            "pestaneo": "smirk"
+          },
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                -6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "watch",
+              "height": 6
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "watch",
+              "height": 6.5
+            },
+            {
+              "thing": "giant pillow",
+              "hold": true,
+              "owner": "pestaneo",
+              "size": 2
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "talk": "pestaneo",
+          "act": {
+            "sticky": [
+              {
+                "pose": "arms_crossed",
+                "on": 0
+              }
+            ],
+            "pestaneo": [
+              {
+                "pose": "hands_on_hips",
+                "on": 0
+              }
+            ]
+          }
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "Si Sticky parpadeaba, perdía el juego antes de salir.",
+      "place": "la calle de las burbujas",
+      "voice": "es-US-AlonsoNeural",
+      "pause": 0.5,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky stares with his eyes wide open, a drop of sweat on his bald head",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "stare",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "clutch",
+                "on": 0
+              },
+              {
+                "on": 0.2,
+                "loop": "st_sudar"
+              }
+            ]
+          },
+          "sfx": "reloj_tictac",
+          "talk": ""
+        },
+        {
+          "on": "juego",
+          "frame": "wide",
+          "who": [
+            "pestaneo",
+            "sticky"
+          ],
+          "does": "Mister Blink fluffs his giant pillow while the eye robots scan Sticky",
+          "subject": "pestaneo",
+          "camera": "wide",
+          "face": {
+            "pestaneo": "smirk",
+            "sticky": "worried"
+          },
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                -6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "scan",
+              "height": 6
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "scan",
+              "height": 6.5
+            },
+            {
+              "thing": "giant pillow",
+              "hold": true,
+              "owner": "pestaneo",
+              "size": 2
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "act": {
+            "pestaneo": [
+              {
+                "pose": "hold_up",
+                "on": 0
+              },
+              {
+                "on": 0.6,
+                "pose": "st_dedo",
+                "ease": "quick"
+              }
+            ],
+            "sticky": [
+              {
+                "pose": "hug_self",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "snap",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "¡Mira el gato! ¡Mira las luces! ¡Parpadea ya!",
+      "place": "la calle de las burbujas",
+      "voice": "es-CU-ManuelNeural",
+      "pitch": "+6%",
+      "pause": 0.3,
+      "blocking": {
+        "gato": {
+          "at": [
+            -6,
+            -1
+          ],
+          "facing": "camera"
+        },
+        "sticky": {
+          "at": [
+            0,
+            3
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "gato",
+            "sticky"
+          ],
+          "does": "a giant cat does pirouettes in front of Sticky, who keeps staring without blinking",
+          "subject": "gato",
+          "camera": "wide",
+          "face": {
+            "gato": "cat",
+            "sticky": "stare"
+          },
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "talk": "pestaneo",
+          "act": {
+            "gato": [
+              {
+                "seq": "st_pirueta",
+                "on": 0
+              }
+            ],
+            "sticky": [
+              {
+                "pose": "arms_crossed",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "boing"
+        },
+        {
+          "on": "luces",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "soap bubbles float right in front of Sticky's face; he doesn't move",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "determined",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 10,
+              "front": true
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "talk": "pestaneo",
+          "act": {
+            "sticky": [
+              {
+                "pose": "arms_crossed",
+                "on": 0
+              },
+              {
+                "on": 0.1,
+                "loop": "st_temblar"
+              }
+            ]
+          },
+          "sfx": "whoosh"
+        },
+        {
+          "on": "parpadea",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "a warning sign pops up in front of Sticky: ALMOST BLINKING!",
+          "subject": "sticky",
+          "camera": "right",
+          "face": "sweat",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "notification",
+              "title": "¡ALERTA!",
+              "text": "¡YA CASI PARPADEA!",
+              "at_s": 0.1,
+              "y": 0.25
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "talk": "pestaneo",
+          "act": {
+            "sticky": [
+              {
+                "pose": "clutch",
+                "on": 0
+              },
+              {
+                "on": 0.1,
+                "loop": "st_sudar"
+              }
+            ]
+          },
+          "sfx": "riser"
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "Los ojos le picaban, pero Sticky no cedía ni un milímetro.",
+      "place": "la calle de las burbujas",
+      "voice": "es-US-AlonsoNeural",
+      "pause": 0.6,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky's eyes water but he keeps them wide open",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "tear",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                0,
+                3
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "hug_self",
+                "on": 0
+              },
+              {
+                "on": 0.1,
+                "loop": "st_temblar"
+              }
+            ]
+          },
+          "sfx": "latido",
+          "talk": ""
+        },
+        {
+          "on": "pero",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky stays perfectly still, serious and focused",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "determined",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "arms_crossed",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "ni",
+          "frame": "wide",
+          "who": [
+            "pestaneo",
+            "sticky",
+            "gato"
+          ],
+          "does": "Mister Blink stomps in frustration; the giant cat scratches its head",
+          "subject": "pestaneo",
+          "camera": "wide",
+          "face": {
+            "pestaneo": "angry",
+            "sticky": "cool",
+            "gato": "confused"
+          },
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "giant pillow",
+              "hold": true,
+              "owner": "pestaneo",
+              "size": 2
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "act": {
+            "pestaneo": [
+              {
+                "pose": "stomp_arms",
+                "on": 0
+              }
+            ],
+            "gato": [
+              {
+                "pose": "think",
+                "on": 0
+              }
+            ],
+            "sticky": [
+              {
+                "pose": "hands_on_hips",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "¿Y si mejor parpadeas tú primero?",
+      "place": "la calle de las burbujas",
+      "voice": "es-MX-JorgeNeural",
+      "pause": 0.3,
+      "blocking": {
+        "sticky": {
+          "at": [
+            0,
+            3
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky raises his digital watch with a sly smile and it projects a blue hologram that says SYSTEM PAUSE at the eye robot",
+          "subject": "sticky",
+          "camera": "wide",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                -6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "watch",
+              "height": 6
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "watch",
+              "height": 6.5
+            },
+            {
+              "thing": "watch holo",
+              "owner": "sticky",
+              "at_s": 0.6,
+              "side": "left"
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "talk": "sticky",
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_mira_reloj",
+                "ease": "smooth",
+                "face": "smirk",
+                "on": 0
+              },
+              {
+                "on": 0.55,
+                "pose": "hold_up",
+                "reach": {
+                  "armR": "eye bot"
+                },
+                "face": "grin"
+              }
+            ]
+          },
+          "sfx": "revelacion"
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "¡Error! ¿Cómo se supone que parpadee un robot?",
+      "place": "la calle de las burbujas",
+      "voice": "es-PE-AlexNeural",
+      "pitch": "-20%",
+      "speed": 0.95,
+      "pause": 0.6,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "the eye robots glitch: their pupils spin and a red ERROR sign blinks above them",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "grin",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                -6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "error",
+              "height": 6
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "error",
+              "height": 6.5
+            },
+            {
+              "thing": "lie meter",
+              "state": "what",
+              "pos": [
+                0.5,
+                0.25
+              ]
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "hands_on_hips",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "glitch",
+          "talk": ""
+        },
+        {
+          "on": "supone",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky walks calmly past the confused robots toward the end of the street",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "cool",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                -6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "error",
+              "height": 6
+            },
+            {
+              "thing": "eye bot",
+              "at": [
+                6.5,
+                -9
+              ],
+              "facing": "camera",
+              "state": "error",
+              "height": 6.5
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                7,
+                -12
+              ],
+              "speed": "walk"
+            }
+          },
+          "talk": ""
+        },
+        {
+          "on": "robot",
+          "frame": "medium",
+          "who": [
+            "pestaneo"
+          ],
+          "does": "Mister Blink grabs his head in disbelief",
+          "subject": "pestaneo",
+          "camera": "front",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "neon sign",
+              "at": [
+                -10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "SIN PARPADEAR",
+              "scenery": true
+            },
+            {
+              "thing": "neon sign",
+              "at": [
+                10,
+                -15
+              ],
+              "facing": "camera",
+              "text": "DULCES SUEÑOS",
+              "scenery": true
+            },
+            {
+              "thing": "soap bubbles",
+              "n": 16,
+              "front": false
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "act": {
+            "pestaneo": [
+              {
+                "pose": "hands_on_head",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "ding",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "Sticky logró salir sin parpadear... ¡pero el Pueblo número tres será mucho más difícil!",
+      "place": "la salida del pueblo",
+      "time": "morning",
+      "voice": "es-US-AlonsoNeural",
+      "pause": 0.5,
+      "blocking": {
+        "sticky": {
+          "at": [
+            0,
+            -9
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "in the bright morning, Sticky walks across the white line at the edge of town",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "happy",
+          "has": [
+            {
+              "thing": "white line",
+              "at": [
+                0,
+                -2
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                0,
+                3
+              ],
+              "speed": "walk",
+              "facing": "camera"
+            }
+          },
+          "sfx": "pasos",
+          "talk": ""
+        },
+        {
+          "on": "pero",
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky takes a deep breath, relieved, hands on his hips",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "white line",
+              "at": [
+                0,
+                -2
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                0,
+                3
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "hands_on_hips",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "mucho",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "a new floating sign pops up in front of Sticky: TOWN #3: NO LAUGHING; he facepalms, here we go again",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "bored",
+          "has": [
+            {
+              "thing": "white line",
+              "at": [
+                0,
+                -2
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "notification",
+              "title": "PUEBLO #3",
+              "text": "PROHIBIDO REÍRSE",
+              "at_s": 0.1,
+              "y": 0.3
+            },
+            {
+              "thing": "digital watch",
+              "corner": true,
+              "since": 17.33
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "facepalm",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "corte_seco",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    },
+    {
+      "line": "¿Tú cuánto tiempo aguantarías sin parpadear? El comentario más creativo... ¡sale como personaje en el próximo capítulo!",
+      "place": "la salida del pueblo",
+      "voice": "es-US-AlonsoNeural",
+      "speed": 1.2,
+      "blocking": {
+        "aldeano": {
+          "at": [
+            -3,
+            0
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "aldeano"
+          ],
+          "does": "aldeano looks straight at the camera and points up",
+          "subject": "aldeano",
+          "camera": "wide",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "white line",
+              "at": [
+                0,
+                -2
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
+            },
+            {
+              "thing": "notification",
+              "title": "PUEBLO #3",
+              "text": "PROHIBIDO REÍRSE",
+              "at_s": 0,
+              "y": 0.3
+            }
+          ],
+          "act": {
+            "aldeano": [
+              {
+                "pose": "point_accuse",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "comentario",
+          "frame": "low",
+          "who": [
+            "aldeano"
+          ],
+          "does": "Aldeano jumps, excited"
+        },
+        {
+          "on": "sale",
+          "frame": "medium",
+          "who": [
+            "aldeano"
+          ],
+          "does": "aldeano cheers at the camera",
+          "subject": "aldeano",
+          "camera": "front",
+          "face": "happy",
+          "has": [
+            {
+              "thing": "white line",
+              "at": [
+                0,
+                -2
+              ],
+              "facing": "camera",
+              "scenery": true
+            },
+            {
+              "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
+            }
+          ],
+          "act": {
+            "aldeano": [
+              {
+                "pose": "arms_up",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "ting",
+          "talk": ""
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo5",
+      "take": false
+    }
+  ],
+  "caption": {
+    "words": 3,
+    "keyColors": [
+      "#ffd21f"
+    ],
+    "keyCase": "lower",
+    "y": 0.72,
+    "margin": 0.12
+  }
+}

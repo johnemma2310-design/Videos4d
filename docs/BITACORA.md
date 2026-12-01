@@ -5,6 +5,29 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-01: Capítulo 5 — En este pueblo está PROHIBIDO PARPADEAR (60.6 s)
+- Pedido del dueño ("Episodio #4" de su guion, 7 escenas, 60–62 s); continúa el gancho del Cap. 4 (Pueblo #2). Hecho
+  en v3.8 con `roblox-shorts-personajes/hacer_cap5.py`; story.json del Cap. 4 guardado en `roblox-shorts/done/capitulo4/`.
+- 3 lugares: entrada (`world:market`, cartel "REGLA #2" con ojo tachado), calle de las burbujas (`world:downtown`,
+  neón "SIN PARPADEAR"/"DULCES SUEÑOS", burbujas de jabón) y salida (`world:hills`; `world:meadow` tenía árboles que tapaban a Sticky).
+- Reparto nuevo: niño de gorra rosa (queda en burbuja), niño de mochila (aguanta el viento), vecina (confeti → burbuja de
+  chicle), Señor Pestañeo (pijama azul con estrella, gorro de dormir, bigote blanco, almohada gigante, cara `sleepy`),
+  gato gigante (`cat kid`, escala 1.4, máx. del motor), 2 Guardias Ojo (robots flotantes) y el cartero del cierre.
+- Piezas nuevas en `roblox-shorts/custom/`: `bubble-trap` (burbuja sobre la imagen, `gum` rosa), `eye-bot` (3D, estados
+  watch/scan/error), `wind-gust`, `confetti`, `soap-bubbles`, `watch-holo` ("PAUSA DEL SISTEMA"), `giant-pillow`,
+  `town-sign` (copia de rule-sign). Cambios: `rule-sign` (`eye`, `float`, `color`), `lie-meter` (`ok`, `blink`, `what`),
+  `digital-watch` (`since`: cronómetro de segundos sin parpadear, arranca cuando Sticky dice "activado").
+- Animación nueva en la biblioteca: `st_ojos`, `st_bufanda`, `st_burbuja`, bucle `st_flotar`, secuencia `st_pirueta`
+  (spin + slide + rise). Flotar en la burbuja = key con `"rise": 2.6`.
+- Audio: -14.3 LUFS, pico -1.3 dB, 38 SFX reales (reloj_tictac, boing, viento, ding, corcho_botella, pop, latido, snap,
+  revelacion, glitch, corte_seco…), música `misterio.mp3` a -24, sin memes.
+- Final: `Videos para subir\Capitulo 5 - En este pueblo esta PROHIBIDO PARPADEAR\... (short).mp4`.
+- **Lecciones:** (1) el motor arma cada pieza custom una vez por nombre: dos `rule sign` con textos distintos salen iguales
+  (usar otro archivo). (2) El planificador lee el `does`: "star pajamas" le agregó una estrella en la mano; no nombrar
+  objetos que no deben aparecer. (3) Las tomas `INS` de una cosa flotante salen desde arriba: mejor un `medium` de la gente con la cosa.
+  (4) La escala de un personaje va de 0.4 a 1.4. (5) "dusk" no existe: `time` es morning/day/noon/evening/night.
+- Pendiente: no hubo plano picado real (la cámara `top` es solo de mapa); el plano "elevado" del guion se hizo `wide`.
+
 ## 2026-12-01: Capítulo 4 — En este pueblo NADIE puede decir la VERDAD (~57 s)
 - Pedido del dueño (guion pegado de 7 escenas, 56–58 s). No existen `episodes/` ni `render_episode.py`: se hizo en el
   motor v3.8 con `roblox-shorts-personajes/hacer_cap4.py` (story.json del Cap. 3 guardado en `roblox-shorts/done/capitulo3/`).
