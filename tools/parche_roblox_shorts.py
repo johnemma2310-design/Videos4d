@@ -10,6 +10,7 @@ Qué hace:
 3. audio/sfx-plan.mjs: registra los sonidos de la biblioteca local (audio/local/sfx/*.wav) con rol "kit" (-12 dB)
    para usarlos con d.sfx("nombre") o en beat.sfx.
 13. render.mjs corre tools/qa_check.py al terminar cada video completo (QA obligatorio antes de publicar).
+14. plan-scene.mjs: las piezas de pantalla respetan su "owner" (antes se dibujaban sobre el personaje principal de la toma).
 4. Copia la biblioteca: música de assets/musica -> audio/local/musica (normalizada a -14 LUFS) y efectos 🟢/🟡 de
    assets/sfx_drive -> audio/local/sfx (wav, pico a -1 dBFS). Los 🔴 del catálogo no se copian.
 """
@@ -134,6 +135,11 @@ const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }""",
            "        if (until >= DUR - 0.01) try { const qa = path.join(ROOT, '..', 'tools', 'qa_check.py'); if (fs.existsSync(qa)) spawnSync(process.platform === 'win32' ? 'python' : 'python3', [qa, outFile, '--story', path.join(ROOT, 'story.json'), '--name', String(story.beats?.[0]?.scene ?? path.basename(outFile, '.mp4'))], { stdio: 'inherit' }) } catch (e) { console.log('QA no se pudo correr: ' + e.message) }   // stick3DD: QA obligatorio\n"
            "      }",
            "stick3DD: QA obligatorio")
+    print("14. las piezas de pantalla (once) respetan su \"owner\" (el número de cada quien sobre su propia cabeza)")
+    parche("plan-scene.mjs",
+           "...here.filter((t) => t.once).map((t) => ({ ...t, owner }))]",
+           "...here.filter((t) => t.once).map((t) => ({ ...t, owner: t.opts?.owner ?? owner /* stick3DD: owner de pantalla */ }))]",
+           "stick3DD: owner de pantalla")
     print("4. biblioteca local")
     mus, sfx = RS / "audio" / "local" / "musica", RS / "audio" / "local" / "sfx"
     mus.mkdir(parents=True, exist_ok=True); sfx.mkdir(parents=True, exist_ok=True)

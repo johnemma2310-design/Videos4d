@@ -84,20 +84,35 @@
     }
   },
   "loops": {
-    "st_no_cabeza": {
+    "st_no_lento": {
       "ch": "head",
       "axis": 1,
-      "amp": 16,
-      "hz": 2.2,
-      "why": "shakes his head: no"
+      "amp": 14,
+      "hz": 1.3,
+      "why": "slowly shakes his head: no"
     },
-    "st_temblor_viejo": {
+    "st_emocion": {
+      "ch": "torso",
+      "axis": 2,
+      "amp": 1.5,
+      "hz": 1.2,
+      "head": true,
+      "why": "the old man sways gently, moved"
+    },
+    "st_miedo_suave": {
       "ch": "torso",
       "axis": 2,
       "amp": 2,
-      "hz": 4,
+      "hz": 2,
       "head": true,
-      "why": "the old man trembles a little with emotion"
+      "why": "a soft nervous shiver"
+    },
+    "st_tocar_lento": {
+      "ch": "armR",
+      "axis": 0,
+      "amp": 14,
+      "hz": 1.8,
+      "why": "knocks on the door, slowly"
     }
   },
   "sequences": {},
@@ -331,22 +346,22 @@
           },
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number c",
               "owner": "cartero",
               "n": 2000
             },
             {
-              "thing": "head number b",
+              "thing": "head number",
               "owner": "sticky",
               "n": 1
             },
             {
-              "thing": "head number c",
+              "thing": "head number d",
               "owner": "vecino",
               "n": 12
             },
             {
-              "thing": "head number d",
+              "thing": "head number e",
               "owner": "senora",
               "n": 300
             }
@@ -434,7 +449,7 @@
           "face": "happy",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number d",
               "owner": "vecino",
               "n": 12,
               "top": true,
@@ -463,7 +478,7 @@
           "face": "smirk",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number e",
               "owner": "senora",
               "n": 300,
               "top": true,
@@ -505,7 +520,7 @@
           "face": "happy",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number c",
               "owner": "cartero",
               "n": 2000,
               "top": true
@@ -553,7 +568,7 @@
           "face": "sad",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number c",
               "owner": "cartero",
               "n": 2000,
               "top": true
@@ -581,7 +596,7 @@
           "face": "oh",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number c",
               "owner": "cartero",
               "from": 2000,
               "to": 2341,
@@ -634,7 +649,7 @@
           "face": "sad",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number c",
               "owner": "nina",
               "n": 0
             },
@@ -668,7 +683,7 @@
           "face": "oh",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number c",
               "owner": "nina",
               "from": 0,
               "to": 12,
@@ -706,7 +721,7 @@
           "face": "happy",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number c",
               "owner": "nina",
               "from": 12,
               "to": 40,
@@ -982,7 +997,7 @@
               "n": 1
             },
             {
-              "thing": "head number b",
+              "thing": "head number d",
               "owner": "vecino",
               "n": 12
             }
@@ -1027,7 +1042,7 @@
           "face": "frown",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number d",
               "owner": "vecino",
               "n": 12
             }
@@ -1040,7 +1055,7 @@
               },
               {
                 "on": 0.1,
-                "loop": "st_no_cabeza"
+                "loop": "st_no_lento"
               }
             ]
           },
@@ -1059,7 +1074,7 @@
           "face": "worried",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number c",
               "owner": "cartero",
               "n": 2341
             }
@@ -1567,7 +1582,7 @@
               },
               {
                 "on": 0.1,
-                "loop": "st_temblar"
+                "loop": "st_miedo_suave"
               }
             ]
           },
@@ -1620,7 +1635,7 @@
               },
               {
                 "on": 0.2,
-                "loop": "st_tocar"
+                "loop": "st_tocar_lento"
               }
             ]
           },
@@ -1801,7 +1816,7 @@
               },
               {
                 "on": 0.3,
-                "loop": "st_temblor_viejo"
+                "loop": "st_emocion"
               }
             ]
           },
@@ -2064,7 +2079,7 @@
               },
               {
                 "on": 0.2,
-                "loop": "st_temblor_viejo"
+                "loop": "st_emocion"
               }
             ]
           },
@@ -2098,7 +2113,7 @@
               "owner": "tito"
             },
             {
-              "thing": "head number",
+              "thing": "head number b",
               "owner": "tito",
               "n": 0,
               "top": true
@@ -2131,7 +2146,7 @@
               "owner": "tito"
             },
             {
-              "thing": "head number",
+              "thing": "head number b",
               "owner": "tito",
               "n": 0
             }
@@ -2163,7 +2178,7 @@
               "owner": "tito"
             },
             {
-              "thing": "head number",
+              "thing": "head number b",
               "owner": "tito",
               "n": 0
             }
@@ -2278,7 +2293,7 @@
               },
               {
                 "on": 0.2,
-                "loop": "st_temblor_viejo"
+                "loop": "st_emocion"
               }
             ]
           },
@@ -2417,7 +2432,7 @@
           "face": "oh",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number b",
               "owner": "tito",
               "from": 0,
               "to": 1,
@@ -2457,7 +2472,7 @@
           },
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number b",
               "owner": "tito",
               "from": 1,
               "to": 5,
@@ -2507,7 +2522,7 @@
           "face": "cry",
           "has": [
             {
-              "thing": "head number",
+              "thing": "head number b",
               "owner": "tito",
               "from": 5,
               "to": 40,
@@ -2591,15 +2606,16 @@
       "blocking": {
         "sticky": {
           "at": [
-            8,
-            3
+            -0.8,
+            -7
           ]
         },
         "tito": {
           "at": [
-            9.5,
-            3.5
-          ]
+            2.6,
+            -1
+          ],
+          "facing": "camera"
         }
       },
       "shots": [
@@ -2610,9 +2626,9 @@
             "sticky",
             "tito"
           ],
-          "does": "Sticky and Don Tito walk together through the sunny square",
+          "does": "Sticky walks toward the camera through the sunny square to meet Don Tito, who waves",
           "subject": "sticky",
-          "camera": "wide",
+          "camera": "front",
           "face": {
             "sticky": "happy",
             "tito": "happy"
@@ -2632,18 +2648,20 @@
           "move": {
             "sticky": {
               "to": [
-                0.5,
+                -0.8,
                 -1
               ],
-              "speed": "walk"
-            },
-            "tito": {
-              "to": [
-                2,
-                -1.5
-              ],
-              "speed": "walk"
+              "speed": "walk",
+              "facing": "camera"
             }
+          },
+          "act": {
+            "tito": [
+              {
+                "pose": "wave",
+                "on": 0
+              }
+            ]
           },
           "talk": ""
         },

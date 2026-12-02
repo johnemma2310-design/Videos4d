@@ -23,6 +23,14 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
   la cámara; el hospital (`hbed`) sí sirve. (4) Autos estacionados de `world:suburb` tapan a la gente: mejor `city:house`.
   (5) El navegador del render se cerró una vez a mitad (63 %): se volvió a lanzar y salió bien.
 - Pendiente: la calle de noche queda muy oscura y en el bosque Sticky sale de espaldas en una toma.
+- **v2 (2026-12-02):** el dueño vio "epilepsia" (personajes que se mueven rapidísimo, como bugueados) y en la última toma
+  la cámara girando con ellos caminando. Causas: bucles a 4-9 Hz (`st_temblar` 9, `st_temblor_viejo` 4) y la caminata
+  alejándose de la cámara. Arreglo: bucles suaves ≤ 2 Hz (`st_miedo_suave`, `st_emocion`, `st_no_lento`, `st_tocar_lento`),
+  Sticky camina hacia la cámara y Don Tito lo espera de frente saludando. Además el planificador ponía las piezas de
+  pantalla sobre el personaje principal (el 40 de Don Tito salía sobre Sticky): parche 14 respeta su `"owner"`, y cada
+  personaje usa siempre su propia copia de `head number` (`DUENO` en hacer_cap6.py; nueva copia `-e`). Regla en
+  `docs/GUIA_DIRECCION.md` §3c. El render se cayó una vez al 85 % (navegador cerrado); al relanzarlo reusa los pedazos.
+  QA: PASS en todo (111.83 s, -14.3 LUFS).
 
 ## 2026-12-01: QA automático de videos (`tools/qa_check.py`)
 - Pedido del dueño: auditar cada video antes de publicarlo. No existen `render_episode.py` ni `episodes/`/`outputs/`;

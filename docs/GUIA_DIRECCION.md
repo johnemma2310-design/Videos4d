@@ -37,6 +37,15 @@ dirigir es nuestra. Ejemplo completo: `roblox-shorts-personajes/hacer_cap3.py` (
 - Palabras de corte (`"on"`) sin tilde ni ñ; con ~1 s entre cortes. Exteriores: gente a ≤ 8 studs del centro y sin
   autos estacionados entre la cámara y ellos (parque o `"view": "road"`).
 
+## 3c. Movimiento sin "epilepsia" (desde el Capítulo 6 v2)
+- Ningún bucle (`loops`) por encima de ~2 Hz: a 30 cuadros por segundo, 4-9 Hz se ve como un parpadeo "bugueado".
+  Usar los suaves: `st_miedo_suave` (2 Hz), `st_emocion` (1.2 Hz), `st_no_lento` (1.3 Hz), `st_tocar_lento` (1.8 Hz).
+  No usar más `st_temblar` (9 Hz), `st_sudar` (6 Hz), `st_rebuscar` (5 Hz), `st_temblor_viejo` (4 Hz) ni el `jitter` del kit.
+- Caminatas en plano general: que caminen **hacia la cámara** (`"facing": "camera"` en el `move`) con cámara `front`; si
+  se alejan, la cámara les da la vuelta para seguirlos y parecen girar.
+- Un número o letrero sobre la cabeza de alguien lleva `"owner"` (parche 14) y cada persona usa siempre su propia copia
+  de la pieza (`head number`, `head number b`…).
+
 ## 4. Lo que no cambia
 Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, SFX reales de `assets/`, mezcla a
 -14 LUFS, cierre fijo con `???` y contador, salida en `Videos para subir`.

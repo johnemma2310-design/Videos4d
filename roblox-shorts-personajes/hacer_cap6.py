@@ -29,8 +29,11 @@ GESTOS = {
  "st_preguntar": {"why": "both palms up, asking a question", "armL": [55, 40], "armR": [55, 40], "head": [-4, 0, 6]},
 }
 BUCLES = {
- "st_no_cabeza": {"ch": "head", "axis": 1, "amp": 16, "hz": 2.2, "why": "shakes his head: no"},
- "st_temblor_viejo": {"ch": "torso", "axis": 2, "amp": 2, "hz": 4, "head": True, "why": "the old man trembles a little with emotion"},
+ # suaves (desde el Cap. 6 v2): nada por encima de ~2 vueltas por segundo; a 30 cuadros, 4-9 Hz parecía un parpadeo
+ "st_no_lento": {"ch": "head", "axis": 1, "amp": 14, "hz": 1.3, "why": "slowly shakes his head: no"},
+ "st_emocion": {"ch": "torso", "axis": 2, "amp": 1.5, "hz": 1.2, "head": True, "why": "the old man sways gently, moved"},
+ "st_miedo_suave": {"ch": "torso", "axis": 2, "amp": 2, "hz": 2.0, "head": True, "why": "a soft nervous shiver"},
+ "st_tocar_lento": {"ch": "armR", "axis": 0, "amp": 14, "hz": 1.8, "why": "knocks on the door, slowly"},
 }
 
 
@@ -57,11 +60,14 @@ def walk(who, to, speed="walk", **o):
     return {who: {"to": to, "speed": speed, **o}}
 
 
-SUF = ["", " b", " c", " d"]
+SUF = ["", " b", " c", " d", " e"]
+# cada personaje usa siempre su propia copia: el motor recuerda una pieza por nombre en cada lugar y, si dos personas
+# comparten nombre, el número de una salía sobre la otra (el 40 de Don Tito sobre Sticky)
+DUENO = {"sticky": 0, "tito": 1, "cartero": 2, "nina": 2, "vecino": 3, "senora": 4}
 
 
 def HN(owner, n=None, frm=None, to=None, at_s=0.0, dur=1.0, top=False, head=True, arrow=None, k=0, label=None):
-    h = {"thing": "head number" + SUF[k], "owner": owner}
+    h = {"thing": "head number" + SUF[DUENO.get(owner, k)], "owner": owner}
     if n is not None:
         h["n"] = n
     if frm is not None:
@@ -140,7 +146,7 @@ beats = [
               HN("sticky", 1) + HN("vecino", 12, k=1), talk="sticky", act={"sticky": [K(pose="st_preguntar", look="vecino")], "vecino": [K(pose="think")]})]},
  {"line": "Nadie. Ni mi vecino, ni el cartero.", "place": PLAZA, "pause": 0.6,
   "shots": [S(0, "medium", ["vecino"], "the neighbor shakes his head: no", "vecino", "front", "frown",
-              HN("vecino", 12), act={"vecino": [K(pose="arms_crossed"), K(on=0.1, loop="st_no_cabeza")]}, sfx="nope"),
+              HN("vecino", 12), act={"vecino": [K(pose="arms_crossed"), K(on=0.1, loop="st_no_lento")]}, sfx="nope"),
             S("cartero", "medium", ["cartero"], "the mailman shrugs, sorry", "cartero", "right", "worried",
               HN("cartero", 2341), act={"cartero": [K(pose="shrug")]})]},
  # --- 4. la prueba en el bosque -----------------------------------------------------------------------------------------------
@@ -174,10 +180,10 @@ beats = [
   "shots": [S(0, "wide", ["sticky"], "an old dark house on top of the hill; Sticky arrives with his flashlight", "sticky", "wide", "scared",
               LINTERNA + HN("sticky", arrow="up"), move=walk("sticky", H_PUERTA, "sneak"), sfx="viento"),
             S("todos", "medium", ["sticky"], "Sticky swallows hard in front of the old house", "sticky", "front", "scared",
-              LINTERNA + HN("sticky", arrow="up", top=True), blocking={"sticky": {"at": H_PUERTA, "facing": "camera"}}, act=act(K(pose="clutch"), K(on=0.1, loop="st_temblar")), sfx="latido")]},
+              LINTERNA + HN("sticky", arrow="up", top=True), blocking={"sticky": {"at": H_PUERTA, "facing": "camera"}}, act=act(K(pose="clutch"), K(on=0.1, loop="st_miedo_suave")), sfx="latido")]},
  {"line": "Toqué la puerta. Nada. Pero en la ventana había una luz encendida.", "place": COLINA, "pause": 0.5,
   "shots": [S(0, "medium", ["sticky"], "Sticky knocks on the old wooden door", "sticky", "profile-left", "worried",
-              LINTERNA, blocking={"sticky": {"at": H_PUERTA, "facing": 180}}, act=act(K(pose="st_tocar_puerta"), K(on=0.2, loop="st_tocar")), sfx="golpe"),
+              LINTERNA, blocking={"sticky": {"at": H_PUERTA, "facing": 180}}, act=act(K(pose="st_tocar_puerta"), K(on=0.2, loop="st_tocar_lento")), sfx="golpe"),
             S("nada", "wide", ["sticky"], "nobody answers; Sticky waits in front of the dark house with his flashlight", "sticky", "wide", "worried",
               LINTERNA, blocking={"sticky": {"at": H_PUERTA, "facing": "camera"}}, act=act(K(pose="shrug")), sfx="silencio_incomodo"),
             S("pero", "medium", ["sticky"], "Sticky turns toward the camera, a lit window of the house behind him", "sticky", "front", "oh",
@@ -190,7 +196,7 @@ beats = [
             S("miraba", "medium", ["tito"], "the old man looks out of the window, waiting", "tito", "front", "worried",
               FOTO, act={"tito": [K(pose="st_foto")]}),
             S("foto", "medium", ["tito"], "the old man holds up a framed photo of Sticky as a little kid", "tito", "front", "tear",
-              FOTO, act={"tito": [K(pose="hold_up", ease="smooth"), K(on=0.3, loop="st_temblor_viejo")]}, sfx="awww")]},
+              FOTO, act={"tito": [K(pose="hold_up", ease="smooth"), K(on=0.3, loop="st_emocion")]}, sfx="awww")]},
  {"line": "Era Don Tito. Cuando yo tenía siete años, le llevaba pan todas las mañanas.", "place": ANTES, "time": "morning", "pause": 0.4,
   "blocking": {"tito": {"at": R_TITO, "facing": "camera"}, "stickynino": {"at": R_NINO, "facing": "camera"}},
   "shots": [S(0, "wide", ["tito"], "years ago, a younger Don Tito smiles at his front door", "tito", "wide", "happy",
@@ -208,7 +214,7 @@ beats = [
   "shots": [S(0, "wide", ["tito"], "Don Tito, old now, looks out of the window, waiting", "tito", "wide", "sad",
               FOTO, act={"tito": [K(pose="st_foto")]}, sfx="triste"),
             S("ventana", "medium", ["tito"], "Don Tito looks at the photo, then out of the window again", "tito", "front", "tear",
-              FOTO, act={"tito": [K(pose="st_foto"), K(on=0.2, loop="st_temblor_viejo")]})]},
+              FOTO, act={"tito": [K(pose="st_foto"), K(on=0.2, loop="st_emocion")]})]},
  {"line": "Y su número... era cero. Nadie lo extrañaba a él.", "place": SALA, "pause": 0.8,
   "shots": [S(0, "medium", ["tito"], "a big 0 floats over Don Tito's head", "tito", "front", "cry",
               FOTO + HN("tito", 0, top=True), act={"tito": [K(pose="st_foto")]}),
@@ -224,7 +230,7 @@ beats = [
  {"line": "Mañana te traigo pan.", "place": SALA, "pause": 0.7,
   "shots": [S(0, "medium", ["sticky", "tito"], "Sticky smiles at Don Tito; the old man starts to cry with happiness", "sticky", "front",
               {"sticky": "happy", "tito": "cry"}, FOTO, talk="sticky",
-              act={"sticky": [K(pose="give", reach={"armR": "tito"})], "tito": [K(pose="st_foto"), K(on=0.2, loop="st_temblor_viejo")]}, sfx="awww")]},
+              act={"sticky": [K(pose="give", reach={"armR": "tito"})], "tito": [K(pose="st_foto"), K(on=0.2, loop="st_emocion")]}, sfx="awww")]},
  {"line": "Volví al día siguiente. Y al otro. Y al otro.", "place": SALA, "time": "day", "pause": 0.3,
   "blocking": {"sticky": {"at": [1.5, 1.0], "facing": "camera"}, "tito": {"at": "sofa:1", "pose": "sit"}},
   "shots": [S(0, "wide", ["sticky", "tito"], "in the morning Sticky arrives with a basket of bread", "sticky", "front",
@@ -247,10 +253,10 @@ beats = [
               HN("sticky", frm=1, to=6, at_s=0.5, dur=1.0, top=True), act=act(K(pose="st_mirar_arriba"), K(on=0.9, pose="arms_up", ease="quick")), sfx="ding")]},
  # --- 8. moraleja y cierre --------------------------------------------------------------------------------------------------------
  {"line": "Si tu número es bajito, no esperes a que te extrañen: ve a visitar a alguien.", "place": PLAZA, "time": "noon", "pause": 0.3,
-  "blocking": {"sticky": {"at": [8.0, 3.0]}, "tito": {"at": [9.5, 3.5]}},
-  "shots": [S(0, "wide", ["sticky", "tito"], "Sticky and Don Tito walk together through the sunny square", "sticky", "wide",
+  "blocking": {"sticky": {"at": [-0.8, -7.0]}, "tito": {"at": [2.6, -1.0], "facing": "camera"}},
+  "shots": [S(0, "wide", ["sticky", "tito"], "Sticky walks toward the camera through the sunny square to meet Don Tito, who waves", "sticky", "front",
               {"sticky": "happy", "tito": "happy"}, HN("sticky", 6) + HN("tito", 40, k=1),
-              move={"sticky": {"to": [0.5, -1.0], "speed": "walk"}, "tito": {"to": [2.0, -1.5], "speed": "walk"}}),
+              move={"sticky": {"to": [-0.8, -1.0], "speed": "walk", "facing": "camera"}}, act={"tito": [K(pose="wave")]}),
             S("visitar", "medium", ["sticky", "tito"], "Sticky and Don Tito wave at the camera", "sticky", "front",
               {"sticky": "grin", "tito": "laugh"}, HN("sticky", 6) + HN("tito", 40, k=1), act={"sticky": [K(pose="wave")], "tito": [K(pose="wave")]})]},
  {"line": "El comentario más creativo... ¡sale como personaje en el próximo capítulo!", "place": PLAZA, "speed": 1.15,
