@@ -20,6 +20,11 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 - Lecciones: `world:campus` y `world:park` no tienen banca como marca (`"pieces"` no la agrega en exteriores); `"pose":
   "sit"` en una coordenada trae una silla. `slouchy` no se ve con pelo largo; `beanie` sí. Las palabras de corte con
   tilde (bebé, decían, encendió, mía) se cambian por otras de la frase.
+- **v2 (2026-12-02):** el dueño vio que Luna atravesaba la silla y que el gorro le atravesaba la cabeza. Causas: el
+  `"pose": "sit"` en una coordenada del patio creó una silla que se quedó en esa marca todo el lugar (Luna de pie, Luna
+  sin gorro y Sticky quedaban dentro de ella), y el `beanie` encima del pelo largo. Arreglo: sin sentarse (la línea 11
+  ahora dice "Nadie se juntaba con ella", también en `docs/guiones/capitulo7.md`) y Luna con gorro va sin pelo debajo;
+  Luna sin gorro conserva su pelo. Regla nueva en `docs/GUIA_DIRECCION.md` §3c. QA: PASS (87.43 s, -14.3 LUFS).
 
 ## 2026-12-01: Capítulo 6 — EN ESTE MUNDO, UN NÚMERO SOBRE TU CABEZA DICE CUÁNTAS PERSONAS TE EXTRAÑAN!!! (111.8 s)
 - Al dueño no le gustó el Cap. 5 ("no tiene sentido, las animaciones no me gustan") y pidió que Claude escriba el guion

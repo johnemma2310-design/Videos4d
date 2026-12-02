@@ -32,7 +32,7 @@ dos compañeros de clase · aldeano del cierre.
 | 8 | El doctor me revisó con una lupa y dijo: "Tu burbuja está sana… solo que no dice nada". | Consultorio · medio → primer plano | El doctor mira la burbuja de Sticky con una lupa gigante. | … (Sticky) / ¿?¿? (doctor) | confundido_reverb |
 | 9 | Un día llegó una niña nueva al pueblo: Luna. | **Pantalla negra** → patio · general | Negro con la frase; luego Luna entra al patio con un gorro gigante que le tapa la burbuja. | (tapada) | transicion |
 | 10 | Luna siempre llevaba un gorro gigante que le tapaba la burbuja. | Patio · medio | Luna se acomoda el gorro con las dos manos; se ve un borde de burbuja asomando. | (tapada) | — |
-| 11 | Nadie se sentaba con ella. Decían que escondía algo malo. | Patio · general → medio | Luna sola en una banca; los compañeros cuchichean lejos. | ¿QUÉ ESCONDE? (ellos) | — |
+| 11 | Nadie se juntaba con ella. Decían que escondía algo malo. | Patio · general → medio | Luna sola, de pie; los compañeros cuchichean lejos. | ¿QUÉ ESCONDE? (ellos) | — |
 | 12 | En el recreo, el viento le voló el gorro… y todos vieron su burbuja. | Patio · medio → primer plano | El gorro sale volando; aparece la burbuja de Luna. **Cambia la música a piano.** | OJALÁ ALGUIEN ME HABLE | viento, corte_seco |
 | 13 | Todos se quedaron callados. Nadie se movió. | Patio · general | Todos quietos mirándola; Luna baja la cabeza. | … (todos) | silencio_incomodo2 |
 | 14 | Yo caminé hasta ella, le devolví su gorro… y le dije: "Hola". | Patio · general → medio | Sticky camina hacia ella (hacia la cámara), le da el gorro y saluda. | … (Sticky) | pasos |

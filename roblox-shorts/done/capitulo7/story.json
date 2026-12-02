@@ -241,13 +241,12 @@
       "name": "luna",
       "preset": "cozy girl",
       "gender": "girl",
-      "why": "Luna, la niña nueva, con su gorro amarillo gigante",
+      "why": "Luna, la niña nueva, con su gorro amarillo gigante (sin pelo debajo: el gorro no lo atraviesa)",
       "face": "side-cute",
       "look": {
         "preset": "cozy girl",
         "hair": {
-          "style": "long",
-          "color": "#3a2418"
+          "style": "none"
         },
         "top": {
           "kind": "sweater",
@@ -1426,7 +1425,7 @@
       "take": false
     },
     {
-      "line": "Nadie se sentaba con ella. Decían que escondía algo malo.",
+      "line": "Nadie se juntaba con ella. Decían que escondía algo malo.",
       "place": "el patio de la escuela",
       "pause": 0.6,
       "blocking": {
@@ -1435,7 +1434,6 @@
             0,
             -1
           ],
-          "pose": "sit",
           "facing": "camera"
         },
         "comp1": {
@@ -1460,7 +1458,7 @@
           "who": [
             "luna"
           ],
-          "does": "Luna sits alone on a bench in the schoolyard",
+          "does": "Luna stands alone in the schoolyard, hugging herself",
           "subject": "luna",
           "camera": "wide",
           "face": "sad",
@@ -1468,7 +1466,8 @@
           "act": {
             "luna": [
               {
-                "pose": "st_cabeza_baja",
+                "pose": "hug_self",
+                "ease": "smooth",
                 "on": 0
               }
             ]

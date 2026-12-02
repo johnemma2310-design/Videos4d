@@ -46,6 +46,11 @@ dirigir es nuestra. Ejemplo completo: `roblox-shorts-personajes/hacer_cap3.py` (
 - Un número o letrero sobre la cabeza de alguien lleva `"owner"` (parche 14) y cada persona usa siempre su propia copia
   de la pieza (`head number`, `head number b`…).
 
+- **Sentarse solo donde hay asiento** (sofá, cama, `hbed`). `"pose": "sit"` en una coordenada de exterior hace aparecer
+  una silla que se queda en esa marca todo el lugar, y quien pase después por ahí la atraviesa (Cap. 7).
+- **Gorros sobre pelo:** `beanie`/`slouchy` encima de pelo largo lo atraviesan. Quien lleva gorro va con
+  `"hair": {"style": "none"}`; si se lo quitan, es otro actor con la misma `"face"` fijada y su pelo.
+
 ## 4. Lo que no cambia
 Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, SFX reales de `assets/`, mezcla a
 -14 LUFS, cierre fijo con `???` y contador, salida en `Videos para subir`.
