@@ -1,0 +1,2360 @@
+{
+  "title": "EN ESTE MUNDO, TODOS PUEDEN VER LO QUE PIENSAS!!!",
+  "kind": "own",
+  "format": "vertical",
+  "fps": 30,
+  "language": "es",
+  "genre": "heartfelt",
+  "taste": {
+    "camera": {
+      "shake": 0,
+      "push": 0.2,
+      "lens": 0.82
+    },
+    "pace": {
+      "shot": 2,
+      "gap": 0.9,
+      "hold": 2.2
+    },
+    "life": {
+      "people": 0,
+      "cars": 0
+    }
+  },
+  "gestures": {
+    "st_pensar_fuerte": {
+      "why": "squeezes his eyes and fists, thinking really hard",
+      "armL": [
+        40,
+        -30
+      ],
+      "armR": [
+        40,
+        -30
+      ],
+      "head": [
+        -10,
+        0,
+        0
+      ],
+      "torso": [
+        6,
+        0,
+        0
+      ]
+    },
+    "st_mirar_arriba": {
+      "why": "looks up at the bubble over his own head",
+      "head": [
+        -26,
+        0,
+        0
+      ],
+      "armL": [
+        20,
+        10
+      ],
+      "armR": [
+        20,
+        10
+      ]
+    },
+    "st_manos_juntas": {
+      "why": "hands clasped together in front of the chest, delighted",
+      "armL": [
+        88,
+        -40
+      ],
+      "armR": [
+        88,
+        -40
+      ],
+      "head": [
+        6,
+        0,
+        6
+      ]
+    },
+    "st_gorro": {
+      "why": "holds the giant hat down on her head with both hands",
+      "armL": [
+        165,
+        -20
+      ],
+      "armR": [
+        165,
+        -20
+      ],
+      "head": [
+        6,
+        0,
+        0
+      ]
+    },
+    "st_cabeza_baja": {
+      "why": "looks down at the floor, shy and sad",
+      "head": [
+        24,
+        0,
+        0
+      ],
+      "armL": [
+        10,
+        8
+      ],
+      "armR": [
+        10,
+        8
+      ]
+    },
+    "st_lupa": {
+      "why": "holds a giant magnifying glass up to look at something",
+      "armR": [
+        120,
+        -10
+      ],
+      "head": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "st_cuchichear": {
+      "why": "leans to the side whispering to a friend, hand by the mouth",
+      "armR": [
+        140,
+        -40
+      ],
+      "torso": [
+        0,
+        0,
+        10
+      ],
+      "head": [
+        0,
+        0,
+        12
+      ]
+    }
+  },
+  "loops": {
+    "st_risa_suave": {
+      "ch": "torso",
+      "axis": 0,
+      "amp": 3,
+      "hz": 1.8,
+      "head": true,
+      "why": "laughs gently"
+    },
+    "st_flotar_bocadillo": {
+      "ch": "head",
+      "axis": 2,
+      "amp": 3,
+      "hz": 0.8,
+      "why": "a slow happy head sway"
+    }
+  },
+  "sequences": {},
+  "seed": 700707,
+  "voice": {
+    "provider": "free",
+    "id": "es-MX-JorgeNeural"
+  },
+  "keys": [
+    "piensas",
+    "burbuja",
+    "dormir",
+    "papa",
+    "mentir",
+    "vacía",
+    "hueca",
+    "lupa",
+    "Luna",
+    "gorro",
+    "hola",
+    "encendió",
+    "amigo",
+    "amiga",
+    "comentario"
+  ],
+  "music": "audio/local/musica/cap7_mezcla.mp3",
+  "sound": {
+    "music": -24
+  },
+  "cast": [
+    {
+      "name": "sticky",
+      "character": "sticky",
+      "why": "el protagonista, con la burbuja siempre vacía"
+    },
+    {
+      "name": "vecino1",
+      "preset": "chef",
+      "why": "un vecino de la plaza que piensa en pizza; también el del cierre"
+    },
+    {
+      "name": "vecino2",
+      "preset": "cheerleader",
+      "why": "una vecina enamorada"
+    },
+    {
+      "name": "profe",
+      "preset": "teacher",
+      "why": "el profe que dice que el examen está bueno pero quiere dormir"
+    },
+    {
+      "name": "pepa",
+      "preset": "old lady",
+      "why": "Doña Pepa, la señora del mercado"
+    },
+    {
+      "name": "mama",
+      "preset": "mom",
+      "why": "una mamá con su bebé"
+    },
+    {
+      "name": "bebe",
+      "preset": "baby brother",
+      "why": "el bebé que según Doña Pepa parece una papa"
+    },
+    {
+      "name": "amigo",
+      "preset": "gamer",
+      "why": "el amigo al que le regalan calcetines otra vez"
+    },
+    {
+      "name": "doctor",
+      "preset": "doctor",
+      "why": "el doctor de la lupa gigante"
+    },
+    {
+      "name": "comp1",
+      "preset": "bully",
+      "why": "compañero de clase que se burla de Sticky"
+    },
+    {
+      "name": "comp2",
+      "preset": "drip teen",
+      "why": "compañera de clase"
+    },
+    {
+      "name": "luna",
+      "preset": "cozy girl",
+      "gender": "girl",
+      "why": "Luna, la niña nueva, con su gorro amarillo gigante",
+      "face": "side-cute",
+      "look": {
+        "preset": "cozy girl",
+        "hair": {
+          "style": "long",
+          "color": "#3a2418"
+        },
+        "top": {
+          "kind": "sweater",
+          "color": "#7fb7ff"
+        },
+        "pants": {
+          "kind": "skirt",
+          "color": "#2b2f3c"
+        },
+        "wear": [
+          [
+            "beanie",
+            "#ffd21f"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "luna2",
+      "preset": "cozy girl",
+      "gender": "girl",
+      "why": "Luna sin el gorro (después de que el viento se lo vuela)",
+      "face": "side-cute",
+      "look": {
+        "preset": "cozy girl",
+        "hair": {
+          "style": "long",
+          "color": "#3a2418"
+        },
+        "top": {
+          "kind": "sweater",
+          "color": "#7fb7ff"
+        },
+        "pants": {
+          "kind": "skirt",
+          "color": "#2b2f3c"
+        }
+      }
+    }
+  ],
+  "places": [
+    {
+      "name": "la plaza",
+      "build": "world:plaza",
+      "theme": "sunny",
+      "lines": [
+        1,
+        3,
+        4,
+        5,
+        19
+      ]
+    },
+    {
+      "name": "el salón de clases",
+      "build": "building:school:classroom",
+      "lines": [
+        2,
+        7,
+        18
+      ]
+    },
+    {
+      "name": "la casa de Sticky",
+      "build": "building:house:living",
+      "lines": [
+        6
+      ]
+    },
+    {
+      "name": "el consultorio",
+      "build": "building:hospital:clinic",
+      "lines": [
+        8
+      ]
+    },
+    {
+      "name": "el patio de la escuela",
+      "build": "world:park",
+      "theme": "sunny",
+      "pieces": [
+        "bench"
+      ],
+      "lines": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "name": "la plaza al atardecer",
+      "build": "world:plaza",
+      "theme": "sunny",
+      "lines": [
+        17
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "En este mundo, todos pueden ver lo que piensas: una burbuja sobre tu cabeza lo dice todo.",
+      "place": "la plaza",
+      "time": "noon",
+      "pause": 0.3,
+      "blocking": {
+        "sticky": {
+          "at": [
+            0.5,
+            -1
+          ],
+          "facing": "camera"
+        },
+        "vecino1": {
+          "at": [
+            -3.6,
+            -2.5
+          ],
+          "facing": "camera"
+        },
+        "vecino2": {
+          "at": [
+            3.8,
+            -3
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "vecino1",
+            "sticky",
+            "vecino2"
+          ],
+          "does": "a sunny square; every person has a thought bubble over the head",
+          "subject": "sticky",
+          "camera": "front",
+          "face": {
+            "vecino1": "happy",
+            "sticky": "smile",
+            "vecino2": "grin"
+          },
+          "has": [
+            {
+              "thing": "mind bubble e",
+              "owner": "vecino1",
+              "at_s": 0,
+              "of": "pizza"
+            },
+            {
+              "thing": "mind bubble f",
+              "owner": "vecino2",
+              "at_s": 0,
+              "of": "heart"
+            },
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "vecino1": [
+              {
+                "pose": "wave",
+                "on": 0
+              }
+            ],
+            "vecino2": [
+              {
+                "pose": "hands_on_hips",
+                "on": 0
+              }
+            ],
+            "sticky": [
+              {
+                "pose": "st_mirar_arriba",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "riser",
+          "talk": ""
+        },
+        {
+          "on": "burbuja",
+          "frame": "medium",
+          "who": [
+            "vecino1"
+          ],
+          "does": "a neighbor rubs his belly, a pizza in his bubble",
+          "subject": "vecino1",
+          "camera": "front",
+          "face": "grin",
+          "has": [
+            {
+              "thing": "mind bubble e",
+              "owner": "vecino1",
+              "at_s": 0,
+              "of": "pizza"
+            }
+          ],
+          "act": {
+            "vecino1": [
+              {
+                "pose": "hands_on_hips",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "pop",
+          "talk": ""
+        },
+        {
+          "on": "dice",
+          "frame": "medium",
+          "who": [
+            "vecino2"
+          ],
+          "does": "a neighbor smiles dreamily, a heart in her bubble",
+          "subject": "vecino2",
+          "camera": "front",
+          "face": "love",
+          "has": [
+            {
+              "thing": "mind bubble f",
+              "owner": "vecino2",
+              "at_s": 0,
+              "of": "heart"
+            }
+          ],
+          "act": {
+            "vecino2": [
+              {
+                "pose": "st_manos_juntas",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "pop",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "El profe dice: ¡qué buen examen!... y su burbuja dice: quiero dormir.",
+      "place": "el salón de clases",
+      "time": "day",
+      "pause": 0.4,
+      "blocking": {
+        "profe": {
+          "at": [
+            0,
+            -2
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "profe"
+          ],
+          "does": "the teacher smiles in front of the board, holding up a graded exam",
+          "subject": "profe",
+          "camera": "wide",
+          "face": "happy",
+          "has": [
+            {
+              "thing": "exam paper",
+              "hold": true,
+              "owner": "profe"
+            }
+          ],
+          "act": {
+            "profe": [
+              {
+                "pose": "hold_up",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "examen",
+          "frame": "medium",
+          "who": [
+            "profe"
+          ],
+          "does": "the teacher proudly shows the exam with a big red 10",
+          "subject": "profe",
+          "camera": "left",
+          "face": "grin",
+          "has": [
+            {
+              "thing": "exam paper",
+              "hold": true,
+              "owner": "profe"
+            }
+          ],
+          "act": {
+            "profe": [
+              {
+                "pose": "hold_up",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "burbuja",
+          "frame": "medium",
+          "who": [
+            "profe"
+          ],
+          "does": "close on the tired teacher, his bubble says I WANT TO SLEEP",
+          "subject": "profe",
+          "camera": "front",
+          "face": "bored",
+          "has": [
+            {
+              "thing": "exam paper",
+              "hold": true,
+              "owner": "profe"
+            },
+            {
+              "thing": "mind bubble b",
+              "owner": "profe",
+              "at_s": 0.2,
+              "text": "QUIERO DORMIR"
+            }
+          ],
+          "act": {
+            "profe": [
+              {
+                "pose": "hold_up",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "ronquido",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Doña Pepa le dice a una mamá: ¡qué bebé tan hermoso!",
+      "place": "la plaza",
+      "pause": 0.2,
+      "blocking": {
+        "pepa": {
+          "at": [
+            -1.8,
+            -1
+          ],
+          "facing": "camera"
+        },
+        "mama": {
+          "at": [
+            1.6,
+            -1.2
+          ],
+          "facing": "camera"
+        },
+        "bebe": {
+          "at": [
+            2.9,
+            -0.8
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "pepa",
+            "mama",
+            "bebe"
+          ],
+          "does": "an old lady leans toward a mom and her baby, hands together",
+          "subject": "pepa",
+          "camera": "front",
+          "face": {
+            "pepa": "grin",
+            "mama": "happy",
+            "bebe": "cute"
+          },
+          "has": [],
+          "act": {
+            "pepa": [
+              {
+                "pose": "st_manos_juntas",
+                "look": "bebe",
+                "on": 0
+              }
+            ],
+            "mama": [
+              {
+                "pose": "hands_on_hips",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "hermoso",
+          "frame": "medium",
+          "who": [
+            "pepa"
+          ],
+          "does": "close on Doña Pepa smiling too hard; her bubble says HE LOOKS LIKE A POTATO",
+          "subject": "pepa",
+          "camera": "front",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "mind bubble b",
+              "owner": "pepa",
+              "at_s": 0.3,
+              "text": "PARECE UNA PAPA"
+            }
+          ],
+          "act": {
+            "pepa": [
+              {
+                "pose": "st_manos_juntas",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "pop",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Aquí nadie puede mentir. Si dices: ¡me encanta tu regalo!...",
+      "place": "la plaza",
+      "pause": 0.5,
+      "blocking": {
+        "amigo": {
+          "at": [
+            0,
+            -1
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "amigo"
+          ],
+          "does": "a boy opens a gift box and smiles a fake smile",
+          "subject": "amigo",
+          "camera": "front",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "sock box",
+              "hold": true,
+              "owner": "amigo"
+            }
+          ],
+          "act": {
+            "amigo": [
+              {
+                "pose": "hold_up",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "papel",
+          "talk": ""
+        },
+        {
+          "on": "regalo",
+          "frame": "medium",
+          "who": [
+            "amigo"
+          ],
+          "does": "inside the box: socks again; his bubble says SOCKS AGAIN",
+          "subject": "amigo",
+          "camera": "left",
+          "face": "frown",
+          "has": [
+            {
+              "thing": "sock box",
+              "hold": true,
+              "owner": "amigo"
+            },
+            {
+              "thing": "mind bubble d",
+              "owner": "amigo",
+              "at_s": 0.2,
+              "text": "CALCETINES OTRA VEZ"
+            }
+          ],
+          "act": {
+            "amigo": [
+              {
+                "pose": "hold_up",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "bruh",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "¿Y yo? Mi burbuja siempre estaba vacía.",
+      "place": "la plaza",
+      "pause": 0.6,
+      "blocking": {
+        "sticky": {
+          "at": [
+            0.5,
+            -1
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "close on Sticky looking up at his empty bubble with three grey dots",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "confused",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_mirar_arriba",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "siempre",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky shrugs, a little sad, the empty bubble over him",
+          "subject": "sticky",
+          "camera": "right",
+          "face": "sad",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "shrug",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "silencio_incomodo",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Pensaba fuerte en pizza: nada. En perritos: nada. En mi crush: nada de nada.",
+      "place": "la casa de Sticky",
+      "time": "day",
+      "pause": 0.4,
+      "blocking": {
+        "sticky": {
+          "at": "center",
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "at home, Sticky squeezes his eyes thinking hard about pizza; the bubble stays empty",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "determined",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_pensar_fuerte",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "tictac",
+          "talk": ""
+        },
+        {
+          "on": "nada",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky opens one eye: the bubble is still empty",
+          "subject": "sticky",
+          "camera": "right",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_mirar_arriba",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "perritos",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky tries again, fists clenched; still empty",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "squint",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_pensar_fuerte",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "crush",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky gives up and drops his arms, the bubble still empty",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "sad",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "slump",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "En la escuela me decían: el cabeza hueca.",
+      "place": "el salón de clases",
+      "pause": 0.4,
+      "blocking": {
+        "comp1": {
+          "at": [
+            -3,
+            1
+          ],
+          "facing": "camera"
+        },
+        "comp2": {
+          "at": [
+            -1.6,
+            1.4
+          ],
+          "facing": "camera"
+        },
+        "sticky": {
+          "at": [
+            2.6,
+            1.2
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "comp1",
+            "comp2",
+            "sticky"
+          ],
+          "does": "two classmates point at Sticky and laugh, their bubbles say HAHA",
+          "subject": "comp1",
+          "camera": "front",
+          "face": {
+            "comp1": "laugh",
+            "comp2": "grin",
+            "sticky": "sad"
+          },
+          "has": [
+            {
+              "thing": "mind bubble c",
+              "owner": "comp1",
+              "at_s": 0,
+              "text": "JAJA"
+            },
+            {
+              "thing": "mind bubble d",
+              "owner": "comp2",
+              "at_s": 0,
+              "text": "JAJA"
+            },
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "comp1": [
+              {
+                "pose": "point_accuse",
+                "look": "sticky",
+                "on": 0
+              },
+              {
+                "on": 0.2,
+                "loop": "st_risa_suave"
+              }
+            ],
+            "comp2": [
+              {
+                "pose": "point_accuse",
+                "look": "sticky",
+                "on": 0
+              }
+            ],
+            "sticky": [
+              {
+                "pose": "hug_self",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "risa_eco",
+          "talk": ""
+        },
+        {
+          "on": "cabeza",
+          "frame": "medium",
+          "who": [
+            "sticky",
+            "comp1"
+          ],
+          "does": "close on Sticky, sad, the empty bubble over his head",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "sad",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_cabeza_baja",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "El doctor me revisó con una lupa y dijo: tu burbuja está sana... solo que no dice nada.",
+      "place": "el consultorio",
+      "time": "day",
+      "pause": 0.5,
+      "blocking": {
+        "doctor": {
+          "at": [
+            -1.6,
+            -0.5
+          ],
+          "facing": "camera"
+        },
+        "sticky": {
+          "at": [
+            1.4,
+            -0.3
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "doctor",
+            "sticky"
+          ],
+          "does": "a doctor in a white coat looks at Sticky's bubble through a giant magnifying glass",
+          "subject": "doctor",
+          "camera": "front",
+          "face": {
+            "doctor": "squint",
+            "sticky": "worried"
+          },
+          "has": [
+            {
+              "thing": "magnifier",
+              "hold": true,
+              "owner": "doctor"
+            },
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "doctor": [
+              {
+                "pose": "st_lupa",
+                "reach": {
+                  "armR": "sticky"
+                },
+                "on": 0
+              }
+            ],
+            "sticky": [
+              {
+                "pose": "st_mirar_arriba",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "lupa",
+          "frame": "medium",
+          "who": [
+            "doctor",
+            "sticky"
+          ],
+          "does": "the doctor peers through the giant magnifying glass at the empty bubble",
+          "subject": "doctor",
+          "camera": "front",
+          "face": {
+            "doctor": "squint",
+            "sticky": "worried"
+          },
+          "has": [
+            {
+              "thing": "magnifier",
+              "hold": true,
+              "owner": "doctor"
+            },
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "doctor": [
+              {
+                "pose": "st_lupa",
+                "reach": {
+                  "armR": "sticky"
+                },
+                "on": 0
+              }
+            ],
+            "sticky": [
+              {
+                "pose": "st_mirar_arriba",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "sana",
+          "frame": "medium",
+          "who": [
+            "doctor"
+          ],
+          "does": "close on the puzzled doctor; his bubble shows question marks",
+          "subject": "doctor",
+          "camera": "front",
+          "face": "confused",
+          "has": [
+            {
+              "thing": "magnifier",
+              "hold": true,
+              "owner": "doctor"
+            },
+            {
+              "thing": "mind bubble b",
+              "owner": "doctor",
+              "at_s": 0.2,
+              "text": "¿?¿?"
+            }
+          ],
+          "act": {
+            "doctor": [
+              {
+                "pose": "think",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "confundido_reverb",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Un día llegó una niña nueva al pueblo: Luna.",
+      "place": "el patio de la escuela",
+      "time": "day",
+      "pause": 0.4,
+      "blocking": {
+        "luna": {
+          "at": [
+            0,
+            -8
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "luna"
+          ],
+          "does": "after a black screen, a new girl with a giant yellow hat walks into the schoolyard",
+          "subject": "luna",
+          "camera": "front",
+          "face": "shy",
+          "has": [
+            {
+              "thing": "black card",
+              "dur": 1.5
+            }
+          ],
+          "move": {
+            "luna": {
+              "to": [
+                0,
+                -1
+              ],
+              "speed": "walk",
+              "facing": "camera"
+            }
+          },
+          "sfx": "transicion",
+          "talk": ""
+        },
+        {
+          "on": "luna",
+          "frame": "medium",
+          "who": [
+            "luna"
+          ],
+          "does": "close on Luna, shy under her giant yellow hat",
+          "subject": "luna",
+          "camera": "front",
+          "face": "worried",
+          "has": [],
+          "blocking": {
+            "luna": {
+              "at": [
+                0,
+                -1
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "luna": [
+              {
+                "pose": "st_gorro",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Luna siempre llevaba un gorro gigante que le tapaba la burbuja.",
+      "place": "el patio de la escuela",
+      "pause": 0.3,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "luna"
+          ],
+          "does": "Luna pulls her giant hat down with both hands, hiding whatever is above her head",
+          "subject": "luna",
+          "camera": "right",
+          "face": "shy",
+          "has": [],
+          "act": {
+            "luna": [
+              {
+                "pose": "st_gorro",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "gigante",
+          "frame": "medium",
+          "who": [
+            "luna"
+          ],
+          "does": "Luna tugs the giant yellow hat even lower",
+          "subject": "luna",
+          "camera": "left",
+          "face": "worried",
+          "has": [],
+          "act": {
+            "luna": [
+              {
+                "pose": "st_gorro",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Nadie se sentaba con ella. Decían que escondía algo malo.",
+      "place": "el patio de la escuela",
+      "pause": 0.6,
+      "blocking": {
+        "luna": {
+          "at": [
+            0,
+            -1
+          ],
+          "pose": "sit",
+          "facing": "camera"
+        },
+        "comp1": {
+          "at": [
+            -5,
+            -4
+          ],
+          "facing": "camera"
+        },
+        "comp2": {
+          "at": [
+            -3.4,
+            -4.6
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "luna"
+          ],
+          "does": "Luna sits alone on a bench in the schoolyard",
+          "subject": "luna",
+          "camera": "wide",
+          "face": "sad",
+          "has": [],
+          "act": {
+            "luna": [
+              {
+                "pose": "st_cabeza_baja",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "algo",
+          "frame": "medium",
+          "who": [
+            "comp1",
+            "comp2"
+          ],
+          "does": "two classmates whisper, their bubbles say WHAT IS SHE HIDING?",
+          "subject": "comp1",
+          "camera": "front",
+          "face": {
+            "comp1": "smirk",
+            "comp2": "squint"
+          },
+          "has": [
+            {
+              "thing": "mind bubble c",
+              "owner": "comp1",
+              "at_s": 0,
+              "text": "¿QUÉ ESCONDE?"
+            },
+            {
+              "thing": "mind bubble d",
+              "owner": "comp2",
+              "at_s": 0,
+              "text": "¿QUÉ ESCONDE?"
+            }
+          ],
+          "act": {
+            "comp1": [
+              {
+                "pose": "st_cuchichear",
+                "on": 0
+              }
+            ],
+            "comp2": [
+              {
+                "pose": "arms_crossed",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "En el recreo, el viento le voló el gorro... y todos vieron su burbuja.",
+      "place": "el patio de la escuela",
+      "pause": 0.8,
+      "blocking": {
+        "luna2": {
+          "at": [
+            0,
+            -1
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "luna2"
+          ],
+          "does": "the wind blows Luna's giant yellow hat off her head",
+          "subject": "luna2",
+          "camera": "front",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "flying hat",
+              "owner": "luna2",
+              "at_s": 0.4
+            }
+          ],
+          "act": {
+            "luna2": [
+              {
+                "pose": "shock",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "viento",
+          "talk": ""
+        },
+        {
+          "on": "todos",
+          "frame": "medium",
+          "who": [
+            "luna2"
+          ],
+          "does": "close on Luna; her bubble appears: I WISH SOMEONE WOULD TALK TO ME",
+          "subject": "luna2",
+          "camera": "front",
+          "face": "cry",
+          "has": [
+            {
+              "thing": "mind bubble e",
+              "owner": "luna2",
+              "at_s": 0.3,
+              "text": "OJALÁ ALGUIEN ME HABLE"
+            }
+          ],
+          "act": {
+            "luna2": [
+              {
+                "pose": "hug_self",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "corte_seco",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Todos se quedaron callados. Nadie se movió.",
+      "place": "el patio de la escuela",
+      "pause": 0.6,
+      "blocking": {
+        "comp1": {
+          "at": [
+            -5,
+            -4
+          ],
+          "facing": "camera"
+        },
+        "comp2": {
+          "at": [
+            -3.4,
+            -4.6
+          ],
+          "facing": "camera"
+        },
+        "sticky": {
+          "at": [
+            6,
+            6
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "luna2",
+            "comp1",
+            "comp2"
+          ],
+          "does": "everyone freezes and stares at Luna; she looks down",
+          "subject": "luna2",
+          "camera": "wide",
+          "face": {
+            "luna2": "sad",
+            "comp1": "oh",
+            "comp2": "oh"
+          },
+          "has": [
+            {
+              "thing": "mind bubble e",
+              "owner": "luna2",
+              "at_s": 0,
+              "text": "OJALÁ ALGUIEN ME HABLE"
+            }
+          ],
+          "act": {
+            "luna2": [
+              {
+                "pose": "st_cabeza_baja",
+                "on": 0
+              }
+            ],
+            "comp1": [
+              {
+                "pose": "hands_on_head",
+                "on": 0
+              }
+            ],
+            "comp2": [
+              {
+                "pose": "clutch",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "silencio_incomodo2",
+          "talk": ""
+        },
+        {
+          "on": "nadie",
+          "frame": "medium",
+          "who": [
+            "luna2"
+          ],
+          "does": "close on Luna looking down, her sad bubble over her head",
+          "subject": "luna2",
+          "camera": "front",
+          "face": "sad",
+          "has": [
+            {
+              "thing": "mind bubble e",
+              "owner": "luna2",
+              "at_s": 0,
+              "text": "OJALÁ ALGUIEN ME HABLE"
+            }
+          ],
+          "act": {
+            "luna2": [
+              {
+                "pose": "st_cabeza_baja",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Yo caminé hasta ella, le devolví su gorro... y le dije: hola.",
+      "place": "el patio de la escuela",
+      "pause": 0.4,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky",
+            "luna2"
+          ],
+          "does": "Sticky walks toward Luna holding her yellow hat",
+          "subject": "sticky",
+          "camera": "front",
+          "face": {
+            "sticky": "smile",
+            "luna2": "sad"
+          },
+          "has": [
+            {
+              "thing": "yellow beanie",
+              "hold": true,
+              "owner": "sticky"
+            },
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                1.8,
+                -0.6
+              ],
+              "speed": "walk",
+              "facing": "camera"
+            }
+          },
+          "sfx": "pasos",
+          "talk": ""
+        },
+        {
+          "on": "hola",
+          "frame": "medium",
+          "who": [
+            "sticky",
+            "luna2"
+          ],
+          "does": "Sticky hands Luna her hat and says hello",
+          "subject": "sticky",
+          "camera": "front",
+          "face": {
+            "sticky": "happy",
+            "luna2": "oh"
+          },
+          "has": [
+            {
+              "thing": "yellow beanie",
+              "hold": true,
+              "owner": "sticky"
+            },
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                1.8,
+                -0.6
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "give",
+                "reach": {
+                  "armR": "luna2"
+                },
+                "on": 0
+              }
+            ],
+            "luna2": [
+              {
+                "pose": "st_recibir",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Y entonces, por primera vez en mi vida... mi burbuja se encendió.",
+      "place": "el patio de la escuela",
+      "pause": 0.6,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "close on Sticky: his empty bubble starts to glow",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "oh",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "empty": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_mirar_arriba",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "riser",
+          "talk": ""
+        },
+        {
+          "on": "burbuja",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky's bubble lights up and says HELLO!",
+          "subject": "sticky",
+          "camera": "right",
+          "face": "grin",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0.1,
+              "text": "¡HOLA!",
+              "lit": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "arms_up",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "revelacion",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Luna se rio. Su burbuja dijo: un amigo. Y la mía dijo: una amiga.",
+      "place": "el patio de la escuela",
+      "pause": 0.6,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "luna2",
+            "sticky"
+          ],
+          "does": "Luna laughs; her bubble says A FRIEND",
+          "subject": "luna2",
+          "camera": "front",
+          "face": "laugh",
+          "has": [
+            {
+              "thing": "mind bubble e",
+              "owner": "luna2",
+              "at_s": 0.6,
+              "text": "UN AMIGO"
+            }
+          ],
+          "act": {
+            "luna2": [
+              {
+                "pose": "st_manos_juntas",
+                "on": 0
+              },
+              {
+                "on": 0.2,
+                "loop": "st_risa_suave"
+              }
+            ]
+          },
+          "sfx": "pop",
+          "talk": ""
+        },
+        {
+          "on": "dijo",
+          "frame": "medium",
+          "who": [
+            "luna2"
+          ],
+          "does": "Luna's bubble says A FRIEND, she covers her smile",
+          "subject": "luna2",
+          "camera": "left",
+          "face": "happy",
+          "has": [
+            {
+              "thing": "mind bubble e",
+              "owner": "luna2",
+              "at_s": 0,
+              "text": "UN AMIGO"
+            }
+          ],
+          "act": {
+            "luna2": [
+              {
+                "pose": "st_manos_juntas",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "y",
+          "frame": "wide",
+          "who": [
+            "sticky",
+            "luna2"
+          ],
+          "does": "Sticky and Luna side by side, two glowing bubbles: A FRIEND and A FRIEND",
+          "subject": "sticky",
+          "camera": "front",
+          "face": {
+            "sticky": "happy",
+            "luna2": "happy"
+          },
+          "has": [
+            {
+              "thing": "mind bubble e",
+              "owner": "luna2",
+              "at_s": 0,
+              "text": "UN AMIGO"
+            },
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0.4,
+              "text": "UNA AMIGA",
+              "lit": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "wave",
+                "on": 0
+              }
+            ],
+            "luna2": [
+              {
+                "pose": "wave",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "awww",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Ese día entendí que mi burbuja no estaba vacía: estaba esperando algo que valiera la pena decir.",
+      "place": "la plaza al atardecer",
+      "time": "evening",
+      "pause": 0.5,
+      "blocking": {
+        "sticky": {
+          "at": [
+            -0.8,
+            -7
+          ]
+        },
+        "luna2": {
+          "at": [
+            1.6,
+            -7.2
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky",
+            "luna2"
+          ],
+          "does": "at sunset, Sticky and Luna walk toward the camera through the square",
+          "subject": "sticky",
+          "camera": "front",
+          "face": {
+            "sticky": "happy",
+            "luna2": "smile"
+          },
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "of": "smile"
+            },
+            {
+              "thing": "mind bubble e",
+              "owner": "luna2",
+              "at_s": 0,
+              "of": "smile"
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                -0.8,
+                -1
+              ],
+              "speed": "walk",
+              "facing": "camera"
+            },
+            "luna2": {
+              "to": [
+                1.6,
+                -1.2
+              ],
+              "speed": "walk",
+              "facing": "camera"
+            }
+          },
+          "sfx": "campana",
+          "talk": ""
+        },
+        {
+          "on": "estaba",
+          "frame": "medium",
+          "who": [
+            "luna2"
+          ],
+          "does": "Luna smiles at Sticky in the sunset, a smile in her bubble",
+          "subject": "luna2",
+          "camera": "front",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "mind bubble e",
+              "owner": "luna2",
+              "at_s": 0,
+              "of": "smile"
+            }
+          ],
+          "blocking": {
+            "luna2": {
+              "at": [
+                1.6,
+                -1.2
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "luna2": [
+              {
+                "pose": "wave",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "esperando",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "close on Sticky smiling, his bubble glowing with a smile",
+          "subject": "sticky",
+          "camera": "left",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "of": "smile"
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                -0.8,
+                -1
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_manos_juntas",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "Ahora piensa en alguien que nunca habla en tu salón... ¿y si su burbuja dice lo mismo que la de Luna?",
+      "place": "el salón de clases",
+      "pause": 0.4,
+      "blocking": {
+        "sticky": {
+          "at": [
+            1.5,
+            0.5
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "the empty classroom; Sticky stands by an empty desk",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "of": "question"
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "think",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "habla",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky looks at the empty desk, thinking",
+          "subject": "sticky",
+          "camera": "right",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "of": "question"
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "think",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "burbuja",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky looks straight at the camera",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "mind bubble",
+              "owner": "sticky",
+              "at_s": 0,
+              "of": "heart"
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "point_accuse",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "latido",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    },
+    {
+      "line": "El comentario más creativo... ¡sale como personaje en el próximo capítulo!",
+      "place": "la plaza",
+      "speed": 1.15,
+      "blocking": {
+        "vecino1": {
+          "at": [
+            -1,
+            0
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "vecino1"
+          ],
+          "does": "a villager looks straight at the camera and points up",
+          "subject": "vecino1",
+          "camera": "front",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
+            }
+          ],
+          "act": {
+            "vecino1": [
+              {
+                "pose": "point_accuse",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "sale",
+          "frame": "medium",
+          "who": [
+            "vecino1"
+          ],
+          "does": "the villager cheers at the camera",
+          "subject": "vecino1",
+          "camera": "front",
+          "face": "happy",
+          "has": [
+            {
+              "thing": "question marks"
+            },
+            {
+              "thing": "comment counter",
+              "to": 1500,
+              "label": "comentarios"
+            }
+          ],
+          "act": {
+            "vecino1": [
+              {
+                "pose": "arms_up",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "ting",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo7",
+      "take": false
+    }
+  ],
+  "caption": {
+    "words": 3,
+    "keyColors": [
+      "#ffd21f"
+    ],
+    "keyCase": "lower",
+    "y": 0.72,
+    "margin": 0.12
+  }
+}

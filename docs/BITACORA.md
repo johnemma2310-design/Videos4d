@@ -5,6 +5,22 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-02: Capítulo 7 — EN ESTE MUNDO, TODOS PUEDEN VER LO QUE PIENSAS!!! (87.5 s)
+- El dueño pidió otro Short "como los de Gelo, siempre como referencia, por la viralidad". Se revisó su canal en el
+  navegador: lo más visto (40M "tu hijo nace maldito", 30M "reloj en el pecho", 16M "aquí nadie se baña") comparte una
+  regla visible sobre el cuerpo, ejemplos graciosos, giro emocional, primeros planos y pantallas negras en los saltos.
+- Guion propio aprobado por el dueño: `docs/guiones/capitulo7.md` (burbujas de pensamiento; la de Sticky vacía hasta que
+  le dice "hola" a Luna, la niña nueva del gorro amarillo). Generador: `roblox-shorts-personajes/hacer_cap7.py`.
+- Piezas nuevas: `mind-bubble` (+ copias b-f; texto, dibujo, vacía con puntitos, `lit` que se enciende), `black-card`,
+  `flying-hat`, `magnifier`, `sock-box`, `exam-paper`, `yellow-beanie`. Luna con gorro y sin gorro son dos actores con la
+  misma cara fijada (`"face": "side-cute"`) y el mismo pelo.
+- Música: el script arma `audio/local/musica/cap7_mezcla.mp3` con ffmpeg (storytime_podcast → cruce a piano_emotivo
+  justo en la línea del viento, leído de voice/timing.json).
+- QA: PASS (1080x1920, 87.47 s, -14.3 LUFS, pico -1.4 dB).
+- Lecciones: `world:campus` y `world:park` no tienen banca como marca (`"pieces"` no la agrega en exteriores); `"pose":
+  "sit"` en una coordenada trae una silla. `slouchy` no se ve con pelo largo; `beanie` sí. Las palabras de corte con
+  tilde (bebé, decían, encendió, mía) se cambian por otras de la frase.
+
 ## 2026-12-01: Capítulo 6 — EN ESTE MUNDO, UN NÚMERO SOBRE TU CABEZA DICE CUÁNTAS PERSONAS TE EXTRAÑAN!!! (111.8 s)
 - Al dueño no le gustó el Cap. 5 ("no tiene sentido, las animaciones no me gustan") y pidió que Claude escriba el guion
   con el estilo de Gelo (Short de referencia: "EN ESTE MUNDO, UN NÚMERO TE DICE DÓNDE ESTÁ TU ALMA GEMELA!!!", 136 s).
