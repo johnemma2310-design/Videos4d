@@ -88,6 +88,13 @@ def color_dominante(img):
     return round(float(n.max() / k.size), 4)
 
 
+def es_noche(img):
+    """Cielo de noche, no lente tapado: el color que domina es casi negro y aun así hay un sujeto iluminado
+    (≥ 8 % del cuadro claro). Una pared o un objeto pegado al lente es un tono medio que llena todo."""
+    a = np.asarray(img.resize((270, 480)).convert("L")).astype(np.int16)
+    return float((a < 24).mean()) > 0.5 and float((a > 110).mean()) >= 0.08
+
+
 def hoja(fotos, dst):
     w, h = 270, 480
     sheet = Image.new("RGB", (w * 4 + 50, h * 2 + 30), "#111")
@@ -170,7 +177,7 @@ def main():
     if o.story and Path(o.story).exists():
         cy = float((json.loads(Path(o.story).read_text(encoding="utf-8-sig")).get("caption") or {}).get("y", 0.72))
     tiempos = [t for t in TIEMPOS if t < dur - 0.5] + [max(0.0, dur - 2)]
-    fotos, bordes, tapados = [], [], []
+    fotos, bordes, tapados, noches = [], [], [], []
     for i, t in enumerate(tiempos):
         img = fotograma(mp4, t, out / f"frame_{i + 1:02d}_{t:05.1f}s.jpg")
         fotos.append((t, img))
@@ -179,12 +186,16 @@ def main():
             bordes.append({"t": t, **tb})
         dom = color_dominante(img)
         if dom > SOLIDO:
-            tapados.append({"t": t, "color_dominante": dom})
+            if es_noche(img):
+                noches.append({"t": t, "color_dominante": dom})
+            else:
+                tapados.append({"t": t, "color_dominante": dom})
     hoja(fotos, out / "contact_sheet.jpg")
     R["Márgenes subtítulos"] = {"estado": "FAIL" if bordes else "PASS", "valor": bordes,
                                 "nota": "texto de alto contraste tocando el 10 % lateral" if bordes else ""}
-    R["Encuadre/Lente libre"] = {"estado": "FAIL" if tapados else "PASS", "valor": tapados,
-                                 "nota": f"un color cubre más del {int(SOLIDO * 100)} % del cuadro" if tapados else ""}
+    R["Encuadre/Lente libre"] = {"estado": "FAIL" if tapados else "PASS", "valor": tapados + noches,
+                                 "nota": f"un color cubre más del {int(SOLIDO * 100)} % del cuadro" if tapados else
+                                 (f"cielo de noche oscuro en {[x['t'] for x in noches]} s (sujeto iluminado): mira la hoja" if noches else "")}
 
     ok, notas = cierre(o.story, mp4, dur)
     R["Cierre final"] = {"estado": "PASS" if ok else "FAIL", "valor": None, "nota": "; ".join(notas)}

@@ -19,13 +19,21 @@ dirigir es nuestra. Ejemplo completo: `roblox-shorts-personajes/hacer_cap3.py` (
 ## 2. Cámara abierta y calmada (que se vea el ambiente)
 - `"taste": {"camera": {"shake": 0, "push": 0.2, "lens": 0.82}, "pace": {"shot": 2.4, "gap": 1.0, "hold": 2.5}}`:
   lente más abierto, sin temblor ni inclinación, empuje lento y suave, planos de ~2 s.
-- Mayoría de planos `wide`; `medium` solo para el detalle (reloj, objeto en la mano). **Nunca `face` ni `low`.**
+- Planos `wide` para ubicar y `medium` para el detalle (reloj, objeto en la mano). Nunca `low`. (`face` sí, ver §2b.)
 - Para que el planificador no rechace: no más de 2 `wide` seguidos ni 4 `medium` seguidos (alternar).
 - Objetos clave en **inserto** (`"subject": "<cosa>"`, `"who": []`), con el personaje cerca haciendo la acción.
 - Personaje mirando una pared: no pedir cámara de frente (se mete en la pared); usar el inserto de la pared o un plano
   general desde atrás.
 - Dos personajes en un mostrador o mesa: lado a lado mirando a cámara, no frente a frente (uno queda de espaldas).
 - Un contador en pantalla que acompaña toda la historia (el reloj de la esquina en el Capítulo 3).
+
+## 2b. Look más parecido a Gelo (desde el Capítulo 8, reemplaza lo de "nunca `face`")
+- `"taste": {"camera": {"shake": 0, "push": 0.25, "lens": 1.0}, "look": {"saturation": 1.12, "contrast": 1.03}, ...}`:
+  lente un poco más cerrado (caras más grandes, fondo comprimido) y colores más vivos. La saturación va en `taste.look`
+  (en `taste.camera` el planificador la rechaza).
+- ~35-40 % de las tomas en `face` (primer plano) para las reacciones: el motor desenfoca solo el fondo cuando la cámara
+  está a menos de 17 studs de la cara (`direct.js`, `FK_SOFTBG`). Alternar `face` → `medium`/`wide`, nunca tres `face` seguidos.
+- La llegada a cada lugar sigue empezando en `wide`. Pantalla negra (`black card`) en los saltos de tiempo.
 
 ## 3. Ritmo con suspenso
 - Partir el guion en tramos y poner `"pause"` (0.35–1.4 s) antes de cada giro; 75–95 s si la historia lo pide.

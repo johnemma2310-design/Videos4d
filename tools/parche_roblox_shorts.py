@@ -11,6 +11,7 @@ Qué hace:
    para usarlos con d.sfx("nombre") o en beat.sfx.
 13. render.mjs corre tools/qa_check.py al terminar cada video completo (QA obligatorio antes de publicar).
 14. plan-scene.mjs: las piezas de pantalla respetan su "owner" (antes se dibujaban sobre el personaje principal de la toma).
+15. director.js: noche más clara, estilo Gelo (el filtro de noche baja de 0.8 a 0.45; la plaza de noche quedaba casi negra).
 4. Copia la biblioteca: música de assets/musica -> audio/local/musica (normalizada a -14 LUFS) y efectos 🟢/🟡 de
    assets/sfx_drive -> audio/local/sfx (wav, pico a -1 dBFS). Los 🔴 del catálogo no se copian.
 """
@@ -140,6 +141,11 @@ const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }""",
            "...here.filter((t) => t.once).map((t) => ({ ...t, owner }))]",
            "...here.filter((t) => t.once).map((t) => ({ ...t, owner: t.opts?.owner ?? owner /* stick3DD: owner de pantalla */ }))]",
            "stick3DD: owner de pantalla")
+    print("15. noche más clara (filtro de noche 0.45 en vez de 0.8)")
+    parche("lib/blocky/director.js",
+           "env.state.tone = 'night'; env.state.toneAmount = 0.8 }",
+           "env.state.tone = 'night'; env.state.toneAmount = 0.45 /* stick3DD: noche clara */ }",
+           "stick3DD: noche clara")
     print("4. biblioteca local")
     mus, sfx = RS / "audio" / "local" / "musica", RS / "audio" / "local" / "sfx"
     mus.mkdir(parents=True, exist_ok=True); sfx.mkdir(parents=True, exist_ok=True)

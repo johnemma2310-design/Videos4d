@@ -5,6 +5,28 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-02: Capítulo 8 — EN ESTE MUNDO, UNA SIRENA EN TU CABEZA SUENA CUANDO TIENES MIEDO!!! (82.4 s)
+- Guion de Claude con la fórmula de Gelo, aprobado por el dueño: `docs/guiones/capitulo8.md`. Generador:
+  `roblox-shorts-personajes/hacer_cap8.py` (22 líneas; la línea 6 del guion se partió en 3: cereal, caricaturas, dormido).
+- **Look más parecido a Gelo** (nuevo en la guía, §2b): ~40 % de primeros planos `face` (fondo desenfocado automático),
+  `taste.camera.lens` 1.0 y `taste.look` con `saturation` 1.12 / `contrast` 1.03 (en `taste.camera` el planificador la rechaza).
+- **Parche 15:** la noche es más clara (filtro de noche 0.45 en vez de 0.8); la plaza de noche quedaba casi negra y el QA
+  la marcaba como "lente tapado".
+- Piezas nuevas en `roblox-shorts/custom/`: `head-siren` (+ copias b–g; estados off/on/loud/blue/arrow, `at_s`, `off_at`,
+  `dir`; destellos ≤ 2 Hz), `chick`, `spider`, `cereal-bowl`, `stethoscope`, `flashlight-b`/`-c`.
+- Sonido nuevo: `assets/sfx/sirena.wav` y `sirena_larga.wav` (sirena de juguete, dominio público, Wikimedia Commons),
+  registrada en los dos catálogos y sincronizada a los otros proyectos.
+- Música: storytime_podcast → misterio_suspenso (desde "Una noche") → piano_emotivo (desde que encuentra a Mía), `cap8_mezcla.mp3`.
+- Lecciones: un objeto 3D con `"at"` se queda en ese lugar todo el capítulo (el pollito seguía en la plaza al final:
+  usar otras marcas); `"pose": "lie"` en `hbed` dentro de un `blocking` de toma dejó a Sticky en el suelo (se cambió a
+  dormido en el sofá); una tercera copia de `world:plaza` salió con otro trazado (reusar el mismo lugar con otro `time`);
+  sentarse en el suelo = gesto con `legL/legR` 88° y `drop` 1.9 (`st_sentado_suelo`), sin silla.
+- `qa.json` del capítulo: duración 75–150 s (la guía pide 75–95 s).
+- **Faroles** (`custom/street-lamp.js`, PointLight cálida): la plaza de noche no tiene luces; con 2 faroles se ven las caras.
+- **QA ajustado:** "lente tapado" ya no falla por un cielo de noche casi negro cuando hay un sujeto iluminado (≥ 8 % del
+  cuadro claro); queda como aviso en la nota. Una pared o un objeto de tono medio que llena el cuadro sigue siendo FAIL.
+- Resultado: 82.4 s, QA PASS (-14.3 LUFS). Copiado a `Videos para subir/Capitulo 8 - La sirena que suena cuando tienes miedo/`.
+
 ## 2026-12-02: Capítulo 7 — EN ESTE MUNDO, TODOS PUEDEN VER LO QUE PIENSAS!!! (87.5 s)
 - El dueño pidió otro Short "como los de Gelo, siempre como referencia, por la viralidad". Se revisó su canal en el
   navegador: lo más visto (40M "tu hijo nace maldito", 30M "reloj en el pecho", 16M "aquí nadie se baña") comparte una

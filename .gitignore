@@ -85,3 +85,17 @@ roblox-shorts/done/**/*.mp3
 
 # QA de videos (fotogramas y reporte; se regeneran con tools/qa_check.py)
 qa_frames/
+!roblox-shorts/custom/head-siren.js
+!roblox-shorts/custom/head-siren-b.js
+!roblox-shorts/custom/head-siren-c.js
+!roblox-shorts/custom/head-siren-d.js
+!roblox-shorts/custom/head-siren-e.js
+!roblox-shorts/custom/head-siren-f.js
+!roblox-shorts/custom/head-siren-g.js
+!roblox-shorts/custom/chick.js
+!roblox-shorts/custom/spider.js
+!roblox-shorts/custom/cereal-bowl.js
+!roblox-shorts/custom/stethoscope.js
+!roblox-shorts/custom/flashlight-b.js
+!roblox-shorts/custom/flashlight-c.js
+!roblox-shorts/custom/street-lamp.js
