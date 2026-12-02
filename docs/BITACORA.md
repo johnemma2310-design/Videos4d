@@ -25,6 +25,10 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 - **Faroles** (`custom/street-lamp.js`, PointLight cálida): la plaza de noche no tiene luces; con 2 faroles se ven las caras.
 - **QA ajustado:** "lente tapado" ya no falla por un cielo de noche casi negro cuando hay un sujeto iluminado (≥ 8 % del
   cuadro claro); queda como aviso en la nota. Una pared o un objeto de tono medio que llena el cuadro sigue siendo FAIL.
+- **v2 (pedido del dueño: la sirena duraba mucho y sonaba más fuerte que la voz):** `sirena.wav` recortada a 1.1 s y
+  `sirena_larga.wav` a 2.2 s; **parche 16:** `"sfx_gain"` en una toma ajusta el volumen de su efecto (la mezcla nivela por
+  pico, y un sonido continuo como la sirena sonaba al nivel de la voz). Las sirenas van con `sfx_gain: -12`.
+  Regla: efectos continuos (sirena, alarma, zumbido) siempre cortos (≤ 1.5 s) y con `sfx_gain` -10 a -12.
 - Resultado: 82.4 s, QA PASS (-14.3 LUFS). Copiado a `Videos para subir/Capitulo 8 - La sirena que suena cuando tienes miedo/`.
 
 ## 2026-12-02: Capítulo 7 — EN ESTE MUNDO, TODOS PUEDEN VER LO QUE PIENSAS!!! (87.5 s)

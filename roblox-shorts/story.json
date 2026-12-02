@@ -520,6 +520,7 @@
             ]
           },
           "sfx": "sirena",
+          "sfx_gain": -12,
           "talk": ""
         }
       ],
@@ -612,6 +613,7 @@
             ]
           },
           "sfx": "sirena",
+          "sfx_gain": -12,
           "talk": ""
         }
       ],
@@ -702,6 +704,7 @@
             ]
           },
           "sfx": "sirena",
+          "sfx_gain": -12,
           "talk": ""
         }
       ],
@@ -801,6 +804,7 @@
             ]
           },
           "sfx": "sirena",
+          "sfx_gain": -12,
           "talk": ""
         }
       ],
@@ -852,6 +856,7 @@
             ]
           },
           "sfx": "sirena",
+          "sfx_gain": -12,
           "talk": ""
         },
         {
@@ -933,6 +938,7 @@
             ]
           },
           "sfx": "sirena",
+          "sfx_gain": -12,
           "talk": ""
         }
       ],
@@ -1622,6 +1628,7 @@
             ]
           },
           "sfx": "sirena_larga",
+          "sfx_gain": -12,
           "talk": ""
         },
         {

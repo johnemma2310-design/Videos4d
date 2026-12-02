@@ -11,6 +11,8 @@ Qué hace:
    para usarlos con d.sfx("nombre") o en beat.sfx.
 13. render.mjs corre tools/qa_check.py al terminar cada video completo (QA obligatorio antes de publicar).
 14. plan-scene.mjs: las piezas de pantalla respetan su "owner" (antes se dibujaban sobre el personaje principal de la toma).
+16. director.js: "sfx_gain" en una toma ajusta el volumen de su efecto (p. ej. -12 para una sirena continua, que con el
+    nivel por pico sonaba más fuerte que la voz).
 15. director.js: noche más clara, estilo Gelo (el filtro de noche baja de 0.8 a 0.45; la plaza de noche quedaba casi negra).
 4. Copia la biblioteca: música de assets/musica -> audio/local/musica (normalizada a -14 LUFS) y efectos 🟢/🟡 de
    assets/sfx_drive -> audio/local/sfx (wav, pico a -1 dBFS). Los 🔴 del catálogo no se copian.
@@ -146,6 +148,15 @@ const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }""",
            "env.state.tone = 'night'; env.state.toneAmount = 0.8 }",
            "env.state.tone = 'night'; env.state.toneAmount = 0.45 /* stick3DD: noche clara */ }",
            "stick3DD: noche clara")
+    print("16. \"sfx_gain\" por toma (efectos continuos más bajos)")
+    parche("lib/blocky/director.js",
+           "d.sfx(sh.sfx, d.t0 + 0.04, { gain: sh.sfx === 'hit' || sh.sfx === 'snap' ? 0 : -2 })",
+           "d.sfx(sh.sfx, d.t0 + 0.04, { gain: sh.sfx_gain ?? (sh.sfx === 'hit' || sh.sfx === 'snap' ? 0 : -2) /* stick3DD: sfx_gain */ })",
+           "stick3DD: sfx_gain")
+    parche("plan-scene.mjs",
+           "        if (S.sfx && !SFX_NAMES.includes(S.sfx)) fail(",
+           "        if (s.sfx_gain != null) S.sfx_gain = s.sfx_gain   // stick3DD: sfx_gain plan\n        if (S.sfx && !SFX_NAMES.includes(S.sfx)) fail(",
+           "stick3DD: sfx_gain plan")
     print("4. biblioteca local")
     mus, sfx = RS / "audio" / "local" / "musica", RS / "audio" / "local" / "sfx"
     mus.mkdir(parents=True, exist_ok=True); sfx.mkdir(parents=True, exist_ok=True)

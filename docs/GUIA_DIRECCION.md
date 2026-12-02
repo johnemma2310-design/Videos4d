@@ -59,6 +59,10 @@ dirigir es nuestra. Ejemplo completo: `roblox-shorts-personajes/hacer_cap3.py` (
 - **Gorros sobre pelo:** `beanie`/`slouchy` encima de pelo largo lo atraviesan. Quien lleva gorro va con
   `"hair": {"style": "none"}`; si se lo quitan, es otro actor con la misma `"face"` fijada y su pelo.
 
+## 3d. Efectos continuos (desde el Capítulo 8 v2)
+- La mezcla nivela cada efecto por su pico: un sonido continuo (sirena, alarma, zumbido) suena tan fuerte como la voz.
+  Usarlos cortos (≤ 1.5 s) y con `"sfx_gain": -12` en la toma (parche 16).
+
 ## 4. Lo que no cambia
 Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, SFX reales de `assets/`, mezcla a
 -14 LUFS, cierre fijo con `???` y contador, salida en `Videos para subir`.

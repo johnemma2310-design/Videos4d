@@ -86,7 +86,7 @@ Licencia de Pixabay: gratis, también para videos monetizados, **sin obligación
 | transicion.wav | whoosh corto para cortes de escena | `tools/make_sfx.py` | propia, libre |
 | triste.wav | trombón triste "wah wah waaah" | `tools/make_sfx.py` | propia, libre |
 | viento.wav | viento, ambiente exterior | `tools/make_sfx.py` | propia, libre |
-| sirena.wav | sirena de juguete (2.4 s), alarma cómica, "suena cuando tiene miedo" | Wikimedia Commons · stephan · [Toy siren alarm](https://commons.wikimedia.org/wiki/File:Toy_siren_alarm.ogg), recortada y normalizada | dominio público |\n| sirena_larga.wav | la misma sirena, 5 s, para el clímax | igual que sirena.wav | dominio público |
+| sirena.wav | sirena de juguete (1.1 s), alarma cómica, "suena cuando tiene miedo" | Wikimedia Commons · stephan · [Toy siren alarm](https://commons.wikimedia.org/wiki/File:Toy_siren_alarm.ogg), recortada y normalizada | dominio público |\n| sirena_larga.wav | la misma sirena, 2.2 s, para el clímax | igual que sirena.wav | dominio público |
 | whoosh.wav | movimiento rápido, transición | `tools/make_sfx.py` | propia, libre |
 
 ## Efectos de Drive (`sfx_drive/`)
