@@ -77,6 +77,15 @@ dirigir es nuestra. Ejemplo completo: `roblox-shorts-personajes/hacer_cap3.py` (
 Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, SFX reales de `assets/`, mezcla a
 -14 LUFS, cierre fijo con `???` y contador, salida en `Videos para subir`.
 
+## 5. Motor de cine (Capítulo 10)
+- **Formato vertical con un monstruo enorme:** la cara gigante arriba y la de Sticky abajo, nunca una al lado de la otra (no caben).
+  Subtítulo al 69 %: la cara de Sticky va más arriba de esa altura.
+- Ritmo de la referencia: ~2 s por toma, alternando vista aérea → contrapicado → lateral → dos caras → primerísimo plano.
+- La cámara va dentro de la calle (|x| ≤ 11); más afuera se mete en los árboles.
+- Luz de la cara de noche: `S.frente = [x, y, z, 9]`. Con 60 se quema.
+- Terror = calma: el monstruo se mueve despacio, a plena luz del día, y la gente finge una sonrisa (`cara(c, 'falsa')`).
+- Las caras del kit se ven raras con las gafas de Sticky; usar siempre `cine/caras.js`.
+
 ## Referencia de estilo (solo estilo, nunca copiar)
 Canales de historias en mundo de bloques (p. ej. GELO): personajes siempre haciendo algo, la cámara los sigue al caminar,
 planos generales del lugar, un contador en pantalla. Nunca copiar sus personajes, títulos ni historias.

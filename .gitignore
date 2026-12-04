@@ -32,7 +32,7 @@ roblox-shorts/*
 !roblox-shorts/scenes/
 !roblox-shorts/done/
 !roblox-shorts/custom/
-roblox-shorts/custom/*
+!roblox-shorts/cine/
 !roblox-shorts/custom/hotel-door.js
 !roblox-shorts/custom/bath-door.js
 !roblox-shorts/custom/haunted-tv.js

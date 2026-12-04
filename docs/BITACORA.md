@@ -5,6 +5,15 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-04: Capítulo 10 (terror) — guion, motor de cine y escena de prueba — pendiente de aprobación
+- El dueño pidió un Short de terror igual al de https://www.youtube.com/shorts/DR5lWsiVR1g y autorizó mejorar el motor. Se tomó la
+  fórmula, la cámara y la luz; el monstruo (El Relojero), la regla y la historia son originales. Guion: `docs/guiones/capitulo10.md`.
+- **Motor de cine nuevo** en `roblox-shorts/cine/` (ver CLAUDE.md y la guía §5). Escena de prueba de 15.5 s: las 5 primeras líneas.
+- **Biblioteca de assets** (pedida por el dueño): `python tools/guardar_assets.py` y `docs/CATALOGO_ASSETS.md`. Ahora git guarda
+  todas las piezas de `roblox-shorts/custom/`.
+- El QA de la prueba marca FAIL en duración y cierre, porque es solo la apertura; audio, márgenes y encuadre pasan.
+- **Pendiente:** aprobación del guion y del look; luego, las tomas de las líneas 6-26, la ficha del CEO y la entrega.
+
 ## 2026-12-04: Capítulo 9 — AQUÍ NADIE BOSTEZA!!! (producción, 96.6 s)
 - Guion aprobado. Generador: `roblox-shorts-personajes/hacer_cap9.py` (28 líneas, 52 tomas). Historia en `done/capitulo9/`.
 - Primer render: QA PASS. Se corrigió después: 6 memes → 3, la boca del gigante no se movía, y el globo `???` tapaba la cara.

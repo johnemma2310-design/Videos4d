@@ -1,0 +1,1650 @@
+{
+ "personajes": {
+  "sticky": {
+   "character": "sticky",
+   "why": "el protagonista del canal, que cuenta lo que le pasó",
+   "capitulo": "capitulo2"
+  },
+  "bruno": {
+   "preset": "chef",
+   "wear": [
+    "moustache"
+   ],
+   "why": "Chef Bruno, el dueño del restaurante que atrapa a sus clientes",
+   "capitulo": "capitulo2"
+  },
+  "vecino": {
+   "preset": "businessman",
+   "why": "el cliente de la mesa de al lado que le advierte en secreto",
+   "capitulo": "capitulo2"
+  },
+  "cliente1": {
+   "preset": "cozy girl",
+   "why": "una clienta atrapada en su silla",
+   "capitulo": "capitulo2"
+  },
+  "cliente2": {
+   "preset": "flannel dad",
+   "why": "un cliente atrapado que pide ayuda con los ojos",
+   "capitulo": "capitulo2"
+  },
+  "aldeano": {
+   "preset": "straw hat kid",
+   "why": "el aldeano del cierre que mira a cámara",
+   "capitulo": "capitulo2"
+  },
+  "recepcionista": {
+   "preset": "old man",
+   "why": "el recepcionista que entrega la llave 404 y advierte de la medianoche",
+   "capitulo": "capitulo3"
+  },
+  "aldeano (capitulo3)": {
+   "preset": "mailman",
+   "why": "el vecino del cierre que mira a cámara",
+   "capitulo": "capitulo3"
+  },
+  "sticky (capitulo4)": {
+   "character": "sticky",
+   "why": "el protagonista del canal, que llega al pueblo de las mentiras",
+   "capitulo": "capitulo4"
+  },
+  "ciudadano": {
+   "preset": "dad",
+   "why": "un vecino de la plaza que miente para sobrevivir",
+   "look": {
+    "preset": "dad",
+    "top": {
+     "kind": "tee",
+     "color": "#3aa655"
+    },
+    "wear": [
+     [
+      "necklace",
+      "#39ff6a"
+     ]
+    ]
+   },
+   "capitulo": "capitulo4"
+  },
+  "chica": {
+   "preset": "sister",
+   "why": "una chica del pueblo a la que el guardia pone a prueba",
+   "look": {
+    "preset": "sister",
+    "top": {
+     "kind": "hoodie",
+     "color": "#f0a23a"
+    },
+    "wear": [
+     [
+      "backpack",
+      "#d9433a"
+     ],
+     [
+      "necklace",
+      "#39ff6a"
+     ]
+    ]
+   },
+   "capitulo": "capitulo4"
+  },
+  "guardia": {
+   "preset": "cop",
+   "why": "el guardia calvo del visor rojo que vigila que nadie diga la verdad",
+   "look": {
+    "preset": "cop",
+    "skin": "#e8c7a0",
+    "hair": {
+     "style": "none"
+    },
+    "top": {
+     "kind": "uniform",
+     "color": "#23262e"
+    },
+    "pants": {
+     "kind": "plain",
+     "color": "#1a1c22"
+    },
+    "wear": [
+     [
+      "shades",
+      "#e0202a"
+     ],
+     [
+      "necklace",
+      "#39ff6a"
+     ]
+    ]
+   },
+   "capitulo": "capitulo4"
+  },
+  "guardia2": {
+   "preset": "cop",
+   "why": "el segundo guardia del alcalde, que cuida la puerta de salida",
+   "look": {
+    "preset": "cop",
+    "skin": "#8a5a3c",
+    "top": {
+     "kind": "uniform",
+     "color": "#23262e"
+    },
+    "pants": {
+     "kind": "plain",
+     "color": "#1a1c22"
+    },
+    "wear": [
+     [
+      "shades",
+      "#e0202a"
+     ],
+     [
+      "necklace",
+      "#39ff6a"
+     ]
+    ]
+   },
+   "capitulo": "capitulo4"
+  },
+  "alcalde": {
+   "preset": "rich guy",
+   "why": "el alcalde del pueblo, que inventó la regla y cuida la única salida",
+   "look": {
+    "preset": "rich guy",
+    "hair": {
+     "style": "none"
+    },
+    "top": {
+     "kind": "suit",
+     "color": "#d4a52a",
+     "tie": "#7a1010"
+    },
+    "pants": {
+     "kind": "plain",
+     "color": "#8a6a14"
+    },
+    "wear": [
+     [
+      "tophat",
+      "#141414"
+     ],
+     [
+      "moustache",
+      "#2b1d0e"
+     ],
+     [
+      "necklace",
+      "#e0202a"
+     ]
+    ]
+   },
+   "capitulo": "capitulo4"
+  },
+  "aldeano (capitulo4)": {
+   "preset": "farmer",
+   "why": "el vecino del cierre que mira a cámara",
+   "capitulo": "capitulo4"
+  },
+  "sticky (capitulo5)": {
+   "character": "sticky",
+   "why": "el protagonista del canal, que llega al Pueblo #2",
+   "capitulo": "capitulo5"
+  },
+  "nino": {
+   "preset": "gen alpha kid",
+   "why": "el niño de gorra de colores que parpadea y queda en una burbuja",
+   "look": {
+    "preset": "gen alpha kid",
+    "wear": [
+     [
+      "cap",
+      "#ff5fb0"
+     ]
+    ]
+   },
+   "capitulo": "capitulo5"
+  },
+  "nino2": {
+   "preset": "school kid",
+   "why": "el niño de la mochila que aguanta el viento sin parpadear",
+   "look": {
+    "preset": "school kid",
+    "wear": [
+     [
+      "backpack",
+      "#2a7af2"
+     ]
+    ]
+   },
+   "capitulo": "capitulo5"
+  },
+  "vecina": {
+   "preset": "old lady",
+   "why": "la vecina a la que el confeti hace parpadear",
+   "capitulo": "capitulo5"
+  },
+  "pestaneo": {
+   "why": "el Señor Pestañeo, Guardián del Sueño: pijama de estrellas, gorro de dormir y almohada gigante",
+   "face": "sleepy",
+   "look": {
+    "skin": "#f1d3b3",
+    "hair": {
+     "style": "none"
+    },
+    "top": {
+     "kind": "graphic",
+     "color": "#26307a",
+     "text": "★",
+     "ink": "#ffd21f"
+    },
+    "pants": {
+     "kind": "plain",
+     "color": "#26307a"
+    },
+    "wear": [
+     [
+      "slouchy",
+      "#3a46a8"
+     ],
+     [
+      "moustache",
+      "#e8e8ea"
+     ]
+    ]
+   },
+   "capitulo": "capitulo5"
+  },
+  "gato": {
+   "preset": "cat kid",
+   "why": "el gato gigante que hace piruetas para distraer a Sticky",
+   "look": {
+    "preset": "cat kid",
+    "scale": 1.4
+   },
+   "capitulo": "capitulo5"
+  },
+  "aldeano (capitulo5)": {
+   "preset": "mailman",
+   "why": "el vecino del cierre que mira a cámara",
+   "capitulo": "capitulo5"
+  },
+  "sticky (capitulo6)": {
+   "character": "sticky",
+   "why": "el protagonista, que siempre tiene un 1 sobre la cabeza",
+   "capitulo": "capitulo6"
+  },
+  "cartero": {
+   "preset": "mailman",
+   "why": "el cartero del pueblo, que tiene 2000 personas que lo extrañan",
+   "capitulo": "capitulo6"
+  },
+  "vecino (capitulo6)": {
+   "preset": "flannel dad",
+   "why": "el vecino de Sticky",
+   "capitulo": "capitulo6"
+  },
+  "senora": {
+   "preset": "lunch lady",
+   "why": "la señora de la tienda de la plaza",
+   "capitulo": "capitulo6"
+  },
+  "nina": {
+   "preset": "puffer kid",
+   "gender": "girl",
+   "why": "la niña que se muda de ciudad",
+   "look": {
+    "preset": "puffer kid",
+    "wear": [
+     [
+      "backpack",
+      "#ff5fb0"
+     ]
+    ]
+   },
+   "capitulo": "capitulo6"
+  },
+  "tito": {
+   "preset": "grandpa",
+   "personality": "kind",
+   "why": "Don Tito, el señor viejito de la colina al que Sticky le llevaba pan de niño",
+   "capitulo": "capitulo6"
+  },
+  "stickynino": {
+   "character": "sticky",
+   "why": "Sticky de niño, en el recuerdo",
+   "look": {
+    "scale": 0.75
+   },
+   "capitulo": "capitulo6"
+  },
+  "amigo": {
+   "preset": "skater",
+   "why": "amigo de Sticky que visita a Don Tito",
+   "capitulo": "capitulo6"
+  },
+  "amiga": {
+   "preset": "cozy girl",
+   "why": "amiga de Sticky; también es la del cierre que mira a cámara",
+   "capitulo": "capitulo6"
+  },
+  "sticky (capitulo7)": {
+   "character": "sticky",
+   "why": "el protagonista, con la burbuja siempre vacía",
+   "capitulo": "capitulo7"
+  },
+  "vecino1": {
+   "preset": "chef",
+   "why": "un vecino de la plaza que piensa en pizza; también el del cierre",
+   "capitulo": "capitulo7"
+  },
+  "vecino2": {
+   "preset": "cheerleader",
+   "why": "una vecina enamorada",
+   "capitulo": "capitulo7"
+  },
+  "profe": {
+   "preset": "teacher",
+   "why": "el profe que dice que el examen está bueno pero quiere dormir",
+   "capitulo": "capitulo7"
+  },
+  "pepa": {
+   "preset": "old lady",
+   "why": "Doña Pepa, la señora del mercado",
+   "capitulo": "capitulo7"
+  },
+  "mama": {
+   "preset": "mom",
+   "why": "una mamá con su bebé",
+   "capitulo": "capitulo7"
+  },
+  "bebe": {
+   "preset": "baby brother",
+   "why": "el bebé que según Doña Pepa parece una papa",
+   "capitulo": "capitulo7"
+  },
+  "amigo (capitulo7)": {
+   "preset": "gamer",
+   "why": "el amigo al que le regalan calcetines otra vez",
+   "capitulo": "capitulo7"
+  },
+  "doctor": {
+   "preset": "doctor",
+   "why": "el doctor de la lupa gigante",
+   "capitulo": "capitulo7"
+  },
+  "comp1": {
+   "preset": "bully",
+   "why": "compañero de clase que se burla de Sticky",
+   "capitulo": "capitulo7"
+  },
+  "comp2": {
+   "preset": "drip teen",
+   "why": "compañera de clase",
+   "capitulo": "capitulo7"
+  },
+  "luna": {
+   "preset": "cozy girl",
+   "gender": "girl",
+   "why": "Luna, la niña nueva, con su gorro amarillo gigante (sin pelo debajo: el gorro no lo atraviesa)",
+   "face": "side-cute",
+   "look": {
+    "preset": "cozy girl",
+    "hair": {
+     "style": "none"
+    },
+    "top": {
+     "kind": "sweater",
+     "color": "#7fb7ff"
+    },
+    "pants": {
+     "kind": "skirt",
+     "color": "#2b2f3c"
+    },
+    "wear": [
+     [
+      "beanie",
+      "#ffd21f"
+     ]
+    ]
+   },
+   "capitulo": "capitulo7"
+  },
+  "luna2": {
+   "preset": "cozy girl",
+   "gender": "girl",
+   "why": "Luna sin el gorro (después de que el viento se lo vuela)",
+   "face": "side-cute",
+   "look": {
+    "preset": "cozy girl",
+    "hair": {
+     "style": "long",
+     "color": "#3a2418"
+    },
+    "top": {
+     "kind": "sweater",
+     "color": "#7fb7ff"
+    },
+    "pants": {
+     "kind": "skirt",
+     "color": "#2b2f3c"
+    }
+   },
+   "capitulo": "capitulo7"
+  },
+  "sticky (capitulo8)": {
+   "character": "sticky",
+   "why": "el protagonista, con la sirena que suena todo el tiempo",
+   "capitulo": "capitulo8"
+  },
+  "vecino1 (capitulo8)": {
+   "preset": "firefighter",
+   "why": "vecino de la plaza; de noche busca a Mía con su linterna",
+   "capitulo": "capitulo8"
+  },
+  "vecino2 (capitulo8)": {
+   "preset": "farmer",
+   "why": "vecina de la plaza; de noche busca a Mía",
+   "capitulo": "capitulo8"
+  },
+  "vecino3": {
+   "preset": "viking",
+   "why": "vecino que se mira la sirena; también el del cierre",
+   "capitulo": "capitulo8"
+  },
+  "luchador": {
+   "preset": "bodybuilder",
+   "why": "el luchador más fuerte del pueblo, que le teme a un pollito",
+   "look": {
+    "preset": "bodybuilder",
+    "scale": 1.35
+   },
+   "capitulo": "capitulo8"
+  },
+  "maestra": {
+   "preset": "karen",
+   "why": "la maestra que se asusta al calificar",
+   "capitulo": "capitulo8"
+  },
+  "abuelo": {
+   "preset": "grandpa",
+   "why": "el abuelo al que le dan miedo las arañas",
+   "capitulo": "capitulo8"
+  },
+  "nino1": {
+   "preset": "skater",
+   "why": "niño de la escuela que se tapa los oídos",
+   "capitulo": "capitulo8"
+  },
+  "nino2 (capitulo8)": {
+   "preset": "panda kid",
+   "why": "niña de la escuela que se burla",
+   "capitulo": "capitulo8"
+  },
+  "doctora": {
+   "preset": "nurse",
+   "why": "la doctora del estetoscopio",
+   "capitulo": "capitulo8"
+  },
+  "mama (capitulo8)": {
+   "preset": "mom",
+   "why": "la mamá de Mía",
+   "capitulo": "capitulo8"
+  },
+  "mia": {
+   "preset": "bunny kid",
+   "gender": "girl",
+   "why": "Mía, la niña pequeña que se pierde en el bosque",
+   "look": {
+    "preset": "bunny kid",
+    "scale": 0.8
+   },
+   "capitulo": "capitulo8"
+  },
+  "sticky (capitulo9)": {
+   "character": "sticky",
+   "why": "el protagonista: llega cansado y bosteza en la plaza",
+   "capitulo": "capitulo9"
+  },
+  "maestra (capitulo9)": {
+   "preset": "teacher",
+   "why": "la maestra con ojeras que grita",
+   "capitulo": "capitulo9"
+  },
+  "bombero": {
+   "preset": "firefighter",
+   "why": "el bombero con ojeras que sale corriendo",
+   "capitulo": "capitulo9"
+  },
+  "panadero": {
+   "preset": "chef",
+   "why": "el panadero que se contagia y desaparece",
+   "capitulo": "capitulo9"
+  },
+  "policia": {
+   "preset": "cop",
+   "why": "el policía que decomisa almohadas",
+   "capitulo": "capitulo9"
+  },
+  "vecina (capitulo9)": {
+   "preset": "cozy girl",
+   "gender": "girl",
+   "why": "la vecina que no quiere contar ovejas; también la del cierre",
+   "capitulo": "capitulo9"
+  },
+  "abuelo (capitulo9)": {
+   "preset": "old man",
+   "why": "el abuelo al que despiertan con una trompeta",
+   "capitulo": "capitulo9"
+  },
+  "nino (capitulo9)": {
+   "preset": "school kid",
+   "why": "el niño de la trompeta",
+   "capitulo": "capitulo9"
+  },
+  "alcalde (capitulo9)": {
+   "preset": "rich guy",
+   "why": "el alcalde que inventó la regla para vender café",
+   "capitulo": "capitulo9"
+  },
+  "sombra": {
+   "why": "la silueta enorme que cruza la plaza de noche",
+   "look": {
+    "skin": "#0b0b12",
+    "scale": 2,
+    "hair": {
+     "style": "none"
+    },
+    "top": {
+     "kind": "tee",
+     "color": "#0b0b12"
+    },
+    "pants": {
+     "kind": "plain",
+     "color": "#0b0b12"
+    },
+    "wear": [
+     [
+      "slouchy",
+      "#0b0b12"
+     ]
+    ]
+   },
+   "capitulo": "capitulo9"
+  },
+  "gigante": {
+   "why": "el monstruo bueno en pijama que arropa a la gente",
+   "face": "cute",
+   "look": {
+    "skin": "#9a7be0",
+    "scale": 2,
+    "body": "normal",
+    "hair": {
+     "style": "none"
+    },
+    "top": {
+     "kind": "stripes",
+     "color": "#8ec5ff",
+     "ink": "#ffffff"
+    },
+    "pants": {
+     "kind": "plain",
+     "color": "#8ec5ff"
+    },
+    "wear": [
+     [
+      "beanie",
+      "#3f6fd1"
+     ]
+    ]
+   },
+   "capitulo": "capitulo9"
+  }
+ },
+ "gestures": {
+  "st_mira_reloj": {
+   "why": "looks down at the wristwatch on the raised left forearm",
+   "armL": [
+    95,
+    -55
+   ],
+   "head": [
+    28,
+    0,
+    0
+   ],
+   "torso": [
+    6,
+    0,
+    0
+   ]
+  },
+  "st_bolsillos": {
+   "why": "both hands digging in the trouser pockets, looking down",
+   "armL": [
+    -12,
+    -18
+   ],
+   "armR": [
+    -12,
+    -18
+   ],
+   "torso": [
+    12,
+    0,
+    0
+   ],
+   "head": [
+    22,
+    0,
+    0
+   ]
+  },
+  "st_golpe_lado": {
+   "why": "knocking sideways on a wall next to him with the right fist",
+   "snap": true,
+   "armR": [
+    90,
+    80
+   ]
+  },
+  "st_golpe": {
+   "why": "fist raised to knock on a wall",
+   "snap": true,
+   "armR": [
+    100,
+    0
+   ],
+   "torso": [
+    6,
+    0,
+    0
+   ]
+  },
+  "st_bajo_cama": {
+   "why": "down on the knees peering under the bed",
+   "drop": 1.6,
+   "torso": [
+    55,
+    0,
+    0
+   ],
+   "head": [
+    -25,
+    0,
+    0
+   ],
+   "armL": [
+    60,
+    10
+   ],
+   "armR": [
+    60,
+    10
+   ],
+   "legL": [
+    80,
+    0
+   ],
+   "legR": [
+    80,
+    0
+   ]
+  },
+  "st_leer": {
+   "why": "holding an open notebook with both hands, reading it",
+   "armL": [
+    95,
+    -25
+   ],
+   "armR": [
+    95,
+    -25
+   ],
+   "head": [
+    18,
+    0,
+    0
+   ]
+  },
+  "st_estirarse": {
+   "why": "a relaxed stretch, arms up and back",
+   "armL": [
+    170,
+    40
+   ],
+   "armR": [
+    170,
+    40
+   ],
+   "torso": [
+    -8,
+    0,
+    0
+   ],
+   "head": [
+    -10,
+    0,
+    0
+   ]
+  },
+  "st_retroceder": {
+   "why": "steps back in fright, arms up in front",
+   "snap": true,
+   "armL": [
+    85,
+    30
+   ],
+   "armR": [
+    85,
+    30
+   ],
+   "torso": [
+    -12,
+    0,
+    0
+   ],
+   "head": [
+    -6,
+    0,
+    0
+   ]
+  },
+  "st_recibir": {
+   "why": "reaching out to take something",
+   "armR": [
+    80,
+    5
+   ],
+   "torso": [
+    6,
+    0,
+    0
+   ]
+  },
+  "st_manos_pared": {
+   "why": "both palms flat on a wall, pushing",
+   "armL": [
+    95,
+    -5
+   ],
+   "armR": [
+    95,
+    -5
+   ],
+   "torso": [
+    10,
+    0,
+    0
+   ]
+  },
+  "st_gafas": {
+   "why": "adjusts his glasses with one finger, confident",
+   "armR": [
+    150,
+    -38
+   ],
+   "head": [
+    -4,
+    0,
+    0
+   ]
+  },
+  "st_corbatin": {
+   "why": "straightens the bow tie at the neck with both hands",
+   "armL": [
+    125,
+    -48
+   ],
+   "armR": [
+    125,
+    -48
+   ],
+   "head": [
+    10,
+    0,
+    0
+   ]
+  },
+  "st_dedo": {
+   "why": "raises one finger: he has an idea",
+   "snap": true,
+   "armR": [
+    168,
+    8
+   ],
+   "head": [
+    -6,
+    0,
+    0
+   ]
+  },
+  "st_cielo": {
+   "why": "points up at the sky, smiling too hard",
+   "armR": [
+    165,
+    15
+   ],
+   "head": [
+    -18,
+    0,
+    0
+   ]
+  },
+  "st_calva": {
+   "why": "rubs the top of his bald head, proud of the 'haircut'",
+   "armR": [
+    172,
+    -30
+   ],
+   "head": [
+    6,
+    0,
+    0
+   ]
+  },
+  "st_aplauso": {
+   "why": "both hands together in front of the chest, clapping",
+   "armL": [
+    88,
+    -42
+   ],
+   "armR": [
+    88,
+    -42
+   ]
+  },
+  "st_bloquear": {
+   "why": "arm stretched out sideways, blocking the way",
+   "armR": [
+    90,
+    78
+   ],
+   "torso": [
+    0,
+    0,
+    0
+   ]
+  },
+  "st_bloquear_izq": {
+   "why": "left arm stretched out sideways toward the person next to him, blocking the way",
+   "armL": [
+    90,
+    78
+   ]
+  },
+  "st_ojos": {
+   "why": "holds both eyelids wide open with his fingers, trying not to blink",
+   "armL": [
+    150,
+    -36
+   ],
+   "armR": [
+    150,
+    -36
+   ],
+   "head": [
+    -4,
+    0,
+    0
+   ]
+  },
+  "st_bufanda": {
+   "why": "straightens the blue scarf around his neck with both hands",
+   "armL": [
+    118,
+    -46
+   ],
+   "armR": [
+    118,
+    -46
+   ],
+   "head": [
+    8,
+    0,
+    0
+   ]
+  },
+  "st_burbuja": {
+   "why": "both palms pressed against the inside of a giant bubble",
+   "armL": [
+    125,
+    38
+   ],
+   "armR": [
+    125,
+    38
+   ],
+   "head": [
+    -8,
+    0,
+    0
+   ]
+  },
+  "st_tocar_puerta": {
+   "why": "knocks on the door with his knuckles, arm raised in front",
+   "armR": [
+    100,
+    -8
+   ],
+   "head": [
+    0,
+    0,
+    0
+   ]
+  },
+  "st_mirar_arriba": {
+   "why": "looks up at the number floating over his own head",
+   "head": [
+    -26,
+    0,
+    0
+   ],
+   "armL": [
+    20,
+    10
+   ],
+   "armR": [
+    20,
+    10
+   ]
+  },
+  "st_foto": {
+   "why": "holds an old framed photo against his chest with both hands, looking down at it",
+   "armL": [
+    70,
+    -30
+   ],
+   "armR": [
+    70,
+    -30
+   ],
+   "head": [
+    16,
+    0,
+    0
+   ]
+  },
+  "st_preguntar": {
+   "why": "both palms up, asking a question",
+   "armL": [
+    55,
+    40
+   ],
+   "armR": [
+    55,
+    40
+   ],
+   "head": [
+    -4,
+    0,
+    6
+   ]
+  },
+  "st_pensar_fuerte": {
+   "why": "squeezes his eyes and fists, thinking really hard",
+   "armL": [
+    40,
+    -30
+   ],
+   "armR": [
+    40,
+    -30
+   ],
+   "head": [
+    -10,
+    0,
+    0
+   ],
+   "torso": [
+    6,
+    0,
+    0
+   ]
+  },
+  "st_manos_juntas": {
+   "why": "hands clasped together in front of the chest, delighted",
+   "armL": [
+    88,
+    -40
+   ],
+   "armR": [
+    88,
+    -40
+   ],
+   "head": [
+    6,
+    0,
+    6
+   ]
+  },
+  "st_gorro": {
+   "why": "holds the giant hat down on her head with both hands",
+   "armL": [
+    165,
+    -20
+   ],
+   "armR": [
+    165,
+    -20
+   ],
+   "head": [
+    6,
+    0,
+    0
+   ]
+  },
+  "st_cabeza_baja": {
+   "why": "looks down at the floor, shy and sad",
+   "head": [
+    24,
+    0,
+    0
+   ],
+   "armL": [
+    10,
+    8
+   ],
+   "armR": [
+    10,
+    8
+   ]
+  },
+  "st_lupa": {
+   "why": "holds a giant magnifying glass up to look at something",
+   "armR": [
+    120,
+    -10
+   ],
+   "head": [
+    -8,
+    0,
+    0
+   ]
+  },
+  "st_cuchichear": {
+   "why": "leans to the side whispering to a friend, hand by the mouth",
+   "armR": [
+    140,
+    -40
+   ],
+   "torso": [
+    0,
+    0,
+    10
+   ],
+   "head": [
+    0,
+    0,
+    12
+   ]
+  },
+  "st_sentado_suelo": {
+   "why": "sits on the ground hugging the knees",
+   "legL": [
+    88,
+    0
+   ],
+   "legR": [
+    88,
+    0
+   ],
+   "torso": [
+    14,
+    0,
+    0
+   ],
+   "armL": [
+    62,
+    -28
+   ],
+   "armR": [
+    62,
+    -28
+   ],
+   "head": [
+    8,
+    0,
+    0
+   ],
+   "drop": 1.9
+  },
+  "st_sentado_suelo_lado": {
+   "why": "sits on the ground next to someone, calm, one arm toward them",
+   "legL": [
+    88,
+    0
+   ],
+   "legR": [
+    88,
+    0
+   ],
+   "torso": [
+    6,
+    0,
+    0
+   ],
+   "armL": [
+    20,
+    6
+   ],
+   "armR": [
+    55,
+    -40
+   ],
+   "head": [
+    4,
+    0,
+    8
+   ],
+   "drop": 1.9
+  },
+  "st_tapar_oidos": {
+   "why": "covers both ears with the hands, annoyed by a loud noise",
+   "armL": [
+    150,
+    -62
+   ],
+   "armR": [
+    150,
+    -62
+   ],
+   "head": [
+    6,
+    0,
+    0
+   ]
+  },
+  "st_escuchar": {
+   "why": "holds a stethoscope up toward the siren on the patient's head",
+   "armR": [
+    150,
+    -12
+   ],
+   "armL": [
+    60,
+    -20
+   ],
+   "head": [
+    -12,
+    0,
+    0
+   ]
+  },
+  "st_abrazo": {
+   "why": "hugs the child tightly with both arms",
+   "armL": [
+    80,
+    -55
+   ],
+   "armR": [
+    80,
+    -55
+   ],
+   "torso": [
+    10,
+    0,
+    0
+   ],
+   "head": [
+    10,
+    0,
+    0
+   ]
+  },
+  "st_luchador": {
+   "why": "a huge wrestler leans back in fear, hands up in front of him",
+   "armL": [
+    110,
+    -20
+   ],
+   "armR": [
+    110,
+    -20
+   ],
+   "torso": [
+    -12,
+    0,
+    0
+   ],
+   "head": [
+    -6,
+    0,
+    0
+   ]
+  },
+  "st_linterna": {
+   "why": "holds a flashlight forward, lighting the way",
+   "armR": [
+    75,
+    -8
+   ],
+   "head": [
+    2,
+    0,
+    0
+   ]
+  },
+  "st_bostezo": {
+   "why": "a huge yawn: one hand near the mouth, the other arm stretching up, head back",
+   "armL": [
+    168,
+    18
+   ],
+   "armR": [
+    118,
+    -48
+   ],
+   "torso": [
+    -8,
+    0,
+    0
+   ],
+   "head": [
+    -12,
+    0,
+    0
+   ]
+  },
+  "st_tapar_ojos": {
+   "why": "covers both eyes with the hands so as not to look",
+   "armL": [
+    128,
+    -50
+   ],
+   "armR": [
+    128,
+    -50
+   ],
+   "head": [
+    10,
+    0,
+    0
+   ]
+  },
+  "st_trompeta": {
+   "why": "plays a trumpet held in front of the mouth",
+   "armL": [
+    105,
+    -42
+   ],
+   "armR": [
+    105,
+    -30
+   ],
+   "head": [
+    -6,
+    0,
+    0
+   ]
+  },
+  "st_brazos_cargando": {
+   "why": "carries something soft in both arms against the chest",
+   "armL": [
+    70,
+    -26
+   ],
+   "armR": [
+    70,
+    -26
+   ]
+  },
+  "st_pregunta": {
+   "why": "tilts the head kindly while holding a blanket, chin up",
+   "armL": [
+    70,
+    -26
+   ],
+   "armR": [
+    70,
+    -26
+   ],
+   "head": [
+    -12,
+    0,
+    8
+   ]
+  },
+  "st_agacharse": {
+   "why": "a giant bends down kindly toward someone small",
+   "torso": [
+    22,
+    0,
+    0
+   ],
+   "armL": [
+    60,
+    -22
+   ],
+   "armR": [
+    60,
+    -22
+   ],
+   "head": [
+    10,
+    0,
+    0
+   ]
+  }
+ },
+ "loops": {
+  "st_rebuscar": {
+   "ch": "armR",
+   "axis": 1,
+   "amp": 14,
+   "hz": 5,
+   "why": "rummaging in a pocket"
+  },
+  "st_tocar": {
+   "ch": "armR",
+   "axis": 0,
+   "amp": 16,
+   "hz": 3.2,
+   "why": "knocking on a door or a wall"
+  },
+  "st_temblar": {
+   "ch": "torso",
+   "axis": 2,
+   "amp": 3,
+   "hz": 9,
+   "head": true,
+   "why": "trembling with fear"
+  },
+  "st_leer_cabeza": {
+   "ch": "head",
+   "axis": 1,
+   "amp": 6,
+   "hz": 1.2,
+   "why": "eyes running along the lines while reading"
+  },
+  "st_aplaudir": {
+   "ch": "armR",
+   "axis": 1,
+   "amp": 12,
+   "hz": 1.6,
+   "why": "slow claps"
+  },
+  "st_sudar": {
+   "ch": "head",
+   "axis": 2,
+   "amp": 4,
+   "hz": 6,
+   "why": "nervous little head shakes, sweating"
+  },
+  "st_salsa": {
+   "ch": "torso",
+   "axis": 1,
+   "amp": 9,
+   "hz": 2.2,
+   "head": true,
+   "why": "a tiny salsa sway of the hips"
+  },
+  "st_flotar": {
+   "ch": "torso",
+   "axis": 2,
+   "amp": 6,
+   "hz": 0.9,
+   "head": true,
+   "why": "drifts and rocks gently inside a floating bubble"
+  },
+  "st_no_lento": {
+   "ch": "head",
+   "axis": 1,
+   "amp": 14,
+   "hz": 1.3,
+   "why": "slowly shakes his head: no"
+  },
+  "st_emocion": {
+   "ch": "torso",
+   "axis": 2,
+   "amp": 1.5,
+   "hz": 1.2,
+   "head": true,
+   "why": "the old man sways gently, moved"
+  },
+  "st_miedo_suave": {
+   "ch": "torso",
+   "axis": 2,
+   "amp": 2,
+   "hz": 2,
+   "head": true,
+   "why": "a soft nervous shiver"
+  },
+  "st_tocar_lento": {
+   "ch": "armR",
+   "axis": 0,
+   "amp": 14,
+   "hz": 1.8,
+   "why": "knocks on the door, slowly"
+  },
+  "st_risa_suave": {
+   "ch": "torso",
+   "axis": 0,
+   "amp": 3,
+   "hz": 1.8,
+   "head": true,
+   "why": "laughs gently"
+  },
+  "st_flotar_bocadillo": {
+   "ch": "head",
+   "axis": 2,
+   "amp": 3,
+   "hz": 0.8,
+   "why": "a slow happy head sway"
+  },
+  "st_aplauso_lento": {
+   "ch": "armR",
+   "axis": 1,
+   "amp": 14,
+   "hz": 1.8,
+   "why": "claps slowly"
+  },
+  "st_llanto_suave": {
+   "ch": "torso",
+   "axis": 0,
+   "amp": 3,
+   "hz": 1.2,
+   "head": true,
+   "why": "sobs softly"
+  }
+ },
+ "sequences": {
+  "st_deslizar": [
+   {
+    "t": 0,
+    "drop": 1.6,
+    "pose": {
+     "torso": [
+      55,
+      0,
+      0
+     ],
+     "legL": [
+      80,
+      0
+     ],
+     "legR": [
+      80,
+      0
+     ],
+     "armR": [
+      30,
+      0
+     ],
+     "head": [
+      -10,
+      0,
+      0
+     ]
+    },
+    "ease": "smooth"
+   },
+   {
+    "t": 0.6,
+    "drop": 1.6,
+    "slide": [
+     0,
+     0.5
+    ],
+    "pose": {
+     "armR": [
+      75,
+      0
+     ]
+    },
+    "ease": "smooth"
+   },
+   {
+    "t": 1.3,
+    "drop": 1.6,
+    "pose": {
+     "armR": [
+      40,
+      0
+     ]
+    },
+    "ease": "smooth"
+   }
+  ],
+  "st_pirueta": [
+   {
+    "t": 0,
+    "slide": [
+     -3,
+     0
+    ],
+    "rise": 0,
+    "pose": {
+     "armL": [
+      165,
+      25
+     ],
+     "armR": [
+      165,
+      25
+     ]
+    }
+   },
+   {
+    "t": 0.4,
+    "slide": [
+     -1.5,
+     0
+    ],
+    "rise": 1.4,
+    "spin": 180
+   },
+   {
+    "t": 0.8,
+    "slide": [
+     0,
+     0
+    ],
+    "rise": 0,
+    "spin": 360
+   },
+   {
+    "t": 1.2,
+    "slide": [
+     1.5,
+     0
+    ],
+    "rise": 1.4,
+    "spin": 540
+   },
+   {
+    "t": 1.6,
+    "slide": [
+     3,
+     0
+    ],
+    "rise": 0,
+    "spin": 720
+   }
+  ]
+ },
+ "lugares": {
+  "city:diner": {
+   "ejemplo": "la calle del restaurante",
+   "capitulo": "capitulo2"
+  },
+  "building:diner:diner": {
+   "ejemplo": "el comedor",
+   "capitulo": "capitulo2"
+  },
+  "building:diner:kitchen": {
+   "ejemplo": "la cocina",
+   "capitulo": "capitulo2"
+  },
+  "city:hotel": {
+   "ejemplo": "la calle del hotel",
+   "capitulo": "capitulo3"
+  },
+  "building:hotel:reception": {
+   "ejemplo": "el vestíbulo",
+   "capitulo": "capitulo3"
+  },
+  "building:hotel:bedroom": {
+   "ejemplo": "la habitación 404",
+   "capitulo": "capitulo3"
+  },
+  "world:plaza": {
+   "ejemplo": "la plaza del pueblo",
+   "capitulo": "capitulo4"
+  },
+  "world:park": {
+   "ejemplo": "el camino del parque",
+   "capitulo": "capitulo4"
+  },
+  "world:downtown": {
+   "ejemplo": "el callejón del alcalde",
+   "capitulo": "capitulo4"
+  },
+  "world:hills": {
+   "ejemplo": "la salida del pueblo",
+   "capitulo": "capitulo4"
+  },
+  "world:market": {
+   "ejemplo": "la entrada del pueblo",
+   "capitulo": "capitulo5"
+  },
+  "city:house": {
+   "ejemplo": "la calle de la mudanza",
+   "capitulo": "capitulo6"
+  },
+  "building:hospital:ward": {
+   "ejemplo": "el hospital",
+   "capitulo": "capitulo6"
+  },
+  "building:house:living": {
+   "ejemplo": "la casa de Sticky",
+   "capitulo": "capitulo6"
+  },
+  "world:forest": {
+   "ejemplo": "el bosque",
+   "capitulo": "capitulo6"
+  },
+  "world:suburb": {
+   "ejemplo": "el pueblo de noche",
+   "capitulo": "capitulo6"
+  },
+  "building:apartment:living": {
+   "ejemplo": "la sala de Don Tito",
+   "capitulo": "capitulo6"
+  },
+  "city:apartment": {
+   "ejemplo": "la puerta de Don Tito hace años",
+   "capitulo": "capitulo6"
+  },
+  "building:school:classroom": {
+   "ejemplo": "el salón de clases",
+   "capitulo": "capitulo7"
+  },
+  "building:hospital:clinic": {
+   "ejemplo": "el consultorio",
+   "capitulo": "capitulo7"
+  },
+  "world:oldtown": {
+   "ejemplo": "la calle",
+   "capitulo": "capitulo8"
+  }
+ }
+}

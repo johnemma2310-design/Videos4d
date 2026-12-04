@@ -126,6 +126,19 @@ oblox-shorts`** (no en la carpeta de usuario, como dice la skill). Trae kits 3D 
   Deja `qa_frames/<capitulo>/contact_sheet.jpg` (8 cuadros 4x2) y `qa_report.json`. **Solo se copia a "Videos para
   subir" un video con resultado PASS**; si algo falla, se corrige y se vuelve a renderizar. Mira siempre la hoja de contacto.
 
+## Motor de cine (desde el Capítulo 10, para historias de terror o con mucha cámara)
+Carpeta `roblox-shorts/cine/`: escenas dirigidas a mano, con cámara libre y sin `plan-scene.mjs`. Usa los mismos muñecos, voz,
+mezcla y `render.mjs`. Rinde unas 4 veces más rápido (15 s de video en ~80 s).
+- **Capítulo = `hacer_capN.py`** (líneas, voces, `"style": "town"`, `"scene": "capN"`) **+ `scenes/capN.js`** (tomas de cada línea).
+  Pasos: generador → `voice.mjs make` → `render.mjs stills 1.2,3.4` → `render.mjs video`. Plantilla: `scenes/cap10.js`.
+- `nucleo.js` (cámara, luz `dia/tarde/noche/oscuro/rojo/recuerdo`, color, subtítulos de una palabra), `caras.js` (expresiones),
+  `calle.js` (pueblo victoriano), `relojero.js` (monstruo). **Cada video agrega piezas nuevas aquí** para que el cine siga creciendo.
+- Detalles y lecciones: `docs/GUIA_DIRECCION.md` §5.
+
+## Biblioteca de assets (obligatorio en cada video)
+Todo lo que se crea se guarda y se recicla. **Antes de crear algo, busca en `docs/CATALOGO_ASSETS.md`.** Al terminar cada video corre
+`python tools/guardar_assets.py` (junta personajes, gestos, lugares, piezas 3D, monstruos y escenarios) y súbelo a git.
+
 ## Reglas permanentes de Sticky 3D (todos los episodios)
 - **Sticky es el protagonista y siempre es calvo**, con gafas de lectura y bufanda azul (en bloques también esmoquin y corbatín).
   El pelo orgánico (`fringe`, `ponytail`, `topHat`…) es solo para secundarios. Accesorios de la historia van como `extras` (p. ej. `watch`).
