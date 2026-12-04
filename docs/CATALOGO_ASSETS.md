@@ -9,8 +9,10 @@ Los datos completos (looks, poses) están en `assets/biblioteca/biblioteca.json`
 |---|---|
 | `calle.js` | calle de casas victorianas para el motor de cine. La calle corre en z (de -120 a 90); el centro es x = 0. |
 | `caras.js` | caras de cine (ojos blancos redondos con pupila, dientes) para los muñecos de bloques. Se dibujan por código. |
+| `interiores.js` | interiores para el motor de cine: cuarto() con ventana, cortinas y puerta; cocina() con microondas; vitrina() = el pecho del Relojero por dentro. |
 | `nucleo.js` | MOTOR DE CINE (desde el Capítulo 10). Escenas dirigidas a mano: cámara libre, sin planificador automático. |
 | `relojero.js` | (Capítulo 10): EL RELOJERO, la criatura que pregunta la hora. Monstruo original nuestro. |
+| `utileria.js` | utilería de cine: muneca() = la muñeca de Sticky con reloj digital (primer plano), nieve() = nieve que cae. |
 
 ## Piezas 3D y efectos (`roblox-shorts/custom/`)
 

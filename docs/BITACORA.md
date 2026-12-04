@@ -5,6 +5,14 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-04: Capítulo 10 terminado — NUNCA LE DIGAS LA HORA!!! (terror, motor de cine)
+- Aprobado por el dueño, producido y entregado en `Videos para subir/Capitulo 10 - Nunca le digas la hora`. 118.8 s, QA PASS (-14.2 LUFS).
+- **Corrección del dueño:** Luna es la amiga de la escuela (Capítulo 7), no una hermanita. El guion quedó actualizado.
+- **Piezas nuevas reutilizables** en `roblox-shorts/cine/`: `interiores.js` (cuarto, cocina, pasillo ámbar), `utileria.js` (reloj de
+  muñeca con hora, nieve), El Relojero sentado, navideño y señalando con un dedo, y las luces `interior`, `interior_azul` y `ambar`.
+- Render completo: unos 11 minutos. Ficha en el documento del CEO (sección 19). Lecciones de encuadre en la guía §5.
+- **Pendiente:** publicar el video y ver la retención, para decidir si el terror sigue como serie.
+
 ## 2026-12-04: Capítulo 10 (terror) — guion, motor de cine y escena de prueba — pendiente de aprobación
 - El dueño pidió un Short de terror igual al de https://www.youtube.com/shorts/DR5lWsiVR1g y autorizó mejorar el motor. Se tomó la
   fórmula, la cámara y la luz; el monstruo (El Relojero), la regla y la historia son originales. Guion: `docs/guiones/capitulo10.md`.

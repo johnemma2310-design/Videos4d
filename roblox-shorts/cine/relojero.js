@@ -2,7 +2,7 @@
 // Cara = esfera de reloj antiguo sin manecillas (los ojos son los agujeros de darle cuerda). Cuello larguísimo que se dobla,
 // brazos que alcanzan cualquier punto y, en el pecho, un reloj de péndulo con gente quieta adentro.
 // const R = relojero(); scene.add(R.root)
-// R.pon({ pos:[x,y,z], giro, cabeza:[x,y,z] (mundo), mira:[x,y,z], boca:0..1, manoI, manoD, pecho:0..1 (luz), puerta:0..1, inclina, ladeo, vuelta (giran los números), apunta, paso, t })
+// R.pon({ pos:[x,y,z], giro, cabeza:[x,y,z] (mundo), mira:[x,y,z], boca:0..1, manoI, manoD, pecho:0..1 (luz), puerta:0..1, inclina, ladeo, vuelta (giran los números), apunta, paso, t, sienta:0..1 (sentado en el suelo), navidad: true }); apunta: 1 o [x,y,z] = señala con un solo dedo hacia ese punto
 import { T } from '../lib/blocky/index.js'
 import { M, azar, cl } from './nucleo.js'
 const V = (a) => new T.Vector3(...a), HUESO = '#8d8a86'
@@ -78,11 +78,20 @@ export function relojero() {
     })
     return { s, sup: seg(tela, 0.75, 0.55), inf: seg(tela, 0.62, 0.42), mun: seg(hueso, 0.28, 0.24), codo: add(root, new T.SphereGeometry(0.62, 16, 12), tela), mano, dedos }
   })
+  // sentado: rodillas dobladas al frente; Navidad: luces de colores y gorro
+  const rod = new T.Group(); root.add(rod)
+  for (const s of [-1, 1]) {
+    const tubo = (a, b, r1, r2) => { const A = V(a), B = V(b), o = add(rod, new T.CylinderGeometry(r2, r1, A.distanceTo(B), 18), tela); o.position.copy(A).add(B).multiplyScalar(0.5); o.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), B.sub(A).normalize()) }
+    tubo([s * 1.5, 1.2, 1], [s * 2.6, 4.6, 4.4], 1.15, 0.85); add(rod, new T.SphereGeometry(0.88, 18, 14), tela, s * 2.6, 4.6, 4.4); tubo([s * 2.5, 0.4, 6.2], [s * 2.6, 4.6, 4.4], 0.6, 0.82); add(rod, new T.BoxGeometry(1.2, 0.7, 2.4), M('#0e0d12'), s * 2.5, 0.35, 6.8)
+  }
+  const nav = new T.Group(), gor = new T.Group(); cuerpo.add(nav); cab.add(gor)
+  for (let i = 0; i < 90; i++) { const k = i / 90, y = 4.7 + k * 8.6, a = k * 34, R = (y < 11 ? 2.95 - (y - 4.7) * 0.07 : 2.95), o = new T.Mesh(new T.SphereGeometry(0.17, 10, 8), M(['#ff3b30', '#ffd21f', '#34d058', '#3aa0ff', '#ff6ad5'][i % 5], { luz: ['#ff3b30', '#ffd21f', '#34d058', '#3aa0ff', '#ff6ad5'][i % 5], k: 2.2 })); o.position.set(Math.cos(a) * R, y, Math.sin(a) * R * 0.85); nav.add(o) }
+  add(gor, new T.CylinderGeometry(1.45, 1.45, 0.6, 28), M('#ffffff', { rug: 1 }), 0, 2.15, 0); add(gor, new T.ConeGeometry(1.35, 2.8, 28), M('#d8242c', { rug: 0.9 }), 0, 3.7, 0); add(gor, new T.SphereGeometry(0.45, 18, 14), M('#ffffff', { rug: 1 }), 0, 5.1, 0)
   const Y = new T.Vector3(0, 1, 0), Z = new T.Vector3(0, 0, 1), tiende = (o, a, b) => { const d = b.clone().sub(a); o.position.copy(a); o.scale.set(1, d.length(), 1); o.quaternion.setFromUnitVectors(Y, d.normalize()) }
   let clave = ''
-  return { root, cab, pon({ pos = [0, 0, 0], giro = 0, cabeza = null, mira = null, boca = 0, manoI = null, manoD = null, pecho = 0.15, puerta = 0, t = 0, inclina = 0, vuelta = 0, ladeo = 0, apunta = 0, paso = null }) {
+  return { root, cab, pon({ pos = [0, 0, 0], giro = 0, cabeza = null, mira = null, boca = 0, manoI = null, manoD = null, pecho = 0.15, puerta = 0, t = 0, inclina = 0, vuelta = 0, ladeo = 0, apunta = 0, paso = null, sienta = 0, navidad = false }) {
     root.visible = true; root.position.set(...pos); root.rotation.y = giro * Math.PI / 180; const res = Math.sin(t * 1.1) * 0.12
-    cuerpo.rotation.set(inclina * Math.PI / 180, 0, paso == null ? 0 : Math.sin(paso) * 0.045); cuerpo.position.y = paso == null ? 0 : Math.abs(Math.cos(paso)) * 0.25; root.updateMatrixWorld(true)
+    cuerpo.rotation.set(inclina * Math.PI / 180, 0, paso == null ? 0 : Math.sin(paso) * 0.045); cuerpo.position.y = paso == null ? 0 : Math.abs(Math.cos(paso)) * 0.25; cuerpo.position.y -= sienta * 4.4; rod.visible = sienta > 0.05; rod.position.y = -5 * (1 - sienta); nav.visible = gor.visible = navidad; root.updateMatrixWorld(true)
     const base = cuerpo.localToWorld(new T.Vector3(0, 14.3 + res * 0.5, 0.2)), H = cabeza ? V(cabeza) : root.localToWorld(new T.Vector3(0, 20, 4)); H.y += res; H.x += Math.sin(t * 0.7) * 0.06
     cab.scale.set(0.92, 1.14, 1); cab.position.copy(root.worldToLocal(H.clone()))
     const Q = V(mira ?? [H.x, H.y - 1, H.z + 10]), qw = new T.Quaternion().setFromRotationMatrix(new T.Matrix4().lookAt(Q, H, Y)).multiply(new T.Quaternion().setFromAxisAngle(Z, ladeo * Math.PI / 180))
@@ -98,8 +107,8 @@ export function relojero() {
       const h = root.worldToLocal(cuerpo.localToWorld(new T.Vector3(b.s * 2.5, 13.1, 0.1))), obj = b.s < 0 ? manoI : manoD, m = obj ? root.worldToLocal(V(obj)) : new T.Vector3(b.s * 3.1, 2.2 + res, 1.4 + (paso == null ? 0 : Math.sin(paso) * b.s * 1.2)), d = m.clone().sub(h), l = Math.min(d.length(), 13.2)
       if (d.length() > l) m.copy(h).addScaledVector(d.clone().normalize(), l)
       const codo = h.clone().add(m).multiplyScalar(0.5).add(new T.Vector3(b.s * 0.75, 0.1, -0.65).normalize().multiplyScalar(Math.sqrt(Math.max(0, 44 - l * l / 4))))
-      const mu = codo.clone().lerp(m, 0.78); tiende(b.sup, h, codo); b.codo.position.copy(codo); tiende(b.inf, codo, mu); tiende(b.mun, mu, m); b.mano.position.copy(m); b.mano.quaternion.setFromUnitVectors(Z, m.clone().sub(codo).normalize())
-      for (const f of b.dedos) { const solo = apunta && obj && f.i !== 1; f.d.rotation.x = solo ? 1.3 : 0.1 + Math.sin(t * 0.9 + f.i) * 0.06; f.d2.rotation.x = solo ? 1.2 : 0.3 }
+      const mu = codo.clone().lerp(m, 0.78); tiende(b.sup, h, codo); b.codo.position.copy(codo); tiende(b.inf, codo, mu); tiende(b.mun, mu, m); b.mano.position.copy(m); b.mano.quaternion.setFromUnitVectors(Z, (obj && Array.isArray(apunta) ? root.worldToLocal(V(apunta)).sub(m) : m.clone().sub(codo)).normalize())
+      for (const f of b.dedos) { const solo = apunta && obj && f.i !== 1; const un = apunta && obj && !solo; f.d.scale.set(un ? 1.5 : solo ? 0.6 : 1, un ? 1.5 : solo ? 0.6 : 1, solo ? 0.32 : 1); f.d.rotation.x = solo ? 1.9 : 0.1 + Math.sin(t * 0.9 + f.i) * 0.06; f.d2.rotation.x = solo ? 1.9 : apunta && obj ? 0.08 : 0.3 }
     }
     matP.color.setScalar(0.12 + pecho * 1.5); luzP.intensity = pecho * 90; pend.rotation.z = Math.sin(t * Math.PI) * 0.16; pu.rotation.y = -puerta * 1.9
     const k2 = [Math.round(boca * 24), Math.round(vuelta * 60)].join(); if (k2 !== clave) { clave = k2; esfera(g2, Math.round(boca * 24) / 24, vuelta); tc.needsUpdate = true }

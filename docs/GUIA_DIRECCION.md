@@ -85,6 +85,11 @@ Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, 
 - Luz de la cara de noche: `S.frente = [x, y, z, 9]`. Con 60 se quema.
 - Terror = calma: el monstruo se mueve despacio, a plena luz del día, y la gente finge una sonrisa (`cara(c, 'falsa')`).
 - Las caras del kit se ven raras con las gafas de Sticky; usar siempre `cine/caras.js`.
+- **Continuidad:** antes de escribir un personaje, búscalo en `docs/CATALOGO_ASSETS.md`. Luna es la amiga de la escuela (Capítulo 7, gorro amarillo).
+- Dos muñecos juntos: al menos 3.2 studs entre centros, o los brazos se cruzan. Para que quepan, la cámara a 13 studs o más (fov 38).
+- Escena de lado con el monstruo: cámara a 16 studs o más y el personaje girado a 120°, para que no se vea solo la nuca.
+- Reloj de la muñeca (`muneca()`): cámara a 10 studs con fov 32; más cerca parece un despertador.
+- Extras del terror: `someone()` sin gorros ni disfraces y con piel natural (`humano()` en `scenes/cap10.js`).
 
 ## Referencia de estilo (solo estilo, nunca copiar)
 Canales de historias en mundo de bloques (p. ej. GELO): personajes siempre haciendo algo, la cámara los sigue al caminar,

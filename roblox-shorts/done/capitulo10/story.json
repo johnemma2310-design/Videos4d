@@ -1,0 +1,267 @@
+{
+ "title": "NUNCA LE DIGAS LA HORA!!!",
+ "kind": "own",
+ "format": "vertical",
+ "fps": 30,
+ "language": "es",
+ "genre": "horror",
+ "dark": true,
+ "cine": true,
+ "voice": {
+  "provider": "free",
+  "id": "es-MX-JorgeNeural"
+ },
+ "music": "audio/local/musica/cap10_mezcla.mp3",
+ "sound": {
+  "music": -24
+ },
+ "beats": [
+  {
+   "line": "En este pueblo, nunca le digas la hora.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Todas las mañanas se agacha, y te pregunta lo mismo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "¿Qué hora es?",
+   "voice": "es-ES-AlvaroNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap10",
+   "pitch": "-28%",
+   "speed": 0.82
+  },
+  {
+   "line": "Y tú solo puedes hacer una cosa: sonreír... y seguir caminando.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Porque la hora que le digas... es la hora en que viene por ti.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Por eso aquí nadie usa reloj. El de la torre no tiene manecillas. Y el microondas está tapado con cinta.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "El único reloj del pueblo es el mío. Y lo llevo escondido en la manga.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Luna, mi amiga de la escuela, era nueva en el pueblo. Y a ella... nadie le explicó la regla.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Así que cuando él se agachó...",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "¿Qué hora es?",
+   "voice": "es-ES-AlvaroNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap10",
+   "pitch": "-28%",
+   "speed": 0.82
+  },
+  {
+   "line": "Luna miró mi manga.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "¡Son las ocho y cuarto!",
+   "voice": "es-MX-DaliaNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap10",
+   "pitch": "+22%"
+  },
+  {
+   "line": "Toda la calle se quedó callada. Y él... sonrió.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Esa noche escondí a Luna en mi casa. Cerramos todo: la puerta, la ventana, las cortinas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "A las ocho y catorce, se apagaron las luces.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "A las ocho y quince... tocó la ventana. Con un solo dedo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Luna se levantó dormida. Y caminó hacia él.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Entonces se abrió su pecho. Y adentro estaban todos los que algún día le contestaron.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Quietos. Como un reloj parado.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Corrí, y le grité:",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.15,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "¡Te equivocaste de hora!",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Y él me lo preguntó en la cara.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "¿Qué hora es?",
+   "voice": "es-ES-AlvaroNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap10",
+   "pitch": "-28%",
+   "speed": 0.82
+  },
+  {
+   "line": "Y yo le dije...",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Las veinticinco.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Se quedó quieto. Buscó las veinticinco en su cara. Dio una vuelta. Dos vueltas. Y no estaban.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Así que soltó a Luna... y se sentó a esperar.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Lleva tres años ahí sentado, esperando una hora que no existe. En Navidad, hasta le ponemos luces.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Pero anoche, mi reloj se trabó. Y marcó...",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 1.1,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "Ya es hora.",
+   "voice": "es-ES-AlvaroNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap10",
+   "pitch": "-28%",
+   "speed": 0.82
+  },
+  {
+   "line": "Y tú... ¿a qué hora estás viendo esto? No. No la escribas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap10"
+  },
+  {
+   "line": "El comentario más creativo de este video... ¡sale como personaje en el próximo capítulo!",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap10",
+   "shots": [
+    {
+     "has": [
+      {
+       "thing": "question marks"
+      },
+      {
+       "thing": "comment counter",
+       "to": 1500,
+       "label": "comentarios"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

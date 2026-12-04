@@ -132,7 +132,8 @@ mezcla y `render.mjs`. Rinde unas 4 veces más rápido (15 s de video en ~80 s).
 - **Capítulo = `hacer_capN.py`** (líneas, voces, `"style": "town"`, `"scene": "capN"`) **+ `scenes/capN.js`** (tomas de cada línea).
   Pasos: generador → `voice.mjs make` → `render.mjs stills 1.2,3.4` → `render.mjs video`. Plantilla: `scenes/cap10.js`.
 - `nucleo.js` (cámara, luz `dia/tarde/noche/oscuro/rojo/recuerdo`, color, subtítulos de una palabra), `caras.js` (expresiones),
-  `calle.js` (pueblo victoriano), `relojero.js` (monstruo). **Cada video agrega piezas nuevas aquí** para que el cine siga creciendo.
+  `calle.js` (pueblo victoriano), `relojero.js` (monstruo; también sentado y navideño), `interiores.js`
+  (cuarto, cocina, pasillo ámbar) y `utileria.js` (reloj de muñeca, nieve). **Cada video agrega piezas nuevas aquí** para que el cine siga creciendo.
 - Detalles y lecciones: `docs/GUIA_DIRECCION.md` §5.
 
 ## Biblioteca de assets (obligatorio en cada video)
