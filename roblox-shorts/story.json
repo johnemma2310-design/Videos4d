@@ -1,10 +1,10 @@
 {
-  "title": "EN ESTE MUNDO, UNA SIRENA EN TU CABEZA SUENA CUANDO TIENES MIEDO!!!",
+  "title": "AQUÍ NADIE BOSTEZA!!!",
   "kind": "own",
   "format": "vertical",
   "fps": 30,
   "language": "es",
-  "genre": "heartfelt",
+  "genre": "comedy",
   "taste": {
     "camera": {
       "shake": 0,
@@ -26,91 +26,20 @@
     }
   },
   "gestures": {
-    "st_sentado_suelo": {
-      "why": "sits on the ground hugging the knees",
-      "legL": [
-        88,
-        0
+    "st_bostezo": {
+      "why": "a huge yawn: one hand near the mouth, the other arm stretching up, head back",
+      "armL": [
+        168,
+        18
       ],
-      "legR": [
-        88,
-        0
+      "armR": [
+        118,
+        -48
       ],
       "torso": [
-        14,
+        -8,
         0,
         0
-      ],
-      "armL": [
-        62,
-        -28
-      ],
-      "armR": [
-        62,
-        -28
-      ],
-      "head": [
-        8,
-        0,
-        0
-      ],
-      "drop": 1.9
-    },
-    "st_sentado_suelo_lado": {
-      "why": "sits on the ground next to someone, calm, one arm toward them",
-      "legL": [
-        88,
-        0
-      ],
-      "legR": [
-        88,
-        0
-      ],
-      "torso": [
-        6,
-        0,
-        0
-      ],
-      "armL": [
-        20,
-        6
-      ],
-      "armR": [
-        55,
-        -40
-      ],
-      "head": [
-        4,
-        0,
-        8
-      ],
-      "drop": 1.9
-    },
-    "st_tapar_oidos": {
-      "why": "covers both ears with the hands, annoyed by a loud noise",
-      "armL": [
-        150,
-        -62
-      ],
-      "armR": [
-        150,
-        -62
-      ],
-      "head": [
-        6,
-        0,
-        0
-      ]
-    },
-    "st_escuchar": {
-      "why": "holds a stethoscope up toward the siren on the patient's head",
-      "armR": [
-        150,
-        -12
-      ],
-      "armL": [
-        60,
-        -20
       ],
       "head": [
         -12,
@@ -118,20 +47,15 @@
         0
       ]
     },
-    "st_abrazo": {
-      "why": "hugs the child tightly with both arms",
+    "st_tapar_ojos": {
+      "why": "covers both eyes with the hands so as not to look",
       "armL": [
-        80,
-        -55
+        128,
+        -50
       ],
       "armR": [
-        80,
-        -55
-      ],
-      "torso": [
-        10,
-        0,
-        0
+        128,
+        -50
       ],
       "head": [
         10,
@@ -139,20 +63,15 @@
         0
       ]
     },
-    "st_luchador": {
-      "why": "a huge wrestler leans back in fear, hands up in front of him",
+    "st_trompeta": {
+      "why": "plays a trumpet held in front of the mouth",
       "armL": [
-        110,
-        -20
+        105,
+        -42
       ],
       "armR": [
-        110,
-        -20
-      ],
-      "torso": [
-        -12,
-        0,
-        0
+        105,
+        -30
       ],
       "head": [
         -6,
@@ -160,63 +79,83 @@
         0
       ]
     },
-    "st_linterna": {
-      "why": "holds a flashlight forward, lighting the way",
+    "st_brazos_cargando": {
+      "why": "carries something soft in both arms against the chest",
+      "armL": [
+        70,
+        -26
+      ],
       "armR": [
-        75,
-        -8
+        70,
+        -26
+      ]
+    },
+    "st_pregunta": {
+      "why": "tilts the head kindly while holding a blanket, chin up",
+      "armL": [
+        70,
+        -26
+      ],
+      "armR": [
+        70,
+        -26
       ],
       "head": [
-        2,
+        -12,
+        0,
+        8
+      ]
+    },
+    "st_agacharse": {
+      "why": "a giant bends down kindly toward someone small",
+      "torso": [
+        22,
+        0,
+        0
+      ],
+      "armL": [
+        60,
+        -22
+      ],
+      "armR": [
+        60,
+        -22
+      ],
+      "head": [
+        10,
         0,
         0
       ]
     }
   },
-  "loops": {
-    "st_aplauso_lento": {
-      "ch": "armR",
-      "axis": 1,
-      "amp": 14,
-      "hz": 1.8,
-      "why": "claps slowly"
-    },
-    "st_llanto_suave": {
-      "ch": "torso",
-      "axis": 0,
-      "amp": 3,
-      "hz": 1.2,
-      "head": true,
-      "why": "sobs softly"
-    }
-  },
+  "loops": {},
   "sequences": {},
-  "seed": 800808,
+  "seed": 900909,
   "voice": {
     "provider": "free",
     "id": "es-MX-JorgeNeural"
   },
   "keys": [
-    "sirena",
-    "miedo",
-    "pollito",
-    "exámenes",
-    "araña",
-    "mía",
-    "ambulancia",
-    "descompuesta",
-    "ruido",
-    "Mía",
-    "fuerte",
-    "brújula",
-    "linterna",
-    "tranquila",
-    "aplaudió",
-    "necesitaba",
-    "guardián",
+    "bosteces",
+    "bosteza",
+    "almohadas",
+    "ovejas",
+    "trompeta",
+    "vienen",
+    "bostecé",
+    "pega",
+    "panadería",
+    "alcalde",
+    "café",
+    "pijama",
+    "dientes",
+    "roncando",
+    "dormir",
+    "segundo",
+    "cobija",
     "comentario"
   ],
-  "music": "audio/local/musica/cap8_mezcla.mp3",
+  "music": "audio/local/musica/cap9_mezcla.mp3",
   "sound": {
     "music": -24
   },
@@ -224,70 +163,100 @@
     {
       "name": "sticky",
       "character": "sticky",
-      "why": "el protagonista, con la sirena que suena todo el tiempo"
-    },
-    {
-      "name": "vecino1",
-      "preset": "firefighter",
-      "why": "vecino de la plaza; de noche busca a Mía con su linterna"
-    },
-    {
-      "name": "vecino2",
-      "preset": "farmer",
-      "why": "vecina de la plaza; de noche busca a Mía"
-    },
-    {
-      "name": "vecino3",
-      "preset": "viking",
-      "why": "vecino que se mira la sirena; también el del cierre"
-    },
-    {
-      "name": "luchador",
-      "preset": "bodybuilder",
-      "why": "el luchador más fuerte del pueblo, que le teme a un pollito",
-      "look": {
-        "preset": "bodybuilder",
-        "scale": 1.35
-      }
+      "why": "el protagonista: llega cansado y bosteza en la plaza"
     },
     {
       "name": "maestra",
-      "preset": "karen",
-      "why": "la maestra que se asusta al calificar"
+      "preset": "teacher",
+      "why": "la maestra con ojeras que grita"
+    },
+    {
+      "name": "bombero",
+      "preset": "firefighter",
+      "why": "el bombero con ojeras que sale corriendo"
+    },
+    {
+      "name": "panadero",
+      "preset": "chef",
+      "why": "el panadero que se contagia y desaparece"
+    },
+    {
+      "name": "policia",
+      "preset": "cop",
+      "why": "el policía que decomisa almohadas"
+    },
+    {
+      "name": "vecina",
+      "preset": "cozy girl",
+      "gender": "girl",
+      "why": "la vecina que no quiere contar ovejas; también la del cierre"
     },
     {
       "name": "abuelo",
-      "preset": "grandpa",
-      "why": "el abuelo al que le dan miedo las arañas"
+      "preset": "old man",
+      "why": "el abuelo al que despiertan con una trompeta"
     },
     {
-      "name": "nino1",
-      "preset": "skater",
-      "why": "niño de la escuela que se tapa los oídos"
+      "name": "nino",
+      "preset": "school kid",
+      "why": "el niño de la trompeta"
     },
     {
-      "name": "nino2",
-      "preset": "panda kid",
-      "why": "niña de la escuela que se burla"
+      "name": "alcalde",
+      "preset": "rich guy",
+      "why": "el alcalde que inventó la regla para vender café"
     },
     {
-      "name": "doctora",
-      "preset": "nurse",
-      "why": "la doctora del estetoscopio"
-    },
-    {
-      "name": "mama",
-      "preset": "mom",
-      "why": "la mamá de Mía"
-    },
-    {
-      "name": "mia",
-      "preset": "bunny kid",
-      "gender": "girl",
-      "why": "Mía, la niña pequeña que se pierde en el bosque",
+      "name": "sombra",
+      "why": "la silueta enorme que cruza la plaza de noche",
       "look": {
-        "preset": "bunny kid",
-        "scale": 0.8
+        "skin": "#0b0b12",
+        "scale": 2,
+        "hair": {
+          "style": "none"
+        },
+        "top": {
+          "kind": "tee",
+          "color": "#0b0b12"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#0b0b12"
+        },
+        "wear": [
+          [
+            "slouchy",
+            "#0b0b12"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "gigante",
+      "why": "el monstruo bueno en pijama que arropa a la gente",
+      "face": "cute",
+      "look": {
+        "skin": "#9a7be0",
+        "scale": 2,
+        "body": "normal",
+        "hair": {
+          "style": "none"
+        },
+        "top": {
+          "kind": "stripes",
+          "color": "#8ec5ff",
+          "ink": "#ffffff"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#8ec5ff"
+        },
+        "wear": [
+          [
+            "beanie",
+            "#3f6fd1"
+          ]
+        ]
       }
     }
   ],
@@ -299,56 +268,28 @@
       "lines": [
         1,
         2,
-        20,
-        21,
-        22
+        3,
+        7,
+        8,
+        9,
+        10,
+        28
       ]
     },
     {
-      "name": "el salón de clases",
-      "build": "building:school:classroom",
+      "name": "el parque",
+      "build": "world:park",
+      "theme": "sunny",
       "lines": [
-        3
+        4,
+        25
       ]
     },
     {
       "name": "la casa del abuelo",
-      "build": "building:house:living",
-      "lines": [
-        4
-      ]
-    },
-    {
-      "name": "la casa de Sticky",
       "build": "building:apartment:living",
       "lines": [
-        5,
-        6,
-        7,
-        8
-      ]
-    },
-    {
-      "name": "el patio de la escuela",
-      "build": "world:park",
-      "theme": "sunny",
-      "lines": [
-        9
-      ]
-    },
-    {
-      "name": "el consultorio",
-      "build": "building:hospital:clinic",
-      "lines": [
-        10
-      ]
-    },
-    {
-      "name": "la calle",
-      "build": "world:oldtown",
-      "theme": "sunny",
-      "lines": [
-        11
+        5
       ]
     },
     {
@@ -356,10 +297,32 @@
       "build": "world:plaza",
       "theme": "night",
       "lines": [
+        6,
+        14,
+        15,
+        16,
+        17,
+        26,
+        27
+      ]
+    },
+    {
+      "name": "la panadería",
+      "build": "world:market",
+      "theme": "sunny",
+      "lines": [
+        11
+      ]
+    },
+    {
+      "name": "la calle del alcalde",
+      "build": "world:oldtown",
+      "theme": "sunny",
+      "lines": [
         12,
         13,
-        14,
-        19
+        21,
+        22
       ]
     },
     {
@@ -367,457 +330,34 @@
       "build": "world:forest",
       "theme": "night",
       "lines": [
-        15,
-        16,
-        17,
-        18
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "name": "el parque de noche",
+      "build": "world:park",
+      "theme": "night",
+      "lines": [
+        23
+      ]
+    },
+    {
+      "name": "el parque de las camas",
+      "build": "world:park",
+      "theme": "night",
+      "lines": [
+        24
       ]
     }
   ],
   "beats": [
     {
-      "line": "En este mundo, todos tenemos una sirena en la cabeza que suena cuando tenemos miedo.",
+      "line": "Pase lo que pase... no bosteces.",
       "place": "la plaza",
       "time": "noon",
-      "pause": 0.3,
-      "blocking": {
-        "vecino1": {
-          "at": [
-            -3.4,
-            -1.6
-          ],
-          "facing": "camera"
-        },
-        "vecino2": {
-          "at": [
-            0.2,
-            -2.6
-          ],
-          "facing": "camera"
-        },
-        "vecino3": {
-          "at": [
-            3.6,
-            -1.4
-          ],
-          "facing": "camera"
-        }
-      },
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "vecino1",
-            "vecino2",
-            "vecino3"
-          ],
-          "does": "a sunny square; every person has a little red siren light on top of the head",
-          "subject": "vecino2",
-          "camera": "front",
-          "face": {
-            "vecino1": "happy",
-            "vecino2": "smile",
-            "vecino3": "grin"
-          },
-          "has": [
-            {
-              "thing": "head siren e",
-              "owner": "vecino1",
-              "state": "off",
-              "at_s": 0
-            },
-            {
-              "thing": "head siren f",
-              "owner": "vecino2",
-              "state": "off",
-              "at_s": 0
-            },
-            {
-              "thing": "head siren g",
-              "owner": "vecino3",
-              "state": "off",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "vecino1": [
-              {
-                "pose": "wave",
-                "on": 0
-              }
-            ],
-            "vecino2": [
-              {
-                "pose": "hands_on_hips",
-                "on": 0
-              }
-            ],
-            "vecino3": [
-              {
-                "pose": "st_mirar_arriba",
-                "ease": "smooth",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "riser",
-          "talk": ""
-        },
-        {
-          "on": "sirena",
-          "frame": "face",
-          "who": [
-            "vecino3"
-          ],
-          "does": "close on a neighbor looking up at the red siren on his head",
-          "subject": "vecino3",
-          "camera": "front",
-          "face": "oh",
-          "has": [
-            {
-              "thing": "head siren g",
-              "owner": "vecino3",
-              "state": "off",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "vecino3": [
-              {
-                "pose": "st_mirar_arriba",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        },
-        {
-          "on": "miedo",
-          "frame": "medium",
-          "who": [
-            "vecino1"
-          ],
-          "does": "a neighbor gets startled and his siren starts spinning red",
-          "subject": "vecino1",
-          "camera": "front",
-          "face": "scared",
-          "has": [
-            {
-              "thing": "head siren e",
-              "owner": "vecino1",
-              "state": "on",
-              "at_s": 0.15
-            }
-          ],
-          "act": {
-            "vecino1": [
-              {
-                "pose": "shock",
-                "ease": "quick",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "sirena",
-          "sfx_gain": -12,
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "El luchador más fuerte del pueblo... suena cuando ve un pollito.",
-      "place": "la plaza",
-      "pause": 0.4,
-      "blocking": {
-        "luchador": {
-          "at": [
-            -0.8,
-            -1
-          ],
-          "facing": "camera"
-        }
-      },
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "luchador"
-          ],
-          "does": "a huge wrestler flexes proudly in the square",
-          "subject": "luchador",
-          "camera": "front",
-          "face": "cool",
-          "has": [
-            {
-              "thing": "head siren b",
-              "owner": "luchador",
-              "state": "off",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "luchador": [
-              {
-                "pose": "hands_on_hips",
-                "ease": "smooth",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        },
-        {
-          "on": "suena",
-          "frame": "medium",
-          "who": [
-            "luchador"
-          ],
-          "does": "a tiny yellow chick at his feet; the huge wrestler leans back scared, his siren spinning",
-          "subject": "luchador",
-          "camera": "front",
-          "face": "scared",
-          "has": [
-            {
-              "thing": "chick",
-              "at": [
-                1.3,
-                -1.6
-              ],
-              "facing": "camera",
-              "size": 1.3
-            },
-            {
-              "thing": "head siren b",
-              "owner": "luchador",
-              "state": "on",
-              "at_s": 0.2
-            }
-          ],
-          "act": {
-            "luchador": [
-              {
-                "pose": "st_luchador",
-                "ease": "quick",
-                "on": 0
-              },
-              {
-                "on": 0.3,
-                "loop": "st_miedo_suave"
-              }
-            ]
-          },
-          "sfx": "sirena",
-          "sfx_gain": -12,
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "A la maestra le suena... cuando califica los exámenes.",
-      "place": "el salón de clases",
-      "time": "day",
-      "pause": 0.4,
-      "blocking": {
-        "maestra": {
-          "at": [
-            0,
-            -2
-          ],
-          "facing": "camera"
-        }
-      },
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "maestra"
-          ],
-          "does": "the teacher in front of the board holding up an exam",
-          "subject": "maestra",
-          "camera": "wide",
-          "face": "neutral",
-          "has": [
-            {
-              "thing": "exam paper",
-              "hold": true,
-              "owner": "maestra"
-            },
-            {
-              "thing": "head siren b",
-              "owner": "maestra",
-              "state": "off",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "maestra": [
-              {
-                "pose": "hold_up",
-                "ease": "smooth",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "papel",
-          "talk": ""
-        },
-        {
-          "on": "califica",
-          "frame": "face",
-          "who": [
-            "maestra"
-          ],
-          "does": "close on the teacher's wide eyes reading the exam; her siren spins",
-          "subject": "maestra",
-          "camera": "front",
-          "face": "shock",
-          "has": [
-            {
-              "thing": "exam paper",
-              "hold": true,
-              "owner": "maestra"
-            },
-            {
-              "thing": "head siren b",
-              "owner": "maestra",
-              "state": "on",
-              "at_s": 0.2
-            }
-          ],
-          "act": {
-            "maestra": [
-              {
-                "pose": "hold_up",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "sirena",
-          "sfx_gain": -12,
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "Y al abuelo, cada vez que ve una araña.",
-      "place": "la casa del abuelo",
-      "time": "day",
-      "pause": 0.5,
-      "blocking": {
-        "abuelo": {
-          "at": [
-            -1,
-            0.5
-          ],
-          "facing": "camera"
-        }
-      },
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "abuelo"
-          ],
-          "does": "a little spider hangs from its thread beside grandpa in the living room",
-          "subject": "abuelo",
-          "camera": "wide",
-          "face": "neutral",
-          "has": [
-            {
-              "thing": "spider",
-              "at": [
-                1.6,
-                1.8
-              ],
-              "facing": "camera",
-              "height": 4.2,
-              "size": 1.2
-            },
-            {
-              "thing": "head siren b",
-              "owner": "abuelo",
-              "state": "off",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "abuelo": [
-              {
-                "pose": "cane_stand",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        },
-        {
-          "on": "vez",
-          "frame": "face",
-          "who": [
-            "abuelo"
-          ],
-          "does": "close on grandpa jumping back scared, his siren spinning",
-          "subject": "abuelo",
-          "camera": "front",
-          "face": "scared",
-          "has": [
-            {
-              "thing": "spider",
-              "at": [
-                1.6,
-                1.8
-              ],
-              "facing": "camera",
-              "height": 4.2,
-              "size": 1.2
-            },
-            {
-              "thing": "head siren b",
-              "owner": "abuelo",
-              "state": "on",
-              "at_s": 0.1
-            }
-          ],
-          "act": {
-            "abuelo": [
-              {
-                "pose": "st_retroceder",
-                "ease": "quick",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "sirena",
-          "sfx_gain": -12,
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "¿Y la mía? La mía sonaba todo el tiempo.",
-      "place": "la casa de Sticky",
-      "time": "day",
-      "pause": 0.5,
+      "pause": 0.25,
       "blocking": {
         "sticky": {
           "at": [
@@ -834,49 +374,711 @@
           "who": [
             "sticky"
           ],
-          "does": "Sticky at home points up at the siren on his own head",
+          "does": "Sticky warns the viewer with his finger in the sunny square, standing",
           "subject": "sticky",
           "camera": "front",
-          "face": "confused",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "on",
-              "at_s": 0
-            }
-          ],
+          "face": "worried",
           "act": {
             "sticky": [
               {
-                "pose": "st_mirar_arriba",
+                "pose": "st_dedo",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "riser",
+          "talk": ""
+        },
+        {
+          "on": "bosteces",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "close on Sticky, very serious, warning the viewer, standing",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "scared",
+          "act": {
+            "sticky": [
+              {
+                "pose": "point_accuse",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "En este pueblo, nadie bosteza desde hace veinte años.",
+      "place": "la plaza",
+      "pause": 0.3,
+      "blocking": {
+        "maestra": {
+          "at": [
+            -3.4,
+            -2.2
+          ],
+          "facing": "camera"
+        },
+        "bombero": {
+          "at": [
+            0,
+            -5.6
+          ],
+          "facing": "camera"
+        },
+        "panadero": {
+          "at": [
+            3.4,
+            -2.2
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "maestra",
+            "bombero",
+            "panadero"
+          ],
+          "does": "three exhausted neighbors with tired eyes stand in the square, standing",
+          "subject": "bombero",
+          "camera": "front",
+          "face": {
+            "maestra": "Tired+neutral",
+            "bombero": "Tired+neutral",
+            "panadero": "Tired+neutral"
+          },
+          "act": {
+            "maestra": [
+              {
+                "pose": "slump",
+                "on": 0
+              }
+            ],
+            "bombero": [
+              {
+                "pose": "st_ojos",
+                "on": 0
+              }
+            ],
+            "panadero": [
+              {
+                "pose": "hands_on_head",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "desde",
+          "frame": "face",
+          "who": [
+            "bombero"
+          ],
+          "does": "close on a firefighter who can barely keep his eyes open, standing",
+          "subject": "bombero",
+          "camera": "front",
+          "face": "Tired+neutral",
+          "act": {
+            "bombero": [
+              {
+                "pose": "st_ojos",
                 "ease": "smooth",
                 "on": 0
               }
             ]
           },
-          "sfx": "sirena",
-          "sfx_gain": -12,
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Las almohadas están prohibidas.",
+      "place": "la plaza",
+      "pause": 0.3,
+      "blocking": {
+        "policia": {
+          "at": [
+            -0.6,
+            -0.6
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "policia"
+          ],
+          "does": "a police officer confiscates a pillow, carrying it in his arms, standing",
+          "subject": "policia",
+          "camera": "front",
+          "face": "angry",
+          "has": [
+            {
+              "thing": "pillow",
+              "hold": "hug",
+              "owner": "policia"
+            }
+          ],
+          "act": {
+            "policia": [
+              {
+                "pose": "st_brazos_cargando",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "silbato_juguete",
+          "sfx_gain": -8,
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Las ovejas también... porque alguien podría contarlas.",
+      "place": "el parque",
+      "time": "day",
+      "pause": 0.4,
+      "blocking": {
+        "vecina": {
+          "at": [
+            -1.8,
+            -1
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "vecina"
+          ],
+          "does": "a sheep stands in the park next to a neighbor, standing",
+          "subject": "vecina",
+          "camera": "front",
+          "face": "shock",
+          "has": [
+            {
+              "thing": "sheep",
+              "at": [
+                1.9,
+                -2.2
+              ],
+              "facing": "camera",
+              "size": 1.15
+            }
+          ],
+          "act": {
+            "vecina": [
+              {
+                "pose": "st_retroceder",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
           "talk": ""
         },
         {
-          "on": "sonaba",
+          "on": "alguien",
+          "frame": "medium",
+          "who": [
+            "vecina"
+          ],
+          "does": "the neighbor covers her eyes so she doesn't count the sheep, standing",
+          "subject": "vecina",
+          "camera": "front",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "sheep",
+              "at": [
+                1.9,
+                -2.2
+              ],
+              "facing": "camera",
+              "size": 1.15
+            }
+          ],
+          "act": {
+            "vecina": [
+              {
+                "pose": "st_tapar_ojos",
+                "ease": "quick",
+                "on": 0
+              },
+              {
+                "on": 0.3,
+                "loop": "st_no_lento"
+              }
+            ]
+          },
+          "sfx": "confundido_reverb",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Y al abuelo lo despiertan con una trompeta.",
+      "place": "la casa del abuelo",
+      "time": "day",
+      "pause": 0.4,
+      "blocking": {
+        "abuelo": {
+          "at": "sofa:1",
+          "pose": "sit"
+        },
+        "nino": {
+          "at": "sofa:2",
+          "pose": "sit"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "abuelo",
+            "nino"
+          ],
+          "does": "grandpa dozes on the sofa while a kid beside him plays a golden trumpet, standing",
+          "subject": "nino",
+          "camera": "front",
+          "face": {
+            "abuelo": "sleep",
+            "nino": "smirk"
+          },
+          "has": [
+            {
+              "thing": "trumpet",
+              "hold": true,
+              "owner": "nino",
+              "grip": "as-built"
+            }
+          ],
+          "act": {
+            "abuelo": [
+              {
+                "pose": "rest",
+                "on": 0
+              }
+            ],
+            "nino": [
+              {
+                "pose": "st_trompeta",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "trompeta",
+          "frame": "face",
+          "who": [
+            "abuelo"
+          ],
+          "does": "close on grandpa waking up with a fright, standing",
+          "subject": "abuelo",
+          "camera": "front",
+          "face": "scream",
+          "act": {
+            "abuelo": [
+              {
+                "pose": "shock",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "sorpresa",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Porque dicen que al que bosteza... esa noche vienen por él.",
+      "place": "la plaza de noche",
+      "time": "night",
+      "pause": 0.7,
+      "blocking": {
+        "sombra": {
+          "at": [
+            -7,
+            -8
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sombra"
+          ],
+          "does": "at night a huge dark shadow crosses the square behind the street lamps",
+          "subject": "sombra",
+          "camera": "wide",
+          "face": "blank",
+          "has": [
+            {
+              "thing": "street lamp",
+              "at": [
+                -5.6,
+                5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
+            },
+            {
+              "thing": "street lamp b",
+              "at": [
+                5.8,
+                -5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
+            }
+          ],
+          "move": {
+            "sombra": {
+              "to": [
+                2,
+                -8
+              ],
+              "speed": "walk"
+            }
+          },
+          "sfx": "boom_grave",
+          "talk": ""
+        },
+        {
+          "on": "esa",
+          "frame": "medium",
+          "who": [
+            "sombra"
+          ],
+          "does": "the giant dark silhouette stops and slowly turns toward the camera, standing",
+          "subject": "sombra",
+          "camera": "front",
+          "face": "blank",
+          "blocking": {
+            "sombra": {
+              "at": [
+                0,
+                -6
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "sombra": [
+              {
+                "pose": "cast",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Yo llegué un martes, después de doce horas de viaje.",
+      "place": "la plaza",
+      "time": "noon",
+      "pause": 0.2,
+      "blocking": {
+        "sticky": {
+          "at": [
+            5.2,
+            -12
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky arrives walking toward the camera with a suitcase, exhausted",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "Tired+neutral",
+          "has": [
+            {
+              "thing": "suitcase",
+              "hold": true,
+              "owner": "sticky"
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                5.2,
+                -6.5
+              ],
+              "speed": "walk",
+              "facing": "camera"
+            }
+          },
+          "sfx": "pasos",
+          "talk": ""
+        },
+        {
+          "on": "doce",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky stops, tired, with his suitcase, standing",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "Tired+neutral",
+          "has": [
+            {
+              "thing": "suitcase",
+              "hold": true,
+              "owner": "sticky"
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                5.2,
+                -6.5
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "sticky": [
+              {
+                "pose": "slump",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Y en plena plaza... bostecé.",
+      "place": "la plaza",
+      "pause": 0.7,
+      "blocking": {
+        "sticky": {
+          "at": [
+            5.2,
+            -6.5
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
           "frame": "face",
           "who": [
             "sticky"
           ],
-          "does": "close on Sticky, tired, his siren spinning nonstop",
+          "does": "close on Sticky giving a gigantic yawn, standing",
           "subject": "sticky",
           "camera": "front",
-          "face": "bored",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "on",
-              "at_s": 0
-            }
+          "face": "ClosedEyes+oh",
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_bostezo",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "corte_seco",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "La maestra gritó. El bombero salió corriendo. Y el panadero... bostezó también.",
+      "place": "la plaza",
+      "pause": 0.4,
+      "blocking": {
+        "maestra": {
+          "at": [
+            -3.4,
+            -2.2
           ],
+          "facing": "camera"
+        },
+        "bombero": {
+          "at": [
+            0,
+            -0.6
+          ],
+          "facing": "camera"
+        },
+        "panadero": {
+          "at": [
+            3.4,
+            -2.2
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "maestra",
+            "sticky"
+          ],
+          "does": "the teacher screams with her hands on her head, standing",
+          "subject": "maestra",
+          "camera": "front",
+          "face": "scream",
+          "act": {
+            "maestra": [
+              {
+                "pose": "hands_on_head",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "sorpresa",
+          "sfx_gain": -8,
+          "talk": ""
+        },
+        {
+          "on": "bombero",
+          "frame": "wide",
+          "who": [
+            "bombero"
+          ],
+          "does": "the scared firefighter sprints across the square, sweating",
+          "subject": "bombero",
+          "camera": "front",
+          "face": "scared",
+          "move": {
+            "bombero": {
+              "to": [
+                0.3,
+                6
+              ],
+              "speed": "run"
+            }
+          },
+          "sfx": "boing",
+          "talk": ""
+        },
+        {
+          "on": "panadero",
+          "frame": "face",
+          "who": [
+            "panadero"
+          ],
+          "does": "close on the baker yawning too, standing",
+          "subject": "panadero",
+          "camera": "front",
+          "face": "ClosedEyes+oh",
+          "act": {
+            "panadero": [
+              {
+                "pose": "st_bostezo",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Porque lo peor de un bostezo... es que se pega.",
+      "place": "la plaza",
+      "pause": 0.6,
+      "blocking": {
+        "sticky": {
+          "at": [
+            5.2,
+            -6.5
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky explains to the camera, standing",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "worried",
           "act": {
             "sticky": [
               {
@@ -887,70 +1089,500 @@
             ]
           },
           "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "Comiendo cereal.",
-      "place": "la casa de Sticky",
-      "pause": 0.2,
-      "shots": [
+        },
         {
-          "on": 0,
-          "frame": "medium",
+          "on": "pega",
+          "frame": "face",
           "who": [
             "sticky"
           ],
-          "does": "Sticky sits on the sofa eating a bowl of cereal; the siren keeps ringing",
+          "does": "close on Sticky looking suspiciously at the viewer, standing",
           "subject": "sticky",
           "camera": "front",
-          "face": "hungry",
-          "has": [
-            {
-              "thing": "cereal bowl",
-              "hold": true,
-              "owner": "sticky"
-            },
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "on",
-              "at_s": 0
-            }
-          ],
-          "blocking": {
-            "sticky": {
-              "at": "sofa:1",
-              "pose": "sit"
-            }
-          },
+          "face": "sideeye",
           "act": {
             "sticky": [
               {
-                "pose": "eat_at_face",
-                "ease": "smooth",
+                "pose": "think",
                 "on": 0
               }
             ]
           },
-          "sfx": "sirena",
-          "sfx_gain": -12,
           "talk": ""
         }
       ],
       "voice": "es-MX-JorgeNeural",
       "style": "town",
-      "scene": "capitulo8",
+      "scene": "capitulo9",
       "take": false
     },
     {
-      "line": "Viendo caricaturas.",
-      "place": "la casa de Sticky",
+      "line": "A la mañana siguiente, la panadería no abrió.",
+      "place": "la panadería",
+      "time": "morning",
+      "pause": 0.6,
+      "blocking": {
+        "sticky": {
+          "at": [
+            1.6,
+            -2.6
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "the bakery stall is closed, the baker's hat lies on the ground; Sticky stands beside it, standing",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "bakery stall",
+              "at": [
+                -2.4,
+                -6
+              ],
+              "facing": "camera",
+              "scenery": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "hands_on_head",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "viento",
+          "talk": ""
+        },
+        {
+          "on": "abrió",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "close on Sticky, worried, standing",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "shock",
+          "act": {
+            "sticky": [
+              {
+                "pose": "shock",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Y yo noté algo raro: todos tenían ojeras... menos el alcalde.",
+      "place": "la calle del alcalde",
+      "time": "day",
+      "pause": 0.3,
+      "blocking": {
+        "alcalde": {
+          "at": [
+            0,
+            -3.4
+          ],
+          "facing": "camera"
+        },
+        "maestra": {
+          "at": [
+            -5.8,
+            0.6
+          ],
+          "facing": "camera"
+        },
+        "bombero": {
+          "at": [
+            5.8,
+            0.6
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "maestra",
+            "alcalde",
+            "bombero"
+          ],
+          "does": "the mayor, fresh and smiling, behind his coffee stall, with exhausted customers on both sides, standing",
+          "subject": "alcalde",
+          "camera": "front",
+          "face": {
+            "maestra": "Tired+neutral",
+            "bombero": "Tired+neutral",
+            "alcalde": "grin"
+          },
+          "has": [
+            {
+              "thing": "coffee stall",
+              "at": [
+                0,
+                -1.2
+              ],
+              "facing": "camera",
+              "scenery": true
+            }
+          ],
+          "act": {
+            "maestra": [
+              {
+                "pose": "slump",
+                "on": 0
+              }
+            ],
+            "bombero": [
+              {
+                "pose": "slump",
+                "on": 0
+              }
+            ],
+            "alcalde": [
+              {
+                "pose": "wave",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "menos",
+          "frame": "face",
+          "who": [
+            "alcalde"
+          ],
+          "does": "close on the mayor smiling, wide awake, standing",
+          "subject": "alcalde",
+          "camera": "front",
+          "face": "grin",
+          "has": [
+            {
+              "thing": "coffee stall",
+              "at": [
+                0,
+                -1.2
+              ],
+              "facing": "camera",
+              "scenery": true
+            }
+          ],
+          "act": {
+            "alcalde": [
+              {
+                "pose": "rest",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "revelacion",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Y solo él vendía café.",
+      "place": "la calle del alcalde",
+      "pause": 0.8,
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "alcalde"
+          ],
+          "does": "the mayor opens his arms proudly over the coffee cups, standing",
+          "subject": "alcalde",
+          "camera": "front",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "coffee stall",
+              "at": [
+                0,
+                -1.2
+              ],
+              "facing": "camera",
+              "scenery": true
+            }
+          ],
+          "act": {
+            "alcalde": [
+              {
+                "pose": "tada",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "ting",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Esa noche lo esperé despierto, en la plaza. Y a medianoche... el suelo tembló.",
+      "place": "la plaza de noche",
+      "time": "night",
+      "pause": 0.8,
+      "blocking": {
+        "sticky": {
+          "at": [
+            -1.6,
+            2
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky waits alone in the square at night between the street lamps, standing",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "worried",
+          "has": [
+            {
+              "thing": "black card",
+              "dur": 1.2
+            },
+            {
+              "thing": "street lamp",
+              "at": [
+                -5.6,
+                5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
+            },
+            {
+              "thing": "street lamp b",
+              "at": [
+                5.8,
+                -5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "hug_self",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "plaza",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky holds his eyes open with his fingers so as not to fall asleep, standing",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "Tired+neutral",
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_ojos",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "reloj_tictac",
+          "sfx_gain": -8,
+          "talk": ""
+        },
+        {
+          "on": "suelo",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "close on Sticky scared, looking up, standing",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "scared",
+          "act": {
+            "sticky": [
+              {
+                "pose": "st_mirar_arriba",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "boom_grave",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Era más alto que los faroles... y venía en pijama.",
+      "place": "la plaza de noche",
+      "pause": 0.7,
+      "blocking": {
+        "gigante": {
+          "at": [
+            1.2,
+            -9
+          ]
+        },
+        "sticky": {
+          "at": [
+            -1.6,
+            2
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "gigante"
+          ],
+          "does": "a purple giant taller than the street lamps walks toward the camera",
+          "subject": "gigante",
+          "camera": "wide",
+          "face": "neutral",
+          "has": [
+            {
+              "thing": "street lamp",
+              "at": [
+                -5.6,
+                5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
+            },
+            {
+              "thing": "street lamp b",
+              "at": [
+                5.8,
+                -5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
+            }
+          ],
+          "move": {
+            "gigante": {
+              "to": [
+                1.2,
+                -2
+              ],
+              "speed": "walk",
+              "facing": "camera"
+            }
+          },
+          "talk": ""
+        },
+        {
+          "on": "pijama",
+          "frame": "medium",
+          "who": [
+            "gigante"
+          ],
+          "does": "the giant wears striped pajamas and a nightcap and carries a blanket, standing",
+          "subject": "gigante",
+          "camera": "front",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "blanket",
+              "hold": "hug",
+              "owner": "gigante"
+            }
+          ],
+          "blocking": {
+            "gigante": {
+              "at": [
+                1.2,
+                -2
+              ],
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "gigante": [
+              {
+                "pose": "st_brazos_cargando",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "corte_seco",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Cerré los ojos. Y el monstruo me preguntó:",
+      "place": "la plaza de noche",
       "pause": 0.2,
+      "blocking": {
+        "sticky": {
+          "at": [
+            -1.6,
+            2
+          ],
+          "facing": "camera"
+        }
+      },
       "shots": [
         {
           "on": 0,
@@ -958,33 +1590,45 @@
           "who": [
             "sticky"
           ],
-          "does": "Sticky on the sofa laughing at cartoons; the siren keeps ringing",
+          "does": "close on Sticky squeezing his eyes shut in fear, standing",
           "subject": "sticky",
           "camera": "front",
-          "face": "laugh",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "on",
-              "at_s": 0
-            }
-          ],
-          "blocking": {
-            "sticky": {
-              "at": "sofa:1",
-              "pose": "sit"
-            }
-          },
+          "face": "HardBlink2+SadHalf",
           "act": {
             "sticky": [
               {
-                "pose": "rest",
+                "pose": "hug_self",
+                "ease": "quick",
+                "on": 0
+              },
+              {
+                "on": 0.3,
+                "loop": "st_miedo_suave"
+              }
+            ]
+          },
+          "sfx": "latido",
+          "talk": ""
+        },
+        {
+          "on": "monstruo",
+          "frame": "medium",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky, eyes shut, trembles with fear, standing",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "HardBlink2+SadHalf",
+          "act": {
+            "sticky": [
+              {
+                "pose": "hug_self",
                 "on": 0
               },
               {
                 "on": 0.1,
-                "loop": "st_risa_suave"
+                "loop": "st_miedo_suave"
               }
             ]
           },
@@ -993,43 +1637,770 @@
       ],
       "voice": "es-MX-JorgeNeural",
       "style": "town",
-      "scene": "capitulo8",
+      "scene": "capitulo9",
       "take": false
     },
     {
-      "line": "Hasta dormido.",
-      "place": "la casa de Sticky",
+      "line": "¿Ya te lavaste los dientes?",
+      "place": "la plaza de noche",
+      "voice": "es-ES-AlvaroNeural",
+      "pitch": "-22%",
+      "pause": 1,
+      "blocking": {
+        "gigante": {
+          "at": [
+            1.2,
+            -2
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "gigante"
+          ],
+          "does": "close on the gentle giant asking a question, like a grandma, standing",
+          "subject": "gigante",
+          "camera": "front",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "blanket",
+              "hold": "hug",
+              "owner": "gigante"
+            }
+          ],
+          "talk": "gigante",
+          "act": {
+            "gigante": [
+              {
+                "pose": "st_pregunta",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          }
+        }
+      ],
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Lo seguí hasta el bosque. Y ahí estaban todos los desaparecidos... roncando, felices.",
+      "place": "el bosque",
       "time": "night",
-      "pause": 0.5,
+      "pause": 0.6,
+      "blocking": {
+        "sticky": {
+          "at": [
+            -1.6,
+            0.5
+          ]
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky"
+          ],
+          "does": "Sticky walks into a forest clearing full of cozy beds with sleeping people",
+          "subject": "sticky",
+          "camera": "wide",
+          "face": "oh",
+          "has": [
+            {
+              "thing": "sleeper bed",
+              "at": [
+                0.6,
+                -3.4
+              ],
+              "facing": "camera",
+              "hat": "chef",
+              "color": "#e8483f"
+            },
+            {
+              "thing": "sleeper bed b",
+              "at": [
+                -4.8,
+                -5
+              ],
+              "facing": "camera",
+              "skin": "#c98e62",
+              "hair": "#16161c",
+              "color": "#2a7af2",
+              "scenery": true
+            },
+            {
+              "thing": "sleeper bed c",
+              "at": [
+                5.8,
+                -5.2
+              ],
+              "facing": "camera",
+              "skin": "#f5d0a9",
+              "hair": "#c9772c",
+              "color": "#39b36a",
+              "scenery": true
+            },
+            {
+              "thing": "street lamp",
+              "at": [
+                -2.2,
+                -7.5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 80
+            },
+            {
+              "thing": "street lamp c",
+              "at": [
+                -8.5,
+                5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 45
+            },
+            {
+              "thing": "street lamp b",
+              "at": [
+                3.4,
+                -7.5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 80
+            }
+          ],
+          "move": {
+            "sticky": {
+              "to": [
+                -2.4,
+                2
+              ],
+              "speed": "walk",
+              "facing": "camera"
+            }
+          },
+          "talk": ""
+        },
+        {
+          "on": "desaparecidos",
+          "frame": "medium",
+          "who": [],
+          "does": "the baker sleeps happily tucked into a bed",
+          "subject": "sleeper bed",
+          "camera": "front",
+          "has": [
+            {
+              "thing": "sleeper bed",
+              "at": [
+                0.6,
+                -3.4
+              ],
+              "facing": "camera",
+              "hat": "chef",
+              "color": "#e8483f"
+            }
+          ],
+          "blocking": {
+            "sticky": {
+              "at": [
+                -5.5,
+                1
+              ],
+              "facing": "camera"
+            }
+          },
+          "sfx": "ronquido",
+          "talk": ""
+        },
+        {
+          "on": "felices",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "close on Sticky amazed, standing",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "oh",
+          "act": {
+            "sticky": [
+              {
+                "pose": "shock",
+                "ease": "quick",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "No se los llevaba para hacerles daño.",
+      "place": "el bosque",
+      "pause": 0.2,
+      "blocking": {
+        "gigante": {
+          "at": [
+            -3.6,
+            -0.6
+          ],
+          "facing": "camera"
+        }
+      },
       "shots": [
         {
           "on": 0,
           "frame": "medium",
           "who": [
-            "sticky"
+            "gigante"
           ],
-          "does": "at night Sticky has fallen asleep on the sofa; the siren still spins on his head",
-          "subject": "sticky",
+          "does": "the giant smiles tenderly holding a blanket, standing",
+          "subject": "gigante",
           "camera": "front",
-          "face": "sleep",
+          "face": "smile",
           "has": [
             {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "on",
-              "at_s": 0
+              "thing": "blanket",
+              "hold": "hug",
+              "owner": "gigante"
             }
           ],
-          "blocking": {
-            "sticky": {
-              "at": "sofa:1",
-              "pose": "sit"
-            }
+          "act": {
+            "gigante": [
+              {
+                "pose": "st_brazos_cargando",
+                "on": 0
+              }
+            ]
           },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Se los llevaba porque en el pueblo nadie los dejaba dormir.",
+      "place": "el bosque",
+      "pause": 0.8,
+      "blocking": {
+        "gigante": {
+          "at": [
+            -3.6,
+            -0.6
+          ],
+          "facing": "camera"
+        },
+        "sticky": {
+          "at": [
+            4.2,
+            0.6
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "gigante",
+            "sticky"
+          ],
+          "does": "the giant leans over the sleeping baker while Sticky watches, moved, standing",
+          "subject": "gigante",
+          "camera": "front",
+          "face": {
+            "gigante": "smile",
+            "sticky": "smile"
+          },
+          "has": [
+            {
+              "thing": "sleeper bed",
+              "at": [
+                0.6,
+                -3.4
+              ],
+              "facing": "camera",
+              "hat": "chef",
+              "color": "#e8483f"
+            },
+            {
+              "thing": "sleeper bed b",
+              "at": [
+                -4.8,
+                -5
+              ],
+              "facing": "camera",
+              "skin": "#c98e62",
+              "hair": "#16161c",
+              "color": "#2a7af2",
+              "scenery": true
+            },
+            {
+              "thing": "sleeper bed c",
+              "at": [
+                5.8,
+                -5.2
+              ],
+              "facing": "camera",
+              "skin": "#f5d0a9",
+              "hair": "#c9772c",
+              "color": "#39b36a",
+              "scenery": true
+            }
+          ],
+          "act": {
+            "gigante": [
+              {
+                "pose": "st_agacharse",
+                "ease": "smooth",
+                "on": 0
+              }
+            ],
+            "sticky": [
+              {
+                "pose": "st_manos_juntas",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "awww",
+          "sfx_gain": -6,
+          "talk": ""
+        },
+        {
+          "on": "nadie",
+          "frame": "face",
+          "who": [
+            "sticky"
+          ],
+          "does": "close on Sticky, moved, standing",
+          "subject": "sticky",
+          "camera": "front",
+          "face": "tear",
           "act": {
             "sticky": [
               {
+                "pose": "st_manos_juntas",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "¿Y quién inventó la regla? El alcalde.",
+      "place": "la calle del alcalde",
+      "time": "day",
+      "pause": 0.3,
+      "blocking": {
+        "alcalde": {
+          "at": [
+            0,
+            -3.4
+          ],
+          "facing": "camera"
+        },
+        "sticky": {
+          "at": [
+            -5.6,
+            1
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "sticky",
+            "alcalde"
+          ],
+          "does": "Sticky points at the mayor behind his coffee stall, standing",
+          "subject": "alcalde",
+          "camera": "front",
+          "face": {
+            "sticky": "angry",
+            "alcalde": "shock"
+          },
+          "has": [
+            {
+              "thing": "coffee stall",
+              "at": [
+                0,
+                -1.2
+              ],
+              "facing": "camera",
+              "scenery": true
+            }
+          ],
+          "act": {
+            "sticky": [
+              {
+                "pose": "point_accuse",
+                "look": "alcalde",
+                "on": 0
+              }
+            ],
+            "alcalde": [
+              {
+                "pose": "shock",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "alcalde",
+          "frame": "face",
+          "who": [
+            "alcalde"
+          ],
+          "does": "close on the mayor, caught, sweating, standing",
+          "subject": "alcalde",
+          "camera": "front",
+          "face": "sweat",
+          "has": [
+            {
+              "thing": "coffee stall",
+              "at": [
+                0,
+                -1.2
+              ],
+              "facing": "camera",
+              "scenery": true
+            }
+          ],
+          "act": {
+            "alcalde": [
+              {
                 "pose": "rest",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "golpe",
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Porque la gente con sueño... compra más café.",
+      "place": "la calle del alcalde",
+      "pause": 0.7,
+      "blocking": {
+        "alcalde": {
+          "at": [
+            0,
+            -3.4
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "alcalde"
+          ],
+          "does": "the mayor shrugs over his coffee cups with a guilty smile, standing",
+          "subject": "alcalde",
+          "camera": "front",
+          "face": "nervous",
+          "has": [
+            {
+              "thing": "coffee stall",
+              "at": [
+                0,
+                -1.2
+              ],
+              "facing": "camera",
+              "scenery": true
+            }
+          ],
+          "act": {
+            "alcalde": [
+              {
+                "pose": "shrug",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "ting",
+          "talk": ""
+        },
+        {
+          "on": "compra",
+          "frame": "face",
+          "who": [
+            "alcalde"
+          ],
+          "does": "close on the mayor smiling greedily, standing",
+          "subject": "alcalde",
+          "camera": "front",
+          "face": "smirk",
+          "has": [
+            {
+              "thing": "coffee stall",
+              "at": [
+                0,
+                -1.2
+              ],
+              "facing": "camera",
+              "scenery": true
+            }
+          ],
+          "act": {
+            "alcalde": [
+              {
+                "pose": "rest",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Esa noche, todo el pueblo bostezó al mismo tiempo.",
+      "place": "el parque de noche",
+      "time": "night",
+      "pause": 0.3,
+      "blocking": {
+        "maestra": {
+          "at": [
+            -2.9,
+            -2.2
+          ],
+          "facing": "camera"
+        },
+        "bombero": {
+          "at": [
+            0,
+            1
+          ],
+          "facing": "camera"
+        },
+        "abuelo": {
+          "at": [
+            2.9,
+            -2.2
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "maestra",
+            "bombero",
+            "abuelo"
+          ],
+          "does": "all the neighbors yawn at the same time at night, standing",
+          "subject": "bombero",
+          "camera": "front",
+          "face": {
+            "maestra": "ClosedEyes+oh",
+            "bombero": "ClosedEyes+oh",
+            "abuelo": "ClosedEyes+oh"
+          },
+          "has": [
+            {
+              "thing": "street lamp",
+              "at": [
+                -2.6,
+                -7.5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 80
+            },
+            {
+              "thing": "street lamp b",
+              "at": [
+                2.6,
+                -7.5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 80
+            }
+          ],
+          "act": {
+            "maestra": [
+              {
+                "pose": "st_bostezo",
+                "ease": "smooth",
+                "on": 0
+              }
+            ],
+            "bombero": [
+              {
+                "pose": "st_bostezo",
+                "ease": "smooth",
+                "on": 0
+              }
+            ],
+            "abuelo": [
+              {
+                "pose": "st_bostezo",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        },
+        {
+          "on": "mismo",
+          "frame": "face",
+          "who": [
+            "bombero"
+          ],
+          "does": "close on the firefighter's giant yawn, standing",
+          "subject": "bombero",
+          "camera": "front",
+          "face": "ClosedEyes+oh",
+          "act": {
+            "bombero": [
+              {
+                "pose": "st_bostezo",
+                "on": 0
+              }
+            ]
+          },
+          "talk": ""
+        }
+      ],
+      "voice": "es-MX-JorgeNeural",
+      "style": "town",
+      "scene": "capitulo9",
+      "take": false
+    },
+    {
+      "line": "Y durmió tres días seguidos.",
+      "place": "el parque de las camas",
+      "time": "night",
+      "pause": 0.6,
+      "blocking": {
+        "gigante": {
+          "at": [
+            0,
+            -7.6
+          ],
+          "facing": "camera"
+        }
+      },
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "gigante"
+          ],
+          "does": "the whole town sleeps in beds in the park while the giant watches over them, standing",
+          "subject": "gigante",
+          "camera": "wide",
+          "face": "smile",
+          "has": [
+            {
+              "thing": "sleeper bed",
+              "at": [
+                0,
+                -3
+              ],
+              "facing": "camera",
+              "skin": "#f5d0a9",
+              "hair": "#c9772c",
+              "color": "#39b36a"
+            },
+            {
+              "thing": "sleeper bed b",
+              "at": [
+                -5,
+                -4
+              ],
+              "facing": "camera",
+              "skin": "#c98e62",
+              "hair": "#16161c",
+              "color": "#2a7af2",
+              "scenery": true
+            },
+            {
+              "thing": "sleeper bed d",
+              "at": [
+                5,
+                -4
+              ],
+              "facing": "camera",
+              "hat": "chef",
+              "color": "#ffb12a",
+              "scenery": true
+            },
+            {
+              "thing": "street lamp",
+              "at": [
+                -5.6,
+                5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
+            },
+            {
+              "thing": "street lamp b",
+              "at": [
+                5.8,
+                -5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
+            }
+          ],
+          "act": {
+            "gigante": [
+              {
+                "pose": "st_brazos_cargando",
                 "on": 0
               }
             ]
@@ -1040,182 +2411,19 @@
       ],
       "voice": "es-MX-JorgeNeural",
       "style": "town",
-      "scene": "capitulo8",
+      "scene": "capitulo9",
       "take": false
     },
     {
-      "line": "En la escuela me decían: la ambulancia. Nadie quería jugar conmigo.",
-      "place": "el patio de la escuela",
-      "time": "day",
-      "pause": 0.5,
-      "blocking": {
-        "nino1": {
-          "at": [
-            -2.6,
-            -1.4
-          ],
-          "facing": "camera"
-        },
-        "nino2": {
-          "at": [
-            -4.2,
-            -0.2
-          ],
-          "facing": "camera"
-        },
-        "sticky": {
-          "at": [
-            2,
-            -0.8
-          ],
-          "facing": "camera"
-        }
-      },
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "nino1",
-            "nino2",
-            "sticky"
-          ],
-          "does": "in the schoolyard two kids cover their ears and laugh at Sticky's ringing siren",
-          "subject": "nino1",
-          "camera": "front",
-          "face": {
-            "nino1": "laugh",
-            "nino2": "grin",
-            "sticky": "sad"
-          },
-          "has": [
-            {
-              "thing": "head siren c",
-              "owner": "nino1",
-              "state": "off",
-              "at_s": 0
-            },
-            {
-              "thing": "head siren d",
-              "owner": "nino2",
-              "state": "off",
-              "at_s": 0
-            },
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "on",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "nino1": [
-              {
-                "pose": "st_tapar_oidos",
-                "on": 0
-              }
-            ],
-            "nino2": [
-              {
-                "pose": "point_accuse",
-                "look": "sticky",
-                "on": 0
-              }
-            ],
-            "sticky": [
-              {
-                "pose": "hug_self",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "risa_eco",
-          "talk": ""
-        },
-        {
-          "on": "ambulancia",
-          "frame": "medium",
-          "who": [
-            "nino1"
-          ],
-          "does": "a kid covers his ears and laughs",
-          "subject": "nino1",
-          "camera": "left",
-          "face": "laugh",
-          "has": [
-            {
-              "thing": "head siren c",
-              "owner": "nino1",
-              "state": "off",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "nino1": [
-              {
-                "pose": "st_tapar_oidos",
-                "on": 0
-              },
-              {
-                "on": 0.2,
-                "loop": "st_risa_suave"
-              }
-            ]
-          },
-          "talk": ""
-        },
-        {
-          "on": "Nadie",
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "close on Sticky alone and sad, the siren ringing on his head",
-          "subject": "sticky",
-          "camera": "front",
-          "face": "sad",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "on",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "sticky": [
-              {
-                "pose": "st_cabeza_baja",
-                "ease": "smooth",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "La doctora me revisó y dijo: no eres miedoso... tu sirena está descompuesta.",
-      "place": "el consultorio",
+      "line": "¿Y el alcalde? Ahora vende almohadas.",
+      "place": "el parque",
       "time": "day",
       "pause": 0.6,
       "blocking": {
-        "doctora": {
+        "alcalde": {
           "at": [
-            -1.6,
-            -0.5
-          ],
-          "facing": "camera"
-        },
-        "sticky": {
-          "at": [
-            1.4,
-            -0.3
+            -5.5,
+            -7.2
           ],
           "facing": "camera"
         }
@@ -1225,535 +2433,123 @@
           "on": 0,
           "frame": "wide",
           "who": [
-            "doctora",
-            "sticky"
+            "alcalde"
           ],
-          "does": "a doctor holds a stethoscope up to the ringing siren on Sticky's head",
-          "subject": "doctora",
+          "does": "the mayor, now exhausted, sells pillows behind a stall, standing",
+          "subject": "alcalde",
           "camera": "front",
-          "face": {
-            "doctora": "squint",
-            "sticky": "worried"
-          },
+          "face": "Tired+neutral",
           "has": [
             {
-              "thing": "stethoscope",
-              "hold": true,
-              "owner": "doctora"
-            },
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "on",
-              "at_s": 0
-            },
-            {
-              "thing": "head siren b",
-              "owner": "doctora",
-              "state": "off",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "doctora": [
-              {
-                "pose": "st_escuchar",
-                "reach": {
-                  "armR": "sticky"
-                },
-                "on": 0
-              }
-            ],
-            "sticky": [
-              {
-                "pose": "st_mirar_arriba",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        },
-        {
-          "on": "miedoso",
-          "frame": "face",
-          "who": [
-            "doctora"
-          ],
-          "does": "close on the doctor shaking her head kindly",
-          "subject": "doctora",
-          "camera": "front",
-          "face": "confused",
-          "has": [
-            {
-              "thing": "stethoscope",
-              "hold": true,
-              "owner": "doctora"
-            },
-            {
-              "thing": "head siren b",
-              "owner": "doctora",
-              "state": "off",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "doctora": [
-              {
-                "pose": "think",
-                "on": 0
-              },
-              {
-                "on": 0.2,
-                "loop": "st_no_lento"
-              }
-            ]
-          },
-          "sfx": "confundido_reverb",
-          "talk": ""
-        },
-        {
-          "on": "descompuesta",
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "close on Sticky, sad, his siren spinning",
-          "subject": "sticky",
-          "camera": "front",
-          "face": "sad",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "on",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "sticky": [
-              {
-                "pose": "st_cabeza_baja",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "Así que aprendí a vivir con el ruido.",
-      "place": "la calle",
-      "time": "day",
-      "pause": 1,
-      "blocking": {
-        "sticky": {
-          "at": [
-            0,
-            -8
-          ]
-        }
-      },
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky walks alone down the street toward the camera, the siren ringing",
-          "subject": "sticky",
-          "camera": "front",
-          "face": "bored",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "on",
-              "at_s": 0
-            }
-          ],
-          "move": {
-            "sticky": {
-              "to": [
-                0,
-                -1
-              ],
-              "speed": "walk",
-              "facing": "camera"
-            }
-          },
-          "sfx": "pasos",
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "Una noche, todo el pueblo salió a buscar a la pequeña Mía: se había perdido en el bosque.",
-      "place": "la plaza de noche",
-      "time": "night",
-      "pause": 0.6,
-      "blocking": {
-        "mama": {
-          "at": [
-            -2.4,
-            -1.2
-          ],
-          "facing": "camera"
-        },
-        "vecino1": {
-          "at": [
-            -4.6,
-            -3.4
-          ],
-          "facing": "camera"
-        },
-        "vecino2": {
-          "at": [
-            3.6,
-            -2.6
-          ],
-          "facing": "camera"
-        },
-        "vecino3": {
-          "at": [
-            5.4,
-            -4.6
-          ],
-          "facing": "camera"
-        },
-        "sticky": {
-          "at": [
-            0.6,
-            -0.6
-          ],
-          "facing": "camera"
-        }
-      },
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "mama",
-            "vecino1",
-            "vecino2",
-            "vecino3"
-          ],
-          "does": "after a black screen: the square at night, neighbors searching with flashlights",
-          "subject": "mama",
-          "camera": "front",
-          "face": {
-            "mama": "cry",
-            "vecino1": "worried",
-            "vecino2": "worried",
-            "vecino3": "worried"
-          },
-          "has": [
-            {
-              "thing": "black card",
-              "dur": 1.4
-            },
-            {
-              "thing": "street lamp",
+              "thing": "pillow stall",
               "at": [
-                -1.2,
-                -5
+                -5.5,
+                -5.2
               ],
               "facing": "camera",
-              "scenery": true,
-              "power": 70
-            },
-            {
-              "thing": "street lamp",
-              "at": [
-                3.6,
-                -5.6
-              ],
-              "facing": "camera",
-              "scenery": true,
-              "power": 70
-            },
-            {
-              "thing": "flashlight b",
-              "hold": true,
-              "owner": "vecino1",
-              "grip": "as-built"
-            },
-            {
-              "thing": "flashlight c",
-              "hold": true,
-              "owner": "vecino2",
-              "grip": "as-built"
+              "scenery": true
             }
           ],
           "act": {
-            "mama": [
-              {
-                "pose": "hug_self",
-                "on": 0
-              },
-              {
-                "on": 0.2,
-                "loop": "st_llanto_suave"
-              }
-            ],
-            "vecino1": [
-              {
-                "pose": "st_linterna",
-                "on": 0
-              }
-            ],
-            "vecino2": [
-              {
-                "pose": "st_linterna",
-                "on": 0
-              }
-            ],
-            "vecino3": [
-              {
-                "pose": "hands_on_head",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "campana",
-          "talk": ""
-        },
-        {
-          "on": "buscar",
-          "frame": "face",
-          "who": [
-            "mama"
-          ],
-          "does": "close on Mía's mom crying, worried",
-          "subject": "mama",
-          "camera": "front",
-          "face": "cry",
-          "has": [
-            {
-              "thing": "head siren d",
-              "owner": "mama",
-              "state": "on",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "mama": [
-              {
-                "pose": "hug_self",
-                "on": 0
-              },
-              {
-                "on": 0.2,
-                "loop": "st_llanto_suave"
-              }
-            ]
-          },
-          "sfx": "latido",
-          "talk": ""
-        },
-        {
-          "on": "perdido",
-          "frame": "medium",
-          "who": [
-            "vecino2"
-          ],
-          "does": "a neighbor lights the dark forest edge with a flashlight",
-          "subject": "vecino2",
-          "camera": "left",
-          "face": "worried",
-          "has": [
-            {
-              "thing": "flashlight c",
-              "hold": true,
-              "owner": "vecino2",
-              "grip": "as-built"
-            }
-          ],
-          "act": {
-            "vecino2": [
-              {
-                "pose": "st_linterna",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "Y entonces mi sirena sonó más fuerte que nunca... pero yo no tenía miedo.",
-      "place": "la plaza de noche",
-      "pause": 0.6,
-      "shots": [
-        {
-          "on": 0,
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "close on Sticky at night: his siren lights up bigger than ever",
-          "subject": "sticky",
-          "camera": "front",
-          "face": "oh",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "loud",
-              "at_s": 0.2
-            }
-          ],
-          "act": {
-            "sticky": [
-              {
-                "pose": "st_mirar_arriba",
-                "ease": "smooth",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "sirena_larga",
-          "sfx_gain": -12,
-          "talk": ""
-        },
-        {
-          "on": "fuerte",
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "the giant siren glows red over Sticky in the dark square",
-          "subject": "sticky",
-          "camera": "right",
-          "face": "determined",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "loud",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "sticky": [
-              {
-                "pose": "hands_on_hips",
-                "ease": "smooth",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        },
-        {
-          "on": "pero",
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "close on Sticky, calm and brave",
-          "subject": "sticky",
-          "camera": "front",
-          "face": "determined",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "loud",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "sticky": [
+            "alcalde": [
               {
                 "pose": "rest",
                 "on": 0
               }
             ]
           },
-          "sfx": "riser",
+          "talk": ""
+        },
+        {
+          "on": "vende",
+          "frame": "face",
+          "who": [
+            "alcalde"
+          ],
+          "does": "close on the tired mayor behind the pillows, standing",
+          "subject": "alcalde",
+          "camera": "front",
+          "face": "bored",
+          "has": [
+            {
+              "thing": "pillow stall",
+              "at": [
+                -5.5,
+                -5.2
+              ],
+              "facing": "camera",
+              "scenery": true
+            }
+          ],
+          "act": {
+            "alcalde": [
+              {
+                "pose": "rest",
+                "on": 0
+              }
+            ]
+          },
+          "sfx": "decepcion",
           "talk": ""
         }
       ],
       "voice": "es-MX-JorgeNeural",
       "style": "town",
-      "scene": "capitulo8",
+      "scene": "capitulo9",
       "take": false
     },
     {
-      "line": "Giró sola... y apuntó hacia el bosque, como una brújula.",
+      "line": "Y tú... ¿en qué segundo bostezaste?",
       "place": "la plaza de noche",
-      "pause": 0.6,
+      "time": "night",
+      "pause": 0.3,
+      "blocking": {
+        "sticky": {
+          "at": [
+            -1.6,
+            2
+          ],
+          "facing": "camera"
+        }
+      },
       "shots": [
         {
           "on": 0,
-          "frame": "medium",
+          "frame": "wide",
           "who": [
             "sticky"
           ],
-          "does": "the siren on Sticky's head turns by itself and becomes a red arrow pointing to the forest",
+          "does": "Sticky at night in the square points at the viewer, standing",
           "subject": "sticky",
           "camera": "front",
-          "face": "oh",
+          "face": "smirk",
           "has": [
             {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "arrow",
-              "at_s": 0.3,
-              "dir": "left"
-            }
-          ],
-          "act": {
-            "sticky": [
-              {
-                "pose": "st_mirar_arriba",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "revelacion",
-          "talk": ""
-        },
-        {
-          "on": "hacia",
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "close on Sticky following the arrow with his eyes",
-          "subject": "sticky",
-          "camera": "left",
-          "face": "determined",
-          "has": [
+              "thing": "street lamp",
+              "at": [
+                -5.6,
+                5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
+            },
             {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "arrow",
-              "at_s": 0,
-              "dir": "left"
+              "thing": "street lamp b",
+              "at": [
+                5.8,
+                -5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
             }
           ],
           "act": {
             "sticky": [
               {
                 "pose": "point_accuse",
-                "ease": "smooth",
+                "ease": "quick",
                 "on": 0
               }
             ]
@@ -1763,300 +2559,25 @@
       ],
       "voice": "es-MX-JorgeNeural",
       "style": "town",
-      "scene": "capitulo8",
+      "scene": "capitulo9",
       "take": false
     },
     {
-      "line": "La seguí entre los árboles, con mi linterna.",
-      "place": "el bosque",
-      "time": "night",
+      "line": "Dímelo... porque esta noche, te toca cobija.",
+      "place": "la plaza de noche",
       "pause": 0.4,
       "blocking": {
         "sticky": {
           "at": [
-            0,
-            -8
-          ]
-        }
-      },
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "sticky"
-          ],
-          "does": "in the dark forest Sticky walks between the pines toward the camera with a flashlight, the red arrow on his head",
-          "subject": "sticky",
-          "camera": "front",
-          "face": "determined",
-          "has": [
-            {
-              "thing": "flashlight",
-              "hold": true,
-              "owner": "sticky",
-              "grip": "as-built"
-            },
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "arrow",
-              "at_s": 0,
-              "dir": "up"
-            }
-          ],
-          "move": {
-            "sticky": {
-              "to": [
-                0,
-                -1.5
-              ],
-              "speed": "walk",
-              "facing": "camera"
-            }
-          },
-          "sfx": "viento",
-          "talk": ""
-        },
-        {
-          "on": "linterna",
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky holds the flashlight forward, lighting the path",
-          "subject": "sticky",
-          "camera": "right",
-          "face": "determined",
-          "has": [
-            {
-              "thing": "flashlight",
-              "hold": true,
-              "owner": "sticky",
-              "grip": "as-built"
-            },
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "arrow",
-              "at_s": 0,
-              "dir": "up"
-            }
-          ],
-          "blocking": {
-            "sticky": {
-              "at": [
-                0,
-                -1.5
-              ],
-              "facing": "camera"
-            }
-          },
-          "act": {
-            "sticky": [
-              {
-                "pose": "st_linterna",
-                "ease": "smooth",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "pasos",
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "Mientras más cerca estaba... más fuerte sonaba.",
-      "place": "el bosque",
-      "pause": 0.6,
-      "shots": [
-        {
-          "on": 0,
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "close on Sticky in the dark forest; his siren rings faster and bigger",
-          "subject": "sticky",
-          "camera": "front",
-          "face": "determined",
-          "has": [
-            {
-              "thing": "flashlight",
-              "hold": true,
-              "owner": "sticky",
-              "grip": "as-built"
-            },
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "loud",
-              "at_s": 0
-            }
-          ],
-          "blocking": {
-            "sticky": {
-              "at": [
-                0,
-                -1.5
-              ],
-              "facing": "camera"
-            }
-          },
-          "act": {
-            "sticky": [
-              {
-                "pose": "st_linterna",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "latido",
-          "talk": ""
-        },
-        {
-          "on": "fuerte",
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "the giant siren rings faster as Sticky lights the way",
-          "subject": "sticky",
-          "camera": "left",
-          "face": "determined",
-          "has": [
-            {
-              "thing": "flashlight",
-              "hold": true,
-              "owner": "sticky",
-              "grip": "as-built"
-            },
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "loud",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "sticky": [
-              {
-                "pose": "st_linterna",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "Y ahí estaba Mía, sentada bajo un árbol, con mucho miedo.",
-      "place": "el bosque",
-      "pause": 0.7,
-      "blocking": {
-        "mia": {
-          "at": [
-            0.6,
-            -0.8
-          ],
-          "facing": "camera"
-        }
-      },
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "mia"
-          ],
-          "does": "a little girl sits on the ground under a pine tree hugging her knees, her siren ringing",
-          "subject": "mia",
-          "camera": "front",
-          "face": "scared",
-          "has": [
-            {
-              "thing": "head siren c",
-              "owner": "mia",
-              "state": "on",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "mia": [
-              {
-                "pose": "st_sentado_suelo",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "corte_seco",
-          "talk": ""
-        },
-        {
-          "on": "sentada",
-          "frame": "face",
-          "who": [
-            "mia"
-          ],
-          "does": "close on Mía, teary and scared, her little siren spinning",
-          "subject": "mia",
-          "camera": "front",
-          "face": "cry",
-          "has": [
-            {
-              "thing": "head siren c",
-              "owner": "mia",
-              "state": "on",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "mia": [
-              {
-                "pose": "st_sentado_suelo",
-                "on": 0
-              },
-              {
-                "on": 0.2,
-                "loop": "st_llanto_suave"
-              }
-            ]
-          },
-          "sfx": "awww",
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "Me senté a su lado y le dije: tranquila, ya te encontré.",
-      "place": "el bosque",
-      "pause": 0.8,
-      "blocking": {
-        "mia": {
-          "at": [
-            0.6,
-            -0.8
-          ],
-          "facing": "camera"
-        },
-        "sticky": {
-          "at": [
             -1.6,
-            -0.6
+            2
+          ],
+          "facing": "camera"
+        },
+        "gigante": {
+          "at": [
+            1.2,
+            -2
           ],
           "facing": "camera"
         }
@@ -2067,239 +2588,103 @@
           "frame": "wide",
           "who": [
             "sticky",
-            "mia"
+            "gigante"
           ],
-          "does": "Sticky sits on the ground next to Mía, the flashlight between them",
-          "subject": "sticky",
+          "does": "the giant in pajamas appears behind Sticky holding a blanket for the viewer, standing",
+          "subject": "gigante",
           "camera": "front",
           "face": {
             "sticky": "smile",
-            "mia": "sad"
+            "gigante": "grin"
           },
           "has": [
             {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "loud",
-              "at_s": 0
+              "thing": "blanket",
+              "hold": "hug",
+              "owner": "gigante"
             },
             {
-              "thing": "head siren c",
-              "owner": "mia",
-              "state": "on",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "sticky": [
-              {
-                "pose": "st_sentado_suelo_lado",
-                "ease": "smooth",
-                "on": 0
-              }
-            ],
-            "mia": [
-              {
-                "pose": "st_sentado_suelo",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        },
-        {
-          "on": "tranquila",
-          "frame": "face",
-          "who": [
-            "mia"
-          ],
-          "does": "close on Mía looking up, calmer; her siren switches off",
-          "subject": "mia",
-          "camera": "front",
-          "face": "oh",
-          "has": [
-            {
-              "thing": "head siren c",
-              "owner": "mia",
-              "state": "on",
-              "at_s": 0,
-              "off_at": 0.6
-            }
-          ],
-          "act": {
-            "mia": [
-              {
-                "pose": "st_sentado_suelo",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "La llevé de regreso con su mamá, y todo el pueblo aplaudió.",
-      "place": "la plaza de noche",
-      "pause": 0.6,
-      "blocking": {
-        "mama": {
-          "at": [
-            -0.6,
-            -0.8
-          ],
-          "facing": "camera"
-        },
-        "mia": {
-          "at": [
-            0.9,
-            -0.6
-          ],
-          "facing": "camera"
-        },
-        "sticky": {
-          "at": [
-            3,
-            -0.4
-          ],
-          "facing": "camera"
-        },
-        "vecino1": {
-          "at": [
-            -4.2,
-            -3.6
-          ],
-          "facing": "camera"
-        },
-        "vecino2": {
-          "at": [
-            6.2,
-            -2.4
-          ],
-          "facing": "camera"
-        }
-      },
-      "shots": [
-        {
-          "on": 0,
-          "frame": "wide",
-          "who": [
-            "mama",
-            "mia"
-          ],
-          "does": "back in the square, the mom hugs Mía, both happy",
-          "subject": "mia",
-          "camera": "front",
-          "face": {
-            "mama": "cry",
-            "mia": "happy"
-          },
-          "has": [
-            {
-              "thing": "head siren d",
-              "owner": "mama",
-              "state": "off",
-              "at_s": 0
+              "thing": "street lamp",
+              "at": [
+                -5.6,
+                5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
             },
             {
-              "thing": "head siren c",
-              "owner": "mia",
-              "state": "off",
-              "at_s": 0
+              "thing": "street lamp b",
+              "at": [
+                5.8,
+                -5
+              ],
+              "facing": "camera",
+              "scenery": true,
+              "power": 70
             }
           ],
           "act": {
-            "mama": [
-              {
-                "pose": "st_abrazo",
-                "look": "mia",
-                "on": 0
-              }
-            ],
-            "mia": [
-              {
-                "pose": "st_manos_juntas",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        },
-        {
-          "on": "pueblo",
-          "frame": "wide",
-          "who": [
-            "vecino1",
-            "sticky",
-            "vecino2"
-          ],
-          "does": "the neighbors applaud Sticky with their flashlights",
-          "subject": "sticky",
-          "camera": "front",
-          "face": {
-            "vecino1": "happy",
-            "vecino2": "grin",
-            "sticky": "happy"
-          },
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "off",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "vecino1": [
-              {
-                "pose": "st_aplauso",
-                "on": 0
-              },
-              {
-                "on": 0.1,
-                "loop": "st_aplauso_lento"
-              }
-            ],
-            "vecino2": [
-              {
-                "pose": "st_aplauso",
-                "on": 0
-              },
-              {
-                "on": 0.1,
-                "loop": "st_aplauso_lento"
-              }
-            ],
             "sticky": [
               {
                 "pose": "wave",
                 "on": 0
               }
+            ],
+            "gigante": [
+              {
+                "pose": "st_brazos_cargando",
+                "on": 0
+              }
             ]
           },
-          "sfx": "campana",
+          "sfx": "latido",
+          "talk": ""
+        },
+        {
+          "on": "noche",
+          "frame": "medium",
+          "who": [
+            "gigante"
+          ],
+          "does": "the giant offers the blanket to the viewer, standing",
+          "subject": "gigante",
+          "camera": "front",
+          "face": "grin",
+          "has": [
+            {
+              "thing": "blanket",
+              "hold": "hug",
+              "owner": "gigante"
+            }
+          ],
+          "act": {
+            "gigante": [
+              {
+                "pose": "st_pregunta",
+                "ease": "smooth",
+                "on": 0
+              }
+            ]
+          },
           "talk": ""
         }
       ],
       "voice": "es-MX-JorgeNeural",
       "style": "town",
-      "scene": "capitulo8",
+      "scene": "capitulo9",
       "take": false
     },
     {
-      "line": "Ese día entendí que mi sirena nunca fue de miedo: sonaba cuando alguien más me necesitaba.",
+      "line": "El comentario más creativo de este video... ¡sale como personaje en el próximo capítulo!",
       "place": "la plaza",
       "time": "morning",
-      "pause": 0.6,
+      "speed": 1.15,
       "blocking": {
-        "sticky": {
+        "vecina": {
           "at": [
-            -3.4,
-            -1.6
+            0,
+            -1
           ],
           "facing": "camera"
         }
@@ -2309,216 +2694,10 @@
           "on": 0,
           "frame": "wide",
           "who": [
-            "sticky"
+            "vecina"
           ],
-          "does": "in the morning Sticky stretches happily in the sunny square",
-          "subject": "sticky",
-          "camera": "front",
-          "face": "smile",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "off",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "sticky": [
-              {
-                "pose": "st_estirarse",
-                "ease": "smooth",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        },
-        {
-          "on": "nunca",
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky stops and thinks, smiling",
-          "subject": "sticky",
-          "camera": "right",
-          "face": "smile",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "off",
-              "at_s": 0
-            }
-          ],
-          "blocking": {
-            "sticky": {
-              "at": [
-                -3.4,
-                -1.6
-              ],
-              "facing": "camera"
-            }
-          },
-          "act": {
-            "sticky": [
-              {
-                "pose": "think",
-                "ease": "smooth",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        },
-        {
-          "on": "sonaba",
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "close on Sticky smiling; his siren turns into a calm blue light",
-          "subject": "sticky",
-          "camera": "front",
-          "face": "happy",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "blue",
-              "at_s": 0.2
-            }
-          ],
-          "blocking": {
-            "sticky": {
-              "at": [
-                -3.4,
-                -1.6
-              ],
-              "facing": "camera"
-            }
-          },
-          "act": {
-            "sticky": [
-              {
-                "pose": "st_manos_juntas",
-                "ease": "smooth",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "revelacion",
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "Ahora me dicen: el guardián. Y la tuya... ¿por qué suena?",
-      "place": "la plaza",
-      "time": "morning",
-      "pause": 0.4,
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky stands proud, hands on hips, the blue siren glowing",
-          "subject": "sticky",
-          "camera": "right",
-          "face": "cool",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "blue",
-              "at_s": 0
-            }
-          ],
-          "blocking": {
-            "sticky": {
-              "at": [
-                -3.4,
-                -1.6
-              ],
-              "facing": "camera"
-            }
-          },
-          "act": {
-            "sticky": [
-              {
-                "pose": "hands_on_hips",
-                "ease": "smooth",
-                "on": 0
-              }
-            ]
-          },
-          "talk": ""
-        },
-        {
-          "on": "tuya",
-          "frame": "face",
-          "who": [
-            "sticky"
-          ],
-          "does": "Sticky points straight at the camera",
-          "subject": "sticky",
-          "camera": "front",
-          "face": "smile",
-          "has": [
-            {
-              "thing": "head siren",
-              "owner": "sticky",
-              "state": "blue",
-              "at_s": 0
-            }
-          ],
-          "act": {
-            "sticky": [
-              {
-                "pose": "point_accuse",
-                "on": 0
-              }
-            ]
-          },
-          "sfx": "latido",
-          "talk": ""
-        }
-      ],
-      "voice": "es-MX-JorgeNeural",
-      "style": "town",
-      "scene": "capitulo8",
-      "take": false
-    },
-    {
-      "line": "El comentario más creativo... ¡sale como personaje en el próximo capítulo!",
-      "place": "la plaza",
-      "time": "morning",
-      "speed": 1.15,
-      "blocking": {
-        "vecino3": {
-          "at": [
-            -3.4,
-            -1.6
-          ],
-          "facing": "camera"
-        }
-      },
-      "shots": [
-        {
-          "on": 0,
-          "frame": "medium",
-          "who": [
-            "vecino3"
-          ],
-          "does": "a villager looks straight at the camera and points up",
-          "subject": "vecino3",
+          "does": "a villager looks straight at the camera and points up, standing",
+          "subject": "vecina",
           "camera": "front",
           "face": "smirk",
           "has": [
@@ -2532,7 +2711,7 @@
             }
           ],
           "act": {
-            "vecino3": [
+            "vecina": [
               {
                 "pose": "point_accuse",
                 "on": 0
@@ -2545,15 +2724,16 @@
           "on": "sale",
           "frame": "medium",
           "who": [
-            "vecino3"
+            "vecina"
           ],
-          "does": "the villager cheers at the camera",
-          "subject": "vecino3",
+          "does": "the villager cheers at the camera, standing",
+          "subject": "vecina",
           "camera": "front",
           "face": "happy",
           "has": [
             {
-              "thing": "question marks"
+              "thing": "question marks",
+              "up": 340
             },
             {
               "thing": "comment counter",
@@ -2562,7 +2742,7 @@
             }
           ],
           "act": {
-            "vecino3": [
+            "vecina": [
               {
                 "pose": "arms_up",
                 "ease": "quick",
@@ -2576,7 +2756,7 @@
       ],
       "voice": "es-MX-JorgeNeural",
       "style": "town",
-      "scene": "capitulo8",
+      "scene": "capitulo9",
       "take": false
     }
   ],

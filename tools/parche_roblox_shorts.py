@@ -157,6 +157,34 @@ const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }""",
            "        if (S.sfx && !SFX_NAMES.includes(S.sfx)) fail(",
            "        if (s.sfx_gain != null) S.sfx_gain = s.sfx_gain   // stick3DD: sfx_gain plan\n        if (S.sfx && !SFX_NAMES.includes(S.sfx)) fail(",
            "stick3DD: sfx_gain plan")
+    print("17. personajes gigantes (look.scale hasta 2.2)")
+    parche("character.mjs",
+           "if (L.scale != null && !(L.scale >= 0.4 && L.scale <= 1.4)) bad.push(",
+           "if (L.scale != null && !(L.scale >= 0.4 && L.scale <= 2.2 /* stick3DD: gigantes */)) bad.push(",
+           "stick3DD: gigantes")
+    print("18. pares de cara \"Ojos+boca\" aceptados al revisar el plan (bostezo, ojeras)")
+    parche("plan-check.mjs",
+           "if (!MOODS.has(f)) errors.push(",
+           "if (!MOODS.has(f) && !String(f).includes('+') /* stick3DD: pares de cara */) errors.push(",
+           "stick3DD: pares de cara")
+    print("19. plaza de noche sin banderines (tapaban a los personajes altos)")
+    parche("lib/blocky/places.js",
+           "for (const z of [16, 2, -22]) { const cols",
+           "for (const z of TH.lit ? [] /* stick3DD: plaza de noche */ : [16, 2, -22]) { const cols",
+           "stick3DD: plaza de noche")
+    print("20. sin entrada caminando automática (tapaba el gesto de la primera toma de cada lugar)")
+    parche("lib/blocky/direct.js",
+           "if (fresh && raw < W) {",
+           "if (fresh && raw < W && false /* stick3DD: sin entrada automática */) {",
+           "stick3DD: sin entrada automática")
+    print("21. \"talk\" explícito mueve la boca aunque la frase no lleve comillas")
+    parche("plan-scene.mjs",
+           "      if (DIRECTED && s.talk === undefined) { delete S.vo;",
+           "      if (!DIRECTED && s.talk && who.includes(s.talk)) S.talk = s.talk /* stick3DD: talk explícito */; if (DIRECTED && s.talk === undefined) { delete S.vo;",
+           "stick3DD: talk explícito")
+    print("22. altura del globo ??? (\"up\") para que no tape la cara en planos medios")
+    parche("custom/question-marks.js", "text = '???' })", "text = '???', up = 150 /* stick3DD: altura */ })", "stick3DD: altura")
+    parche("custom/question-marks.js", "at[1] - 150 * s", "at[1] - (up /* stick3DD: up */) * s", "stick3DD: up")
     print("4. biblioteca local")
     mus, sfx = RS / "audio" / "local" / "musica", RS / "audio" / "local" / "sfx"
     mus.mkdir(parents=True, exist_ok=True); sfx.mkdir(parents=True, exist_ok=True)

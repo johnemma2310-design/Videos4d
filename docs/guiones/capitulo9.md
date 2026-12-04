@@ -1,6 +1,6 @@
 # Capítulo 9 — AQUÍ NADIE BOSTEZA!!!
 
-**Estado: pendiente de aprobación.** Guion original de Claude con la fórmula de los Shorts más vistos de Gelo. Narra Sticky en
+**Estado: aprobado y producido (2026-12-04).** Guion original de Claude con la fórmula de los Shorts más vistos de Gelo. Narra Sticky en
 primera persona. Duración estimada: 85–100 s. Vertical 9:16.
 
 **Por qué este tema:** los 3 Shorts más vistos de Gelo (49M, 43M y 41M, revisados el 2026-12-04) prohíben algo que todos
@@ -22,9 +22,9 @@ desaparece → pista escondida (el alcalde) → el monstruo no era malo → el a
 | 8 | Porque lo peor de un bostezo... es que se pega. | Plaza | Sticky mira a cámara con sospecha. | — |
 | 9 | A la mañana siguiente, la panadería no abrió. | Panadería | Local cerrado; el gorro del panadero en el suelo. | viento |
 | 10 | Y yo noté algo raro: todos tenían ojeras... menos el alcalde. Y solo él vendía café. | Plaza | Vecinos con ojeras en fila; el alcalde fresco en su puesto de café. | revelacion |
-| 11 | Esa noche lo esperé despierto. Y a medianoche, la puerta se abrió sola. | Casa de Sticky, noche | Sticky en el sofá; la puerta se abre. | puerta |
-| 12 | Era más alto que los faroles... y venía en pijama. | Casa de Sticky, noche | El gigante con pijama y gorro de dormir. | corte_seco |
-| 13 | Cerré los ojos. Y el monstruo me preguntó: **"¿Ya te lavaste los dientes?"** (voz grave) | Casa de Sticky, noche | El gigante se inclina con una cobija. | — |
+| 11 | Esa noche lo esperé despierto, en la plaza. Y a medianoche... el suelo tembló. | Plaza, noche | Sticky se sostiene los párpados entre los faroles; tiembla el suelo. | boom_grave |
+| 12 | Era más alto que los faroles... y venía en pijama. | Plaza, noche | El gigante con pijama y gorro de dormir. | corte_seco |
+| 13 | Cerré los ojos. Y el monstruo me preguntó: **"¿Ya te lavaste los dientes?"** (voz grave) | Plaza, noche | El gigante se inclina con una cobija. | — |
 | 14 | Lo seguí hasta el bosque. Y ahí estaban todos los desaparecidos... roncando, felices. | Bosque, noche | Camas entre los pinos; el panadero duerme abrazado a una oveja. | ronquido |
 | 15 | No se los llevaba para hacerles daño. Se los llevaba porque en el pueblo nadie los dejaba dormir. | Bosque | El gigante arropa al panadero. | — |
 | 16 | ¿Y quién inventó la regla? El alcalde. Porque la gente con sueño... compra más café. | Plaza, día | El alcalde con una montaña de monedas y vasos de café. | ting |
@@ -36,3 +36,5 @@ desaparece → pista escondida (el alcalde) → el monstruo no era malo → el a
 **Música:** humor (1–4 y 6–8) → suspenso (5, 9–13) → piano cálido (14–15) → humor (16–20).
 **Tono:** apto para niños; el "monstruo" arropa a la gente. Moraleja: descansar no es malo, y hay que preguntar a quién le
 conviene una regla. **Memes:** `confundido_reverb`, `awww` y `decepcion` (máximo 3).
+
+**Cambio al producirlo:** la línea 11 pasó de la casa de Sticky a la plaza, para que se vea que el gigante es más alto que los faroles.

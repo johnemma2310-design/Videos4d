@@ -5,6 +5,14 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-04: Capítulo 9 — AQUÍ NADIE BOSTEZA!!! (producción, 96.6 s)
+- Guion aprobado. Generador: `roblox-shorts-personajes/hacer_cap9.py` (28 líneas, 52 tomas). Historia en `done/capitulo9/`.
+- Primer render: QA PASS. Se corrigió después: 6 memes → 3, la boca del gigante no se movía, y el globo `???` tapaba la cara.
+- Parches nuevos del motor (17-22): gigantes, pares de cara, plaza de noche sin banderines, sin entrada caminando automática,
+  `talk` explícito y altura del `???`. Lecciones en `docs/GUIA_DIRECCION.md` §3e.
+- **PENDIENTE:** el render final (`node render.mjs video`) quedó corriendo. Falta confirmar QA PASS, mirar la hoja de contacto y
+  copiar `roblox-shorts/out/video.mp4` a `Videos para subir/Capitulo 9 - Aqui nadie bosteza/`.
+
 ## 2026-12-04: Capítulo 9 (guion) — AQUÍ NADIE BOSTEZA!!! — pendiente de aprobación
 - El dueño pidió otro Short viral inspirado en lo más visto y comentado de Gelo. Se revisó su canal en el navegador (vidIQ
   sin créditos hasta el 2026-12-20): los 3 más vistos son "NADIE PISA EL SUELO" (49M), "NADIE DICE SU NOMBRE" (43M) y "NADIE USA
@@ -16,7 +24,7 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 - **Nuevo paso por capítulo:** agregar su ficha (título, títulos alternativos, descripción, tags, comentario fijado y copy por red)
   al Google Doc "Banco SEO, Horarios y Copy Multiplataforma" para que el CEO la revise, con el formato de los otros capítulos 3D,
   antes de "Registro y Plantilla". El Capítulo 9 ya está ahí (sección 16). Falta la ficha del Capítulo 5.
-- Pendiente: aprobación del guion y producción del video.
+- Guion aprobado el mismo día.
 
 ## 2026-12-02: Capítulo 8 — EN ESTE MUNDO, UNA SIRENA EN TU CABEZA SUENA CUANDO TIENES MIEDO!!! (82.4 s)
 - Guion de Claude con la fórmula de Gelo, aprobado por el dueño: `docs/guiones/capitulo8.md`. Generador:

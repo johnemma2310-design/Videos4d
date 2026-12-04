@@ -63,6 +63,16 @@ dirigir es nuestra. Ejemplo completo: `roblox-shorts-personajes/hacer_cap3.py` (
 - La mezcla nivela cada efecto por su pico: un sonido continuo (sirena, alarma, zumbido) suena tan fuerte como la voz.
   Usarlos cortos (≤ 1.5 s) y con `"sfx_gain": -12` en la toma (parche 16).
 
+## 3e. Lecciones del Capítulo 9
+- Si el `does` de una toma no dice "standing" (o "waits", "stares"), el planificador pone a pasear al personaje y su gesto no se
+  ve. `hacer_cap9.py` lo agrega solo en `S()`. El parche 20 quita además la entrada caminando automática.
+- **Gigantes** (`look.scale` hasta 2.2, parche 17): con gorro `beanie`, no `slouchy` (tapa los ojos), y sin agacharse en primer plano.
+  La plaza de noche ya no tiene banderines (parche 19), que los tapaban.
+- **Varias copias de un objeto:** dos `street lamp` en la misma toma se quedan en una sola en las siguientes. Usar `street lamp b`, `c`…
+- **Noche:** un farol **delante** del personaje (y ≈ +5, power 45–70), o la cara queda negra.
+- Tres personas en un plano vertical: la del medio atrás y las otras dos adelante a ±3.4.
+- Bostezo = cara `"ClosedEyes+oh"` + `st_bostezo`; ojeras = `"Tired+neutral"` (pares "Ojos+boca", parche 18).
+
 ## 4. Lo que no cambia
 Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, SFX reales de `assets/`, mezcla a
 -14 LUFS, cierre fijo con `???` y contador, salida en `Videos para subir`.
