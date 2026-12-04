@@ -5,6 +5,14 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-04: Capítulo 11 (guion) — NUNCA LE DIGAS SALUD!!! — pendiente de aprobación
+- El dueño pidió otro Short con la calidad del Capítulo 10, sacado de los virales de Gelo y similares. Se juntaron dos cosas que
+  pegan: una regla sobre algo que todos hacemos sin pensar (Gelo) y una criatura gigante con una regla social (Kip Stories).
+- Guion y monstruo (El Resfriado) originales: `docs/guiones/capitulo11.md`. **Temas que Gelo ya tiene y se descartaron:** contar
+  ("NADIE CUENTA HASTA TRES") y mirar atrás.
+- Ficha con título, alternativos, tags y hashtags en el documento del CEO (sección 20).
+- **Pendiente:** aprobación del guion, y permiso para descargar un sonido real de estornudo (CC0): la biblioteca no tiene ninguno.
+
 ## 2026-12-04: Capítulo 10 terminado — NUNCA LE DIGAS LA HORA!!! (terror, motor de cine)
 - Aprobado por el dueño, producido y entregado en `Videos para subir/Capitulo 10 - Nunca le digas la hora`. 118.8 s, QA PASS (-14.2 LUFS).
 - **Corrección del dueño:** Luna es la amiga de la escuela (Capítulo 7), no una hermanita. El guion quedó actualizado.
