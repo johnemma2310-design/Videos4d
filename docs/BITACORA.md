@@ -10,8 +10,7 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 - Primer render: QA PASS. Se corrigió después: 6 memes → 3, la boca del gigante no se movía, y el globo `???` tapaba la cara.
 - Parches nuevos del motor (17-22): gigantes, pares de cara, plaza de noche sin banderines, sin entrada caminando automática,
   `talk` explícito y altura del `???`. Lecciones en `docs/GUIA_DIRECCION.md` §3e.
-- **PENDIENTE:** el render final (`node render.mjs video`) quedó corriendo. Falta confirmar QA PASS, mirar la hoja de contacto y
-  copiar `roblox-shorts/out/video.mp4` a `Videos para subir/Capitulo 9 - Aqui nadie bosteza/`.
+- Render final: QA PASS (96.6 s, -14.3 LUFS), hoja de contacto revisada y copiado a `Videos para subir`.
 
 ## 2026-12-04: Capítulo 9 (guion) — AQUÍ NADIE BOSTEZA!!! — pendiente de aprobación
 - El dueño pidió otro Short viral inspirado en lo más visto y comentado de Gelo. Se revisó su canal en el navegador (vidIQ
