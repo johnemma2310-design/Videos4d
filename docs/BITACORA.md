@@ -5,6 +5,19 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-04: Capítulo 9 (guion) — AQUÍ NADIE BOSTEZA!!! — pendiente de aprobación
+- El dueño pidió otro Short viral inspirado en lo más visto y comentado de Gelo. Se revisó su canal en el navegador (vidIQ
+  sin créditos hasta el 2026-12-20): los 3 más vistos son "NADIE PISA EL SUELO" (49M), "NADIE DICE SU NOMBRE" (43M) y "NADIE USA
+  LAS MANOS" (41M); los más comentados, "SI PASAS UN AÑO SIN NOVIA" y "AQUÍ NADIE DICE QUE NO" (5.3 mil comentarios cada uno).
+- Estructura común: regla cotidiana prohibida → 4-6 chistes rápidos → el recién llegado la rompe → alguien desaparece → pista
+  sobre el alcalde → el monstruo no era malo → el alcalde recibe su merecido.
+- Guion propio: `docs/guiones/capitulo9.md`. Se descartó "nadie dice gracias" porque Gelo ya la tiene: **buscar siempre el
+  tema en su canal antes de escribir.**
+- **Nuevo paso por capítulo:** agregar su ficha (título, títulos alternativos, descripción, tags, comentario fijado y copy por red)
+  al Google Doc "Banco SEO, Horarios y Copy Multiplataforma" para que el CEO la revise, con el formato de los otros capítulos 3D,
+  antes de "Registro y Plantilla". El Capítulo 9 ya está ahí (sección 16). Falta la ficha del Capítulo 5.
+- Pendiente: aprobación del guion y producción del video.
+
 ## 2026-12-02: Capítulo 8 — EN ESTE MUNDO, UNA SIRENA EN TU CABEZA SUENA CUANDO TIENES MIEDO!!! (82.4 s)
 - Guion de Claude con la fórmula de Gelo, aprobado por el dueño: `docs/guiones/capitulo8.md`. Generador:
   `roblox-shorts-personajes/hacer_cap8.py` (22 líneas; la línea 6 del guion se partió en 3: cereal, caricaturas, dormido).
