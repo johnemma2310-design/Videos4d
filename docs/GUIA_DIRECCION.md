@@ -90,6 +90,13 @@ Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, 
 - Escena de lado con el monstruo: cámara a 16 studs o más y el personaje girado a 120°, para que no se vea solo la nuca.
 - Reloj de la muñeca (`muneca()`): cámara a 10 studs con fov 32; más cerca parece un despertador.
 - Extras del terror: `someone()` sin gorros ni disfraces y con piel natural (`humano()` en `scenes/cap10.js`).
+- **Brazos de los Classic (Capítulo 11):** `pose({ armL: [adelante, lado] })`. El segundo valor **negativo abre** el brazo hacia
+  afuera y el **positivo lo cierra** hacia el centro. Taparse la boca: `[143, 33]` en los dos brazos (`tapaBoca()` en `scenes/cap11.js`).
+- Niebla (`neblina()`) y ráfagas (`rafaga()`) son sprites: si quedan entre la cámara y los personajes, los dejan blancos.
+  La niebla va detrás de los personajes, y la ráfaga sale desde atrás (≥ 14 studs) con un alcance que no llegue a la cámara.
+- Nariz o luz que brilla en un primer plano: el halo a escala ≤ 5, o quema la cara.
+- Gris de "foto vieja" (`gris.js`): sube de los pies a la cabeza con un borde que brilla. Una toma por parte del cuerpo
+  (pantuflas → delantal → sonrisa) cuenta muy bien la transformación.
 
 ## Referencia de estilo (solo estilo, nunca copiar)
 Canales de historias en mundo de bloques (p. ej. GELO): personajes siempre haciendo algo, la cámara los sigue al caminar,

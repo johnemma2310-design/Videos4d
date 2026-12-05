@@ -1,0 +1,313 @@
+{
+ "title": "NUNCA LE DIGAS SALUD!!!",
+ "kind": "own",
+ "format": "vertical",
+ "fps": 30,
+ "language": "es",
+ "genre": "horror",
+ "dark": true,
+ "cine": true,
+ "voice": {
+  "provider": "free",
+  "id": "es-MX-JorgeNeural"
+ },
+ "music": "audio/local/musica/cap11_mezcla.mp3",
+ "sound": {
+  "music": -24
+ },
+ "beats": [
+  {
+   "line": "En este pueblo, si él estornuda... nunca le digas salud.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Sabes que viene porque su nariz se enciende en la niebla.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Estornuda.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 1.0,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Vuelan los sombreros, vuelan los techos... y todos se tapan la boca.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Porque si le dices salud... se lleva la tuya.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Te quedas gris y quieto, como una foto vieja. Y él se pone tu bufanda.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Por eso aquí, en las bodas, se brinda diciendo:",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.15,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "¡Provecho!",
+   "voice": "es-CO-GonzaloNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Y el Centro de Salud se llama, nada más... Centro.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Todo iba bien. Hasta que vino a visitarme mi abuela.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Mi abuela lleva ochenta años diciendo salud. Le sale solo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Esa noche, la niebla se puso roja.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Él estornudó.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.95,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Y le metí a mi abuela un pan en la boca.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Estornudó otra vez.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.95,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Otro pan.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "La luz roja se apagó. Se fue. Lo habíamos logrado.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Y entonces... estornudé yo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.95,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "¡Salud, mi niño!",
+   "voice": "es-CO-SalomeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap11",
+   "pitch": "-6%",
+   "speed": 0.95
+  },
+  {
+   "line": "Afuera, los pasos se detuvieron.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Gracias.",
+   "voice": "es-ES-AlvaroNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap11",
+   "pitch": "-32%",
+   "speed": 0.78
+  },
+  {
+   "line": "Mi abuela se puso gris. Primero las pantuflas. Luego el delantal. Al final, la sonrisa.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Salí corriendo detrás de él. Y en la colina, su nariz se volvió a encender.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Estornudó en mi cara.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.95,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Y me acordé de lo que dice mi abuela: al primero, salud. Al segundo...",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "¡Dinero!",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Se quedó confundido. Se revisó los bolsillos. Tenía una moneda.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Y estornudó otra vez.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.95,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Nadie, nunca, había llegado al tercero.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Amor.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Su nariz se apagó. No estaba enfermo. Tenía frío, y nadie lo había abrazado.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Devolvió todas las bufandas. Y el pueblo recuperó su color.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Mi abuela le tejió una azul, como la mía. Usó toda la lana del país.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Ahora duerme detrás de la colina, calientito, y ya no estornuda.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Pero anoche, alguien estornudó.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 1.3,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Y no fue él.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Y tú... cuando lo escuchaste, ¿qué dijiste?",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 1.1,
+   "style": "town",
+   "scene": "cap11"
+  },
+  {
+   "line": "Gracias.",
+   "voice": "es-ES-AlvaroNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap11",
+   "pitch": "-32%",
+   "speed": 0.78
+  },
+  {
+   "line": "El comentario más creativo de este video... ¡sale como personaje en el próximo capítulo!",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap11",
+   "shots": [
+    {
+     "has": [
+      {
+       "thing": "question marks"
+      },
+      {
+       "thing": "comment counter",
+       "to": 1500,
+       "label": "comentarios"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -87,6 +87,8 @@ Licencia de Pixabay: gratis, también para videos monetizados, **sin obligación
 | triste.wav | trombón triste "wah wah waaah" | `tools/make_sfx.py` | propia, libre |
 | viento.wav | viento, ambiente exterior | `tools/make_sfx.py` | propia, libre |
 | sirena.wav | sirena de juguete (1.1 s), alarma cómica, "suena cuando tiene miedo" | Wikimedia Commons · stephan · [Toy siren alarm](https://commons.wikimedia.org/wiki/File:Toy_siren_alarm.ogg), recortada y normalizada | dominio público |\n| sirena_larga.wav | la misma sirena, 2.2 s, para el clímax | igual que sirena.wav | dominio público |
+| estornudo.wav | estornudo real de hombre (0.6 s) | BigSoundBank · Joseph Sardin · [A man sneezing](https://bigsoundbank.com/a-man-sneezing-s0609.html), recortado | CC0 |
+| estornudo_gigante.wav | el mismo, grave y con eco: el monstruo del Capítulo 11 | igual que estornudo.wav | CC0 |
 | whoosh.wav | movimiento rápido, transición | `tools/make_sfx.py` | propia, libre |
 
 ## Efectos de Drive (`sfx_drive/`)
@@ -141,3 +143,14 @@ Dentro de cada proyecto están en `<carpeta de audio>/sfx_drive/`. Hay mp3, m4a 
 | illuminati.mp3 | "Illuminati confirmed", conspiración | Drive: "Illuminati Confirmed" | 🔴 alto (lleva música con copyright) |
 | spiderman3_meme.mp3 | meme de Spider-Man 3 | Drive: "Spider-Man 3 Meme Sound" | 🔴 alto (película de Sony) |
 | taco_bell.m4a | "bong" de Taco Bell, golpe o choque | Drive: "taco bell" | 🔴 alto (sonido de marca: Taco Bell) |
+
+## Nuevos sin describir (rellena para quÃ© sirve, origen y licencia, y muÃ©velos a su tabla)
+| Archivo | Para quÃ© | Origen | Licencia |
+|---|---|---|---|
+| rebobinar_vhs.wav | cinta VHS rebobinando (1.15 s) con clic al parar, para volver atrás en el tiempo | generado con código (numpy) en animacion Stick | propia, libre |
+
+## Nuevos sin describir (rellena para quÃ© sirve, origen y licencia, y muÃ©velos a su tabla)
+| Archivo | Para quÃ© | Origen | Licencia |
+|---|---|---|---|
+| burbujeo.wav | burbujeo volcánico, estómago revuelto, líquido hirviendo (2 s) | generado con código (numpy) en animacion Stick | propia, libre |
+| sorbo.wav | sorbo largo y exagerado de bebida (1.3 s) | generado con código (numpy) en animacion Stick | propia, libre |

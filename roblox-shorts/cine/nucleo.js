@@ -70,6 +70,9 @@ export const LUCES = {
   interior: { cielo: ['#03061a', '#152a5c'], hemi: ['#ffeeda', '#6a5648', 0.9], sol: ['#ffe6c8', 1.1, [8, 14, 34]], niebla: ['#12214a', 60, 260], exp: 1.0, sat: 1.12, con: 1.08, tinte: [1.0, 1, 0.98], vin: 0.42, farol: 30, ventana: 2.4 },
   interior_azul: { cielo: ['#03061a', '#1c3a78'], hemi: ['#5f82e0', '#10162c', 0.8], sol: ['#b4ccff', 3.4, [-5, 19, -32]], niebla: ['#0e1c40', 40, 220], exp: 1.1, sat: 1.08, con: 1.14, tinte: [0.9, 0.98, 1.14], vin: 0.55, farol: 0, ventana: 0 },
   ambar: { cielo: ['#200c02', '#5a2808'], hemi: ['#ffc880', '#5a3416', 0.8], sol: ['#ffd8a0', 1.25, [4, 14, 34]], niebla: ['#6a3410', 18, 60], exp: 1.0, sat: 1.0, con: 1.1, tinte: [1.06, 0.98, 0.88], vin: 0.5, farol: 0, ventana: 0 },
+  bruma: { cielo: ['#9fb0c2', '#d3dde6'], hemi: ['#dfe8f0', '#7c8288', 1.25], sol: ['#fff4e4', 1.7, [30, 52, 34]], niebla: ['#c9d4de', 16, 92], exp: 0.98, sat: 1.06, con: 1.1, tinte: [0.97, 1, 1.03], vin: 0.4, farol: 8, ventana: 0.5 },
+  bruma_roja: { cielo: ['#0a0410', '#4a1016'], hemi: ['#b06a78', '#1a0c16', 0.75], sol: ['#ff9a80', 1.3, [-30, 52, 34]], niebla: ['#3a0f18', 14, 88], exp: 0.95, sat: 1.0, con: 1.14, tinte: [1.03, 0.97, 0.99], vin: 0.6, farol: 5, ventana: 1.4 },
+  interior_rojo: { cielo: ['#12040a', '#5a1016'], hemi: ['#a86a70', '#24101a', 0.75], sol: ['#ff5a3c', 3.4, [-5, 19, -32]], niebla: ['#4a1018', 30, 120], exp: 1.08, sat: 1.1, con: 1.12, tinte: [1.04, 0.97, 0.98], vin: 0.5, farol: 0, ventana: 0 },
   recuerdo: { cielo: ['#8a6a48', '#e8c89a'], hemi: ['#ffe2b8', '#6a5038', 1.3], sol: ['#ffdca8', 2.4, [38, 50, 34]], niebla: ['#d8b88a', 60, 240], exp: 0.98, sat: 0.42, con: 1.06, tinte: [1.16, 1.0, 0.78], vin: 0.5, farol: 0, ventana: 0.3 },
 }
 const CIELOS = {}
@@ -79,7 +82,7 @@ function cielo(nombre) {
   const g = c.getContext('2d'), gr = g.createLinearGradient(0, 0, 0, 1024), r = azar(77)
   gr.addColorStop(0, L.cielo[0]); gr.addColorStop(0.5, L.cielo[1]); gr.addColorStop(1, L.cielo[1]); g.fillStyle = gr; g.fillRect(0, 0, 2048, 1024)
   if (/noche|oscuro|interior/.test(nombre)) for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(220,232,255,${0.25 + r() * 0.7})`; const s = r() < 0.06 ? 3 : 1.5; g.fillRect(r() * 2048, r() * 500, s, s) }
-  else if (!/rojo|ambar/.test(nombre)) for (let i = 0; i < 26; i++) {
+  else if (!/rojo|ambar|bruma/.test(nombre)) for (let i = 0; i < 26; i++) {
     const x = r() * 2048, y = 250 + r() * 210, w = 70 + r() * 130
     for (let k = 0; k < 26; k++) { const px = x + (r() - 0.5) * w * 2, py = y - r() * w * 0.3, R = 16 + r() * w * 0.32, q = g.createRadialGradient(px, py, 0, px, py, R); q.addColorStop(0, 'rgba(255,255,255,0.2)'); q.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = q; g.fillRect(px - R, py - R, 2 * R, 2 * R) }
   }

@@ -5,6 +5,19 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-05: Capítulo 11 terminado — NUNCA LE DIGAS SALUD!!! (terror con humor, motor de cine)
+- Aprobado por el dueño, producido y entregado en `Videos para subir/Capitulo 11 - Nunca le digas salud`. 134.4 s, QA PASS
+  (-14.4 LUFS, pico -1.2 dBTP). Los estornudos quedaron unos 10 dB bajo la voz, como pidió el dueño.
+- **Sonido nuevo:** `estornudo.wav` y `estornudo_gigante.wav` (BigSoundBank, CC0, descargado con permiso del dueño), catalogados y
+  sincronizados. También se suben `burbujeo`, `sorbo` y `rebobinar_vhs`, que llegaron de la biblioteca compartida.
+- **Piezas nuevas en `roblox-shorts/cine/`:** `resfriado.js` (El Resfriado: cobija de retazos, cuello con bufandas, nariz que
+  brilla, brazos largos con dedos), `gris.js` (volverse gris de pies a cabeza), `lugares.js` (colina, fachada del Centro de Salud
+  con tabla, arco de boda con pastel), utilería (ráfaga de estornudo, neblina, pan, moneda, copa, sombrero, techo, bufandas,
+  ovillo) y las luces `bruma`, `bruma_roja` e `interior_rojo`. Generador: `roblox-shorts-personajes/hacer_cap11.py` + `scenes/cap11.js`.
+- Lecciones en la guía §5: el signo del segundo ángulo de los brazos (positivo = hacia dentro), y la niebla o las ráfagas
+  delante de los personajes los dejan blancos.
+- **Pendiente:** publicar y ver la retención. El aviso PACE del motor (2.2 palabras/s) se ignoró a propósito por las pausas de suspenso.
+
 ## 2026-12-04: Capítulo 11 (guion) — NUNCA LE DIGAS SALUD!!! — pendiente de aprobación
 - El dueño pidió otro Short con la calidad del Capítulo 10, sacado de los virales de Gelo y similares. Se juntaron dos cosas que
   pegan: una regla sobre algo que todos hacemos sin pensar (Gelo) y una criatura gigante con una regla social (Kip Stories).

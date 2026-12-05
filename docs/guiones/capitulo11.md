@@ -1,6 +1,6 @@
 # Capítulo 11 — NUNCA LE DIGAS SALUD!!! (terror con humor)
 
-**Estado: pendiente de aprobación (2026-12-04).** Guion y monstruo originales de Claude. Narra Sticky en primera persona.
+**Estado: aprobado y producido (2026-12-05).** Algunas frases se partieron en la producción para dejar silencios en los estornudos (39 líneas de voz). Guion y monstruo originales de Claude. Narra Sticky en primera persona.
 Vertical 9:16, unos 110 s. Motor de cine (`roblox-shorts/cine/`), como el Capítulo 10.
 
 ## Por qué esta idea
