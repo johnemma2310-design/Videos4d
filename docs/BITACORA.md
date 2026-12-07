@@ -5,6 +5,14 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-07: Revisión de originalidad en YouTube (Caps. 12 y 13)
+- Búsqueda directa en YouTube (gratis; vidIQ sin créditos). **Cap. 12:** existe "En este pueblo, nunca digas tu nombre"
+  (864K vistas): monstruo alto cubierto de papelitos con nombres que te llama, en una escuela; y otro de 30K con la misma
+  premisa. Se parece a El Que Te Llama. **El dueño decidió dejarlo así** y publicarlo como está.
+- **Cap. 13:** hay videos con la regla de la comida (plato que te sigue, no pararte de la mesa, la casa se encoge), pero
+  ninguno con un gigante que se traga casas. Original.
+- Regla nueva de trabajo: antes de proponer un guion, buscar en YouTube la regla, el título y el monstruo.
+
 ## 2026-12-07: Sin cameos en Sticky 3D por ahora (orden del dueño)
 - Se quitó la frase del cameo ("el comentario más creativo sale como personaje…") y el estado del cameo de las fichas de
   los Capítulos 12 y 13 (secciones 25 y 28 del documento del CEO); las secciones de capítulos ya publicados no se tocaron.
@@ -28,7 +36,6 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
   compensando la posición, ventana como marco 2D.
 - QA PASS (1080x1920, -14.2 LUFS, true peak -0.9 dBTP). Copiado a `Videos para subir\Capitulo 13 - Si tiras comida\`.
   Ficha SEO/copy en la sección 28 del documento del CEO (las 26 y 27 ya eran de otro canal).
-- **Pendiente:** revisión de originalidad con vidIQ (sin créditos).
 
 ## 2026-12-07: Guion del Capítulo 13 (pendiente de aprobación)
 - `docs/guiones/capitulo13.md`: "Si tiras comida, El Tragón se come tu casa", pedido del dueño de un monstruo más grande
@@ -48,8 +55,7 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
   en `const CAMEO` de `scenes/cap12.js` (sale un cartelito sobre el sereno) y volver a renderizar.
 - Lección: el signo del brazo de los Classic estaba anotado al revés; manos a la boca = `[150, -50]` (GUIA §5 corregida).
 - QA PASS: 1080x1920, 111.0 s, -14.4 LUFS, true peak -1.3 dBTP. Copiado a `Videos para subir\Capitulo 12 - Nunca digas tu nombre\`.
-- **Pendiente:** apodo del cameo (CEO); revisión de originalidad con vidIQ (sin créditos); subir a las plataformas con la ficha
-  de la sección 25 del documento del CEO.
+- **Pendiente:** subir a las plataformas con la ficha de la sección 25 del documento del CEO.
 
 ## 2026-12-07: Reglas nuevas del CEO, Capítulo 11 v2 y guion del Capítulo 12 (pendiente de aprobación)
 - **Auditoría del CEO:** "El Relojero" (Cap. 10) es el formato ganador en las 3 plataformas. Reglas nuevas en CLAUDE.md:
