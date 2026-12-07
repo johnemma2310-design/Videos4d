@@ -5,6 +5,25 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-07: Capítulo 13 terminado: Si tiras comida, El Tragón se come tu casa (motor de cine)
+- `roblox-shorts-personajes/hacer_cap13.py` + `roblox-shorts/scenes/cap13.js`: 35 líneas, 114.6 s, voz gratis a 1.32 con
+  pausa 0.22 (a 1.25 duraba 119.6 s). Sticky Jorge, El Tragón Álvaro muy grave, Tito Salomé, la cocinera Dalia. Música por
+  actos y silencio total antes de "¿Vas a terminar eso?" (-41 dB); termina en corte seco.
+- Gancho del segundo 0: `corte_seco` + `boom_grave` + whoosh, cámara subiendo junto a la torre y "NO TIRES / COMIDA".
+- Piezas nuevas en `roblox-shorts/cine/`: `tragon.js` (El Tragón, ~85 studs, cuatro patas, panza transparente con casas y
+  cosas, boca vertical que se abre como cierre, 12 ojos con parpadeo propio, nariz-flor, baba, dedos de cuchara por IK;
+  `panza()` = el interior verde con casas flotando; `velo()` = mirar a través de la panza) y `comida.js` (plato, brócoli,
+  sándwich, olla con chorro de sobras, bote con tapa, mesa larga, perro gordito, bici, sofá, buzón, cucharón, luna).
+- Escenarios: barrio de Tito (x -150) con lotes vacíos, cocina/fonda (x 300, sin el microondas), cuarto (x 150), panza
+  (x 600), río con restaurante (x -150, z 110) y la mesa larga en la calle. La plaza del sándwich quedó en z -40 para que
+  la torre no tape al monstruo.
+- Cameo `[CAMEO GANADOR DE EL QUE TE LLAMA]`: la cocinera ("¡Plato limpio, casa segura!"); el apodo va en `const CAMEO`.
+- Lecciones en GUIA §5: piezas de la cara de un gigante por fuera del cuerpo, cámaras que no caigan dentro de casas, rodar
+  compensando la posición, ventana como marco 2D.
+- QA PASS (1080x1920, -14.2 LUFS, true peak -0.9 dBTP). Copiado a `Videos para subir\Capitulo 13 - Si tiras comida\`.
+  Ficha SEO/copy en la sección 28 del documento del CEO (las 26 y 27 ya eran de otro canal).
+- **Pendiente:** apodo del cameo (CEO); revisión de originalidad con vidIQ (sin créditos).
+
 ## 2026-12-07: Guion del Capítulo 13 (pendiente de aprobación)
 - `docs/guiones/capitulo13.md`: "Si tiras comida, El Tragón se come tu casa", pedido del dueño de un monstruo más grande
   y grotesco. El Tragón mide unos 80 studs (más que la torre del reloj): panza transparente con casas adentro, boca vertical

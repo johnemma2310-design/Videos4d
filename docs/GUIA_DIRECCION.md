@@ -104,6 +104,15 @@ Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, 
 - Gris de "foto vieja" (`gris.js`): sube de los pies a la cabeza con un borde que brilla. Una toma por parte del cuerpo
   (pantuflas → delantal → sonrisa) cuenta muy bien la transformación.
 
+- **El Tragón (Cap. 13), monstruos gigantes:** las piezas de la cara deben quedar POR FUERA del cuerpo (la boca iba
+  dentro del lomo y no se veía). Revisa en una foto de frente que boca, nariz y ojos no se tapen entre sí.
+  Para que se vea "más grande que la torre", ponlo al lado de la torre, no detrás, y la cámara baja y cerca (z -40).
+  En el plano final, aléjate (≈ 60 studs) para que entren los ojos y la boca que habla.
+- Cámara en un barrio con casas a los dos lados: confirma que no quede dentro de una casa (se ve todo azul o una pared gris).
+- Rodar por el suelo: girar en `rotation.z` y compensar la posición (`x -= h·sen a`, `y = h - h·cos a`, con h = media altura);
+  si se gira desde los pies, el muñeco se hunde en el piso.
+- Ver "por la ventana": un marco 2D en `overlay` es más fácil que un marco 3D frente a la cámara.
+
 ## Referencia de estilo (solo estilo, nunca copiar)
 Canales de historias en mundo de bloques (p. ej. GELO): personajes siempre haciendo algo, la cámara los sigue al caminar,
 planos generales del lugar, un contador en pantalla. Nunca copiar sus personajes, títulos ni historias.

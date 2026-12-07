@@ -1,0 +1,270 @@
+{
+ "title": "SI TIRAS COMIDA, EL TRAGÓN SE COME TU CASA!!!",
+ "kind": "own",
+ "format": "vertical",
+ "fps": 30,
+ "language": "es",
+ "genre": "horror",
+ "dark": true,
+ "cine": true,
+ "voice": {
+  "provider": "free",
+  "id": "es-MX-JorgeNeural"
+ },
+ "music": "audio/local/musica/cap13_mezcla.mp3",
+ "sound": {
+  "music": -24
+ },
+ "beats": [
+  {
+   "line": "En este pueblo, si tiras comida... algo se come tu casa.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Es más grande que la torre del reloj.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Le dicen El Tragón.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Tiene la panza transparente, y adentro se ve todo lo que se ha tragado: bicicletas, sofás, buzones...",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Huele las sobras desde el otro lado del cerro.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Y cuando llega, abre la boca desde la barbilla hasta la panza.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Por eso aquí nadie deja nada. Los platos se lamen. Los perros están gorditos.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Y la abuela Chela te sirve tres veces y te vigila hasta la última migaja.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "En la fonda, la cocinera grita:",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.1,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "¡Plato limpio, casa segura!",
+   "voice": "es-MX-DaliaNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap13",
+   "speed": 1.05
+  },
+  {
+   "line": "Pero mi vecino Tito odia el brócoli.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Esa noche lo vi por la ventana: tiró su brócoli a la basura.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "A medianoche, el piso empezó a temblar.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Una sombra tapó la luna.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Y la casa de Tito... se levantó del suelo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Se la tragó entera. Con el techo, la chimenea y el buzón.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Tito y sus papás salieron rodando por la calle, en pijama. Llenos de baba, pero bien.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Esa semana desaparecieron tres casas más. Y nadie había tirado nada.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "¡Yo solo tiré un brócoli!",
+   "voice": "es-CO-SalomeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap13",
+   "pitch": "+12%",
+   "speed": 1.0
+  },
+  {
+   "line": "Así que esa noche hice lo prohibido.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Fui a la plaza y tiré mi sándwich a la basura. Completo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "El suelo tembló. Y la boca bajó hasta mí.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Me tragó.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Adentro todo era tibio y verde... y ahí estaban las casas, enteras, con la luz prendida.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Pero no había comida. Ni una migaja.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "No se comía las casas. Las guardaba. Seguía el olor de la comida tirada... y nunca encontraba nada.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Tenía hambre desde hacía cien años.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Y por la panza vi quién tiraba comida cada noche: Don Pancracio, el del restaurante, vaciando sus ollas en el río.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Al día siguiente, el pueblo armó una mesa larguísima en la plaza.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Don Pancracio cocinó todas sus sobras... y El Tragón comió por primera vez.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Escupió las casas, una por una. Un poco babosas, pero enteras.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Ahora cenamos todos con él. Y Tito ya come brócoli.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Pero anoche, El Tragón olió algo. Algo que alguien dejó en el plato.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Y se asomó... hacia aquí.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "¿Vas a terminar eso?",
+   "voice": "es-ES-AlvaroNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap13",
+   "pitch": "-40%",
+   "speed": 0.72
+  }
+ ]
+}

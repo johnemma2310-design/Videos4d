@@ -1,5 +1,5 @@
 {
- "title": "NUNCA DIGAS TU NOMBRE DESPUÉS DE LAS 9!!!",
+ "title": "SI TIRAS COMIDA, EL TRAGÓN SE COME TU CASA!!!",
  "kind": "own",
  "format": "vertical",
  "fps": 30,
@@ -7,262 +7,264 @@
  "genre": "horror",
  "dark": true,
  "cine": true,
- "cameo": "",
  "voice": {
   "provider": "free",
   "id": "es-MX-JorgeNeural"
  },
- "music": "audio/local/musica/cap12_mezcla.mp3",
+ "music": "audio/local/musica/cap13_mezcla.mp3",
  "sound": {
   "music": -24
  },
  "beats": [
   {
-   "line": "En este pueblo, después de las nueve... nunca digas tu nombre.",
+   "line": "En este pueblo, si tiras comida... algo se come tu casa.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.35,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "Porque algo en la calle colecciona nombres.",
+   "line": "Es más grande que la torre del reloj.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.25,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "Le dicen El Que Te Llama.",
+   "line": "Le dicen El Tragón.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.45,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "Su abrigo está lleno de etiquetas, y cada una es el nombre de alguien.",
+   "line": "Tiene la panza transparente, y adentro se ve todo lo que se ha tragado: bicicletas, sofás, buzones...",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.3,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "Si dices el tuyo, lo escucha... y lo cose a su abrigo.",
+   "line": "Huele las sobras desde el otro lado del cerro.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.3,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "Y desde ese momento, nadie recuerda cómo te llamas. Ni tú.",
+   "line": "Y cuando llega, abre la boca desde la barbilla hasta la panza.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.6,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "Por eso, de noche, aquí todos usan apodos. El panadero es Bigote. La maestra es Tiza.",
+   "line": "Por eso aquí nadie deja nada. Los platos se lamen. Los perros están gorditos.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.25,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "Y el bebé de la casa azul se llama Bolita.",
+   "line": "Y la abuela Chela te sirve tres veces y te vigila hasta la última migaja.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.3,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "A las nueve, el sereno pasa gritando:",
+   "line": "En la fonda, la cocinera grita:",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.1,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "¡Apodos, apodos! ¡Ya son las nueve!",
-   "voice": "es-CO-GonzaloNeural",
-   "pause": 0.45,
-   "style": "town",
-   "scene": "cap12",
-   "speed": 1.05
-  },
-  {
-   "line": "Esa noche, mi amiga Luna se quedó a dormir en mi casa.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.25,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Le dije: buenas noches, Luna.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.3,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Y el reloj de la plaza... ya había dado las nueve.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.8,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Alguien tocó la ventana.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Hija... ¿cómo te llamas?",
+   "line": "¡Plato limpio, casa segura!",
    "voice": "es-MX-DaliaNeural",
    "pause": 0.45,
    "style": "town",
-   "scene": "cap12",
-   "pitch": "-14%",
-   "speed": 0.82
+   "scene": "cap13",
+   "speed": 1.05
   },
   {
-   "line": "Le tapé la boca a Luna y grité:",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.1,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "¡Se llama Pecas!",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "La voz se calló. Pero en el vidrio, una aguja empezó a escribir.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.35,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Una ele. Una u. Una ene...",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Ya la tenía. Por lo que yo dije.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.55,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "En la mañana, su nombre ya no estaba en su cuaderno. Ni en su mochila.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.35,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Sticky... ¿cómo me llamo?",
-   "voice": "es-CO-SalomeNeural",
-   "pause": 0.8,
-   "style": "town",
-   "scene": "cap12",
-   "pitch": "+8%",
-   "speed": 1.0
-  },
-  {
-   "line": "Esa noche salí a la calle. Y a las nueve en punto, dije mi nombre. El de verdad.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.7,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Llegó sin hacer ruido. Sus agujas me tocaron la bufanda.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.35,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Y vi su abrigo de cerca: cientos de nombres... y una etiqueta en blanco, en el pecho.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.45,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Era la suya. Había olvidado su propio nombre, y lo buscaba entre los de todos.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "No necesitas un nombre. Necesitas que alguien te llame.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.35,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Desde hoy te digo... Abrigo.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.7,
-   "style": "town",
-   "scene": "cap12"
-  },
-  {
-   "line": "Las etiquetas se soltaron y volaron a sus casas, como pájaros de papel.",
+   "line": "Pero mi vecino Tito odia el brócoli.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.3,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "¡Me llamo Luna!",
-   "voice": "es-CO-SalomeNeural",
+   "line": "Esa noche lo vi por la ventana: tiró su brócoli a la basura.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "A medianoche, el piso empezó a temblar.",
+   "voice": "es-MX-JorgeNeural",
    "pause": 0.4,
    "style": "town",
-   "scene": "cap12",
-   "pitch": "+8%",
-   "speed": 1.0
+   "scene": "cap13"
   },
   {
-   "line": "Ahora, a las nueve, todo el pueblo le dice: buenas noches, Abrigo.",
+   "line": "Una sombra tapó la luna.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Y la casa de Tito... se levantó del suelo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Se la tragó entera. Con el techo, la chimenea y el buzón.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Tito y sus papás salieron rodando por la calle, en pijama. Llenos de baba, pero bien.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.6,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "Pero anoche vi una etiqueta nueva en su abrigo.",
+   "line": "Esa semana desaparecieron tres casas más. Y nadie había tirado nada.",
    "voice": "es-MX-JorgeNeural",
-   "pause": 0.35,
+   "pause": 0.4,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "Seguía en blanco. Y me miró a mí... y luego, hacia aquí.",
+   "line": "¡Yo solo tiré un brócoli!",
+   "voice": "es-CO-SalomeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap13",
+   "pitch": "+12%",
+   "speed": 1.0
+  },
+  {
+   "line": "Así que esa noche hice lo prohibido.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Fui a la plaza y tiré mi sándwich a la basura. Completo.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.9,
    "style": "town",
-   "scene": "cap12"
+   "scene": "cap13"
   },
   {
-   "line": "¿Y tú... cómo te llamas?",
+   "line": "El suelo tembló. Y la boca bajó hasta mí.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Me tragó.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Adentro todo era tibio y verde... y ahí estaban las casas, enteras, con la luz prendida.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Pero no había comida. Ni una migaja.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "No se comía las casas. Las guardaba. Seguía el olor de la comida tirada... y nunca encontraba nada.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Tenía hambre desde hacía cien años.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Y por la panza vi quién tiraba comida cada noche: Don Pancracio, el del restaurante, vaciando sus ollas en el río.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Al día siguiente, el pueblo armó una mesa larguísima en la plaza.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Don Pancracio cocinó todas sus sobras... y El Tragón comió por primera vez.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Escupió las casas, una por una. Un poco babosas, pero enteras.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Ahora cenamos todos con él. Y Tito ya come brócoli.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Pero anoche, El Tragón olió algo. Algo que alguien dejó en el plato.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "Y se asomó... hacia aquí.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap13"
+  },
+  {
+   "line": "¿Vas a terminar eso?",
    "voice": "es-ES-AlvaroNeural",
    "pause": 0.25,
    "style": "town",
-   "scene": "cap12",
-   "pitch": "-32%",
-   "speed": 0.8
+   "scene": "cap13",
+   "pitch": "-40%",
+   "speed": 0.72
   }
  ]
 }

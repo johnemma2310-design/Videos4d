@@ -1,6 +1,6 @@
 # Capítulo 13 — SI TIRAS COMIDA, EL TRAGÓN SE COME TU CASA!!! (terror urbano)
 
-**Estado: guion pendiente de aprobación (2026-12-07).** Guion y monstruo originales de Claude. Narra Sticky en primera
+**Estado: aprobado y PRODUCIDO (2026-12-07): 1:55, QA PASS, en "Videos para subir".** Guion y monstruo originales de Claude. Narra Sticky en primera
 persona. Vertical 9:16, **1:45 a 1:55**, motor de cine (`roblox-shorts/cine/`), como los Capítulos 10 a 12.
 Pedido del dueño: "otro capítulo, pero con un monstruo más grotesco, más grande".
 
