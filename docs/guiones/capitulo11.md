@@ -1,6 +1,6 @@
 # Capítulo 11 — NUNCA LE DIGAS SALUD!!! (terror con humor)
 
-**Estado: aprobado y producido (2026-12-05).** Algunas frases se partieron en la producción para dejar silencios en los estornudos (39 líneas de voz). Guion y monstruo originales de Claude. Narra Sticky en primera persona.
+**Estado: aprobado y producido (2026-12-05); versión 2 (2026-12-07) con las reglas del CEO: gancho con texto grande en el segundo 0, sin cierre hablado y corte seco después del último "Gracias.".** Algunas frases se partieron en la producción para dejar silencios en los estornudos (39 líneas de voz). Guion y monstruo originales de Claude. Narra Sticky en primera persona.
 Vertical 9:16, unos 110 s. Motor de cine (`roblox-shorts/cine/`), como el Capítulo 10.
 
 ## Por qué esta idea
@@ -53,7 +53,6 @@ antes de estornudar: es el aviso. Lleva decenas de bufandas, una de cada persona
 | 30 | Sticky (narra) | Pero anoche, alguien estornudó. Y no fue él. |
 | 31 | Sticky (narra) | Y tú... cuando lo escuchaste, ¿qué dijiste? |
 | 32 | Voz en la niebla | Gracias. |
-| 33 | Sticky (narra) | El comentario más creativo de este video... ¡sale como personaje en el próximo capítulo! |
 
 ## Para producirlo
 - **Tono:** miedo con humor, sin sangre ni muertes. La abuela y todos los vecinos se recuperan.

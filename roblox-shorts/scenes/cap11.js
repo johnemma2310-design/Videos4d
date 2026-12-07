@@ -7,8 +7,6 @@ import { calle, casa } from '../cine/calle.js'
 import { cuarto } from '../cine/interiores.js'
 import { colina, centro, boda } from '../cine/lugares.js'
 import { rafaga, neblina, pan, moneda, copa, sombrero, techo, bufanda, puesta, ovillo } from '../cine/utileria.js'
-import qm from '../custom/question-marks.js'
-import cc from '../custom/comment-counter.js'
 import { cara } from '../cine/caras.js'
 
 const NAR = '#ffffff', RJ = '#ff5a3c', AB = '#ffb3d9', STK = '#7fc8ff', INV = '#ffe27a', ROJA = '#b8323a', NOCHE = '#31406a'
@@ -37,7 +35,7 @@ const duerme = (S, u, ojos = 0) => S.R.pon({ pos: [CX + 1, -13.2, -32], cabeza: 
 
 const lineas = [
   { color: NAR, tomas: [   // En este pueblo, si él estornuda... nunca le digas salud.
-    { luz: 'bruma', alcance: 75, cam: { de: [-7, 26, 60], a: [-2.5, 12, 38], mira: [0, 13, -30], miraA: [0, 12, -10], fov: 46, lineal: 1 }, sfx: 'whoosh_drive',
+    { luz: 'bruma', alcance: 75, cam: { de: [-7, 26, 60], a: [-2.5, 12, 38], mira: [0, 13, -30], miraA: [0, 12, -10], fov: 46, lineal: 1 }, sfx: [{ s: 'corte_seco', t: 0, gain: 0 }, { s: 'whoosh_drive', t: 0.05, gain: -6 }],
       haz(S, u) { vecinos(S, u, 'miedo'); S.N.flota(u); S.R.pon({ pos: [1, 0, -13 + u * 2], cabeza: [1.2, 18.5, -7.5 + u * 2], mira: [-2, 6, 24], t: u, paso: u * 2.6, nariz: 0.9, ojos: 0.6 }) } },
     { on: 'estornuda', luz: 'bruma', cam: { de: [0.6, 3.4, 21], a: [0.5, 3.5, 19.6], mira: [0, 7.2, 4], fov: 48 }, sfx: { s: 'boom_grave', gain: -5 },
       haz(S, u) { S.N.flota(u + 4); pon(S.sticky, 0.6, 11.6, 0, 'terror'); tapaBoca(S.sticky, suave(u / 0.35)); S.R.pon({ pos: [-1, 0, -6], cabeza: [-0.4, 9.8, 4], mira: [0.6, 8 + u * 3, 14], t: u, nariz: 0.6 + u * 0.5, ojos: 0.8 - u * 0.5, boca: 0.2 + u * 0.4, inclina: 12 }) } },
@@ -190,11 +188,8 @@ const lineas = [
     { on: 'qué', luz: 'noche', cam: { de: [CX, 4.65, 18.6], a: [CX, 4.65, 17.4], mira: [CX, 4.55, 11], fov: 36, frena: 1 }, sfx: { s: 'corte_seco', t: 0.75, gain: 0 },
       haz(S, u) { pon(S.sticky, CX, 12, 0, u < 0.8 ? 'miedo' : 'terror'); S.frente = u < 0.8 ? [CX + 3, 7, 16, 9] : [CX - 1, 5, 18, 12, '#ff3018'] } }] },
   { color: RJ, tomas: [   // Gracias.
-    { luz: 'bruma_roja', cam: { de: [CX, 8, 18], a: [CX, 8, 14], mira: [CX, 8, 4], fov: 44, frena: 1 }, sfx: [{ s: 'boom_grave', gain: 0 }, { s: 'risa_eco', t: 0.9, gain: -8 }],
+    { luz: 'bruma_roja', cam: { de: [CX, 8, 18], a: [CX, 8, 14], mira: [CX, 8, 4], fov: 44, frena: 1 }, sfx: { s: 'boom_grave', gain: 0 },
       haz(S, u, p, env) { S.N.flota(u, ROJA, 0.4, [CX, 0, 0]); S.R.pon({ pos: [CX, 0, -9], cabeza: [CX, 8, 4], mira: [CX, 7.8, 20], t: u, nariz: 1, ojos: 1, feliz: 0.3, boca: boca(env) * 1.4, bufandas: 0, inclina: 14, ladeo: -8 }) } }] },
-  { color: NAR, tomas: [   // Cierre fijo
-    { luz: 'dia', cierre: 1, cam: { de: [0.2, 4.6, 24], a: [0.1, 4.5, 21.6], mira: [0, 3.7, 9], fov: 38, frena: 1 }, sfx: { s: 'pop_drive', gain: -4 },
-      haz(S, u) { vecinos(S, u + 2); pon(S.v[0], 0, 9.4, 0, u < 2.4 ? 'asombro' : 'feliz'); const k = suave((u - 2.4) / 0.4); S.v[0].pose({ armL: [mez(10, 150, k), 8], armR: [mez(14, 150, k), 8], head: [4, Math.sin(u * 2) * 8, 6] }) } }] },
 ]
 const humano = (q) => { const n = parseInt(someone(q).look.skin.slice(1), 16); return (n >> 16) >= ((n >> 8) & 255) && ((n >> 8) & 255) >= (n & 255) }
 
@@ -236,7 +231,13 @@ export default {
   render({ renderer, scene, camera, state: S }) { pintar({ renderer, scene, camera, L: S.luz, t: S.t, foco: S.foco }) },
   overlay(env) {
     const { state: S, ctx, W, H } = env
-    if (S.q?.toma.cierre) { const v = new T.Vector3(0, 5.6, 9.4).project(S.cam); qm.draw(ctx, { W, H, te: S.q.u, at: [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H], up: 190 }); cc.draw(ctx, { W, H, te: S.q.u - 0.4 < 0 ? 0 : S.q.u - 0.4, to: 1500, label: 'comentarios' }) }
+    if (env.globalT < 1.7) {   // gancho del primer segundo (regla del CEO): la regla en grande, de golpe
+      const k = Math.min(1, env.globalT / 0.12), f = env.globalT > 1.45 ? (1.7 - env.globalT) / 0.25 : 1, z = 1.18 - 0.18 * k
+      ctx.save(); ctx.globalAlpha = Math.max(0, f); ctx.translate(W / 2, H * 0.2); ctx.scale(z, z); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'
+      ctx.font = `${Math.round(W * 0.125)}px "Lilita One"`
+      for (const [t, y, c] of [['NUNCA DIGAS', -W * 0.07, '#ffffff'], ['SALUD', W * 0.07, '#ff4a3a']]) { ctx.lineWidth = W * 0.022; ctx.strokeStyle = '#000'; ctx.strokeText(t, 0, y); ctx.fillStyle = c; ctx.fillText(t, 0, y) }
+      ctx.restore()
+    }
     subtitulo(env, lineas[env.index].color)
   },
 }

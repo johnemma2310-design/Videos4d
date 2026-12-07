@@ -282,32 +282,11 @@
   {
    "line": "Gracias.",
    "voice": "es-ES-AlvaroNeural",
-   "pause": 0.8,
+   "pause": 0.25,
    "style": "town",
    "scene": "cap11",
    "pitch": "-32%",
    "speed": 0.78
-  },
-  {
-   "line": "El comentario más creativo de este video... ¡sale como personaje en el próximo capítulo!",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.8,
-   "style": "town",
-   "scene": "cap11",
-   "shots": [
-    {
-     "has": [
-      {
-       "thing": "question marks"
-      },
-      {
-       "thing": "comment counter",
-       "to": 1500,
-       "label": "comentarios"
-      }
-     ]
-    }
-   ]
   }
  ]
 }

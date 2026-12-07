@@ -5,6 +5,21 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-07: Reglas nuevas del CEO, Capítulo 11 v2 y guion del Capítulo 12 (pendiente de aprobación)
+- **Auditoría del CEO:** "El Relojero" (Cap. 10) es el formato ganador en las 3 plataformas. Reglas nuevas en CLAUDE.md:
+  1) **corte seco**, sin despedida ni llamada a la acción hablada (en Facebook la retención caía de 42 % a 26 % justo ahí);
+  2) **gancho en el segundo 0**: SFX seco, la cámara en movimiento, texto grande de 4 palabras como máximo y la regla de golpe;
+  3) **pregunta-juego de 2 palabras** solo en el copy y el comentario fijado.
+- `tools/qa_check.py`: el criterio "Cierre final" ahora **falla** si la última línea es una despedida hablada o si el primer
+  segundo está mudo (antes exigía el cierre con `???`).
+- **Capítulo 11 v2:** sin la línea del cierre; texto "NUNCA DIGAS SALUD" + `corte_seco` en el segundo 0; la música se corta
+  antes del último "Gracias." (`None` en la lista de `hacer_cap11.py`) y el video termina ahí. 128.9 s, QA PASS. Reemplaza al
+  de `Videos para subir`. Ficha del documento (sección 20) con la pregunta-juego "¿Qué dijiste?".
+- **Capítulo 12, guion:** `docs/guiones/capitulo12.md`, "Nunca digas tu nombre después de las 9" (opción B), con El Que Te
+  Llama, Luna, cameo del sereno `[CAMEO GANADOR DE EL RELOJERO]` y la pregunta-juego "¿Tu apodo?". Ficha en el documento del
+  CEO (sección 25).
+- **Pendiente:** aprobación del guion 12; revisar en YouTube que la idea sea original (vidIQ sin créditos); nombre del ganador del cameo.
+
 ## 2026-12-05: Capítulo 11 terminado — NUNCA LE DIGAS SALUD!!! (terror con humor, motor de cine)
 - Aprobado por el dueño, producido y entregado en `Videos para subir/Capitulo 11 - Nunca le digas salud`. 134.4 s, QA PASS
   (-14.4 LUFS, pico -1.2 dBTP). Los estornudos quedaron unos 10 dB bajo la voz, como pidió el dueño.

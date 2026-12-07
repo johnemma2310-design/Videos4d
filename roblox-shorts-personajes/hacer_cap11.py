@@ -44,19 +44,18 @@ L = [("En este pueblo, si él estornuda... nunca le digas salud.", N, 0.45, "mis
      ("Pero anoche, alguien estornudó.", N, 1.3, "misterio_suspenso"),
      ("Y no fue él.", N, 0.9),
      ("Y tú... cuando lo escuchaste, ¿qué dijiste?", N, 1.1),
-     ("Gracias.", R, 0.8),
-     ("El comentario más creativo de este video... ¡sale como personaje en el próximo capítulo!", N, 0.8)]
+     ("Gracias.", R, 0.25, None)]   # None = corte seco: la música se calla 0.8 s antes y el video termina aquí (regla del CEO, 2026-12-07)
 beats = [{"line": q[0], "voice": q[1], "pause": q[2], "style": "town", "scene": "cap11", **VOZ[q[1]]} for q in L]
-beats[-1]["shots"] = [{"has": [{"thing": "question marks"}, {"thing": "comment counter", "to": 1500, "label": "comentarios"}]}]   # los revisa el QA
 
 MUS = RS / "audio" / "local" / "musica"; MIX = MUS / "cap11_mezcla.mp3"; tj = RS / "voice" / "timing.json"
 T = json.loads(tj.read_text(encoding="utf-8-sig"))["lines"] if tj.exists() else []
 if len(T) == len(L):
-    act = [(q[3], 0.0 if i == 0 else T[i]["start"]) for i, q in enumerate(L) if len(q) > 3]; fin = T[-1]["end"] + 3
+    act = [(q[3], 0.0 if i == 0 else T[i]["start"] - (0.5 if q[3] is None else 0)) for i, q in enumerate(L) if len(q) > 3]; fin = T[-1]["end"] + 0.5
+    corte = [a for a in act if a[0] is None]; act = [a for a in act if a[0] is not None]
     cmd, f = ["ffmpeg", "-v", "error", "-y"], ""
     for i, (p, ini) in enumerate(act):
-        d = (act[i + 1][1] if i + 1 < len(act) else fin) - ini + 0.6; cmd += ["-stream_loop", "-1", "-i", str(MUS / f"{p}.mp3")]
-        f += f"[{i}]atrim=0:{d:.2f},afade=t=in:st=0:d=0.7,afade=t=out:st={d - 0.9:.2f}:d=0.9,adelay={int(max(0, ini - 0.3) * 1000)}:all=1[m{i}];"
+        fin_i = act[i + 1][1] + 0.6 if i + 1 < len(act) else (corte[0][1] if corte else fin); d = fin_i - ini; cmd += ["-stream_loop", "-1", "-i", str(MUS / f"{p}.mp3")]
+        f += f"[{i}]atrim=0:{d:.2f},afade=t=in:st=0:d=0.7,afade=t=out:st={d - (0.12 if corte and i + 1 == len(act) else 0.9):.2f}:d={0.12 if corte and i + 1 == len(act) else 0.9},adelay={int(max(0, ini - 0.3) * 1000)}:all=1[m{i}];"
     f += "".join(f"[m{i}]" for i in range(len(act))) + f"amix=inputs={len(act)}:normalize=0,atrim=0:{fin:.2f}"
     subprocess.run(cmd + ["-filter_complex", f, "-b:a", "192k", str(MIX)], check=True); print("música:", [(p, round(s, 1)) for p, s in act])
 story = {"title": "NUNCA LE DIGAS SALUD!!!", "kind": "own", "format": "vertical", "fps": 30, "language": "es", "genre": "horror", "dark": True, "cine": True,

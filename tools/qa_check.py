@@ -13,8 +13,9 @@ Revisa:
        - márgenes: texto de alto contraste (blanco o amarillo con contorno negro) en el 10 % izquierdo o derecho, dentro
          de la franja de los subtítulos (caption.y del story ± 9 %; así el decorado y el contador de arriba no cuentan);
        - lente libre: un color sólido que cubra más del 65 % del cuadro (lente tapado por una pared u objeto).
-  5. Cierre: la última línea del story.json pide el comentario más creativo con los "???" y el contador, y los últimos
-     segundos del video no están negros ni mudos.
+  5. Cierre (regla del CEO, 2026-12-07): corte seco. La última línea del story.json NO es una despedida ni una llamada a la
+     acción hablada (comentario, like, suscríbete, próximo capítulo); la pregunta-juego va solo en el copy y el comentario
+     fijado. Los últimos segundos no están mudos, y el primer segundo tampoco (el gancho arranca de golpe).
 Escribe qa_frames/<nombre>/qa_report.json e imprime PASS / WARN / FAIL por criterio. Sale con código 1 si algo falla.
 render.mjs lo corre solo al terminar cada video (parche 13 de tools/parche_roblox_shorts.py).
 """
@@ -52,6 +53,14 @@ def loudness(mp4, desde=None):
     P = re.search(r"Peak:\s*(-?[\d.]+|-inf)\s*dBFS", resumen)
     num = lambda m: None if not m or m.group(1) == "-inf" else float(m.group(1))
     return num(I), num(P)
+
+
+def loudness_rango(mp4, desde, dura):
+    """Volumen medio (dBFS) de un tramo corto; None si no se pudo medir."""
+    r = subprocess.run(["ffmpeg", "-nostats", "-hide_banner", "-ss", str(desde), "-t", str(dura), "-i", str(mp4), "-vn",
+                        "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    m = re.search(r"mean_volume:\s*(-?[\d.]+|-inf)\s*dB", r.stderr)
+    return None if not m or m.group(1) == "-inf" else float(m.group(1))
 
 
 def fotograma(mp4, t, dst):
@@ -116,18 +125,18 @@ def cierre(story, mp4, dur):
     notas, ok = [], True
     if story and Path(story).exists():
         s = json.loads(Path(story).read_text(encoding="utf-8-sig"))
-        b = (s.get("beats") or [{}])[-1]
-        cosas = {h.get("thing") for sh in b.get("shots", []) for h in sh.get("has", []) if isinstance(h, dict)}
-        if "comentario más creativo" not in b.get("line", "").lower():
-            ok = False; notas.append("la última línea no pide el comentario más creativo")
-        for c in ("question marks", "comment counter"):
-            if c not in cosas:
-                ok = False; notas.append(f"falta '{c}' en la última línea")
+        ultima = (s.get("beats") or [{}])[-1].get("line", "").lower()
+        for w in ("comentario", "suscr", "like", "próximo capítulo", "proximo capitulo", "dale a"):
+            if w in ultima:
+                ok = False; notas.append(f"la última línea es un cierre hablado ('{w}'): debe terminar en corte seco")
     else:
         notas.append("sin story.json: no se revisó el texto del cierre")
     I, _ = loudness(mp4, max(0, dur - 3.5))
     if I is None or I < -40:
         ok = False; notas.append("los últimos 3.5 s están mudos")
+    I0 = loudness_rango(mp4, 0, 1.0)
+    if I0 is None or I0 < -40:
+        ok = False; notas.append("el primer segundo está mudo: el gancho debe arrancar de golpe")
     return ok, notas
 
 

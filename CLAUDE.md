@@ -122,7 +122,7 @@ oblox-shorts`** (no en la carpeta de usuario, como dice la skill). Trae kits 3D 
 - **QA obligatorio antes de publicar (desde 2026-12-01):** `node render.mjs video` corre solo `tools/qa_check.py` al
   terminar (parche 13). A mano: `python tools/qa_check.py <video.mp4> --story roblox-shorts/story.json --name capituloN`.
   Revisa 9:16, duración (PASS 52–59.5 s; FAIL > 60 s o < 50 s), audio (-16 a -12 LUFS, true peak ≤ -0.5 dBTP, no mudo),
-  subtítulos en el 10 % lateral, lente tapado (un color > 65 % del cuadro) y el cierre (`???` + contador + frase).
+  subtítulos en el 10 % lateral, lente tapado (un color > 65 % del cuadro) el cierre (que la última línea no sea una despedida hablada) y que el primer segundo no esté mudo.
   Deja `qa_frames/<capitulo>/contact_sheet.jpg` (8 cuadros 4x2) y `qa_report.json`. **Solo se copia a "Videos para
   subir" un video con resultado PASS**; si algo falla, se corrige y se vuelve a renderizar. Mira siempre la hoja de contacto.
 
@@ -150,9 +150,12 @@ Todo lo que se crea se guarda y se recicla. **Antes de crear algo, busca en `doc
   `flinch` (susto), `lookBack` (mirar atrás). Lo que está en la espalda se muestra de espaldas, nunca en el pecho.
 - **Tomas de 2 s como máximo**, también las de cámara a mano (`partir()` y `girar_manuales()` en `projects/domingos/make_story.py`).
 - **Subtítulos** de 2-3 palabras al 72 %, cortados en la puntuación (nunca juntan dos frases).
-- **Cierre fijo de cada Short** (sin pedir likes): justo después de la última frase, en ≤3.5 s, "El comentario más creativo
-  de este video... ¡sale como personaje en el próximo capítulo!", con un aldeano mirando a cámara con un cartel "?" y un
-  SFX de moneda (`money`). Plantilla: toma `29_cierre` y `cartel()` en `blocky-studio/projects/domingos/make_story.py`.
+- **Corte seco, sin cierre hablado (orden del CEO, 2026-12-07):** el video termina en la última frase del giro, con
+  0.5–1 s de silencio total antes (también sin música). **Prohibido** despedirse o pedir algo con la voz al final; en "El
+  Relojero" la retención cayó de 42 % a 26 % justo ahí. El cameo ("el comentario más creativo sale en el próximo capítulo")
+  y una **pregunta-juego de 2 palabras** (p. ej. "¿Qué dijiste?", "¿Tu apodo?") van solo en el copy y en el comentario fijado.
+- **Gancho en el segundo 0:** SFX seco, la cámara en movimiento, texto grande de 4 palabras como máximo y la regla dicha
+  de golpe, sin silencio al inicio (ejemplo: `overlay` de `roblox-shorts/scenes/cap11.js`).
 - **Elenco variado:** los secundarios y antagonistas cambian en cada capítulo (pelo `.glb`, outfits y presets de v3.8,
   `someone(seed)` para extras); no repetir siempre el mismo alcalde ni el mismo pueblo. NPCs con acciones con sentido
   (caminar a un lugar, sentarse, manejar), nunca dando vueltas.
@@ -160,7 +163,6 @@ Todo lo que se crea se guarda y se recicla. **Antes de crear algo, busca en `doc
   si dice "una X negra", la X se ve). Cámara a distancia mínima: la nuca o la bufanda de Sticky nunca tapan el lente.
 - **Cero onomatopeyas en la voz:** nada de "crack", "clank", "boom", "bip", "clic", "toc toc" en el texto del TTS;
   esos sonidos van como SFX reales (kit de v3.8 o `assets/sfx_drive`).
-- **Cierre en v3.8:** usar `custom/question-marks.js` (o `comment-counter.js`) en la última toma del aldeano.
 - **Audio:** música y efectos de la biblioteca local (`assets/musica`, `assets/sfx`, `assets/sfx_drive`), memes máx. 2-3 por Short
   (solo 🟢/🟡), mezcla nivelada: voz -14 LUFS, efectos ~12 dB abajo, música 24 dB abajo, sin saturar (`scripts/mix_audio.py`).
 
