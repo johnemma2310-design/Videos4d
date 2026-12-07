@@ -5,6 +5,22 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-07: Capítulo 12 terminado: Nunca digas tu nombre después de las 9 (El Que Te Llama, motor de cine)
+- `roblox-shorts-personajes/hacer_cap12.py` + `roblox-shorts/scenes/cap12.js`: 34 líneas, 111 s, voz gratis a 1.25 (Sticky
+  Jorge, monstruo Álvaro grave, Luna Salomé, sereno Gonzalo, la "mamá" Dalia grave). Música por actos (misterio, cómico,
+  tensión, piano, cálido, misterio) y **silencio total ~0.8 s antes de la última línea**; termina en corte seco.
+- Gancho del segundo 0: `corte_seco` + `campana` + whoosh, cámara corriendo por la calle y "NO DIGAS / TU NOMBRE".
+- Piezas nuevas en `roblox-shorts/cine/`: `llamador.js` (El Que Te Llama: abrigo con 124 etiquetas de un atlas que vuelan
+  como pájaros, etiqueta en blanco en el pecho, cabeza de costal con ojos de botón que brillan, cuello con bocas cosidas,
+  dedos de aguja) y `nombres.js` (gafete de apodo, rótulo que se borra, cuaderno, mochila, vidrio donde la aguja escribe
+  L-U-N, farolillo, silbato, bigote). La torre del reloj ahora tiene manecillas en las 9 (`S.man` en `cap12.js`).
+- Cameo `[CAMEO GANADOR DE EL RELOJERO]`: el sereno ("¡Apodos, apodos!"). Cuando el CEO elija el comentario, poner el apodo
+  en `const CAMEO` de `scenes/cap12.js` (sale un cartelito sobre el sereno) y volver a renderizar.
+- Lección: el signo del brazo de los Classic estaba anotado al revés; manos a la boca = `[150, -50]` (GUIA §5 corregida).
+- QA PASS: 1080x1920, 111.0 s, -14.4 LUFS, true peak -1.3 dBTP. Copiado a `Videos para subir\Capitulo 12 - Nunca digas tu nombre\`.
+- **Pendiente:** apodo del cameo (CEO); revisión de originalidad con vidIQ (sin créditos); subir a las plataformas con la ficha
+  de la sección 25 del documento del CEO.
+
 ## 2026-12-07: Reglas nuevas del CEO, Capítulo 11 v2 y guion del Capítulo 12 (pendiente de aprobación)
 - **Auditoría del CEO:** "El Relojero" (Cap. 10) es el formato ganador en las 3 plataformas. Reglas nuevas en CLAUDE.md:
   1) **corte seco**, sin despedida ni llamada a la acción hablada (en Facebook la retención caía de 42 % a 26 % justo ahí);

@@ -11,7 +11,9 @@ Los datos completos (looks, poses) están en `assets/biblioteca/biblioteca.json`
 | `caras.js` | caras de cine (ojos blancos redondos con pupila, dientes) para los muñecos de bloques. Se dibujan por código. |
 | `gris.js` | vuelve a un personaje gris como una foto vieja, de los pies a la cabeza y con un borde que brilla. |
 | `interiores.js` | interiores para el motor de cine: cuarto() con ventana, cortinas y puerta; cocina() con microondas; vitrina() = el pecho del Relojero por dentro. |
+| `llamador.js` | (Capítulo 12): EL QUE TE LLAMA, el coleccionista de nombres. Monstruo original nuestro. |
 | `lugares.js` | lugares de cine sueltos: colina() con árboles y casas lejanas; centro() = fachada con letrero que se tapa con una tabla; boda() = mesa con pastel y arco de flores. |
+| `nombres.js` | (Capítulo 12): utilería de nombres. Reutilizable. |
 | `nucleo.js` | MOTOR DE CINE (desde el Capítulo 10). Escenas dirigidas a mano: cámara libre, sin planificador automático. |
 | `relojero.js` | (Capítulo 10): EL RELOJERO, la criatura que pregunta la hora. Monstruo original nuestro. |
 | `resfriado.js` | (Capítulo 11): EL RESFRIADO, el gigante que estornuda y al que nunca se le dice "salud". Monstruo original nuestro. |

@@ -135,7 +135,7 @@ mezcla y `render.mjs`. Rinde unas 4 veces más rápido (15 s de video en ~80 s).
   `calle.js` (pueblo victoriano), `relojero.js` (monstruo; también sentado y navideño), `interiores.js`
   (cuarto, cocina, pasillo ámbar), `utileria.js` (reloj de muñeca, nieve, ráfaga de estornudo, neblina, pan, moneda, copa,
   sombrero, techo, bufandas y ovillo), `resfriado.js` (monstruo del Cap. 11), `gris.js` (volverse gris de pies a cabeza) y
-  `lugares.js` (colina, fachada del Centro de Salud, arco de boda). Luces extra: `bruma`, `bruma_roja`, `interior_rojo`. **Cada video agrega piezas nuevas aquí** para que el cine siga creciendo.
+  `lugares.js` (colina, fachada del Centro de Salud, arco de boda), `llamador.js` (El Que Te Llama: abrigo con 124 etiquetas de nombres que vuelan, cabeza de costal con ojos de botón, cuello de bocas y dedos de aguja) y `nombres.js` (gafete de apodo, rótulo que se borra, cuaderno, mochila, vidrio donde una aguja escribe, farolillo, silbato, bigote). Luces extra: `bruma`, `bruma_roja`, `interior_rojo`. **Cada video agrega piezas nuevas aquí** para que el cine siga creciendo.
 - Detalles y lecciones: `docs/GUIA_DIRECCION.md` §5.
 
 ## Biblioteca de assets (obligatorio en cada video)

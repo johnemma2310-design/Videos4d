@@ -1,6 +1,6 @@
 # Capítulo 12 — NUNCA DIGAS TU NOMBRE DESPUÉS DE LAS 9!!! (terror urbano)
 
-**Estado: pendiente de aprobación (2026-12-07).** Guion y monstruo originales de Claude, a partir de la opción B de la orden
+**Estado: aprobado y producido (2026-12-07), QA PASS, 111 s.** Tomas en `roblox-shorts/scenes/cap12.js`. Guion y monstruo originales de Claude, a partir de la opción B de la orden
 del CEO (auditoría del 7 de diciembre de 2026). Narra Sticky en primera persona. Vertical 9:16, **1:40 a 1:50**, motor de
 cine (`roblox-shorts/cine/`), como los Capítulos 10 y 11.
 

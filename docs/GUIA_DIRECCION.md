@@ -90,8 +90,14 @@ Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, 
 - Escena de lado con el monstruo: cámara a 16 studs o más y el personaje girado a 120°, para que no se vea solo la nuca.
 - Reloj de la muñeca (`muneca()`): cámara a 10 studs con fov 32; más cerca parece un despertador.
 - Extras del terror: `someone()` sin gorros ni disfraces y con piel natural (`humano()` en `scenes/cap10.js`).
-- **Brazos de los Classic (Capítulo 11):** `pose({ armL: [adelante, lado] })`. El segundo valor **negativo abre** el brazo hacia
-  afuera y el **positivo lo cierra** hacia el centro. Taparse la boca: `[143, 33]` en los dos brazos (`tapaBoca()` en `scenes/cap11.js`).
+- **Brazos de los Classic (corregido en el Capítulo 12, probado con fotos):** `pose({ armL: [adelante, lado] })`. El segundo
+  valor **positivo abre** el brazo hacia afuera y el **negativo lo cierra** hacia el centro (en el Cap. 11 se anotó al revés).
+  Manos a la boca o a las mejillas: `[150, -50]` en los dos brazos (`tapaBoca()` en `scenes/cap12.js`); sirve también para gritar.
+- **Cuarto de noche con dos personajes:** la cámara alta y de frente (`[X - 3.2, 7.6, 10.4]` mirando a la cama) y Sticky de
+  perfil junto a la cama; si la cámara queda detrás de Sticky, su cabeza tapa todo. Para gritar hacia la ventana, la cámara va
+  junto a la ventana mirando hacia adentro.
+- **El Que Te Llama (Cap. 12):** con el monstruo agachado sobre Sticky, la cámara de lado y un poco por delante (x ±11, z 3),
+  nunca detrás de Sticky. Las etiquetas que vuelan crecen ×1.9 para que se lean como pájaros en el plano abierto.
 - Niebla (`neblina()`) y ráfagas (`rafaga()`) son sprites: si quedan entre la cámara y los personajes, los dejan blancos.
   La niebla va detrás de los personajes, y la ráfaga sale desde atrás (≥ 14 studs) con un alcance que no llegue a la cámara.
 - Nariz o luz que brilla en un primer plano: el halo a escala ≤ 5, o quema la cara.

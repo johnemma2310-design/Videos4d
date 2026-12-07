@@ -1,0 +1,268 @@
+{
+ "title": "NUNCA DIGAS TU NOMBRE DESPUÉS DE LAS 9!!!",
+ "kind": "own",
+ "format": "vertical",
+ "fps": 30,
+ "language": "es",
+ "genre": "horror",
+ "dark": true,
+ "cine": true,
+ "cameo": "",
+ "voice": {
+  "provider": "free",
+  "id": "es-MX-JorgeNeural"
+ },
+ "music": "audio/local/musica/cap12_mezcla.mp3",
+ "sound": {
+  "music": -24
+ },
+ "beats": [
+  {
+   "line": "En este pueblo, después de las nueve... nunca digas tu nombre.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Porque algo en la calle colecciona nombres.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Le dicen El Que Te Llama.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Su abrigo está lleno de etiquetas, y cada una es el nombre de alguien.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Si dices el tuyo, lo escucha... y lo cose a su abrigo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Y desde ese momento, nadie recuerda cómo te llamas. Ni tú.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Por eso, de noche, aquí todos usan apodos. El panadero es Bigote. La maestra es Tiza.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Y el bebé de la casa azul se llama Bolita.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "A las nueve, el sereno pasa gritando:",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.1,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "¡Apodos, apodos! ¡Ya son las nueve!",
+   "voice": "es-CO-GonzaloNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap12",
+   "speed": 1.05
+  },
+  {
+   "line": "Esa noche, mi amiga Luna se quedó a dormir en mi casa.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Le dije: buenas noches, Luna.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Y el reloj de la plaza... ya había dado las nueve.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Alguien tocó la ventana.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Hija... ¿cómo te llamas?",
+   "voice": "es-MX-DaliaNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap12",
+   "pitch": "-14%",
+   "speed": 0.82
+  },
+  {
+   "line": "Le tapé la boca a Luna y grité:",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.1,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "¡Se llama Pecas!",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "La voz se calló. Pero en el vidrio, una aguja empezó a escribir.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Una ele. Una u. Una ene...",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Ya la tenía. Por lo que yo dije.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.55,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "En la mañana, su nombre ya no estaba en su cuaderno. Ni en su mochila.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Sticky... ¿cómo me llamo?",
+   "voice": "es-CO-SalomeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap12",
+   "pitch": "+8%",
+   "speed": 1.0
+  },
+  {
+   "line": "Esa noche salí a la calle. Y a las nueve en punto, dije mi nombre. El de verdad.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Llegó sin hacer ruido. Sus agujas me tocaron la bufanda.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Y vi su abrigo de cerca: cientos de nombres... y una etiqueta en blanco, en el pecho.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Era la suya. Había olvidado su propio nombre, y lo buscaba entre los de todos.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "No necesitas un nombre. Necesitas que alguien te llame.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Desde hoy te digo... Abrigo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Las etiquetas se soltaron y volaron a sus casas, como pájaros de papel.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "¡Me llamo Luna!",
+   "voice": "es-CO-SalomeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap12",
+   "pitch": "+8%",
+   "speed": 1.0
+  },
+  {
+   "line": "Ahora, a las nueve, todo el pueblo le dice: buenas noches, Abrigo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Pero anoche vi una etiqueta nueva en su abrigo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "Seguía en blanco. Y me miró a mí... y luego, hacia aquí.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap12"
+  },
+  {
+   "line": "¿Y tú... cómo te llamas?",
+   "voice": "es-ES-AlvaroNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap12",
+   "pitch": "-32%",
+   "speed": 0.8
+  }
+ ]
+}
