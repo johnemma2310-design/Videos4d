@@ -31,7 +31,7 @@ partes: del cuaderno, de la mochila, del buzón… y de su propia memoria.
 2. **Corte seco:** el video termina en la última frase del monstruo. Antes de ella, 0.8 s de silencio total (sin música).
    **Sin despedida ni llamada a la acción hablada.**
 3. **Pregunta-juego** solo en el copy y el comentario fijado: **"¿Tu apodo?"**.
-4. **Cameo:** el sereno del pueblo, `[CAMEO GANADOR DE EL RELOJERO]`. En el guion es una línea y una toma; se le pone el
+4. **Cameo (cancelado el 2026-12-07: Sticky 3D va sin cameos por ahora; el sereno queda como personaje normal):** el sereno del pueblo, `[CAMEO GANADOR DE EL RELOJERO]`. En el guion es una línea y una toma; se le pone el
    nombre o apodo y el accesorio del comentario que elija el CEO en Facebook.
 5. **Música:** la biblioteca propia libre de derechos (`assets/musica/`: `misterio_suspenso`, `tension`, `piano_emotivo`),
    24 dB bajo la voz. Nada de música comercial. Si el CEO prefiere una pista de la Biblioteca de Audio de YouTube (p. ej.

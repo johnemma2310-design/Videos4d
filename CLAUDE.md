@@ -152,8 +152,10 @@ Todo lo que se crea se guarda y se recicla. **Antes de crear algo, busca en `doc
 - **Subtítulos** de 2-3 palabras al 72 %, cortados en la puntuación (nunca juntan dos frases).
 - **Corte seco, sin cierre hablado (orden del CEO, 2026-12-07):** el video termina en la última frase del giro, con
   0.5–1 s de silencio total antes (también sin música). **Prohibido** despedirse o pedir algo con la voz al final; en "El
-  Relojero" la retención cayó de 42 % a 26 % justo ahí. El cameo ("el comentario más creativo sale en el próximo capítulo")
-  y una **pregunta-juego de 2 palabras** (p. ej. "¿Qué dijiste?", "¿Tu apodo?") van solo en el copy y en el comentario fijado.
+  Relojero" la retención cayó de 42 % a 26 % justo ahí. La **pregunta-juego de 2 palabras** (p. ej. "¿Qué dijiste?",
+  "¿Tu apodo?") va solo en el copy y en el comentario fijado.
+- **Sin cameos en Sticky 3D (orden del dueño, 2026-12-07):** por ahora no hay cameos de comentaristas: ni personaje-cameo
+  en el guion ni la frase "el comentario más creativo sale en el próximo capítulo" en el copy o el comentario fijado.
 - **Gancho en el segundo 0:** SFX seco, la cámara en movimiento, texto grande de 4 palabras como máximo y la regla dicha
   de golpe, sin silencio al inicio (ejemplo: `overlay` de `roblox-shorts/scenes/cap11.js`).
 - **Elenco variado:** los secundarios y antagonistas cambian en cada capítulo (pelo `.glb`, outfits y presets de v3.8,

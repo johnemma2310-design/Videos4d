@@ -31,7 +31,7 @@ Cuando huele sobras, todo el pueblo tiembla.
 2. **Corte seco:** el video termina en la última frase del monstruo. Antes, 0.8 s de silencio total (sin música).
    **Sin despedida ni llamada a la acción hablada.**
 3. **Pregunta-juego** solo en el copy y el comentario fijado: **"¿Qué cenaste?"**.
-4. **Cameo:** la cocinera de la fonda, `[CAMEO GANADOR DE EL QUE TE LLAMA]`. Una línea y una toma, con el apodo o accesorio
+4. **Cameo (cancelado el 2026-12-07: Sticky 3D va sin cameos por ahora; la cocinera queda como personaje normal):** la cocinera de la fonda, `[CAMEO GANADOR DE EL QUE TE LLAMA]`. Una línea y una toma, con el apodo o accesorio
    del comentario que elija el CEO.
 5. **Música:** biblioteca propia (`misterio_suspenso`, `comico`, `tension`, `piano_emotivo`, `calido`), 24 dB bajo la voz.
 

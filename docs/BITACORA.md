@@ -5,6 +5,12 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-07: Sin cameos en Sticky 3D por ahora (orden del dueño)
+- Se quitó la frase del cameo ("el comentario más creativo sale como personaje…") y el estado del cameo de las fichas de
+  los Capítulos 12 y 13 (secciones 25 y 28 del documento del CEO); las secciones de capítulos ya publicados no se tocaron.
+- Regla nueva en CLAUDE.md. El sereno (Cap. 12) y la cocinera (Cap. 13) quedan como personajes normales; `const CAMEO`
+  queda vacío, así que los videos no cambian y no hay que volver a renderizar.
+
 ## 2026-12-07: Capítulo 13 terminado: Si tiras comida, El Tragón se come tu casa (motor de cine)
 - `roblox-shorts-personajes/hacer_cap13.py` + `roblox-shorts/scenes/cap13.js`: 35 líneas, 114.6 s, voz gratis a 1.32 con
   pausa 0.22 (a 1.25 duraba 119.6 s). Sticky Jorge, El Tragón Álvaro muy grave, Tito Salomé, la cocinera Dalia. Música por
@@ -22,7 +28,7 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
   compensando la posición, ventana como marco 2D.
 - QA PASS (1080x1920, -14.2 LUFS, true peak -0.9 dBTP). Copiado a `Videos para subir\Capitulo 13 - Si tiras comida\`.
   Ficha SEO/copy en la sección 28 del documento del CEO (las 26 y 27 ya eran de otro canal).
-- **Pendiente:** apodo del cameo (CEO); revisión de originalidad con vidIQ (sin créditos).
+- **Pendiente:** revisión de originalidad con vidIQ (sin créditos).
 
 ## 2026-12-07: Guion del Capítulo 13 (pendiente de aprobación)
 - `docs/guiones/capitulo13.md`: "Si tiras comida, El Tragón se come tu casa", pedido del dueño de un monstruo más grande
