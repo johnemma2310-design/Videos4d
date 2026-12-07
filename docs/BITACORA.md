@@ -5,6 +5,11 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-07: Guion del Capítulo 13 (pendiente de aprobación)
+- `docs/guiones/capitulo13.md`: "Si tiras comida, El Tragón se come tu casa", pedido del dueño de un monstruo más grande
+  y grotesco. El Tragón mide unos 80 studs (más que la torre del reloj): panza transparente con casas adentro, boca vertical
+  de la barbilla a la panza, 12 ojos. 35 líneas, 351 palabras, pregunta-juego "¿Qué cenaste?", cameo de la cocinera.
+
 ## 2026-12-07: Capítulo 12 terminado: Nunca digas tu nombre después de las 9 (El Que Te Llama, motor de cine)
 - `roblox-shorts-personajes/hacer_cap12.py` + `roblox-shorts/scenes/cap12.js`: 34 líneas, 111 s, voz gratis a 1.25 (Sticky
   Jorge, monstruo Álvaro grave, Luna Salomé, sereno Gonzalo, la "mamá" Dalia grave). Música por actos (misterio, cómico,
