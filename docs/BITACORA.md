@@ -5,6 +5,15 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-09: Investigación de "En este pueblo…" en YouTube + 10 ideas y 2 series
+- Informe completo en `docs/investigacion/2026-12-09_en_este_pueblo.md`: 25 videos con vistas, likes, fecha,
+  vistas por día y outliers (Kip Stories 83K subs → 9.7M; OddlyBlox 10.6K subs → 4.6M con un gigante a oscuras).
+- Hallazgos: los Shorts grandes duran 1:40–2:45; en auge = celos/amor + monstruo grande; el formato está saturado de
+  canales chicos con IA, lo que separa es el monstruo, la producción y el giro.
+- 10 ideas originales (cada una buscada en YouTube: solo hay versiones < 30K) y 2 series: "El Calendario que Cuenta"
+  (diciembre, 6 eps) y "Oficina de Reglas Rotas" (8 eps, cuaderno rojo como hilo).
+- Pendiente: que el dueño elija la idea o la serie para el Capítulo 14.
+
 ## 2026-12-07: Revisión de originalidad en YouTube (Caps. 12 y 13)
 - Búsqueda directa en YouTube (gratis; vidIQ sin créditos). **Cap. 12:** existe "En este pueblo, nunca digas tu nombre"
   (864K vistas): monstruo alto cubierto de papelitos con nombres que te llama, en una escuela; y otro de 30K con la misma
