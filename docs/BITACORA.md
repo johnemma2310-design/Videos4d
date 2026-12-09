@@ -5,6 +5,11 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-09: Capítulo 14 elegido: Si tiras las luces de Navidad, vuelven por ti (borrador)
+- El dueño eligió "Las luces que amarran". La regla original (pelea → amarrados) chocaba con un Short de SKYGOR Español
+  de 1.6M, así que el dueño cambió el detonante a "si tiras las luces". Borrador en `docs/guiones/capitulo14.md`.
+- Pendiente: guion completo línea por línea, `cine/enredo.js` y aprobación antes de producir.
+
 ## 2026-12-09: Investigación de "En este pueblo…" en YouTube + 10 ideas y 2 series
 - Informe completo en `docs/investigacion/2026-12-09_en_este_pueblo.md`: 25 videos con vistas, likes, fecha,
   vistas por día y outliers (Kip Stories 83K subs → 9.7M; OddlyBlox 10.6K subs → 4.6M con un gigante a oscuras).
