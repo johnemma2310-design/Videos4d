@@ -5,6 +5,10 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-09: Guion completo del Capítulo 14 (pendiente de aprobación)
+- `docs/guiones/capitulo14.md` (34 líneas, El Enredo, Lupita, Don Remigio, giro de las casas a oscuras) y
+  `roblox-shorts-personajes/hacer_cap14.py`. Falta: aprobación del dueño, `scenes/cap14.js`, `cine/enredo.js`, voz y render.
+
 ## 2026-12-09: Capítulo 14 elegido: Si tiras las luces de Navidad, vuelven por ti (borrador)
 - El dueño eligió "Las luces que amarran". La regla original (pelea → amarrados) chocaba con un Short de SKYGOR Español
   de 1.6M, así que el dueño cambió el detonante a "si tiras las luces". Borrador en `docs/guiones/capitulo14.md`.
