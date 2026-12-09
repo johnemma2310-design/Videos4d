@@ -5,6 +5,16 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-09: Capítulo 14 terminado: Si tiras las luces de Navidad, vuelven por ti
+- El dueño aprobó el guion. Video de 2:02 (122.4 s), **QA PASS** (-14.2 LUFS, pico -1.4 dBTP), silencio antes de la
+  última línea (-27 dB pico). Copiado a `Videos para subir\Capitulo 14 - Si tiras las luces\… (short).mp4`.
+- Pieza nueva `roblox-shorts/cine/enredo.js`: El Enredo (gigante de cables, cada foquito es un ojo con pupila, cabeza-nudo
+  con focos blanco→rojo, `agacha`/`baja`), `arbolE()` (el monstruo enroscado como árbol), `foquitos`, `guirnalda`,
+  `rollo`, `monton`, `amarre` (casa amarrada como regalo) y `lazo`. Escenas en `scenes/cap14.js`; `done/capitulo14/`.
+- Segundo render: la toma de "¡No puedo abrir la puerta!" temblaba a ~5 Hz (el render la marcó como parpadeo) y la puerta
+  no salía en cuadro; ahora tiembla a < 2 Hz y se ven la puerta y la manija. Lecciones en `docs/GUIA_DIRECCION.md` §5.
+- Ficha SEO/copy agregada al Doc del CEO como sección 29 (pregunta-juego: "¿Tus luces prenden?", sin cameo).
+
 ## 2026-12-09: Guion completo del Capítulo 14 (pendiente de aprobación)
 - `docs/guiones/capitulo14.md` (34 líneas, El Enredo, Lupita, Don Remigio, giro de las casas a oscuras) y
   `roblox-shorts-personajes/hacer_cap14.py`. Falta: aprobación del dueño, `scenes/cap14.js`, `cine/enredo.js`, voz y render.

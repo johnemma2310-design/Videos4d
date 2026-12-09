@@ -1,6 +1,6 @@
 # Capítulo 14: SI TIRAS LAS LUCES DE NAVIDAD, VUELVEN POR TI!!! (terror navideño)
 
-**Estado: guion completo, pendiente de aprobación (2026-12-09).** Guion y monstruo originales de Claude. Narra Sticky en
+**Estado: aprobado por el dueño y producido (2026-12-09).** Guion y monstruo originales de Claude. Narra Sticky en
 primera persona. Vertical 9:16, **1:45 a 1:55**, motor de cine (`roblox-shorts/cine/`), como los Capítulos 10 a 13.
 El dueño eligió la idea "Las luces que amarran" de la investigación `docs/investigacion/2026-12-09_en_este_pueblo.md`.
 

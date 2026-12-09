@@ -113,6 +113,16 @@ Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, 
   si se gira desde los pies, el muñeco se hunde en el piso.
 - Ver "por la ventana": un marco 2D en `overlay` es más fácil que un marco 3D frente a la cámara.
 
+- **El Enredo (Cap. 14), luces y foquitos:** con *bloom*, un foquito de 0.3 studs ya se ve como globo en un primer plano.
+  Tamaños que sí funcionan: tiras de la calle 0.13, casas 0.15, rollo en la mano 0.075, cuerpo del monstruo 0.34; brillo
+  máximo ×1.5. Los ojos grandes del monstruo, ×1.25 como máximo, o queman el cuadro.
+- Un objeto de `T` no se puede crear al cargar el módulo (`new T.Vector3` arriba del archivo): `T` todavía no existe hasta `setThree`.
+- Personajes en un porche de `casa()`: los postes están en x = −0.9 y ±(W/2 − 0.4), z = +8.8 de la casa; si el personaje
+  queda detrás de un poste, la cámara ve un palo blanco en medio de la cara.
+- Monstruo que "se agacha hasta ti": `agacha` 80 + `baja` 18 y cámara de lado y lejos (≈ 30 studs), con las manos
+  apoyadas lejos del protagonista; si no, el brazo o el enchufe tapan a Sticky.
+- Un muñeco "cargado" a 50 studs del suelo: ponlo sobre la línea cámara → objetivo a unos 20 studs de la cámara; más cerca, solo se ve su nuca.
+
 ## Referencia de estilo (solo estilo, nunca copiar)
 Canales de historias en mundo de bloques (p. ej. GELO): personajes siempre haciendo algo, la cámara los sigue al caminar,
 planos generales del lugar, un contador en pantalla. Nunca copiar sus personajes, títulos ni historias.

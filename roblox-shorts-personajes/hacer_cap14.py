@@ -59,5 +59,5 @@ if len(T) == len(L):
 story = {"title": "SI TIRAS LAS LUCES DE NAVIDAD, VUELVEN POR TI!!!", "kind": "own", "format": "vertical", "fps": 30, "language": "es", "genre": "horror", "dark": True, "cine": True,
          "voice": {"provider": "free", "id": N}, "music": f"audio/local/musica/{MIX.name if MIX.exists() else 'misterio_suspenso.mp3'}", "sound": {"music": -24}, "beats": beats}
 (RS / "story.json").write_text(json.dumps(story, ensure_ascii=False, indent=1), encoding="utf-8")
-(RS / "qa.json").write_text('{"dur": [100, 125]}', encoding="utf-8")
+(RS / "qa.json").write_text('{"dur": [100, 130]}', encoding="utf-8")
 print(len(beats), "líneas")
