@@ -90,8 +90,8 @@ Las acotaciones van entre corchetes y **no se leen**. Narración con `es-MX-Jorg
 | — | — | [silencio total 0.8 s, sin música] | — | — |
 | 34 | El Enredo | [zumbido grave, mirando a cámara] | ¿Esas todavía prenden? | corte seco |
 
-**Duración estimada:** unas 360 palabras con la voz a 1.32 más las pausas, o sea 1:50–1:58. El Cap. 13 tenía unas
-345 palabras y duró 1:55.
+**Duración estimada:** 379 palabras con la voz a 1.32 más las pausas, o sea 1:58–2:05. El Cap. 13 tenía unas 345 palabras
+y duró 1:55. Si hay que acortar, se pueden quitar la línea 8 (las cajitas) y la segunda frase de la línea 2.
 
 ## Para producirlo (motor de cine)
 - **Lugares:**
