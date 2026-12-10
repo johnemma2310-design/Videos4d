@@ -1,6 +1,7 @@
-// stick3DD: utilería de cine: muneca() = la muñeca de Sticky con reloj digital; nieve(); rafaga() de estornudo; neblina(); pan, moneda, copa, sombrero, techo y bufanda sueltos.
+// stick3DD: utilería de cine: cajita() de música (Cap. 15); muneca() = la muñeca de Sticky con reloj digital; nieve(); rafaga() de estornudo; neblina(); pan, moneda, copa, sombrero, techo y bufanda sueltos.
 import { T } from '../lib/blocky/index.js'
-import { M, caja, azar, cl } from './nucleo.js'
+import { M, caja, azar, cl, suave } from './nucleo.js'
+import { figura } from './bailarina.js'
 
 /** pon({ pos, texto: '08:15', tapa: 0..1 (la manga cubre el reloj), color }). El reloj mira a +z y mide unos 1.9 de ancho. */
 export function muneca() {
@@ -55,3 +56,22 @@ const cil = (g, a, b, h, m, y, seg = 28) => { const o = new T.Mesh(new T.Cylinde
 export const puesta = (color) => { const g = new T.Group(), m = M(color, { tex: 'fabric', liso: 1, rug: 1 }); cil(g, 0.72, 0.78, 0.32, m, 2.02); caja(g, 0.34, 0.9, 0.12, m, 0.34, 1.05, 0.56); return g }
 /** Bola de lana de radio R. */
 export const ovillo = (R, c1 = '#2a7af2', c2 = '#1f62cc') => { const g = new T.Group(), o = new T.Mesh(new T.SphereGeometry(R, 32, 22), M(c1, { tex: 'fabric', liso: 1, rug: 1 })), g2 = new T.TorusGeometry(R, R * 0.045, 8, 48), m = M(c2, { tex: 'fabric', liso: 1, rug: 1 }); o.castShadow = true; g.add(o); for (let k = 0; k < 14; k++) { const a = new T.Mesh(g2, m); a.rotation.set(k * 0.6, k * 0.97, 0); g.add(a) } return g }
+
+/** Cajita de música de casa (Cap. 15): 1.4 x 0.75 x 1, tapa con espejo, bailarina mini que sube con la tapa y llave al costado (+x).
+ *  pon({ tapa: 0..1, gira: grados (la bailarina), llave: grados, brazos: 0..1 }). Mira a +z; la base en y 0. */
+export function cajita(color = '#7a1f24') {
+  const root = new T.Group(), L = M(color, { rug: 0.3, metal: 0.08 }), o = M('#d9ab45', { metal: 0.7, rug: 0.28 })
+  caja(root, 1.4, 0.75, 1.0, L); caja(root, 1.25, 0.04, 0.85, M('#1d2c78', { tex: 'fabric', liso: 1, rug: 1 }), 0, 0.73, 0)
+  for (const y of [0.04, 0.72]) for (const z of [-0.5, 0.5]) caja(root, 1.44, 0.05, 0.05, o, 0, y, z)
+  for (const x of [-0.7, 0.7]) for (const z of [-0.5, 0.5]) caja(root, 0.05, 0.75, 0.05, o, x, 0, z)
+  const fl = new T.Mesh(new T.CircleGeometry(0.16, 6), o); fl.position.set(0, 0.38, 0.505); root.add(fl)
+  const tp = new T.Group(); tp.position.set(0, 0.75, -0.5); root.add(tp); caja(tp, 1.44, 0.16, 1.04, L, 0, 0, 0.5); caja(tp, 1.0, 0.02, 0.6, o, 0, 0.16, 0.5)
+  const es = new T.Mesh(new T.PlaneGeometry(1.2, 0.85), M('#d6e6f2', { metal: 0.85, rug: 0.06, luz: '#8fb0d0', k: 0.1 })); es.rotation.x = Math.PI / 2; es.position.set(0, -0.01, 0.5); tp.add(es)
+  const re = new T.Group(); re.position.set(0, 0.75, 0.05); root.add(re); const d = new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 0.05, 20), o); d.position.y = 0.03; re.add(d)
+  const bal = figura(0.95); bal.root.position.y = 0.06; re.add(bal.root)
+  const ll = new T.Group(); ll.position.set(0.72, 0.38, 0); root.add(ll); { const e = new T.Mesh(new T.CylinderGeometry(0.04, 0.04, 0.22, 8), o); e.rotation.z = Math.PI / 2; e.position.x = 0.11; ll.add(e); for (const s of [-1, 1]) { const a = new T.Mesh(new T.TorusGeometry(0.09, 0.03, 6, 14), o); a.rotation.y = Math.PI / 2; a.position.set(0.24, s * 0.1, 0); ll.add(a) } }
+  root.traverse((q) => { if (q.isMesh) q.castShadow = true })
+  return { root, pon({ tapa = 1, gira = 0, llave = 0, brazos = 0 } = {}) {
+    root.visible = true; tp.rotation.x = -tapa * 1.7; const k = suave((tapa - 0.35) / 0.5); re.scale.set(1, Math.max(0.001, k), 1); re.visible = k > 0.01
+    bal.pon({ gira, brazos }); ll.rotation.x = llave * Math.PI / 180 } }
+}

@@ -7,6 +7,7 @@ Los datos completos (looks, poses) están en `assets/biblioteca/biblioteca.json`
 
 | Archivo | Qué es |
 |---|---|
+| `bailarina.js` | (Capítulo 15): LA BAILARINA, una caja de música de madera lacada más alta que las casas, que camina sobre seis |
 | `calle.js` | calle de casas victorianas para el motor de cine. La calle corre en z (de -120 a 90); el centro es x = 0. |
 | `caras.js` | caras de cine (ojos blancos redondos con pupila, dientes) para los muñecos de bloques. Se dibujan por código. |
 | `comida.js` | (Capítulo 13): comida y cosas de casa para el motor de cine. Reutilizable. |
@@ -20,7 +21,7 @@ Los datos completos (looks, poses) están en `assets/biblioteca/biblioteca.json`
 | `relojero.js` | (Capítulo 10): EL RELOJERO, la criatura que pregunta la hora. Monstruo original nuestro. |
 | `resfriado.js` | (Capítulo 11): EL RESFRIADO, el gigante que estornuda y al que nunca se le dice "salud". Monstruo original nuestro. |
 | `tragon.js` | (Capítulo 13): EL TRAGÓN, el gigante que huele la comida tirada y se traga casas enteras. Monstruo original nuestro. |
-| `utileria.js` | utilería de cine: muneca() = la muñeca de Sticky con reloj digital; nieve(); rafaga() de estornudo; neblina(); pan, moneda, copa, sombrero, techo y bufanda sueltos. |
+| `utileria.js` | utilería de cine: cajita() de música (Cap. 15); muneca() = la muñeca de Sticky con reloj digital; nieve(); rafaga() de estornudo; neblina(); pan, moneda, copa, sombrero, techo y bufanda sueltos. |
 
 ## Piezas 3D y efectos (`roblox-shorts/custom/`)
 

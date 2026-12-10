@@ -1,6 +1,6 @@
 # Capítulo 15: SI TU CAJITA DE MÚSICA SE QUEDA SIN CUERDA, LA BAILARINA SALE A BUSCARTE!!! (terror tierno)
 
-**Estado: borrador pendiente de aprobación del dueño (2026-12-09).** Guion y monstruo originales de Claude. Narra
+**Estado: aprobado (2026-12-10) y TERMINADO: 2:04 (124.0 s), QA PASS, en `Videos para subir\Capitulo 15 - Si tu cajita se queda sin cuerda`.** Guion y monstruo originales de Claude. Narra
 Sticky en primera persona. Vertical 9:16, **1:55 a 2:05**, motor de cine (`roblox-shorts/cine/`), como los Capítulos
 10 a 14. El dueño eligió la idea 4 ("La Bailarina") de `docs/investigacion/2026-12-09b_en_este_pueblo_ronda2.md`.
 
@@ -132,3 +132,33 @@ acortar: quitar la segunda frase de la línea 6 (los novios) y la línea 31 (el 
   - Papá de Toño: `es-CL-LorenzoNeural`.
 - **Final:** Sticky en su cuarto oscuro, la cajita frenando en primer plano. Por la ventana baja la cabeza lisa de la
   bailarina, se ladea, y la frase cierra con corte seco.
+
+## Ficha para el doc del CEO (sección 30, pendiente de pegar)
+
+30. Canal 3D (Sticky 3D) — Capítulo 15: Si tu cajita de música se queda sin cuerda, la Bailarina sale a buscarte
+Estado: TERMINADO y listo para subir (10 dic 2026): 2:04, QA PASS (-14.4 LUFS), en "Videos para subir\Capitulo 15 - Si tu cajita se queda sin cuerda". Sin cameo. Reglas aplicadas: gancho en el segundo 0 ("DALE / CUERDA"), corte seco sin despedida hablada (la última línea es de la Bailarina: "¿Bailamos?", con silencio total antes). Monstruo nuevo y original: La Bailarina, una caja de música lacada más alta que las casas que camina sobre seis patas de latón, con una bailarina de porcelana sin cara arriba; la gente se vuelve figurita de porcelana en su tapa. Melodía de cajita original, hecha por código. Originalidad revisada en YouTube: lo más cercano usa una cabeza de muñeca con cara; aquí el monstruo es la caja entera.
+YouTube Shorts
+Título Ganador
+En este pueblo de Roblox NUNCA dejes que tu CAJITA DE MÚSICA se quede sin cuerda… o LA BAILARINA viene por ti 🎶😱 | Sticky 3D Cap. 15
+Títulos Alternativos (Test de Gancho)
+Dejé que mi cajita de música se callara a propósito… y una caja GIGANTE se paró frente a mi casa 🩰😱 | Sticky 3D Cap. 15
+Me volví figurita de porcelana… y descubrí por qué se callan las cajitas 🎶💔 | Sticky 3D Cap. 15
+Descripción
+En este pueblo todos le dan cuerda a su cajita a cada rato… porque si su canción se acaba, una caja de música más alta que las casas viene caminando y te vuelve figurita de porcelana 🩰😱 Juego rápido, contesta en 2 palabras: ¿Tu canción?
+
+#Roblox #HistoriasAnimadas #Sticky3D #Shorts
+Tags de YouTube (Copiar y Pegar)
+cajita de musica roblox, la bailarina roblox, historias de terror roblox en espanol, historias animadas de roblox, monstruo caja de musica, en este pueblo roblox, reglas de terror roblox, figurita de porcelana, historias de suspenso roblox, historias con moraleja roblox, sticky 3d, capitulo 15
+Primer Comentario Fijado (Para Disparar Debate — YouTube / Facebook / TikTok)
+Comentario Fijado Sugerido: Juego rápido, en 2 palabras (la Bailarina está escuchando 🩰👂): ¿Tu canción? 🎶
+
+Redes Sociales (Soy Sticky — Capítulo 15: Si tu cajita se queda sin cuerda)
+TikTok
+Copy: En este pueblo nadie deja que su cajita de música se calle… yo lo hice a propósito y una caja gigante se paró frente a mi casa 🎶😱 ¿Tu canción? (2 palabras 👀)
+Hashtags: #roblox #robloxespanol #historiasanimadas #historiasdeterror #cajitademusica #sticky3d
+Facebook Reels
+Copy: En este pueblo, si tu cajita de música se queda sin cuerda, la Bailarina sale a buscarte… y te vuelves figurita de porcelana en su tapa 🩰 Pero la regla tenía dos partes. Juego rápido, en 2 palabras: ¿Tu canción?
+Hashtags (1–3): #Roblox #HistoriasAnimadas #Sticky3D
+Instagram Reels [LISTO AL RECONECTAR EN META BUSINESS SUITE]
+Copy: Me volví figurita de porcelana y desde la tapa vi todo el pueblo… las otras figuritas no estaban asustadas: estaban bailando 🩰🎶 ¿Tu canción? (2 palabras 👀)
+Hashtags: #roblox #robloxespanol #historiasanimadas #historiasdeterror #animacion3d #sticky3d

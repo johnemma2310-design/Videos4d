@@ -122,6 +122,18 @@ Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, 
 - Monstruo que "se agacha hasta ti": `agacha` 80 + `baja` 18 y cámara de lado y lejos (≈ 30 studs), con las manos
   apoyadas lejos del protagonista; si no, el brazo o el enchufe tapan a Sticky.
 - Un muñeco "cargado" a 50 studs del suelo: ponlo sobre la línea cámara → objetivo a unos 20 studs de la cámara; más cerca, solo se ve su nuca.
+- **La Bailarina (Cap. 15), porcelana y luces:** lo blanco brillante (porcelana, tutú, espejo) se quema con *bloom*: luz
+  de la tapa ≤ 70 y 17 studs arriba del escenario, luz de cara (`S.frente`) ≤ 0.5 junto a una cajita y ≤ 2.5 con la
+  bailarina en la ventana; espejo de la cajita con brillo 0.1. Primeros planos de una cajita: cámara a ≥ 2.5 studs
+  (fov 38), o solo se ve una pierna y un disco blanco.
+- La tapa del monstruo-caja se abre hacia atrás y la bailarina y los pedestales van ENCIMA de la tapa: con la tapa
+  abierta, la bailarina solo se ve desde atrás o de lado (desde el frente queda oculta detrás de la tapa).
+- Calcula posiciones antes de encuadrar: un `node` con `globalThis.document` falso importa la pieza y da `sitio(i)` y
+  `cabeza()` (así salieron bien los planos de figuritas).
+- Personaje de "cuerpo viejo" (`old`): la cabeza se inclina sola; para verle la cara, `head: [-16, 0, 0]` y cámara a la
+  altura de los ojos. Un delantal va de −1.4 a 1.8 del grupo del cuerpo (más alto le tapa la boca).
+- Cara pegada a una ventana: muévela fuera del parteluz (x + 1.2 del centro), si no la cruz del marco la parte en cuatro.
+- Abrazo en grupo: que todos miren a la cámara (giro 60–80) con los papás detrás del niño; de frente a frente solo se ven espaldas.
 
 ## Referencia de estilo (solo estilo, nunca copiar)
 Canales de historias en mundo de bloques (p. ej. GELO): personajes siempre haciendo algo, la cámara los sigue al caminar,

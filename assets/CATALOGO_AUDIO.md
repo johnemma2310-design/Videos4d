@@ -154,3 +154,12 @@ Dentro de cada proyecto están en `<carpeta de audio>/sfx_drive/`. Hay mp3, m4a 
 |---|---|---|---|
 | burbujeo.wav | burbujeo volcánico, estómago revuelto, líquido hirviendo (2 s) | generado con código (numpy) en animacion Stick | propia, libre |
 | sorbo.wav | sorbo largo y exagerado de bebida (1.3 s) | generado con código (numpy) en animacion Stick | propia, libre |
+
+## Nuevos sin describir (rellena para quÃ© sirve, origen y licencia, y muÃ©velos a su tabla)
+| Archivo | Para quÃ© | Origen | Licencia |
+|---|---|---|---|
+| cajita_gigante.wav | (musica) vals de cajita en grave, una octava abajo y lento, con zumbido y eco largo (48 s): el monstruo-caja que se acerca, misterio | generado con código (numpy, tools/make_cajita.py) en stick3DD, Cap. 15 | propia, libre |
+| cajita_vals.wav | (musica) vals original de cajita de música en la menor, 16 compases 3/4 a 96 bpm (30 s, se repite sin corte): ternura, recuerdo, baile | generado con código (numpy, tools/make_cajita.py) en stick3DD, Cap. 15 | propia, libre |
+| cajita_enorme.wav | (sfx) frase de cajita enorme y lejana con eco (6.5 s): "a lo lejos sonó la misma canción" | generado con código (numpy, tools/make_cajita.py) en stick3DD, Cap. 15 | propia, libre |
+| cajita_frase.wav | (sfx) frase corta de cajita de música (5.2 s): darle cuerda, abrir una cajita | generado con código (numpy, tools/make_cajita.py) en stick3DD, Cap. 15 | propia, libre |
+| cajita_frena.wav | (sfx) cajita que se queda sin cuerda: 7 notas cada vez más lentas (4.9 s) | generado con código (numpy, tools/make_cajita.py) en stick3DD, Cap. 15 | propia, libre |

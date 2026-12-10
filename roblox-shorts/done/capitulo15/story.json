@@ -1,0 +1,257 @@
+{
+ "title": "SI TU CAJITA DE MÚSICA SE QUEDA SIN CUERDA, LA BAILARINA SALE A BUSCARTE!!!",
+ "kind": "own",
+ "format": "vertical",
+ "fps": 30,
+ "language": "es",
+ "genre": "horror",
+ "dark": true,
+ "cine": true,
+ "voice": {
+  "provider": "free",
+  "id": "es-MX-JorgeNeural"
+ },
+ "music": "audio/local/musica/cap15_mezcla.mp3",
+ "sound": {
+  "music": -24
+ },
+ "beats": [
+  {
+   "line": "En este pueblo, si tu cajita de música se queda sin cuerda... la Bailarina sale a buscarte.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Es una caja de música más alta que las casas. Camina sobre patas de metal.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Y arriba gira una bailarina sin cara.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Si su canción se acaba frente a ti, te vuelves figurita de porcelana... girando en su tapa.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Por eso aquí todos le dan cuerda a su cajita. A cada rato.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Don Chuy pone alarma cada tres horas. Los novios le dan cuerda en la boda, antes del beso.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Todas las hizo Doña Inés, la juguetera, hace sesenta años.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.1,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Denle cuerda... y escúchenla. Las dos cosas.",
+   "voice": "es-ES-ElviraNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap15",
+   "pitch": "-10%",
+   "speed": 0.86
+  },
+  {
+   "line": "Pero mi vecino Toño decía que eso era cuento de abuelas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.1,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "¡Es una cajita! ¿Qué me va a hacer?",
+   "voice": "es-CO-GonzaloNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap15",
+   "speed": 1.1
+  },
+  {
+   "line": "Esa noche, la cajita de Toño se fue alentando. Nota por nota.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Y se calló.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "A lo lejos sonó la misma canción, enorme. Y pasos de metal.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "La Bailarina cruzó la calle, abrió la tapa... y giró frente a su ventana.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "En la mañana, Toño ya no estaba. En la tapa giraba una figurita nueva... con audífonos.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Seguro salió temprano.",
+   "voice": "es-CL-LorenzoNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap15",
+   "speed": 0.95
+  },
+  {
+   "line": "Esa semana desaparecieron tres más, y en sus casas nadie lo notó hasta la noche.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Así que hice lo prohibido.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Dejé que mi cajita se quedara sin cuerda.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Las patas de metal se pararon frente a mi casa.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "La tapa se abrió, la bailarina giró... y me volví de porcelana.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Pero no me dolió. Desde la tapa se veía todo el pueblo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Y las otras figuritas no estaban asustadas. Estaban bailando.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Las cajitas no se callan por falta de cuerda. Se callan cuando en tu casa nadie te escucha.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Toño, con sus papás pegados al teléfono. Ximena, que comía sola. Don Aurelio, al que nadie visitaba.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "La Bailarina no se los llevaba. Bailaba con ellos, porque nadie más lo hacía.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "La regla tenía dos partes... y el pueblo solo se aprendió la primera.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Esa noche, los papás de Toño salieron a la calle y bailaron frente a la Bailarina.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "La canción terminó... y Toño volvió. Y luego todos los demás.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Ahora hay baile en la plaza cada viernes. Don Chuy ya no pone alarmas: pone música.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Pero anoche, estaba solo en casa... y mi cajita empezó a alentarse sola.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "Por la ventana, la bailarina sin cara se inclinó hacia mí.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap15"
+  },
+  {
+   "line": "¿Bailamos?",
+   "voice": "es-MX-DaliaNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap15",
+   "pitch": "+25%",
+   "speed": 0.78
+  }
+ ]
+}
