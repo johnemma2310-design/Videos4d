@@ -16,7 +16,7 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 - `hacer_cap15.py` (roblox-shorts-personajes), `scenes/cap15.js` y `done/capitulo15/`. Herramienta nueva
   `tools/hoja_tomas.py`: hojas de stills numeradas línea.toma. Lecciones (porcelana y bloom, tapa abierta, cara en ventana)
   en `docs/GUIA_DIRECCION.md` §5.
-- Ficha SEO/copy (sección 30, pregunta-juego "¿Tu canción?", sin cameo) guardada al final de `docs/guiones/capitulo15.md`: **pendiente de pegar en el doc del CEO** (el conector de Google Docs rechazó todas las escrituras en esta sesión).
+- Ficha SEO/copy (sección 30, pregunta-juego "¿Tu canción?", sin cameo) pegada en el doc del CEO el mismo día, en un segundo intento (el conector ya aceptó escrituras), con el formato de la sección 29. Copia también al final de `docs/guiones/capitulo15.md`.
 
 ## 2026-12-09: Guion del Capítulo 15: Si tu cajita de música se queda sin cuerda, la Bailarina sale a buscarte
 - El dueño eligió la idea 4 de la ronda 2. Guion en `docs/guiones/capitulo15.md` (33 líneas, ~384 palabras,

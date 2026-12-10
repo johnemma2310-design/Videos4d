@@ -133,7 +133,7 @@ acortar: quitar la segunda frase de la línea 6 (los novios) y la línea 31 (el 
 - **Final:** Sticky en su cuarto oscuro, la cajita frenando en primer plano. Por la ventana baja la cabeza lisa de la
   bailarina, se ladea, y la frase cierra con corte seco.
 
-## Ficha para el doc del CEO (sección 30, pendiente de pegar)
+## Ficha para el doc del CEO (sección 30, pegada el 2026-12-10)
 
 30. Canal 3D (Sticky 3D) — Capítulo 15: Si tu cajita de música se queda sin cuerda, la Bailarina sale a buscarte
 Estado: TERMINADO y listo para subir (10 dic 2026): 2:04, QA PASS (-14.4 LUFS), en "Videos para subir\Capitulo 15 - Si tu cajita se queda sin cuerda". Sin cameo. Reglas aplicadas: gancho en el segundo 0 ("DALE / CUERDA"), corte seco sin despedida hablada (la última línea es de la Bailarina: "¿Bailamos?", con silencio total antes). Monstruo nuevo y original: La Bailarina, una caja de música lacada más alta que las casas que camina sobre seis patas de latón, con una bailarina de porcelana sin cara arriba; la gente se vuelve figurita de porcelana en su tapa. Melodía de cajita original, hecha por código. Originalidad revisada en YouTube: lo más cercano usa una cabeza de muñeca con cara; aquí el monstruo es la caja entera.
