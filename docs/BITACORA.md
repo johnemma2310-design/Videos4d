@@ -5,6 +5,14 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-09: Investigación ronda 2 para el Capítulo 15
+- `docs/investigacion/2026-12-09b_en_este_pueblo_ronda2.md`: 16 búsquedas × 7 filtros (811 videos, 609 medidos),
+  22 videos nuevos (outliers: Minezy "gato PEW PEW" 268x, Nuko Yt "gigante dormido" 240x, Zento "pueblo de la
+  mentira y de la verdad", serie "X World" de Noobified con 10 M en un día), 8 patrones, 10 ideas y 2 series.
+- Hallazgo: las 30 reglas candidatas ya existen en versiones chicas; lo que diferencia es el monstruo y el giro.
+- Recomendación: Cap. 15 = "SI TU MUÑECO DE NIEVE NO TIENE BUFANDA, VIENE POR LA TUYA" (La Ventisca). Falta que el
+  dueño elija.
+
 ## 2026-12-09: Capítulo 14 terminado: Si tiras las luces de Navidad, vuelven por ti
 - El dueño aprobó el guion. Video de 2:02 (122.4 s), **QA PASS** (-14.2 LUFS, pico -1.4 dBTP), silencio antes de la
   última línea (-27 dB pico). Copiado a `Videos para subir\Capitulo 14 - Si tiras las luces\… (short).mp4`.
