@@ -5,6 +5,14 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-09: Guion del Capítulo 15: Si tu cajita de música se queda sin cuerda, la Bailarina sale a buscarte
+- El dueño eligió la idea 4 de la ronda 2. Guion en `docs/guiones/capitulo15.md` (33 líneas, ~384 palabras,
+  ~2:00), **pendiente de aprobación**.
+- Originalidad: lo más parecido es "La bailarina se los llevaba a todos" (Coqui Roblox, 386 K: cabeza de muñeca de
+  porcelana gigante con cara). Para diferenciarnos, el monstruo es la caja de música entera que camina sobre patas de
+  latón, con una bailarina sin cara arriba; la gente se vuelve figurita de porcelana. Nada de "Ballerina Cappuccina".
+- Pendiente al aprobar: `cine/bailarina.js`, `figurita()`, `cajita()`, melodía de cajita original por código.
+
 ## 2026-12-09: Investigación ronda 2 para el Capítulo 15
 - `docs/investigacion/2026-12-09b_en_este_pueblo_ronda2.md`: 16 búsquedas × 7 filtros (811 videos, 609 medidos),
   22 videos nuevos (outliers: Minezy "gato PEW PEW" 268x, Nuko Yt "gigante dormido" 240x, Zento "pueblo de la
