@@ -6,7 +6,7 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 ---
 
 ## 2026-12-11: Tendencias de la semana (navegador, sin vidIQ) y guion del Capítulo 16 (pendiente de aprobación)
-- vidIQ se quedó sin créditos (se renuevan el 13 de diciembre); toda la búsqueda se hizo en YouTube con el navegador
+- Reporte completo en `docs/investigacion/2026-12-11_tendencias_navegador.md`. vidIQ se quedó sin créditos (se renuevan el 13 de diciembre); toda la búsqueda se hizo en YouTube con el navegador
   integrado. TikTok pide sesión y no se revisó.
 - Lo que más sube: "En este pueblo, si [acción], [castigo]" (15–45 K en 1–3 días), monstruo gigante que castiga al
   que se porta mal ("The Giant Monster Punished Karen!", 788 K en 1 día), flojo contra trabajador, The Hob en
