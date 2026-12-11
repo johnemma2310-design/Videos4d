@@ -5,6 +5,18 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-11: Tendencias de la semana (navegador, sin vidIQ) y guion del Capítulo 16 (pendiente de aprobación)
+- vidIQ se quedó sin créditos (se renuevan el 13 de diciembre); toda la búsqueda se hizo en YouTube con el navegador
+  integrado. TikTok pide sesión y no se revisó.
+- Lo que más sube: "En este pueblo, si [acción], [castigo]" (15–45 K en 1–3 días), monstruo gigante que castiga al
+  que se porta mal ("The Giant Monster Punished Karen!", 788 K en 1 día), flojo contra trabajador, The Hob en
+  gameplays largos. Otros canales ya subieron "El pueblo que no podía dejar de bailar" y "El Vigía" (parecidos a
+  nuestros Cap. 15 y Vigilante).
+- El dueño eligió "tocar el agua y sale un monstruo", grotesco. Ojo: "EN ESTE PUEBLO, NADIE PUEDE TOCAR EL AGUA!!!"
+  es de Gelo (10 M), así que el Cap. 16 usa un giro propio: **El Tapón**, gigante de basura del lago con coladera por
+  cara, que te devuelve lo que tiraste. Guion en `docs/guiones/capitulo16.md` (33 líneas, 391 palabras, ~2:00).
+- **Pendiente:** aprobación del guion; luego `tapon.js`, lago, burbuja del fondo, reparto, voz, render, QA y ficha 31.
+
 ## 2026-12-10: Capítulo 15 terminado: Si tu cajita de música se queda sin cuerda, la Bailarina sale a buscarte
 - El dueño aprobó el guion. Video de 2:04 (124.0 s), **QA PASS** (-14.4 LUFS, pico -1.3 dBTP, sin parpadeo), silencio
   antes de "¿Bailamos?" (-27 dB pico). Copiado a `Videos para subir\Capitulo 15 - Si tu cajita se queda sin cuerda\… (short).mp4`.
