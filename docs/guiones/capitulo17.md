@@ -71,5 +71,5 @@ Hashtags: #roblox #HistoriasAnimadas #sticky3d #historiasdeterror #robloxespanol
 Facebook Reels
 Copy: En este pueblo nadie dice su edad, y hay una buena razón 🎂👁️ ¿Qué le responderías tú al Pastelero? Etiqueta a quien siempre se quita años 🎂 #roblox #HistoriasAnimadas #sticky3d
 
-> Sin la línea del cameo ("El comentario más creativo sale como personaje…"): sigue vigente la orden del 2026-12-07 de
-> no hacer cameos en Sticky 3D. Si el dueño la cambia, se agrega al final del copy.
+> Sin la línea del cameo ("El comentario más creativo sale como personaje…"): el dueño reconfirmó el 2026-12-14 que
+> Sticky 3D sigue sin cameos, aunque el brief de viralidad la incluya.
