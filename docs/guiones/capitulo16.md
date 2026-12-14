@@ -1,6 +1,6 @@
 # Capítulo 16: EN ESTE PUEBLO, SI TOCAS EL AGUA DEL LAGO, EL TAPÓN SALE A DEVOLVERTE TU BASURA!!! (terror asqueroso)
 
-**Estado: guion pendiente de aprobación (2026-12-11).** Guion y monstruo originales de Claude. Narra Sticky en
+**Estado: TERMINADO (2026-12-14): 2:02 (122.3 s), QA PASS (-14.3 LUFS, pico -1.3 dBTP). Guion aprobado por el dueño.** Guion y monstruo originales de Claude. Narra Sticky en
 primera persona. Vertical 9:16, **1:55 a 2:05**, motor de cine (`roblox-shorts/cine/`), como los Capítulos 10 a 15.
 El dueño eligió la idea de "tocar el agua y sale un monstruo" del reporte de tendencias del 2026-12-11, y pidió un
 **monstruo grotesco que llame la atención**.
@@ -135,7 +135,28 @@ Si hay que acortar: quitar la segunda frase de la línea 6 (los patos) y la lín
   dedo de guante de hule amarillo que sostiene una envoltura de chicle. Sticky retrocede. La voz sale de la coladera
   y corte seco.
 
-## Ficha para el doc del CEO (sección 31, se arma al terminar el video)
-- Título ganador (borrador): **En este pueblo de Roblox NUNCA toques el agua del LAGO… o EL TAPÓN te devuelve TU
-  BASURA 🤢😱 | Sticky 3D Cap. 16**
-- Pregunta-juego: **"¿Qué tiraste?"**
+## Ficha para el doc del CEO (sección 31, lista para pegar; NO pegada todavía)
+
+31. Canal 3D (Sticky 3D) — Capítulo 16: Si tocas el agua del lago, El Tapón sale a devolverte tu basura
+Estado: TERMINADO y listo para subir (14 dic 2026): 2:02, QA PASS (-14.3 LUFS), en "Videos para subir\Capitulo 16 - Si tocas el agua del lago". Sin cameo. Reglas aplicadas: gancho en el segundo 0 ("NO TOQUES / EL AGUA"), corte seco sin despedida hablada (la última línea es del Tapón: "Se te cayó esto.", con silencio total antes). Monstruo nuevo y original: El Tapón, un gigante de basura del lago (latas, llantas, botellas, una bici y un carrito pegados con pelo mojado), con una coladera oxidada por cara, cien ojos de muñecos y patitos de hule, y guantes de hule inflados por manos. Originalidad revisada en YouTube: "Nadie puede tocar el agua" ya existe (Gelo, 10 M), así que aquí la regla, el monstruo y el giro son propios (el lago no se ahogaba de agua, sino de basura).
+YouTube Shorts
+Título Ganador
+En este pueblo de Roblox NUNCA toques el agua del LAGO… o EL TAPÓN te devuelve TU BASURA 🤢😱 | Sticky 3D Cap. 16
+Títulos Alternativos (Test de Gancho)
+Metí la mano al lago a propósito… y un guante de hule GIGANTE me jaló al fondo 🧤😱 | Sticky 3D Cap. 16
+El monstruo del lago tenía cien ojos de muñeco… y estaba hecho de NUESTRA basura 🤢💔 | Sticky 3D Cap. 16
+Descripción
+En este pueblo nadie toca el agua del lago… porque El Tapón, un gigante hecho de cincuenta años de basura, sale a escupirte en los pies todo lo que tiraste 🤢😱 Juego rápido, contesta en 2 palabras: ¿Qué tiraste?
+
+#Roblox #HistoriasAnimadas #Sticky3D #Shorts
+Tags de YouTube (Copiar y Pegar)
+el tapon roblox, monstruo del lago roblox, no toques el agua roblox, historias de terror roblox en espanol, historias animadas de roblox, monstruo de basura, en este pueblo roblox, reglas de terror roblox, historias con moraleja roblox, cuidar el agua, sticky 3d, capitulo 16
+Primer Comentario Fijado (Para Disparar Debate — YouTube / Facebook / TikTok)
+Comentario Fijado Sugerido: Juego rápido, en 2 palabras (El Tapón está revisando 🧤👀): ¿Qué tiraste? 🗑️
+
+Redes Sociales (Soy Sticky — Capítulo 16: Si tocas el agua del lago)
+TikTok
+Copy: En este pueblo nadie toca el agua del lago… yo metí la mano a propósito y un guante de hule gigante me jaló al fondo 🧤😱 ¿Qué tiraste? (2 palabras 👀)
+Hashtags: #roblox #robloxespanol #historiasanimadas #historiasdeterror #monstruodellago #sticky3d
+Facebook Reels
+Copy: En este pueblo, si tocas el agua del lago, El Tapón sale a devolverte tu basura… con cien ojos de muñecos perdidos 🤢 Pero el monstruo no era el problema. Juego rápido, en 2 palabras: ¿Qué tiraste?

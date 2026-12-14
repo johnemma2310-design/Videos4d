@@ -5,6 +5,19 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-14: Capítulo 16 terminado: Si tocas el agua del lago, El Tapón sale a devolverte tu basura
+- El dueño aprobó el guion. Video de 2:02 (122.3 s), **QA PASS** (-14.3 LUFS, pico -1.3 dBTP), silencio antes de
+  "Se te cayó esto." (-25.7 dB pico). Copiado a `Videos para subir\Capitulo 16 - Si tocas el agua del lago\… (short).mp4`.
+- Pieza nueva `roblox-shorts/cine/tapon.js` (El Tapón, gigante de basura con cara de coladera, cien ojos de muñecos,
+  guantes de hule por IK, `chico()`, `basura()`, `guanteSuelto()`); `lago()`, `burbuja()`, `fuente()` y `letrero()` en
+  `lugares.js`; `bano()` en `interiores.js`; utilería de lago y `pato()` con botas en `utileria.js`.
+- SFX nuevos hechos con código (`tools/make_tapon.py`): `desague`, `chapuzon`, `goteo`; en los catálogos y sincronizados.
+- Lecciones en `docs/GUIA_DIRECCION.md` §5 (planos abiertos a ≥ 60 studs del monstruo, guante suelto para agarrar en el
+  muelle, toma cenital del remolino falla el QA de lente tapado si no se ve orilla).
+- Ficha del CEO (sección 31) lista en `docs/guiones/capitulo16.md`, **sin pegar** en el doc.
+- **Pendiente:** el dueño revisa el video; no se ha subido ni publicado nada y los commits no se han empujado (orden del dueño).
+  Tomas más flojas: "Solo un dedo" (se ve la onda, no el dedo), cara de Sticky poco visible en las líneas 19–20.
+
 ## 2026-12-11: Tendencias de la semana (navegador, sin vidIQ) y guion del Capítulo 16 (pendiente de aprobación)
 - Reporte completo en `docs/investigacion/2026-12-11_tendencias_navegador.md`. vidIQ se quedó sin créditos (se renuevan el 13 de diciembre); toda la búsqueda se hizo en YouTube con el navegador
   integrado. TikTok pide sesión y no se revisó.

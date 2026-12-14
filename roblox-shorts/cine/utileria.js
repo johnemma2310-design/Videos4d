@@ -75,3 +75,37 @@ export function cajita(color = '#7a1f24') {
     root.visible = true; tp.rotation.x = -tapa * 1.7; const k = suave((tapa - 0.35) / 0.5); re.scale.set(1, Math.max(0.001, k), 1); re.visible = k > 0.01
     bal.pon({ gira, brazos }); ll.rotation.x = llave * Math.PI / 180 } }
 }
+
+// ------------------------------------------------------------------ Capítulo 16 (El Tapón): basura suelta, pesca, megáfono, pato con botas y charco
+const cil16 = (p, a, b, h, m, y = 0, x = 0, z = 0, n = 18) => { const o = new T.Mesh(new T.CylinderGeometry(a, b, h, n), m); o.position.set(x, y + h / 2, z); o.castShadow = o.receiveShadow = true; p.add(o); return o }
+/** Lata de refresco (alto 0.55). */
+export const lata = (color = '#c4262c') => { const g = new T.Group(); cil16(g, 0.19, 0.19, 0.55, M(color, { metal: 0.55, rug: 0.3 })); cil16(g, 0.17, 0.17, 0.03, M('#c4c8cc', { metal: 0.8, rug: 0.2 }), 0.55); const f = caja(g, 0.38, 0.12, 0.01, M('#ffffff', { rug: 0.5 }), 0, 0.22, 0.19); return g }
+/** Botella de plástico (alto 1). */
+export const botella = (color = '#a8d0e8') => { const g = new T.Group(), v = M(color, { rug: 0.1, vidrio: 0.7 }); cil16(g, 0.2, 0.2, 0.65, v); cil16(g, 0.08, 0.2, 0.25, v, 0.65); cil16(g, 0.09, 0.09, 0.1, M('#2a6fd0', { rug: 0.4 }), 0.9); caja(g, 0.41, 0.2, 0.41, M('#e8e8e8'), 0, 0.25, 0).scale.set(1, 1, 1); return g }
+/** Anzuelo de la suerte: señuelo rojo y blanco con ganchito dorado y una plumita (largo ~0.8). */
+export const anzuelo = () => { const g = new T.Group(); const c = new T.Mesh(new T.CapsuleGeometry(0.13, 0.5, 6, 12), M('#d8322c', { rug: 0.3 })); c.rotation.z = Math.PI / 2; g.add(c); const b = new T.Mesh(new T.CapsuleGeometry(0.135, 0.2, 6, 12), M('#f4f4f4', { rug: 0.3 })); b.rotation.z = Math.PI / 2; b.position.x = 0.28; g.add(b); const h = new T.Mesh(new T.TorusGeometry(0.12, 0.025, 6, 16, Math.PI * 1.4), M('#f0c040', { metal: 0.8, rug: 0.2 })); h.position.set(-0.05, -0.2, 0); g.add(h); const p = new T.Mesh(new T.ConeGeometry(0.1, 0.35, 8), M('#ffd23a', { rug: 1 })); p.rotation.z = Math.PI / 2; p.position.x = -0.45; g.add(p); for (const s of [-1, 1]) { const o = new T.Mesh(new T.SphereGeometry(0.035, 8, 6), M('#111')); o.position.set(0.36, 0.04, s * 0.1); g.add(o) } return g }
+/** Caña de pescar (sale hacia +z; largo 5) con hilo que cuelga 'hilo' studs desde la punta. */
+export const cana = () => { const g = new T.Group(), c = new T.Mesh(new T.CylinderGeometry(0.03, 0.09, 5, 8), M('#2a2a30', { rug: 0.4 })); c.rotation.x = Math.PI / 2; c.position.z = 2.5; g.add(c); const m = new T.Mesh(new T.CylinderGeometry(0.15, 0.15, 0.2, 14), M('#c4c8cc', { metal: 0.7 })); m.rotation.z = Math.PI / 2; m.position.set(0.12, -0.1, 0.6); g.add(m); const h = new T.Mesh(new T.CylinderGeometry(0.008, 0.008, 1, 4), M('#f0f0f0')); h.geometry.translate(0, -0.5, 0); h.position.z = 5; g.add(h); g.hilo = (l) => { h.scale.y = Math.max(0.01, l) }; return g }
+/** Megáfono rojo y blanco (sale hacia +z). */
+export const megafono = () => { const g = new T.Group(), o = new T.Mesh(new T.CylinderGeometry(0.15, 0.55, 1.2, 20, 1, true), M('#d8322c', { rug: 0.4, lado: 1 })); o.rotation.x = Math.PI / 2; o.position.z = 0.6; g.add(o); const a = new T.Mesh(new T.TorusGeometry(0.55, 0.05, 8, 24), M('#f4f4f4')); a.position.z = 1.2; g.add(a); caja(g, 0.18, 0.5, 0.2, M('#222'), 0, -0.5, 0.2); return g }
+/** Red de pescar con mango (sale hacia +y). */
+export const red = () => { const g = new T.Group(); cil16(g, 0.05, 0.05, 3, M('#8a6a48', { tex: 'wood' })); const a = new T.Mesh(new T.TorusGeometry(0.5, 0.04, 6, 24), M('#555')); a.position.y = 3.4; g.add(a); const n = new T.Mesh(new T.ConeGeometry(0.5, 0.9, 16, 4, true), new T.MeshStandardMaterial({ color: '#e8e0c8', wireframe: true })); n.position.set(0, 3.4, -0.45); n.rotation.x = -Math.PI / 2; g.add(n); return g }
+/** Bolsa de basura negra amarrada (alto ~1.3). */
+export const bolsa = (color = '#1c1c22') => { const g = new T.Group(), o = new T.Mesh(new T.IcosahedronGeometry(0.6, 2), M(color, { rug: 0.25 })); o.scale.set(1, 1.1, 0.9); o.position.y = 0.6; o.castShadow = true; g.add(o); cil16(g, 0.08, 0.2, 0.35, M(color, { rug: 0.25 }), 1.15); return g }
+/** Envoltura de chicle rosa arrugada. */
+export const envoltura = () => { const g = new T.PlaneGeometry(0.7, 0.35, 8, 4), p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin(p.getX(i) * 13) * 0.04 + Math.cos(p.getY(i) * 17) * 0.03); g.computeVertexNormals(); const o = new T.Mesh(g, M('#ff7ab0', { rug: 0.4, metal: 0.2, lado: 1 })); return o }
+/** Cepillo de dientes (mango hacia -y, cerdas arriba). */
+export const cepillo = (color = '#2a7af2') => { const g = new T.Group(); caja(g, 0.1, 1.4, 0.12, M(color, { rug: 0.3 }), 0, -1.2, 0); caja(g, 0.12, 0.32, 0.14, M('#ffffff', { rug: 0.9 }), 0, 0.1, 0.12); return g }
+/** Charco de agua en el piso (radio r). */
+export const charco = (r = 1.6) => { const o = new T.Mesh(new T.CircleGeometry(r, 24), M('#6a8aa0', { rug: 0.04, metal: 0.4 })); o.rotation.x = -Math.PI / 2; o.scale.y = 0.7; o.position.y = 0.03; o.receiveShadow = true; return o }
+/** Pato con botas de hule rojas. pon({ pos, giro, t, anda }) */
+export function pato(bota = '#d8322c') {
+  const root = new T.Group(), cu = new T.Group(); root.add(cu); const bl = M('#f4f2ea', { rug: 0.7 }), na = M('#ff8a1a', { rug: 0.4 })
+  const c = new T.Mesh(new T.SphereGeometry(0.6, 20, 14), bl); c.scale.set(0.9, 0.8, 1.2); c.position.y = 1.0; c.castShadow = true; cu.add(c)
+  const cab = new T.Mesh(new T.SphereGeometry(0.36, 18, 12), bl); cab.position.set(0, 1.75, 0.5); cab.castShadow = true; cu.add(cab)
+  const pico = new T.Mesh(new T.SphereGeometry(0.2, 12, 8), na); pico.scale.set(1, 0.45, 1.5); pico.position.set(0, 1.68, 0.85); cu.add(pico)
+  for (const s of [-1, 1]) { const o = new T.Mesh(new T.SphereGeometry(0.06, 8, 6), M('#111')); o.position.set(s * 0.22, 1.85, 0.75); cu.add(o) }
+  const cola = new T.Mesh(new T.ConeGeometry(0.25, 0.5, 8), bl); cola.rotation.x = -2.2; cola.position.set(0, 1.2, -0.75); cu.add(cola)
+  const patas = [-1, 1].map((s) => { const g = new T.Group(); g.position.set(s * 0.25, 0.6, 0); cu.add(g); caja(g, 0.34, 0.6, 0.38, M(bota, { rug: 0.3 }), 0, -0.6, 0.05); caja(g, 0.36, 0.1, 0.55, M(bota, { rug: 0.3 }), 0, -0.6, 0.15); return g })
+  return { root, pon({ pos = [0, 0, 0], giro = 0, t = 0, anda = 1 }) { root.visible = true; root.position.set(...pos); root.rotation.y = giro * Math.PI / 180; cu.rotation.z = Math.sin(t * 9) * 0.12 * anda; patas.forEach((p, i) => { p.rotation.x = Math.sin(t * 9 + i * Math.PI) * 0.5 * anda }) } }
+}

@@ -61,3 +61,26 @@ export function vitrina() {
   const l = new T.PointLight('#ffb050', 45, 40, 1.3); l.position.set(0, 9, -8); root.add(l)
   return { root, pendulo(a) { pe.rotation.z = a * Math.PI / 180 } }
 }
+
+/** Baño chico (Cap. 16): 14 x 12, techo a 11, azulejo. Lavabo de pedestal con la tarja en [0, 3.2, -4.4] y la coladera al centro
+ * (en [0, 3.06, -4.4]); espejo arriba; vaso con cepillo. agua(k): agua en la tarja (0 vacía..1); gira(t, v): el agua se va girando.
+ * El frente (+z) está abierto para la cámara. */
+export function bano(remolinoTx) {
+  const root = new T.Group(), q = new T.Group(), az = M('#d8e4e8', { tex: 'tiles', rug: 0.35 }), azO = M('#5a8aa0', { tex: 'tiles', rug: 0.35 }), por = M('#f4f4f0', { rug: 0.18 }), cr = M('#d4d8de', { metal: 0.8, rug: 0.2 }); root.add(q)
+  caja(q, 14, 0.5, 12, M('#e8e4dc', { tex: 'tiles', rug: 0.5 }), 0, -0.5, 0, 2.5); caja(q, 14.6, 0.4, 12.4, M('#e6e2d8'), 0, 11, 0)
+  caja(q, 14, 4, 0.5, azO, 0, 0, -6.2, 2.5); caja(q, 14, 7, 0.5, az, 0, 4, -6.2, 2.5); for (const s of [-1, 1]) { caja(q, 0.5, 4, 12.4, azO, s * 7.2, 0, 0, 2.5); caja(q, 0.5, 7, 12.4, az, s * 7.2, 4, 0, 2.5) }
+  cil(q, 0.55, 0.9, 2.6, por, 0, 1.3, -4.8)
+  const tarja = new T.Mesh(new T.CylinderGeometry(1.9, 1.3, 0.8, 40, 1, true), M('#f4f4f0', { rug: 0.18, lado: 1 })); tarja.position.set(0, 3.0, -4.4); tarja.castShadow = tarja.receiveShadow = true; q.add(tarja)
+  const fondo = new T.Mesh(new T.CircleGeometry(1.3, 40), por); fondo.rotation.x = -Math.PI / 2; fondo.position.set(0, 2.62, -4.4); q.add(fondo)
+  const borde = new T.Mesh(new T.TorusGeometry(1.95, 0.22, 10, 40), por); borde.rotation.x = Math.PI / 2; borde.position.set(0, 3.4, -4.4); borde.castShadow = true; q.add(borde)
+  caja(q, 5.6, 0.3, 1.6, por, 0, 3.2, -5.6); cil(q, 0.14, 0.14, 1.2, cr, 0, 4.0, -5.7); const ca = cil(q, 0.12, 0.12, 1.1, cr, 0, 4.55, -5.2); ca.rotation.x = Math.PI / 2; for (const x of [-0.8, 0.8]) cil(q, 0.22, 0.22, 0.3, cr, x, 3.6, -5.7)
+  caja(q, 5.4, 4.2, 0.2, M('#c8ccd4', { metal: 0.9, rug: 0.04 }), 0, 5.4, -5.9); caja(q, 5.8, 4.6, 0.15, M('#8a6a48', { tex: 'wood' }), 0, 5.2, -6.0)
+  cil(q, 0.32, 0.26, 0.8, M('#7ac4d8', { rug: 0.2 }), 1.9, 3.75, -5.5); for (const [x, c] of [[1.82, '#2a7af2'], [2.0, '#e84a6a']]) { const o = cil(q, 0.05, 0.05, 1.4, M(c, { rug: 0.4 }), x, 4.4, -5.5); o.rotation.z = (x - 1.9) * 2 }
+  caja(q, 2.2, 0.15, 1.2, M('#f2f2f2', { tex: 'fabric', liso: 1 }), 5.4, 6.2, -5.6); caja(q, 1.6, 2.8, 0.1, M('#7ad4a0', { tex: 'fabric', liso: 1, rug: 1 }), -4.8, 3.6, -5.9)
+  fundir(q)
+  const col = new T.Mesh(new T.CircleGeometry(0.34, 24), M('#9aa0a8', { metal: 0.8, rug: 0.3 })); col.rotation.x = -Math.PI / 2; col.position.set(0, 2.635, -4.4); root.add(col)
+  for (let a = 0; a < 6; a++) { const s = new T.Mesh(new T.BoxGeometry(0.2, 0.01, 0.04), M('#101010')); s.position.set(Math.cos(a / 6 * 6.283) * 0.18, 2.645, -4.4 + Math.sin(a / 6 * 6.283) * 0.18); s.rotation.y = -a / 6 * 6.283; root.add(s) }
+  const ag = new T.Mesh(new T.CircleGeometry(1, 40), new T.MeshStandardMaterial({ map: remolinoTx, color: '#bfe8f0', transparent: true, opacity: 0.8, roughness: 0.05, metalness: 0.2, depthWrite: false })); ag.rotation.x = -Math.PI / 2; root.add(ag)
+  const l = new T.PointLight('#fff2dc', 0, 24, 1.3); l.position.set(0, 9.5, -1); root.add(l)
+  return { root, coladera: [0, 2.64, -4.4], agua(k, t = 0, v = 1) { ag.visible = k > 0.02; ag.position.set(0, 2.66 + k * 0.6, -4.4); ag.scale.setScalar(1.3 + k * 0.55); ag.material.map.rotation = -t * v * 6 }, lampara(k) { l.intensity = 40 * k } }
+}

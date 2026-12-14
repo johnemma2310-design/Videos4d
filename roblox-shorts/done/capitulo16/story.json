@@ -1,0 +1,256 @@
+{
+ "title": "EN ESTE PUEBLO, SI TOCAS EL AGUA DEL LAGO, EL TAPÓN SALE A DEVOLVERTE TU BASURA!!!",
+ "kind": "own",
+ "format": "vertical",
+ "fps": 30,
+ "language": "es",
+ "genre": "horror",
+ "dark": true,
+ "cine": true,
+ "voice": {
+  "provider": "free",
+  "id": "es-MX-JorgeNeural"
+ },
+ "music": "audio/local/musica/cap16_mezcla.mp3",
+ "sound": {
+  "music": -24
+ },
+ "beats": [
+  {
+   "line": "En este pueblo, si tocas el agua del lago... El Tapón sale a devolverte tu basura.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Es un gigante hecho de todo lo que el pueblo tiró al lago en cincuenta años.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Pelo mojado, latas, llantas, guantes de hule... y una coladera oxidada por cara.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.45,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Primero te escupe tu basura en los pies. Después te jala al fondo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Por eso aquí nadie toca el agua. Ni con un palito.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Los niños aprenden a nadar en la arena. Y los patos del lago usan botas de hule.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Pero eso sí: todos siguen tirando cosas al lago. Desde el muelle, sin mirar.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.1,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Sobre todo Don Rigo, el pescador.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.2,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "¡El lago es enorme! ¿Quién se va a dar cuenta?",
+   "voice": "es-CL-LorenzoNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap16",
+   "speed": 0.9
+  },
+  {
+   "line": "Una tarde se le cayó su anzuelo de la suerte... y metió la mano para sacarlo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Solo un dedo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "El lago hizo un ruido, como una tina destapándose.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Y salió El Tapón, chorreando lodo, con cien ojos de muñecos perdidos.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Le escupió en los pies todas sus latas. Una por una.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Luego lo enredó con su pelo mojado... y se lo llevó al fondo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Esa semana se llevó a cuatro más. Todos habían tocado el agua... y todos tiraban cosas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "¡Nadie se acerque al lago! ¡Ni a los charcos!",
+   "voice": "es-AR-ElenaNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap16",
+   "speed": 1.05
+  },
+  {
+   "line": "Pero algo no cuadraba. Así que hice lo prohibido.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Metí la mano entera al lago.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "El agua burbujeó. Un guante de hule gigante me tomó de la muñeca...",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "y me jaló hacia abajo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Pero no me ahogué. Abajo había una burbuja de aire enorme.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Y ahí estaban Don Rigo y los demás... sentados, separando basura.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Nos trajo para que viéramos todo lo que tiramos.",
+   "voice": "es-CL-LorenzoNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap16",
+   "speed": 0.9
+  },
+  {
+   "line": "El Tapón no era un monstruo del lago. Era el lago... ahogándose.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Por la regla, nadie lo había limpiado en cincuenta años. Solo le seguían tirando cosas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Nos jalaba porque el agua era la única forma de pedirnos ayuda.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Al día siguiente, todo el pueblo se metió al lago. Con guantes, redes y bolsas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Con cada lata que sacábamos, El Tapón se hacía más chiquito... hasta quedar del tamaño de un patito.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Ahora vive en la fuente de la plaza. Y Don Rigo ya no pesca peces: pesca botellas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Pero anoche, mientras me lavaba los dientes... el lavabo hizo el mismo ruido.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "De la coladera salió un dedo de hule... con la envoltura de chicle que tiré ayer.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap16"
+  },
+  {
+   "line": "Se te cayó esto.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.25,
+   "style": "town",
+   "scene": "cap16",
+   "pitch": "-30%",
+   "speed": 0.78
+  }
+ ]
+}

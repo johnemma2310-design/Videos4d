@@ -134,6 +134,14 @@ Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, 
   altura de los ojos. Un delantal va de −1.4 a 1.8 del grupo del cuerpo (más alto le tapa la boca).
 - Cara pegada a una ventana: muévela fuera del parteluz (x + 1.2 del centro), si no la cruz del marco la parte en cuatro.
 - Abrazo en grupo: que todos miren a la cámara (giro 60–80) con los papás detrás del niño; de frente a frente solo se ven espaldas.
+- **El Tapón (Cap. 16), monstruo de 60 studs en el agua:** los planos abiertos necesitan la cámara a ≥ 60 studs (z ≥ 50);
+  a 30 studs ya llena el cuadro. Ojo con los árboles de la orilla de `lago()`: ponte del lado izquierdo (x −26..−30) en
+  planos amplios. Basura de 2 studs se pierde en un cuerpo de 38: escala ≥ 1.6 en `regar()`. El pelo tapa la cara si no
+  se excluye la zona de la coladera; la luz verde de la coladera ≤ 22.
+- Un guante gigante que agarra a alguien en el muelle: usa `guanteSuelto()` colocado a mano (dedos arriba, palma a +z),
+  no el brazo por IK, que no llega por debajo del agua. `mano(c)` da la posición de la mano para poner ondas y burbujas.
+- Personaje agachado en el borde del muelle: la cámara va sobre el agua, de frente y a ≥ 3 de altura; desde abajo solo se
+  ve el canto del muelle. Gente "metida al lago" fuera del muelle (x ≥ 6), si no se paran sobre las tablas.
 
 ## Referencia de estilo (solo estilo, nunca copiar)
 Canales de historias en mundo de bloques (p. ej. GELO): personajes siempre haciendo algo, la cámara los sigue al caminar,

@@ -163,3 +163,6 @@ Dentro de cada proyecto están en `<carpeta de audio>/sfx_drive/`. Hay mp3, m4a 
 | cajita_enorme.wav | (sfx) frase de cajita enorme y lejana con eco (6.5 s): "a lo lejos sonó la misma canción" | generado con código (numpy, tools/make_cajita.py) en stick3DD, Cap. 15 | propia, libre |
 | cajita_frase.wav | (sfx) frase corta de cajita de música (5.2 s): darle cuerda, abrir una cajita | generado con código (numpy, tools/make_cajita.py) en stick3DD, Cap. 15 | propia, libre |
 | cajita_frena.wav | (sfx) cajita que se queda sin cuerda: 7 notas cada vez más lentas (4.9 s) | generado con código (numpy, tools/make_cajita.py) en stick3DD, Cap. 15 | propia, libre |
+| desague.wav | (sfx) tina que se destapa: succión que gira y gorgoteos que bajan (2.6 s) | generado con código (numpy, tools/make_tapon.py) en stick3DD, Cap. 16 | propia, libre |
+| chapuzon.wav | (sfx) algo cae al agua: golpe hueco, salpicadura y burbujas (1.6 s) | generado con código (numpy, tools/make_tapon.py) en stick3DD, Cap. 16 | propia, libre |
+| goteo.wav | (sfx) gotas de lodo cayendo en agua, a destiempo (2.4 s) | generado con código (numpy, tools/make_tapon.py) en stick3DD, Cap. 16 | propia, libre |
