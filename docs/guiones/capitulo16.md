@@ -135,7 +135,7 @@ Si hay que acortar: quitar la segunda frase de la línea 6 (los patos) y la lín
   dedo de guante de hule amarillo que sostiene una envoltura de chicle. Sticky retrocede. La voz sale de la coladera
   y corte seco.
 
-## Ficha para el doc del CEO (sección 31, lista para pegar; NO pegada todavía)
+## Ficha para el doc del CEO (ya está en el doc como sección 37, la pegaron desde otra sesión o el CEO)
 
 31. Canal 3D (Sticky 3D) — Capítulo 16: Si tocas el agua del lago, El Tapón sale a devolverte tu basura
 Estado: TERMINADO y listo para subir (14 dic 2026): 2:02, QA PASS (-14.3 LUFS), en "Videos para subir\Capitulo 16 - Si tocas el agua del lago". Sin cameo. Reglas aplicadas: gancho en el segundo 0 ("NO TOQUES / EL AGUA"), corte seco sin despedida hablada (la última línea es del Tapón: "Se te cayó esto.", con silencio total antes). Monstruo nuevo y original: El Tapón, un gigante de basura del lago (latas, llantas, botellas, una bici y un carrito pegados con pelo mojado), con una coladera oxidada por cara, cien ojos de muñecos y patitos de hule, y guantes de hule inflados por manos. Originalidad revisada en YouTube: "Nadie puede tocar el agua" ya existe (Gelo, 10 M), así que aquí la regla, el monstruo y el giro son propios (el lago no se ahogaba de agua, sino de basura).

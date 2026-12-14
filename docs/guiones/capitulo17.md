@@ -45,9 +45,9 @@ pastelera. También `pastel(max)` (pastel de puerta con nombre y velas que se pr
 
 (Se alargó la narración de la propuesta, que daba ~55 s de voz, para llegar a 87 s sin cambiar la historia.)
 
-## Ficha para el doc del CEO (sección 32, lista para pegar; NO pegada todavía)
+## Ficha para el doc del CEO (pegada el 2026-12-14 como sección 39)
 
-32. Canal 3D (Sticky 3D) — Capítulo 17: Nunca le digas tu edad al Pastelero
+39. Canal 3D (Sticky 3D) — Capítulo 17: Nunca le digas tu edad al Pastelero
 Estado: TERMINADO y listo para subir (14 dic 2026): 87 s, QA PASS (-13.9 LUFS). Primer capítulo con el brief de viralidad: regla que se rompe escribiendo un comentario (tu edad), primer cuadro con el monstruo grande de día y sin título, víctima en el segundo 6, contador de velas en pantalla (n/8), giro imposible (9 velas para un niño de 8) y el monstruo le dice a cámara "no escribas tu edad", con corte seco en bucle. Monstruo nuevo y original: El Pastelero, un chef altísimo con un pastel de cumpleaños por cabeza y dientes de vela.
 YouTube Shorts
 Título Ganador

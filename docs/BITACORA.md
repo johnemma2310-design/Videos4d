@@ -13,8 +13,8 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 - Tres rondas de hojas de tomas para destapar planos (tía, manga del monstruo, globos, cama alta para "debajo de la cama").
   Un FAIL de QA por márgenes en 5 s era el mantel blanco junto a la reja negra; se subió la cámara y pasó.
 - Guion, notas y ficha del CEO (sección 32, NO pegada en el doc) en `docs/guiones/capitulo17.md`, sin la línea de cameo.
-- Pendiente: que el dueño decida si el brief cambia la orden de "sin cameos" del 2026-12-07; pegar las fichas 31 y 32 en el doc del CEO;
-  push a GitHub (todo quedó en commits locales).
+- El dueño reconfirmó "No cameos". Ficha del Cap. 17 pegada en el doc del CEO como sección 39 (la del Cap. 16 ya
+  estaba como sección 37). Subido a GitHub.
 
 ## 2026-12-14: Brief de viralidad y propuestas de los Capítulos 17–19 (pendientes de aprobación)
 - El dueño pegó un brief nuevo para Sticky 3D, basado en los datos del Cap. 10 (468 K vistas): regla cotidiana que se
