@@ -5,6 +5,16 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-14: Brief de viralidad y propuestas de los Capítulos 17–19 (pendientes de aprobación)
+- El dueño pegó un brief nuevo para Sticky 3D, basado en los datos del Cap. 10 (468 K vistas): regla cotidiana que se
+  rompe escribiendo un comentario, monstruo con la cara del objeto, primer cuadro con el monstruo grande de día y sin
+  título, víctima antes del segundo 15, número en pantalla, giro imposible, el monstruo dice "no escribas ___" y corte seco.
+- Tres guiones completos en `docs/guiones/propuestas_2026-12-14.md`: El Pastelero (edad, velas), El Ascensorista (piso,
+  piso 14 de 13) y El Almanaquero (qué día es hoy, 32 de diciembre). "Nunca le digas tu nombre" se descartó porque ya es el
+  Cap. 12 y otro canal tiene 864 K vistas con esa regla.
+- **Pendiente:** que el dueño elija y apruebe. Antes de producir hay que decidir el texto del cameo (choca con la orden
+  del 2026-12-07) y confirmar que la frase final del monstruo reemplaza a la regla de "sin cierre hablado".
+
 ## 2026-12-14: Capítulo 16 terminado: Si tocas el agua del lago, El Tapón sale a devolverte tu basura
 - El dueño aprobó el guion. Video de 2:02 (122.3 s), **QA PASS** (-14.3 LUFS, pico -1.3 dBTP), silencio antes de
   "Se te cayó esto." (-25.7 dB pico). Copiado a `Videos para subir\Capitulo 16 - Si tocas el agua del lago\… (short).mp4`.
