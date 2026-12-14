@@ -1,0 +1,181 @@
+{
+ "title": "EN ESTE PUEBLO, NUNCA LE DIGAS TU EDAD AL PASTELERO!!!",
+ "kind": "own",
+ "format": "vertical",
+ "fps": 30,
+ "language": "es",
+ "genre": "horror",
+ "dark": true,
+ "cine": true,
+ "voice": {
+  "provider": "free",
+  "id": "es-MX-JorgeNeural"
+ },
+ "music": "audio/local/musica/cap17_mezcla.mp3",
+ "sound": {
+  "music": -24
+ },
+ "beats": [
+  {
+   "line": "En este pueblo, nunca le digas tu edad.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 1.7,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "¿Y cuántos añitos cumples, mi amor?",
+   "voice": "es-MX-DaliaNeural",
+   "pause": 0.15,
+   "style": "town",
+   "scene": "cap17",
+   "speed": 1.08
+  },
+  {
+   "line": "¡Ocho!",
+   "voice": "es-AR-ElenaNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap17",
+   "pitch": "+22%",
+   "speed": 1.12
+  },
+  {
+   "line": "Lo gritó en su fiesta, frente a todo el pueblo... y alguien más lo escuchó.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Del otro lado de la reja se asomó un gorro de chef. Altísimo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "A la mañana siguiente había un pastel en su puerta. Con su nombre... y ocho velas apagadas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Entonces, una se prendió sola.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Lo escondimos en el refri. Por la rendija se veía la luz... se seguían prendiendo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Aquí nadie dice su edad. Ni en los cumpleaños. Las velas se cuentan con los dedos, en silencio.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "En la pastelería, los pasteles de Navidad no llevan velas. Ninguno.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Porque cuando se prende la mitad... El Pastelero ya está afuera.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Intenté soplarlas. Volvían a prenderse, más altas. Solo él puede apagarlas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Esa noche nadie cantó las mañanitas en ninguna casa. Todo el pueblo apagó las luces.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "La mamá de Tomi agarró el rodillo. Tomi se metió debajo de la cama.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Siete.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "La puerta se abrió sola... y por el pasillo entró un brazo larguísimo, con una manga de betún.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Feliz... cumpleaños.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap17",
+   "pitch": "-24%",
+   "speed": 0.74
+  },
+  {
+   "line": "Y sopló. Le sopló los ocho años de un jalón.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Tomi quedó del tamaño de un bebé. Con su gorrito de fiesta.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Por eso aquí nadie dice su edad. Yo nunca la he dicho. Nunca.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Pero el pastel tenía nueve velas. Y la novena... no era de Tomi.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap17"
+  },
+  {
+   "line": "Y tú, que estás viendo esto... no escribas tu edad.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap17",
+   "pitch": "-24%",
+   "speed": 0.74
+  }
+ ]
+}

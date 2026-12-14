@@ -142,6 +142,15 @@ Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, 
   no el brazo por IK, que no llega por debajo del agua. `mano(c)` da la posición de la mano para poner ondas y burbujas.
 - Personaje agachado en el borde del muelle: la cámara va sobre el agua, de frente y a ≥ 3 de altura; desde abajo solo se
   ve el canto del muelle. Gente "metida al lago" fuera del muelle (x ≥ 6), si no se paran sobre las tablas.
+- **Brief de viralidad (desde el Cap. 17):** el primer cuadro es el monstruo de cuerpo entero y de día con Sticky de
+  espaldas en primer plano (cámara baja, y ≈ 2.6, fov 60, a ~25 del monstruo); el último plano repite ese encuadre para el
+  bucle. El número que persigue el espectador va en el `overlay` (grande, arriba, con un ícono dibujado), no en la escena.
+- En el patio de una casa de `calle()` (entre la reja en x ±12.6 y el porche) caben una mesa y 5 personajes, pero la
+  cámara choca con globos, postes y niños: ponla sobre la banqueta (x ±12.8) o arriba (y ≥ 4).
+- La `cocina()` trae el microondas tapado con cinta del Cap. 11 en x +1: lo de la historia va a la izquierda (x −5).
+- "Debajo de la cama": la cama de `cuarto()` es un bloque sin hueco; usa una cama alta propia y al personaje `bocabajo`
+  con la cabeza afuera y levantada (`head: [-70]`).
+- `on:` toma la primera palabra que coincide: si la palabra se repite en la línea ("Tomi"), usa otra.
 
 ## Referencia de estilo (solo estilo, nunca copiar)
 Canales de historias en mundo de bloques (p. ej. GELO): personajes siempre haciendo algo, la cámara los sigue al caminar,

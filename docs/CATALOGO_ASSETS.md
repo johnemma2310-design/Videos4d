@@ -18,6 +18,7 @@ Los datos completos (looks, poses) están en `assets/biblioteca/biblioteca.json`
 | `lugares.js` | lugares de cine sueltos: colina() con árboles y casas lejanas; centro() = fachada con letrero que se tapa con una tabla; boda() = mesa con pastel y arco de flores. |
 | `nombres.js` | (Capítulo 12): utilería de nombres. Reutilizable. |
 | `nucleo.js` | MOTOR DE CINE (desde el Capítulo 10). Escenas dirigidas a mano: cámara libre, sin planificador automático. |
+| `pastelero.js` | (Capítulo 17): EL PASTELERO, el que te sopla los años. Monstruo original nuestro (mismo esqueleto que el Relojero). |
 | `relojero.js` | (Capítulo 10): EL RELOJERO, la criatura que pregunta la hora. Monstruo original nuestro. |
 | `resfriado.js` | (Capítulo 11): EL RESFRIADO, el gigante que estornuda y al que nunca se le dice "salud". Monstruo original nuestro. |
 | `tapon.js` | (Capítulo 16): EL TAPÓN, el gigante de basura que sale del lago a devolverte lo que tiraste. Monstruo original nuestro. |

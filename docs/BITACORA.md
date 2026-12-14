@@ -5,6 +5,17 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-14: Capítulo 17 terminado: Nunca le digas tu edad al Pastelero
+- El dueño pidió arrancar con El Pastelero (propuesta 1 del brief de viralidad). Motor de cine: `hacer_cap17.py` +
+  `scenes/cap17.js` + monstruo nuevo `cine/pastelero.js` (`pastelero()`, `pastel(max)`, `escaparate()`).
+- 22 líneas, 87 s. Contador de velas n/8 en el overlay (9/8 en rojo en el giro), bucle con el encuadre del inicio,
+  silencio total antes de las dos últimas líneas.
+- Tres rondas de hojas de tomas para destapar planos (tía, manga del monstruo, globos, cama alta para "debajo de la cama").
+  Un FAIL de QA por márgenes en 5 s era el mantel blanco junto a la reja negra; se subió la cámara y pasó.
+- Guion, notas y ficha del CEO (sección 32, NO pegada en el doc) en `docs/guiones/capitulo17.md`, sin la línea de cameo.
+- Pendiente: que el dueño decida si el brief cambia la orden de "sin cameos" del 2026-12-07; pegar las fichas 31 y 32 en el doc del CEO;
+  push a GitHub (todo quedó en commits locales).
+
 ## 2026-12-14: Brief de viralidad y propuestas de los Capítulos 17–19 (pendientes de aprobación)
 - El dueño pegó un brief nuevo para Sticky 3D, basado en los datos del Cap. 10 (468 K vistas): regla cotidiana que se
   rompe escribiendo un comentario, monstruo con la cara del objeto, primer cuadro con el monstruo grande de día y sin
