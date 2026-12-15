@@ -55,7 +55,9 @@ también al "piso 14"), `botonera()` (`sin7`) y `carta()` ("Para: Lupe / el de l
 
 ## Ficha para el doc del CEO
 
-40. Canal 3D (Sticky 3D) — Capítulo 18: Nunca le digas en qué piso vives
+> **Ya está en el doc del CEO como sección 42** (15 dic 2026, pegada desde otra sesión con su propia versión del copy: fecha jueves 17 dic, llama al monstruo "El Botones" e incluye Instagram). Las secciones 40 y 41 son el Episodio Largo #13 y el Short #10. Esta ficha queda como borrador de referencia.
+
+42. Canal 3D (Sticky 3D) — Capítulo 18: Nunca le digas en qué piso vives
 Estado: TERMINADO y listo para subir (15 dic 2026): 90 s. Segundo capítulo con el brief de viralidad: regla que se rompe escribiendo un comentario (tu piso), primer cuadro con el monstruo grande de día y sin título, víctima en el segundo 4, indicador del elevador en pantalla (13 → 7), giro imposible (piso 14 en un edificio de 13) y el monstruo le dice a cámara "no escribas en qué piso vives", con corte seco en bucle. Monstruo nuevo y original: El Ascensorista, un botones altísimo con un indicador de pisos de latón por cara y brazos de reja de acordeón.
 YouTube Shorts
 Título Ganador

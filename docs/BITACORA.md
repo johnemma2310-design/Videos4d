@@ -717,3 +717,7 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 - Se eligió **Blender 5.3 + Python** (todo por script) + **edge-tts** + **FFmpeg**.
 - Sticky en 3D (cabeza blanca, bufanda azul), 12 expresiones, 10 sonidos sintéticos, 12 poses y 8 planos.
 - Primer video: `episodios/prueba_cama/` ("¿Qué pasaría si no te levantas de la cama en 100 días?").
+
+### 2026-12-15 — Ficha del CEO del Cap. 18
+- Al ir a pegar la ficha del Cap. 18, ya estaba en el doc del CEO como **sección 42** (otra sesión la pegó; 40 = Episodio Largo #13, 41 = Short #10). No se duplicó. `docs/guiones/capitulo18.md` lo anota.
+- Pendiente: Cap. 19 "El Almanaquero" sigue esperando aprobación.
