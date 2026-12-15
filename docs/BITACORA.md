@@ -5,6 +5,11 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-15: El dueño volvió a pegar el brief de viralidad
+- La entrega completa (regla, monstruo, guion segundo a segundo, narración, portada, copy y checklist) ya estaba en
+  `docs/guiones/propuestas_2026-12-14.md` para los 3 capítulos. Se actualizó: Cap. 17 terminado, sin líneas de cameo
+  (decisión del dueño del 2026-12-14). Siguiente sugerido: Cap. 19 El Almanaquero (antes de Navidad), pendiente de aprobación.
+
 ## 2026-12-14: Capítulo 17 terminado: Nunca le digas tu edad al Pastelero
 - El dueño pidió arrancar con El Pastelero (propuesta 1 del brief de viralidad). Motor de cine: `hacer_cap17.py` +
   `scenes/cap17.js` + monstruo nuevo `cine/pastelero.js` (`pastelero()`, `pastel(max)`, `escaparate()`).

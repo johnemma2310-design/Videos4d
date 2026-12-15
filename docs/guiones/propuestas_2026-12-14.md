@@ -1,8 +1,8 @@
 # Propuestas de capítulos 17–19 (brief de viralidad del 2026-12-14)
 
-**Estado: propuestas, pendientes de aprobación.** Son tres capítulos escritos con el brief "Sticky 3D, viralidad"
+**Estado (2026-12-15): Cap. 17 TERMINADO (87 s, QA PASS, ver `capitulo17.md`); Caps. 18 y 19 pendientes de aprobación.** Son tres capítulos escritos con el brief "Sticky 3D, viralidad"
 (regla cotidiana que se rompe escribiendo un comentario, monstruo con la cara del objeto, número en pantalla, giro
-imposible, monstruo que le habla al espectador y corte seco). Ninguno está producido.
+imposible, monstruo que le habla al espectador y corte seco).
 
 ## Revisión de originalidad (YouTube con el navegador, 2026-12-14)
 - **Idea 1 del brief, "Nunca le digas tu nombre" (La Costurera): descartada.** Ya es nuestro Cap. 12 (El Que Te Llama,
@@ -15,8 +15,8 @@ imposible, monstruo que le habla al espectador y corte seco). Ninguno está prod
   leyenda conocida de ascensores, así que funciona como giro (el público la reconoce), pero el Ascensorista y la regla son nuestros.
 
 ## Choques con reglas anteriores (decidir antes de producir)
-1. **Cameo:** el brief pide el texto "El comentario más creativo sale como personaje en el próximo capítulo". El dueño
-   dijo el 2026-12-07 que en Sticky 3D no hay cameos. En el copy de abajo va marcado **[CAMEO]** para quitarlo o dejarlo.
+1. **Cameo: decidido.** El brief pide el texto "El comentario más creativo sale como personaje en el próximo capítulo";
+   el dueño reconfirmó el 2026-12-14 "No cameos", así que esa línea no va en ningún copy de Sticky 3D.
 2. **Cierre:** el brief pide que el monstruo le hable al espectador ("no escribas ___") antes del corte seco. La regla del
    2026-12-07 prohíbe un cierre hablado. Aquí la frase la dice el monstruo dentro de la historia, no es una despedida, y
    el video corta en seco después; queda así salvo que digas lo contrario.
@@ -89,7 +89,6 @@ a la izquierda, mirándolo hacia arriba con cara de terror. Sin texto.
 
 ### 5. Copy
 En este pueblo nadie dice su edad, y hay una buena razón 🎂👁️ ¿Qué le responderías tú al Pastelero?
-**[CAMEO]** El comentario más creativo sale como personaje en el próximo capítulo 🕶️🧣
 Etiqueta a quien siempre se quita años 🎂 #roblox #HistoriasAnimadas #sticky3d
 
 ### 6. Checklist
@@ -165,7 +164,6 @@ frente a la puerta, de tres cuartos, retrocediendo con miedo. Sin texto.
 
 ### 5. Copy
 En este pueblo nadie dice en qué piso vive, y hay una buena razón 🛗👁️ ¿Qué le responderías tú al Ascensorista?
-**[CAMEO]** El comentario más creativo sale como personaje en el próximo capítulo 🕶️🧣
 Etiqueta a tu vecino 🏢 #roblox #HistoriasAnimadas #sticky3d
 
 ### 6. Checklist
@@ -245,7 +243,6 @@ mirándolo hacia arriba con miedo. Sin texto.
 
 ### 5. Copy
 En este pueblo nadie dice qué día es hoy, y hay una buena razón 📅👁️ ¿Qué le responderías tú al Almanaquero?
-**[CAMEO]** El comentario más creativo sale como personaje en el próximo capítulo 🕶️🧣
 Etiqueta a quien siempre pregunta qué día es 📅 #roblox #HistoriasAnimadas #sticky3d
 
 ### 6. Checklist
