@@ -1,6 +1,6 @@
 # Propuestas de capítulos 17–19 (brief de viralidad del 2026-12-14)
 
-**Estado (2026-12-15): Cap. 17 TERMINADO (87 s, QA PASS, ver `capitulo17.md`); Caps. 18 y 19 pendientes de aprobación.** Son tres capítulos escritos con el brief "Sticky 3D, viralidad"
+**Estado (2026-12-15): Cap. 17 TERMINADO (87 s, QA PASS, ver `capitulo17.md`); Cap. 18 TERMINADO (2026-12-15, ver `capitulo18.md`); Cap. 19 pendiente de aprobación.** Son tres capítulos escritos con el brief "Sticky 3D, viralidad"
 (regla cotidiana que se rompe escribiendo un comentario, monstruo con la cara del objeto, número en pantalla, giro
 imposible, monstruo que le habla al espectador y corte seco).
 

@@ -7,10 +7,12 @@ Los datos completos (looks, poses) están en `assets/biblioteca/biblioteca.json`
 
 | Archivo | Qué es |
 |---|---|
+| `ascensorista.js` | (Capítulo 18): EL ASCENSORISTA, el que te sube a tu piso. Monstruo original nuestro (mismo esqueleto que el Relojero y el Pastelero). |
 | `bailarina.js` | (Capítulo 15): LA BAILARINA, una caja de música de madera lacada más alta que las casas, que camina sobre seis |
 | `calle.js` | calle de casas victorianas para el motor de cine. La calle corre en z (de -120 a 90); el centro es x = 0. |
 | `caras.js` | caras de cine (ojos blancos redondos con pupila, dientes) para los muñecos de bloques. Se dibujan por código. |
 | `comida.js` | (Capítulo 13): comida y cosas de casa para el motor de cine. Reutilizable. |
+| `edificio.js` | (Capítulo 18): el edificio de 13 pisos de la plaza, para el motor de cine. Reutilizable. |
 | `enredo.js` | (Capítulo 14): EL ENREDO, el gigante hecho de todas las luces de Navidad que el pueblo tiró. Monstruo original nuestro. |
 | `gris.js` | vuelve a un personaje gris como una foto vieja, de los pies a la cabeza y con un borde que brilla. |
 | `interiores.js` | interiores para el motor de cine: cuarto() con ventana, cortinas y puerta; cocina() con microondas; vitrina() = el pecho del Relojero por dentro. |

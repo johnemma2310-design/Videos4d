@@ -5,6 +5,16 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-15: Capítulo 18 terminado: Nunca le digas en qué piso vives
+- El dueño eligió El Ascensorista (propuesta 2 del brief de viralidad). Motor de cine: `hacer_cap18.py` + `scenes/cap18.js`
+  + piezas nuevas `cine/ascensorista.js` (monstruo con cara de indicador de pisos y brazos de reja) y `cine/edificio.js`
+  (vestíbulo, pasillo del 7, torre de 13 pisos, botonera, carta).
+- 21 líneas, 90 s. Indicador ▼ n del elevador en el overlay (13 → 7 en rojo, giro: 14), bucle con el encuadre del inicio,
+  silencio antes de las dos últimas líneas. Regla dicha en 2.06 s (esa línea a 1.4x y sin coma).
+- Tres rondas de hojas de tomas (cara de latón quemada por la luz, pantallas rojas que tapaban el cuadro, Lupe fuera de
+  cuadro en la calle, la aguja tapando la cara de Lupe en el 7). Lecciones en `GUIA_DIRECCION.md` §5.
+- Guion y ficha del CEO (sección 40, sin cameo) en `docs/guiones/capitulo18.md`. Pendiente: Cap. 19 El Almanaquero.
+
 ## 2026-12-15: El dueño volvió a pegar el brief de viralidad
 - La entrega completa (regla, monstruo, guion segundo a segundo, narración, portada, copy y checklist) ya estaba en
   `docs/guiones/propuestas_2026-12-14.md` para los 3 capítulos. Se actualizó: Cap. 17 terminado, sin líneas de cameo

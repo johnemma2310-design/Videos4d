@@ -1,0 +1,174 @@
+{
+ "title": "EN ESTE PUEBLO, NUNCA LE DIGAS AL ASCENSORISTA EN QUÉ PISO VIVES!!!",
+ "kind": "own",
+ "format": "vertical",
+ "fps": 30,
+ "language": "es",
+ "genre": "horror",
+ "dark": true,
+ "cine": true,
+ "voice": {
+  "provider": "free",
+  "id": "es-MX-JorgeNeural"
+ },
+ "music": "audio/local/musica/cap18_mezcla.mp3",
+ "sound": {
+  "music": -24
+ },
+ "beats": [
+  {
+   "line": "En este pueblo nunca le digas en qué piso vives.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 1.6,
+   "style": "town",
+   "scene": "cap18",
+   "speed": 1.4
+  },
+  {
+   "line": "¡Al siete, por favor!",
+   "voice": "es-MX-DaliaNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap18",
+   "pitch": "+8%",
+   "speed": 1.1
+  },
+  {
+   "line": "Lupe era nueva. Se acababa de mudar al edificio de la plaza... y nadie le avisó.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "El botones sonrió. La flecha de su cara giró sola... y se clavó en el siete.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Las puertas se cerraron. Y en todo el vestíbulo, nadie volvió a hablar.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "A medianoche, el elevador empezó a bajar solo. Trece.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Doce. Once. Va bajando piso por piso... hasta el tuyo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Lupe pegó la oreja a su puerta. Por la rendija entraba una luz roja.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Aquí nadie dice su piso. Los buzones no tienen números, y en las cartas escribimos: el de la esquina.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Ni el repartidor de pizza pregunta. Deja la caja en la banqueta y se va corriendo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Lupe corrió a la escalera de emergencia. Tenía una reja de acordeón. Nueve.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Las escaleras no sirven. Son de él.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Yo vivo en el último piso. Bajé a buscarla.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Ocho. Las puertas se abrieron un poquito... y un guante blanco, larguísimo, tanteó la pared.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Siete.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Su piso... señorita.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap18",
+   "pitch": "-30%",
+   "speed": 0.78
+  },
+  {
+   "line": "La abrazó con sus brazos de reja... y las puertas se cerraron.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Al día siguiente, el botón del siete ya no estaba. Y en su cara había un siete nuevo... con la cara de Lupe.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Por eso aquí nadie dice su piso. Yo vivo en el último, y nunca lo he dicho. Nunca.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Pero anoche, la pantalla marcó catorce. Y el edificio tiene trece.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap18"
+  },
+  {
+   "line": "Y tú, que estás viendo esto... no escribas en qué piso vives.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap18",
+   "pitch": "-30%",
+   "speed": 0.78
+  }
+ ]
+}

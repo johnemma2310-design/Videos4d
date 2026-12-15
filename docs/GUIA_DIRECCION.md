@@ -151,6 +151,14 @@ Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, 
 - "Debajo de la cama": la cama de `cuarto()` es un bloque sin hueco; usa una cama alta propia y al personaje `bocabajo`
   con la cabeza afuera y levantada (`head: [-70]`).
 - `on:` toma la primera palabra que coincide: si la palabra se repite en la línea ("Tomi"), usa otra.
+- **Lecciones del Cap. 18 (El Ascensorista):** una cara-objeto pintada (carátula de latón) se quema con la luz `dia`:
+  colores de latón oscuros, `emissiveIntensity` ≤ 0.05 y `S.frente` ≤ 1.4; en primeros planos de la cara, cámara a ≥ 5 del
+  frente. Si la aguja apunta al número que hay que ver (la cara de Lupe en el 7), muévela a otro número en ese plano.
+- Pantallas y luces rojas en pasillos oscuros: punto de luz ≤ 9 y lejos del lente, o el cuadro se vuelve una mancha.
+- Un personaje blanco (Sticky) en luz `interior_azul` se ve morado: ponle `S.frente` cálido o evita el plano de nuca.
+- La regla dicha antes del segundo 2: la velocidad por línea pisa la global; quita comas y usa 1.4x solo en esa línea.
+- Edificio alto en `calle()`: cámara a ~25 de la fachada, baja (y ≈ 3.6) y `mira` a media altura (y ≈ 13), fov 66; si miras
+  más arriba, la persona en la banqueta sale del cuadro.
 
 ## Referencia de estilo (solo estilo, nunca copiar)
 Canales de historias en mundo de bloques (p. ej. GELO): personajes siempre haciendo algo, la cámara los sigue al caminar,
