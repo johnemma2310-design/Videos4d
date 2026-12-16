@@ -5,6 +5,13 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-16: Borrador del Cap. 20 (la sombra que se queda sentada)
+- El dueño pidió el de las sombras "con la fórmula exacta de los virales". Se estudiaron cuadro por cuadro "Tu sombra
+  muestra quién eres de verdad" (917K) y "Tu sombra hace travesuras" (405K); la fórmula de 11 beats está en
+  `docs/guiones/capitulo20.md`. Historia, personajes y título propios.
+- Sombras saturadas esta semana; disparador nuevo: "si te levantas de golpe, tu sombra se queda sentada". Pendiente: aprobación
+  del guion. El Almanaquero pasa al Cap. 21.
+
 ## 2026-12-16: Capítulo 19 terminado: En este pueblo, tu bufanda se teje con tus recuerdos
 - El dueño pidió un video "tal cual" uno de @en.este.pueblo (superpoder con la primera palabra); no se copió: misma fórmula
   con historia nuestra. Sombra y color descartados (ya existen en YouTube); la bufanda de recuerdos no apareció.
