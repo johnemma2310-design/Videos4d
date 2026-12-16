@@ -5,6 +5,14 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-16: Capítulo 20 terminado: En este pueblo, tu sombra hace lo que piensas
+- Guion v2 aprobado. Motor de cine: `roblox-shorts-personajes/hacer_cap20.py` + `roblox-shorts/scenes/cap20.js`, pieza nueva
+  `roblox-shorts/cine/sombra.js` (siluetas negras planas que actúan en paredes: baila, abraza, se burla, señala, se ríe,
+  se hace bolita y se pone de pie, guiña). 77.8 s, QA PASS (-14.1 LUFS, true peak -1.3 dBTP).
+- Copiado a `Videos para subir\Capitulo 20 - Tu sombra hace lo que piensas\`. `done/capitulo20/` y assets guardados.
+- Lección: las sombras en el piso no se leen; en una pared clara junto al dueño, sí (ver GUIA_DIRECCION §5).
+- Pendiente: fichas del CEO de los Cap. 19 y 20 sin pegar (borradores en `docs/guiones/`); El Almanaquero (Cap. 21) espera aprobación.
+
 ## 2026-12-16: Borrador del Cap. 20 (la sombra que se queda sentada)
 - El dueño pidió el de las sombras "con la fórmula exacta de los virales". Se estudiaron cuadro por cuadro "Tu sombra
   muestra quién eres de verdad" (917K) y "Tu sombra hace travesuras" (405K); la fórmula de 11 beats está en

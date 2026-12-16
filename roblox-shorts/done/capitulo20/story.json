@@ -1,0 +1,189 @@
+{
+ "title": "EN ESTE PUEBLO, TU SOMBRA HACE LO QUE PIENSAS… Y LA MÍA ME DELATÓ!!!",
+ "kind": "own",
+ "format": "vertical",
+ "fps": 30,
+ "language": "es",
+ "genre": "heartfelt",
+ "dark": false,
+ "cine": true,
+ "voice": {
+  "provider": "free",
+  "id": "es-MX-JorgeNeural"
+ },
+ "music": "audio/local/musica/cap20_mezcla.mp3",
+ "sound": {
+  "music": -24
+ },
+ "beats": [
+  {
+   "line": "En este pueblo, tu sombra hace lo que de verdad piensas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap20",
+   "speed": 1.35
+  },
+  {
+   "line": "Nadie puede esconder lo que en verdad es.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "El profe Ramiro grita en clase... y su sombra baila cumbia en el pizarrón.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Toño, el abusón, empuja a todos... y su sombra abraza un osito.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Doña Pepa te sonríe en la tienda... y su sombra te saca la lengua.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "El perro del alcalde es chiquito y temblón, pero su sombra es un león.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Todos tienen una sombra que los delata. Menos la vecina nueva.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Doña Clara camina siempre con paraguas, hasta de noche.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Y en su casa nunca se prende una luz.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Los niños decían que era bruja. Yo dije algo peor: que su sombra era un monstruo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Y todo el pueblo me creyó.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "En la feria del domingo, el viento le arrancó el paraguas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Todos voltearon a ver su sombra.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Era una sombra pequeñita, abrazada a sus rodillas, temblando.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Doña Clara no era bruja. Le daba miedo lo que pensaran de ella.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Pero nadie estaba viendo su sombra. Estaban viendo la mía.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Mi sombra la señalaba con el dedo... y se reía de ella.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Era lo que yo pensaba de verdad. Y no me había dado cuenta.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Esa noche toqué su puerta, con su paraguas en la mano.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Le pedí perdón.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Ella sonrió... y su sombra, por primera vez, se puso de pie.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Ahora camina sin paraguas, y su sombra le da de comer a las palomas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Desde ese día, antes de pensar algo de alguien, miro mi sombra.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap20"
+  },
+  {
+   "line": "Hoy me guiñó un ojo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap20"
+  }
+ ]
+}

@@ -162,6 +162,13 @@ Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, 
 - **Lecciones del Cap. 19 (La bufanda de recuerdos):** primeros planos de un objeto que cuelga del cuello: calcula la
   cámara desde el objeto (`cerca(S, c, d, fov, baja)` en `scenes/cap19.js`), nunca con números a mano; a menos de 2.2 la
   cámara se mete en la cabeza. Con personajes chicos (bebé, escala 0.42) escala también la pieza (`muestraEn(..., e)`).
+- **Lecciones del Cap. 20 (La sombra que delata):** las sombras-silueta son un Classic aplanado (escala z 0.02) con
+  `MeshBasicMaterial` negro **sin niebla** (`fog: false`; con niebla salen grises). Va 0.2 delante de la cara del muro
+  (el `muro()` crece hacia atrás desde z 0) y nunca detrás. Para que se lea, la sombra va en una **pared clara** junto al
+  dueño, con la cámara de 3/4 que vea a los dos; en el piso solo se lee desde arriba. Apaga `castShadow` de todos los
+  muñecos para que la única sombra sea la que actúa. Si el dueño debe mirar hacia una puerta, pon la cámara del lado al
+  que mira (perfil), no detrás: con la puerta de frente solo se ve la nuca. La puerta se abre hacia adentro (giro +).
+  Los materiales de una pieza nueva se crean en la primera llamada (perezosos), no al importar el módulo: `T` aún no existe.
 - Una textura de canvas que cambia de alto se queda con basura vieja: canvas de alto fijo y `repeat/offset` para mostrar
   solo las filas tejidas.
 - Personaje cargado en brazos: acostado con 'YXZ' y la cámara en 3/4 de frente; de lado se ve de punta y desaparece.

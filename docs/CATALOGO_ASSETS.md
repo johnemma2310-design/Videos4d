@@ -23,6 +23,7 @@ Los datos completos (looks, poses) están en `assets/biblioteca/biblioteca.json`
 | `pastelero.js` | (Capítulo 17): EL PASTELERO, el que te sopla los años. Monstruo original nuestro (mismo esqueleto que el Relojero). |
 | `relojero.js` | (Capítulo 10): EL RELOJERO, la criatura que pregunta la hora. Monstruo original nuestro. |
 | `resfriado.js` | (Capítulo 11): EL RESFRIADO, el gigante que estornuda y al que nunca se le dice "salud". Monstruo original nuestro. |
+| `sombra.js` | sombras con vida propia (Cap. 20, "tu sombra hace lo que piensas"). |
 | `tapon.js` | (Capítulo 16): EL TAPÓN, el gigante de basura que sale del lago a devolverte lo que tiraste. Monstruo original nuestro. |
 | `tejido.js` | bufandas tejidas (Cap. 19, "tu bufanda se teje con tus recuerdos"). |
 | `tragon.js` | (Capítulo 13): EL TRAGÓN, el gigante que huele la comida tirada y se traga casas enteras. Monstruo original nuestro. |
