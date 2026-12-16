@@ -1,11 +1,13 @@
-# Capítulo 20: EN ESTE PUEBLO, SI TE LEVANTAS DE GOLPE, TU SOMBRA SE QUEDA… Y HACE LO QUE QUIERE!!!
+# Capítulo 20: EN ESTE PUEBLO, TU SOMBRA HACE LO QUE PIENSAS… Y LA MÍA ME DELATÓ!!!
 
-**Estado: BORRADOR (2026-12-16), esperando aprobación del dueño.** El Almanaquero pasa al Cap. 21.
+**Estado: BORRADOR v2 (2026-12-16), esperando aprobación del dueño.** El Almanaquero pasa al Cap. 21.
+La v1 ("si te levantas de golpe, tu sombra se queda") la rechazó el dueño: quiere "tu sombra hace lo que piensas o lo que
+en verdad eres".
 
 ## Pedido del dueño
-"Haz el de las sombras, que las sombras hacen lo que quieren; mira videos virales y cópiales la fórmula exactamente."
-Se copia la **fórmula** (los tiempos y el tipo de cada beat), no la historia, los personajes ni el título (regla de CLAUDE.md).
-
+"Haz el de las sombras… mira videos virales y cópiales la fórmula exactamente." → "Yo quiero el de tu sombra hace lo que
+piensas o lo que en verdad eres."
+Se copia la **fórmula** del viral de 917K (abajo), no su historia, personajes ni título (regla de CLAUDE.md).
 ## Videos virales estudiados (YouTube, 2026-12-16)
 - "En Este Pueblo Tu SOMBRA Muestra Quién Eres De VERDAD" (@GufyGreen, 917K, 50 s): regla → galería rápida de
   contrastes (persona vs. su sombra, ~3 s cada uno) → "menos Don X" (la excepción demasiado buena) → un apagón lo destapa →
@@ -23,49 +25,56 @@ Se copia la **fórmula** (los tiempos y el tipo de cada beat), no la historia, l
   10. Trato semanal + todo el pueblo lo adopta.
   11. Remate cómico + "por cierto…" con un secreto que queda (bucle).
 
-## Originalidad
-El tema de sombras está saturado esta semana (una docena de Shorts en 3 días, incluido uno titulado "tu sombra hace lo
-que quiere, excepto la mía" de hace 1 h). Ya existen: hace lo que no te atreves, al mediodía, si mientes, travesuras al
-apagar la luz, se cambia si la pisas, alquilarla, trabaja mientras duermes, a los 10 años. **No apareció** "si te levantas
-de golpe, tu sombra se queda sentada": ese es nuestro disparador, y es muy visual (la sombra sigue en la silla).
+## Originalidad (YouTube, 2026-12-16)
+La premisa ya existe con otros: "tu sombra hace lo que piensas" (12K), "lo que de verdad piensas" (5K y 1K), "dice lo que
+piensas" (14K, 10K), "muestra tus verdaderas intenciones" (27K) y el viral "muestra quién eres de verdad" (917K: un político
+con sombra de ángel falsa que resulta ser una rata). **Lo nuestro:** el que juzga es Sticky, y el giro es que la sombra que
+lo exhibe es la suya. Título con "…Y LA MÍA ME DELATÓ", que no aparece en la búsqueda.
 
-## Guion (27 líneas, ~260 palabras, ~85–90 s)
-Voz: Sticky narra (Jorge); el alcalde y Mili hablan con su voz.
+## Fórmula del viral de 917K, y cómo la usamos
+| Beat del viral | Nuestro beat |
+|---|---|
+| Regla en la primera frase | Líneas 1–2 |
+| Galería de contrastes "persona vs. su sombra", ~3 s cada uno, de cómico a sorpresa | 3–6: profe, abusón, tendera, perro del alcalde |
+| "Menos…": la excepción que no encaja | 7–9: la vecina nueva, que nunca deja ver su sombra |
+| Detalle sospechoso | 8–9: paraguas hasta de noche, casa a oscuras |
+| Un accidente destapa la verdad delante de todos | 12–13: el viento le arranca el paraguas en la feria |
+| Revelación de la sombra verdadera | 14: una sombra chiquita que tiembla, abrazada a sus rodillas |
+| Remate que voltea todo | 16–18: el pueblo mira la sombra de Sticky, que la señala y se ríe |
+| Cierre corto | 19–24: perdón, corte seco con el guiño de su sombra |
 
-| # | Texto | Beat | Música |
-|---|---|---|---|
-| 1 | En este pueblo, si te levantas de golpe, tu sombra se queda sentada… y hace lo que quiere. | 1 regla | cómico |
-| 2 | Por eso aquí todos se levantan despacito, como abuelitos. | 1 por eso | |
-| 3 | Cuando suena la campana del recreo, tardamos cinco minutos en salir del salón. | 2 mundo absurdo | |
-| 4 | Mi mamá dice que una sombra suelta es peor que una gallina en la cocina. | 2 | |
-| 5 | Don Polo, el peluquero, saltó del sillón para ver un gol. | 3 vecino | |
-| 6 | Su sombra se quedó, le rapó el bigote a tres clientes y le hizo trenzas al perro. | 3 travesuras | |
-| 7 | Nadie le creyó. Lleva un mes cortando pelo gratis para pedir perdón. | 3 castigo | |
-| 8 | Yo siempre me levantaba despacio… hasta el examen del jueves. | 4 | misterio |
-| 9 | Un ratón se me subió por la pierna y salté de la silla. | 4 detonante | |
-| 10 | Cuando volteé, mi sombra seguía sentada en el pupitre. | 5 asombro | |
-| 11 | Se estiró, me saludó con la mano… y se fue por la pared. | 5 | misterio_suspenso |
-| 12 | Cruzó el comedor jalando sillas, y todos se pararon de golpe. | 5 pandilla | |
-| 13 | Veinte sombras sueltas salieron corriendo hacia la plaza. | 5 | |
-| 14 | Esa tarde, la estatua del alcalde amaneció con gafas y bufanda. | 6 consecuencia | tensión |
-| 15 | Y en la cámara del ayuntamiento se veía clarito una sombra calva con bufanda. | 6 prueba | |
-| 16 | Si tu sombra no vuelve antes de que se meta el sol, te quedas sin sombra para siempre. (alcalde) | 6 amenaza con plazo | |
-| 17 | Mili, la de la banca de junto, tenía un plan: las sombras le tienen miedo a la luz. | 7 aliada | |
-| 18 | Juntamos todas las linternas de la escuela y el espejo del gimnasio. | 7 plan | |
-| 19 | El de la ferretería nos advirtió: con tanta luz, una sombra se borra para siempre. | 7 dilema | |
-| 20 | A las seis, la encontramos en el campanario, con su pandilla. | 8 clímax | |
-| 21 | Prendimos todo. Las demás huyeron. La mía no. | 8 | silencio |
-| 22 | Se tapó la cara… y se puso a llorar. | 9 giro | triste |
-| 23 | Con señas me contó que toda su vida ha estado sentada: en clase, en casa, leyendo conmigo. | 9 | piano_triste_lluvia |
-| 24 | Solo quería correr una vez. | 9 | |
-| 25 | Apagué las linternas y me senté junto a ella. Despacito. | 10 trato | cálido |
-| 26 | Ahora los domingos todo el pueblo se levanta de golpe, y las sombras juegan carreras en la plaza. | 10 | |
-| 27 | Por cierto… las gafas de la estatua no se las puso mi sombra. | 11 remate (corte seco) | — |
+## Guion v2 (24 líneas, ~230 palabras, ~85 s)
+| # | Texto | Música |
+|---|---|---|
+| 1 | En este pueblo, tu sombra hace lo que de verdad piensas. | cómico |
+| 2 | Nadie puede esconder lo que en verdad es. | |
+| 3 | El profe Ramiro grita en clase… y su sombra baila cumbia en el pizarrón. | |
+| 4 | Toño, el abusón, empuja a todos… y su sombra abraza un osito. | |
+| 5 | Doña Pepa te sonríe en la tienda… y su sombra te saca la lengua. | |
+| 6 | El perro del alcalde es chiquito y temblón, pero su sombra es un león. | |
+| 7 | Todos tienen una sombra que los delata. Menos la vecina nueva. | misterio |
+| 8 | Doña Clara camina siempre con paraguas, hasta de noche. | |
+| 9 | Y en su casa nunca se prende una luz. | |
+| 10 | Los niños decían que era bruja. Yo dije algo peor: que su sombra era un monstruo. | misterio_suspenso |
+| 11 | Y todo el pueblo me creyó. | |
+| 12 | En la feria del domingo, el viento le arrancó el paraguas. | tensión |
+| 13 | Todos voltearon a ver su sombra. | silencio |
+| 14 | Era una sombra pequeñita, abrazada a sus rodillas, temblando. | triste |
+| 15 | Doña Clara no era bruja. Le daba miedo lo que pensaran de ella. | |
+| 16 | Pero nadie estaba viendo su sombra. Estaban viendo la mía. | |
+| 17 | Mi sombra la señalaba con el dedo… y se reía de ella. | |
+| 18 | Era lo que yo pensaba de verdad. Y no me había dado cuenta. | piano_triste_lluvia |
+| 19 | Esa noche toqué su puerta con su paraguas en la mano. | cálido |
+| 20 | Le pedí perdón. | |
+| 21 | Ella sonrió… y su sombra, por primera vez, se puso de pie. | |
+| 22 | Ahora camina sin paraguas, y su sombra le da de comer a las palomas. | |
+| 23 | Desde ese día, antes de pensar algo de alguien, miro mi sombra. | |
+| 24 | Hoy me guiñó un ojo. | — (corte seco) |
 
-- Gancho en el segundo 0: Sticky se para y su sombra se queda sentada en la silla; texto "TU SOMBRA SE QUEDA".
-- Pregunta-juego (solo copy y fijado): "¿Qué haría la tuya?". Sin cameos, sin CTA hablado.
+- Gancho en el segundo 0: el profe gritando de frente y su sombra bailando detrás, texto "TU SOMBRA TE DELATA".
+- Pregunta-juego (copy y fijado): "¿Y la tuya?". Sin cameos, sin CTA hablado. Moraleja: no juzgar.
 
 ## Producción (motor de cine, pendiente)
-- Pieza nueva: sombra-personaje (silueta negra plana de un muñeco, ojos amarillos) que se despega del piso y de la pared,
-  sentada en sillas y pupitres; pandilla de ~20 sombras con ojos (`InstancedMesh` o clones).
-- Lugares: salón (pupitres), peluquería, comedor, plaza con estatua del alcalde, ayuntamiento, campanario de noche.
+- Pieza nueva: sombra-personaje (silueta negra plana pegada al piso o a la pared que se mueve distinto a su dueño:
+  baila, abraza un osito, saca la lengua, león, se encoge, señala y se ríe, guiña un ojo).
+- Lugares: salón con pizarrón, tienda, plaza, feria con puestos y viento, casa oscura de Doña Clara, paraguas.

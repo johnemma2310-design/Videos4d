@@ -11,6 +11,8 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
   `docs/guiones/capitulo20.md`. Historia, personajes y título propios.
 - Sombras saturadas esta semana; disparador nuevo: "si te levantas de golpe, tu sombra se queda sentada". Pendiente: aprobación
   del guion. El Almanaquero pasa al Cap. 21.
+- El dueño rechazó la v1: quiere "tu sombra hace lo que piensas o lo que en verdad eres". v2 con la fórmula del viral de 917K
+  (galería de contrastes → "menos la vecina nueva" → el viento le quita el paraguas → la sombra que delata es la de Sticky).
 
 ## 2026-12-16: Capítulo 19 terminado: En este pueblo, tu bufanda se teje con tus recuerdos
 - El dueño pidió un video "tal cual" uno de @en.este.pueblo (superpoder con la primera palabra); no se copió: misma fórmula
