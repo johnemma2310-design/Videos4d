@@ -721,3 +721,8 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 ### 2026-12-15 — Ficha del CEO del Cap. 18
 - Al ir a pegar la ficha del Cap. 18, ya estaba en el doc del CEO como **sección 42** (otra sesión la pegó; 40 = Episodio Largo #13, 41 = Short #10). No se duplicó. `docs/guiones/capitulo18.md` lo anota.
 - Pendiente: Cap. 19 "El Almanaquero" sigue esperando aprobación.
+
+### 2026-12-16 — Borrador del Cap. 19 (la bufanda de recuerdos)
+- El dueño pidió un video "tal cual" uno de @en.este.pueblo (la primera palabra = superpoder). No se copia: se tomó la fórmula (regla, ejemplos rápidos, niño juzgado mal, emergencia, sacrificio secreto) con historia propia.
+- Búsqueda en YouTube: descartadas la sombra (ya existe un Short con ese título exacto) y los colores (saturado). Elegida "tu bufanda se teje con tus recuerdos". Guion en `docs/guiones/capitulo19.md`.
+- Pendiente: aprobación del guion; El Almanaquero pasa a Cap. 20.
