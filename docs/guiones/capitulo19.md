@@ -1,6 +1,6 @@
 # Capítulo 19: EN ESTE PUEBLO, TU BUFANDA SE TEJE CON TUS RECUERDOS!!! (emotivo)
 
-**Estado: BORRADOR (2026-12-16), esperando aprobación del dueño.** El Almanaquero pasa a ser el Cap. 20.
+**Estado: TERMINADO (2026-12-16), guion aprobado por el dueño.** Escenas en `roblox-shorts/scenes/cap19.js`, piezas en `roblox-shorts/cine/tejido.js`. El Almanaquero pasa a ser el Cap. 20.
 
 ## De dónde sale
 El dueño subió un Short de otro canal (@en.este.pueblo, 80 s: "la primera palabra que dices se vuelve tu superpoder")
@@ -57,3 +57,33 @@ Sin monstruo: prueba de un género nuevo para el canal (emotivo), ~90 s.
 - Nico: niño de pelo `.glb`, suéter delgado, sin bufanda; la abuela con suéter y la bufanda larguísima de muchos colores.
 - Música: `comico` en los ejemplos, `misterio` con Nico, `triste` en el flashback de la abuela, `calido` al final y
   silencio antes de la última línea.
+
+## Ficha para el doc del CEO
+
+> Borrador: **no está pegada todavía** en el doc del CEO (pedir permiso antes de pegarla; el número 43 se confirma al pegarla).
+
+43. Canal 3D (Sticky 3D) — Capítulo 19: En este pueblo, tu bufanda se teje con tus recuerdos
+Estado: TERMINADO y listo para subir (16 dic 2026). Primer capítulo emotivo sin monstruo, con la fórmula de "En este pueblo": regla dicha en el segundo 0, ejemplos absurdos (la bufanda de tres cuadras que el cartero usa de tendedero, el alcalde con su portavasos), el niño "vacío", sospecha, rescate en la nevada y giro: Nico deshizo su bufanda para que su abuela lo recordara. Cierre en corte seco: la primera vuelta de Nico trae la cara de Sticky.
+YouTube Shorts
+Título Ganador
+EN ESTE PUEBLO, TU BUFANDA SE TEJE CON TUS RECUERDOS!!! 🧣 | Sticky 3D Cap. 19
+Títulos Alternativos (Test de Gancho)
+El niño nuevo no tenía bufanda… porque regaló todos sus recuerdos 🧣😢 | Sticky 3D Cap. 19
+Le dimos el apodo de "el vacío"… y era el niño que más quería a su abuela 🧣 | Sticky 3D Cap. 19
+Descripción
+En este pueblo cada día feliz le agrega una vuelta a tu bufanda 🧣 Nico llegó sin ni un hilo… y nadie sabía por qué. ¿De qué color sería la tuya?
+
+#Roblox #HistoriasAnimadas #Sticky3D #Shorts
+Tags de YouTube (Copiar y Pegar)
+tu bufanda se teje con tus recuerdos, en este pueblo roblox, historias animadas de roblox, historias de roblox que hacen llorar, historia de abuela y nieto, roblox historia emotiva, sticky 3d, capitulo 19
+Primer Comentario Fijado (Para Disparar Debate — YouTube / Facebook / TikTok)
+Comentario Fijado Sugerido: ¿De qué color sería tu bufanda? 🧣 (Etiqueta a quien saldría en tu primera vuelta)
+
+Redes Sociales (Soy Sticky — Capítulo 19: Tu bufanda se teje con tus recuerdos)
+TikTok
+Copy: En este pueblo tu bufanda se teje con tus recuerdos 🧣 Nico llegó sin ni un hilo… ¿De qué color sería la tuya? Etiqueta a quien saldría en tu primera vuelta 💙
+Hashtags: #roblox #HistoriasAnimadas #sticky3d #historiasquehacenllorar #robloxespanol
+Facebook Reels
+Copy: En este pueblo tu bufanda se teje con tus recuerdos 🧣 Nico llegó sin ni un hilo… ¿De qué color sería la tuya? Etiqueta a quien saldría en tu primera vuelta 💙 #roblox #HistoriasAnimadas #sticky3d
+
+> Sin cameos (orden del dueño). Pregunta-juego de 2 palabras: "¿Tu color?".

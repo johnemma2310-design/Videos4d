@@ -5,6 +5,16 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 
 ---
 
+## 2026-12-16: Capítulo 19 terminado: En este pueblo, tu bufanda se teje con tus recuerdos
+- El dueño pidió un video "tal cual" uno de @en.este.pueblo (superpoder con la primera palabra); no se copió: misma fórmula
+  con historia nuestra. Sombra y color descartados (ya existen en YouTube); la bufanda de recuerdos no apareció.
+- Motor de cine: `roblox-shorts-personajes/hacer_cap19.py` (27 líneas, voces Jorge y abuela Dalia, `genre: heartfelt`,
+  música por actos de cómico a cálido y corte seco) + `roblox-shorts/scenes/cap19.js` + piezas nuevas `cine/tejido.js`
+  (bufanda `tira()`, `muestra()` que se teje punto por punto con dibujos, `escuela()`, `banca()`, `agujas()`, `taza()`).
+- QA PASS: 86 s, -14.2 LUFS, true peak -1.4 dBTP. Copiado a `Videos para subir\Capitulo 19 - Tu bufanda se teje con tus recuerdos\`.
+- Lecciones en `docs/GUIA_DIRECCION.md` §5 (cámara calculada desde la pieza con `cerca()`, canvas de alto fijo, cargar en brazos).
+- Ficha del CEO en `docs/guiones/capitulo19.md`, **sin pegar** (pedir permiso). Siguiente: Cap. 20 El Almanaquero, pendiente de aprobación.
+
 ## 2026-12-15: Capítulo 18 terminado: Nunca le digas en qué piso vives
 - El dueño eligió El Ascensorista (propuesta 2 del brief de viralidad). Motor de cine: `hacer_cap18.py` + `scenes/cap18.js`
   + piezas nuevas `cine/ascensorista.js` (monstruo con cara de indicador de pisos y brazos de reja) y `cine/edificio.js`

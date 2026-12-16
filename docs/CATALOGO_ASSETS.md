@@ -24,6 +24,7 @@ Los datos completos (looks, poses) están en `assets/biblioteca/biblioteca.json`
 | `relojero.js` | (Capítulo 10): EL RELOJERO, la criatura que pregunta la hora. Monstruo original nuestro. |
 | `resfriado.js` | (Capítulo 11): EL RESFRIADO, el gigante que estornuda y al que nunca se le dice "salud". Monstruo original nuestro. |
 | `tapon.js` | (Capítulo 16): EL TAPÓN, el gigante de basura que sale del lago a devolverte lo que tiraste. Monstruo original nuestro. |
+| `tejido.js` | bufandas tejidas (Cap. 19, "tu bufanda se teje con tus recuerdos"). |
 | `tragon.js` | (Capítulo 13): EL TRAGÓN, el gigante que huele la comida tirada y se traga casas enteras. Monstruo original nuestro. |
 | `utileria.js` | utilería de cine: cajita() de música (Cap. 15); muneca() = la muñeca de Sticky con reloj digital; nieve(); rafaga() de estornudo; neblina(); pan, moneda, copa, sombrero, techo y bufanda sueltos. |
 

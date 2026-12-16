@@ -159,6 +159,14 @@ Reglas de CLAUDE.md: Sticky calvo, precisión 1:1, cero onomatopeyas en la voz, 
 - La regla dicha antes del segundo 2: la velocidad por línea pisa la global; quita comas y usa 1.4x solo en esa línea.
 - Edificio alto en `calle()`: cámara a ~25 de la fachada, baja (y ≈ 3.6) y `mira` a media altura (y ≈ 13), fov 66; si miras
   más arriba, la persona en la banqueta sale del cuadro.
+- **Lecciones del Cap. 19 (La bufanda de recuerdos):** primeros planos de un objeto que cuelga del cuello: calcula la
+  cámara desde el objeto (`cerca(S, c, d, fov, baja)` en `scenes/cap19.js`), nunca con números a mano; a menos de 2.2 la
+  cámara se mete en la cabeza. Con personajes chicos (bebé, escala 0.42) escala también la pieza (`muestraEn(..., e)`).
+- Una textura de canvas que cambia de alto se queda con basura vieja: canvas de alto fijo y `repeat/offset` para mostrar
+  solo las filas tejidas.
+- Personaje cargado en brazos: acostado con 'YXZ' y la cámara en 3/4 de frente; de lado se ve de punta y desaparece.
+- En un plano a dos (quien pregunta y quien responde), pon a quien pregunta a un lado del cuadro, nunca entre la cámara y
+  quien escucha: su espalda tapa todo.
 
 ## Referencia de estilo (solo estilo, nunca copiar)
 Canales de historias en mundo de bloques (p. ej. GELO): personajes siempre haciendo algo, la cámara los sigue al caminar,

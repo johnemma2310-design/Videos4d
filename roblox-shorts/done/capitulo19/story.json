@@ -1,0 +1,212 @@
+{
+ "title": "EN ESTE PUEBLO, TU BUFANDA SE TEJE CON TUS RECUERDOS!!!",
+ "kind": "own",
+ "format": "vertical",
+ "fps": 30,
+ "language": "es",
+ "genre": "heartfelt",
+ "dark": false,
+ "cine": true,
+ "voice": {
+  "provider": "free",
+  "id": "es-MX-JorgeNeural"
+ },
+ "music": "audio/local/musica/cap19_mezcla.mp3",
+ "sound": {
+  "music": -24
+ },
+ "beats": [
+  {
+   "line": "En este pueblo, tu bufanda se teje sola con tus recuerdos.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap19",
+   "speed": 1.35
+  },
+  {
+   "line": "Cada día feliz le agrega una vuelta.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "La abuela Chela arrastra la suya tres cuadras, y el cartero la usa de tendedero.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "El alcalde olvida todo. La suya es un cuadrito; la usa de portavasos.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "El bebé de los Ruiz cumplió un año, y le salió una vuelta rosa con forma de pastel.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "La mía es azul. Cada vuelta es un buen día.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Y en invierno llegó Nico.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "No traía bufanda. Ni un hilo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "En el recreo temblaba de frío, y nadie se le acercaba.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Le decíamos el vacío. Un niño sin un solo recuerdo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Una noche lo vi por su ventana, con dos agujas, tejiendo hilos de colores.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Esos hilos no son suyos, dije. Y todos escondimos nuestras bufandas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "El jueves cayó una nevada. Nico se desmayó en el patio.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Yo siempre había guardado mis recuerdos para mí.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Ese día me quité la mitad de mi bufanda y se la enrollé.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Lo cargué hasta el Centro de Salud.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Afuera esperaba su abuela, con la bufanda más larga que he visto.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Le pregunté dónde estaba la de Nico.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "La traigo puesta.",
+   "voice": "es-MX-DaliaNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap19",
+   "pitch": "-12%",
+   "speed": 0.85
+  },
+  {
+   "line": "Hace un año, ella empezó a olvidarlo todo. Su bufanda se deshacía, vuelta por vuelta.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Una noche ya no supo quién era su nieto.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Nico deshizo su bufanda entera... y la tejió en la de ella.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "En la mañana, su abuela dijo su nombre.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Y a Nico no le quedó ni un recuerdo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "El vacío no era él. Era el hueco que dejó su bufanda.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Y esta mañana, la mitad que le di tejió su primera vuelta.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.9,
+   "style": "town",
+   "scene": "cap19"
+  },
+  {
+   "line": "Era azul... y salía yo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap19"
+  }
+ ]
+}
