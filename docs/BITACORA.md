@@ -753,3 +753,10 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 - El dueño pidió un video "tal cual" uno de @en.este.pueblo (la primera palabra = superpoder). No se copia: se tomó la fórmula (regla, ejemplos rápidos, niño juzgado mal, emergencia, sacrificio secreto) con historia propia.
 - Búsqueda en YouTube: descartadas la sombra (ya existe un Short con ese título exacto) y los colores (saturado). Elegida "tu bufanda se teje con tus recuerdos". Guion en `docs/guiones/capitulo19.md`.
 - Pendiente: aprobación del guion; El Almanaquero pasa a Cap. 20.
+
+### 2026-12-18 — Cap. 21 en la nube (si te chistan te duermes)
+- Sesión en la nube (Claude Code): se reconstruyó `roblox-shorts/` desde la plantilla y se hizo el Cap. 21 de punta a punta.
+- Referencias: Hush (@hush.shorts) + tendencia "todos… menos yo" + GELO + gancho del Relojero. Solo fórmula, historia propia.
+- Sonidos nuevos (propios): `assets/sfx/chist.wav` (voz neural recortada) y `assets/sfx/trompeta_desafinada.wav` (numpy).
+  Se evitaron los sonidos 🟡 de memes del Drive.
+- Guion y ficha en `docs/guiones/capitulo21.md`.

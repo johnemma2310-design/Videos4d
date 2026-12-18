@@ -82,6 +82,8 @@ Licencia de Pixabay: gratis, también para videos monetizados, **sin obligación
 | ronquido.wav | ronquido, dormir | `tools/make_sfx.py` | propia, libre |
 | sorpresa.wav | "stinger" de sorpresa ascendente | `tools/make_sfx.py` | propia, libre |
 | tictac.wav | reloj, tiempo corriendo | `tools/make_sfx.py` | propia, libre |
+| chist.wav | alguien chista / manda a callar ("shhh"), silencio, biblioteca | voz neural es-MX-DaliaNeural (edge-tts) recortada, Cap. 21 | propia, libre |
+| trompeta_desafinada.wav | trompeta desafinada (1.7 s), ruido horrible, vecino molesto | generado con código (numpy), Cap. 21 | propia, libre |
 | tiza.wav | tiza en pizarrón | `tools/make_sfx.py` | propia, libre |
 | transicion.wav | whoosh corto para cortes de escena | `tools/make_sfx.py` | propia, libre |
 | triste.wav | trombón triste "wah wah waaah" | `tools/make_sfx.py` | propia, libre |

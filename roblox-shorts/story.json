@@ -1,270 +1,190 @@
 {
- "title": "SI TIRAS COMIDA, EL TRAGÓN SE COME TU CASA!!!",
+ "title": "EN ESTE PUEBLO, SI TE CHISTAN TE DUERMES… MENOS YO!!!",
  "kind": "own",
  "format": "vertical",
  "fps": 30,
  "language": "es",
- "genre": "horror",
- "dark": true,
+ "genre": "heartfelt",
+ "dark": false,
  "cine": true,
  "voice": {
   "provider": "free",
   "id": "es-MX-JorgeNeural"
  },
- "music": "audio/local/musica/cap13_mezcla.mp3",
+ "music": "audio/local/musica/cap21_mezcla.mp3",
  "sound": {
   "music": -24
  },
  "beats": [
   {
-   "line": "En este pueblo, si tiras comida... algo se come tu casa.",
+   "line": "En este pueblo, si alguien te chista, te quedas dormido al instante.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap21",
+   "speed": 1.35
+  },
+  {
+   "line": "El cartero se durmió encima de su bicicleta.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.35,
    "style": "town",
-   "scene": "cap13"
+   "scene": "cap21"
   },
   {
-   "line": "Es más grande que la torre del reloj.",
+   "line": "El panadero, con la cara en la masa.",
    "voice": "es-MX-JorgeNeural",
-   "pause": 0.25,
+   "pause": 0.35,
    "style": "town",
-   "scene": "cap13"
+   "scene": "cap21"
   },
   {
-   "line": "Le dicen El Tragón.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.45,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Tiene la panza transparente, y adentro se ve todo lo que se ha tragado: bicicletas, sofás, buzones...",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.3,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Huele las sobras desde el otro lado del cerro.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.3,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Y cuando llega, abre la boca desde la barbilla hasta la panza.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.6,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Por eso aquí nadie deja nada. Los platos se lamen. Los perros están gorditos.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.25,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Y la abuela Chela te sirve tres veces y te vigila hasta la última migaja.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.3,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "En la fonda, la cocinera grita:",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.1,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "¡Plato limpio, casa segura!",
-   "voice": "es-MX-DaliaNeural",
-   "pause": 0.45,
-   "style": "town",
-   "scene": "cap13",
-   "speed": 1.05
-  },
-  {
-   "line": "Pero mi vecino Tito odia el brócoli.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.3,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Esa noche lo vi por la ventana: tiró su brócoli a la basura.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.8,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "A medianoche, el piso empezó a temblar.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Una sombra tapó la luna.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Y la casa de Tito... se levantó del suelo.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.3,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Se la tragó entera. Con el techo, la chimenea y el buzón.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Tito y sus papás salieron rodando por la calle, en pijama. Llenos de baba, pero bien.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.6,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Esa semana desaparecieron tres casas más. Y nadie había tirado nada.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "¡Yo solo tiré un brócoli!",
-   "voice": "es-CO-SalomeNeural",
-   "pause": 0.6,
-   "style": "town",
-   "scene": "cap13",
-   "pitch": "+12%",
-   "speed": 1.0
-  },
-  {
-   "line": "Así que esa noche hice lo prohibido.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.3,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Fui a la plaza y tiré mi sándwich a la basura. Completo.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.9,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "El suelo tembló. Y la boca bajó hasta mí.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Me tragó.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.8,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Adentro todo era tibio y verde... y ahí estaban las casas, enteras, con la luz prendida.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Pero no había comida. Ni una migaja.",
+   "line": "Y el alcalde se duerme en cada discurso, porque su esposa lo chista desde la primera fila.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.5,
    "style": "town",
-   "scene": "cap13"
+   "scene": "cap21"
   },
   {
-   "line": "No se comía las casas. Las guardaba. Seguía el olor de la comida tirada... y nunca encontraba nada.",
+   "line": "Pero a quien todos le temen es a Doña Ofelia, la bibliotecaria.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.4,
    "style": "town",
-   "scene": "cap13"
+   "scene": "cap21"
   },
   {
-   "line": "Tenía hambre desde hacía cien años.",
+   "line": "Nunca habla. Solo se pone un dedo en los labios, y chista.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap21"
+  },
+  {
+   "line": "Ha dormido a todo el pueblo. Menos a mí.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.6,
    "style": "town",
-   "scene": "cap13"
+   "scene": "cap21"
   },
   {
-   "line": "Y por la panza vi quién tiraba comida cada noche: Don Pancracio, el del restaurante, vaciando sus ollas en el río.",
+   "line": "Un día me chistó en plena clase. Todos cayeron dormidos, y yo seguí despierto.",
    "voice": "es-MX-JorgeNeural",
-   "pause": 0.6,
+   "pause": 0.5,
    "style": "town",
-   "scene": "cap13"
+   "scene": "cap21"
   },
   {
-   "line": "Al día siguiente, el pueblo armó una mesa larguísima en la plaza.",
+   "line": "Nadie sabía por qué. Ni yo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap21"
+  },
+  {
+   "line": "Hasta que Mía, la chica nueva, me quitó un audífono.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.3,
    "style": "town",
-   "scene": "cap13"
+   "scene": "cap21"
   },
   {
-   "line": "Don Pancracio cocinó todas sus sobras... y El Tragón comió por primera vez.",
-   "voice": "es-MX-JorgeNeural",
+   "line": "¿Cómo la vas a oír, si traes audífonos todo el día?",
+   "voice": "es-MX-DaliaNeural",
    "pause": 0.4,
    "style": "town",
-   "scene": "cap13"
+   "scene": "cap21",
+   "speed": 1.25
   },
   {
-   "line": "Escupió las casas, una por una. Un poco babosas, pero enteras.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap13"
-  },
-  {
-   "line": "Ahora cenamos todos con él. Y Tito ya come brócoli.",
+   "line": "Tenía razón. Nunca me los quitaba. Ni para dormir.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.6,
    "style": "town",
-   "scene": "cap13"
+   "scene": "cap21"
   },
   {
-   "line": "Pero anoche, El Tragón olió algo. Algo que alguien dejó en el plato.",
+   "line": "Esa noche, Mía me llevó a la biblioteca.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.4,
    "style": "town",
-   "scene": "cap13"
+   "scene": "cap21"
   },
   {
-   "line": "Y se asomó... hacia aquí.",
+   "line": "Doña Ofelia estaba adentro, meciendo una cuna.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap21"
+  },
+  {
+   "line": "Era la abuela de Mía. Y en la cuna estaba su hermanito.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap21"
+  },
+  {
+   "line": "Llevaba semanas sin dormir, porque cada noche lo despertaba un ruido horrible.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap21"
+  },
+  {
+   "line": "Mía me enseñó un video en su celular.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap21"
+  },
+  {
+   "line": "Una trompeta desafinada, a medianoche, en mi ventana.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap21"
+  },
+  {
+   "line": "Era yo. Tocando con los audífonos puestos, sin escucharme.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap21"
+  },
+  {
+   "line": "Doña Ofelia no le chistaba al pueblo. Me chistaba a mí.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap21"
+  },
+  {
+   "line": "Y yo era el único que no la escuchaba.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap21"
+  },
+  {
+   "line": "Esa noche guardé la trompeta, y me quité los audífonos.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap21"
+  },
+  {
+   "line": "Doña Ofelia me miró, y se puso un dedo en los labios.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.9,
    "style": "town",
-   "scene": "cap13"
+   "scene": "cap21"
   },
   {
-   "line": "¿Vas a terminar eso?",
-   "voice": "es-ES-AlvaroNeural",
-   "pause": 0.25,
+   "line": "Dormí como nunca.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
    "style": "town",
-   "scene": "cap13",
-   "pitch": "-40%",
-   "speed": 0.72
+   "scene": "cap21"
   }
  ]
 }
