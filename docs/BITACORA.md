@@ -760,3 +760,9 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 - Sonidos nuevos (propios): `assets/sfx/chist.wav` (voz neural recortada) y `assets/sfx/trompeta_desafinada.wav` (numpy).
   Se evitaron los sonidos 🟡 de memes del Drive.
 - Guion y ficha en `docs/guiones/capitulo21.md`.
+
+### 2026-12-21 — Cap. 22 en la nube (si te ríes flotas)
+- Pedido del dueño: 3 videos nuevos al día (largo 2D, Short 2D y Short 3D), distintos entre sí, con más calidad visual.
+- Cap. 22 hecho sobre la base del Cap. 21 (mismo pueblo, Mía y Doña Ofelia), con utilería nueva en la escena: globos,
+  cuerda del panadero, escalera de bomberos, pastel y crema, huellas en el techo y Sticky de niño para el recuerdo.
+- Guion y ficha en `docs/guiones/capitulo22.md`.

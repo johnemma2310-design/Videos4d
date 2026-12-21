@@ -1,5 +1,5 @@
 {
- "title": "EN ESTE PUEBLO, SI TE CHISTAN TE DUERMES… MENOS YO!!!",
+ "title": "EN ESTE PUEBLO, SI TE RÍES FLOTAS… MENOS YO!!!",
  "kind": "own",
  "format": "vertical",
  "fps": 30,
@@ -11,180 +11,189 @@
   "provider": "free",
   "id": "es-MX-JorgeNeural"
  },
- "music": "audio/local/musica/cap21_mezcla.mp3",
+ "music": "audio/local/musica/cap22_mezcla.mp3",
  "sound": {
   "music": -24
  },
  "beats": [
   {
-   "line": "En este pueblo, si alguien te chista, te quedas dormido al instante.",
+   "line": "En este pueblo, si te ríes, empiezas a flotar.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.3,
    "style": "town",
-   "scene": "cap21",
+   "scene": "cap22",
    "speed": 1.35
   },
   {
-   "line": "El cartero se durmió encima de su bicicleta.",
+   "line": "El panadero trabaja amarrado al mostrador.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.35,
    "style": "town",
-   "scene": "cap21"
+   "scene": "cap22"
   },
   {
-   "line": "El panadero, con la cara en la masa.",
+   "line": "En los cumpleaños, los niños se van volando como globos.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.35,
    "style": "town",
-   "scene": "cap21"
+   "scene": "cap22"
   },
   {
-   "line": "Y el alcalde se duerme en cada discurso, porque su esposa lo chista desde la primera fila.",
+   "line": "Y el alcalde prohibió los chistes después de las ocho, porque la gente amanecía en los techos.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.5,
    "style": "town",
-   "scene": "cap21"
+   "scene": "cap22"
   },
   {
-   "line": "Pero a quien todos le temen es a Doña Ofelia, la bibliotecaria.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Nunca habla. Solo se pone un dedo en los labios, y chista.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Ha dormido a todo el pueblo. Menos a mí.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.6,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Un día me chistó en plena clase. Todos cayeron dormidos, y yo seguí despierto.",
+   "line": "Todo el pueblo ha flotado alguna vez. Menos yo.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.5,
    "style": "town",
-   "scene": "cap21"
+   "scene": "cap22"
   },
   {
-   "line": "Nadie sabía por qué. Ni yo.",
+   "line": "Nunca me han visto reír. Ni una vez.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.5,
    "style": "town",
-   "scene": "cap21"
+   "scene": "cap22"
   },
   {
-   "line": "Hasta que Mía, la chica nueva, me quitó un audífono.",
+   "line": "Hasta que llegó Mía, la chica nueva, y se propuso hacerme reír.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.3,
    "style": "town",
-   "scene": "cap21"
+   "scene": "cap22"
   },
   {
-   "line": "¿Cómo la vas a oír, si traes audífonos todo el día?",
+   "line": "¿Qué hace una vaca en un terremoto? ¡Leche batida!",
    "voice": "es-MX-DaliaNeural",
    "pause": 0.4,
    "style": "town",
-   "scene": "cap21",
+   "scene": "cap22",
    "speed": 1.25
   },
   {
-   "line": "Tenía razón. Nunca me los quitaba. Ni para dormir.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.6,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Esa noche, Mía me llevó a la biblioteca.",
+   "line": "Media plaza salió volando. Yo, ni una sonrisa.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.4,
    "style": "town",
-   "scene": "cap21"
+   "scene": "cap22"
   },
   {
-   "line": "Doña Ofelia estaba adentro, meciendo una cuna.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Era la abuela de Mía. Y en la cuna estaba su hermanito.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Llevaba semanas sin dormir, porque cada noche lo despertaba un ruido horrible.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Mía me enseñó un video en su celular.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Una trompeta desafinada, a medianoche, en mi ventana.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.8,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Era yo. Tocando con los audífonos puestos, sin escucharme.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.6,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Doña Ofelia no le chistaba al pueblo. Me chistaba a mí.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Y yo era el único que no la escuchaba.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.8,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Esa noche guardé la trompeta, y me quité los audífonos.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Doña Ofelia me miró, y se puso un dedo en los labios.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.9,
-   "style": "town",
-   "scene": "cap21"
-  },
-  {
-   "line": "Dormí como nunca.",
+   "line": "Probó con cosquillas. Con caras raras. Con un pastel en la cara.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.3,
    "style": "town",
-   "scene": "cap21"
+   "scene": "cap22"
+  },
+  {
+   "line": "Nada.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "Esa noche, Mía se coló por mi ventana.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "Y vio el techo de mi cuarto.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "Estaba lleno de huellas. Mis huellas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "¿Tú caminas en el techo?",
+   "voice": "es-MX-DaliaNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap22",
+   "speed": 1.25
+  },
+  {
+   "line": "Sí me río. Todas las noches. Solo, donde nadie me ve.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "Cuando tenía cinco años, me reí tanto en la plaza que me fui volando.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "Tuvieron que bajarme los bomberos. Y todo el pueblo se rió de mí.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.6,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "Desde ese día, solo me río a escondidas.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.7,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "Al día siguiente, Mía me llevó a la plaza y me dio la mano.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "Si te vas volando, me voy contigo.",
+   "voice": "es-MX-DaliaNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap22",
+   "speed": 1.25
+  },
+  {
+   "line": "Y me contó el peor chiste del mundo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "Me reí. Y esta vez no estaba solo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "Esa tarde, todo el pueblo flotó con nosotros.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.8,
+   "style": "town",
+   "scene": "cap22"
+  },
+  {
+   "line": "Menos el alcalde. Él nunca entiende los chistes.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.3,
+   "style": "town",
+   "scene": "cap22"
   }
  ]
 }
