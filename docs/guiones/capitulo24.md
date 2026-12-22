@@ -1,6 +1,6 @@
 # Capítulo 24: DIJIMOS QUE EL ABUELO DEL FARO ESTABA LOCO… HASTA QUE APAGÓ LA LUZ
 
-**Estado: EN PRODUCCIÓN (2026-12-22), motor de cine (`roblox-shorts/scenes/cap24.js`, `roblox-shorts-personajes/hacer_cap24.py`).**
+**Estado: TERMINADO (2026-12-22), 83,3 s, QA PASS (−14,4 LUFS), motor de cine (`roblox-shorts/scenes/cap24.js`, `roblox-shorts-personajes/hacer_cap24.py`).**
 Voces: narrador es-MX-JorgeNeural, Toño es-MX-DaliaNeural, abuelo Tomás es-CO-GonzaloNeural.
 
 ## Pedido del dueño (2026-12-22)

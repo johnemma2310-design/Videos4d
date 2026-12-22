@@ -1,199 +1,199 @@
 {
- "title": "EN ESTE PUEBLO, SI TE RÍES FLOTAS… MENOS YO!!!",
+ "title": "DIJIMOS QUE EL ABUELO DEL FARO ESTABA LOCO… HASTA QUE APAGÓ LA LUZ",
  "kind": "own",
  "format": "vertical",
  "fps": 30,
  "language": "es",
  "genre": "heartfelt",
- "dark": false,
+ "dark": true,
  "cine": true,
  "voice": {
   "provider": "free",
   "id": "es-MX-JorgeNeural"
  },
- "music": "audio/local/musica/cap22_mezcla.mp3",
+ "music": "audio/local/musica/cap24_mezcla.mp3",
  "sound": {
   "music": -24
  },
  "beats": [
   {
-   "line": "En este pueblo, si te ríes, empiezas a flotar.",
+   "line": "Dijimos que el abuelo del faro estaba loco… hasta que apagó la luz.",
    "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap24",
+   "speed": 1.3
+  },
+  {
+   "line": "En este pueblo hay un lago. Y en el lago, un faro.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "Hace treinta años que no pasa ni un barco.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "Pero el abuelo Tomás lo prende todas las noches. A las siete en punto.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "¡Loco del faro! ¡Aquí no hay barcos!",
+   "voice": "es-MX-DaliaNeural",
    "pause": 0.3,
    "style": "town",
-   "scene": "cap22",
+   "scene": "cap24",
    "speed": 1.35
   },
   {
-   "line": "El panadero trabaja amarrado al mostrador.",
+   "line": "Y yo me reía con ellos. Todos nos reíamos.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.35,
    "style": "town",
-   "scene": "cap22"
+   "scene": "cap24"
   },
   {
-   "line": "En los cumpleaños, los niños se van volando como globos.",
+   "line": "Él nunca contestaba. Solo subía las escaleras, despacio, y prendía la luz.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "Una tarde, Toño me apostó que no me atrevía a cruzar el lago en bote.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.35,
    "style": "town",
-   "scene": "cap22"
+   "scene": "cap24"
   },
   {
-   "line": "Y el alcalde prohibió los chistes después de las ocho, porque la gente amanecía en los techos.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Todo el pueblo ha flotado alguna vez. Menos yo.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Nunca me han visto reír. Ni una vez.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Hasta que llegó Mía, la chica nueva, y se propuso hacerme reír.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.3,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "¿Qué hace una vaca en un terremoto? ¡Leche batida!",
-   "voice": "es-MX-DaliaNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap22",
-   "speed": 1.25
-  },
-  {
-   "line": "Media plaza salió volando. Yo, ni una sonrisa.",
+   "line": "Obvio que dije que sí. Para eso son los amigos.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.4,
    "style": "town",
-   "scene": "cap22"
+   "scene": "cap24"
   },
   {
-   "line": "Probó con cosquillas. Con caras raras. Con un pastel en la cara.",
+   "line": "A mitad del lago, cayó la niebla.",
    "voice": "es-MX-JorgeNeural",
-   "pause": 0.3,
+   "pause": 0.35,
    "style": "town",
-   "scene": "cap22"
+   "scene": "cap24"
   },
   {
-   "line": "Nada.",
+   "line": "Tan espesa que no me veía ni las manos.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "No sabía para dónde quedaba la orilla.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.35,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "Y esa noche, por primera vez en treinta años, el faro no se prendió.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "¡Auxilio!",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap24",
+   "speed": 1.1
+  },
+  {
+   "line": "Nadie me oía. Remé en círculos. Tenía frío. Tenía miedo.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "Y de pronto, entre la niebla… una luz.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "Remé hacia ella hasta que el bote chocó con el muelle.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "Arriba, en el faro, estaba el abuelo Tomás. Temblando de fiebre.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "Me quedé dormido, muchacho. Perdóname.",
+   "voice": "es-CO-GonzaloNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap24",
+   "speed": 1.0
+  },
+  {
+   "line": "Esa noche supe por qué prendía la luz.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.4,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "Hace treinta años, su hijo salió a pescar con niebla. Y no encontró el camino de vuelta.",
+   "voice": "es-MX-JorgeNeural",
+   "pause": 0.5,
+   "style": "town",
+   "scene": "cap24"
+  },
+  {
+   "line": "Desde entonces la prende cada noche. Por si alguien más se pierde.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.6,
    "style": "town",
-   "scene": "cap22"
+   "scene": "cap24"
   },
   {
-   "line": "Esa noche, Mía se coló por mi ventana.",
+   "line": "Al día siguiente subí con él. Y prendimos la luz juntos.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.4,
    "style": "town",
-   "scene": "cap22"
+   "scene": "cap24"
   },
   {
-   "line": "Y vio el techo de mi cuarto.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Estaba lleno de huellas. Mis huellas.",
+   "line": "Ahora, cuando el abuelo está cansado, la prendo yo.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.6,
    "style": "town",
-   "scene": "cap22"
+   "scene": "cap24"
   },
   {
-   "line": "¿Tú caminas en el techo?",
-   "voice": "es-MX-DaliaNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap22",
-   "speed": 1.25
-  },
-  {
-   "line": "Sí me río. Todas las noches. Solo, donde nadie me ve.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Cuando tenía cinco años, me reí tanto en la plaza que me fui volando.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Tuvieron que bajarme los bomberos. Y todo el pueblo se rió de mí.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.6,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Desde ese día, solo me río a escondidas.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.7,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Al día siguiente, Mía me llevó a la plaza y me dio la mano.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Si te vas volando, me voy contigo.",
-   "voice": "es-MX-DaliaNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap22",
-   "speed": 1.25
-  },
-  {
-   "line": "Y me contó el peor chiste del mundo.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.5,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Me reí. Y esta vez no estaba solo.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.4,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Esa tarde, todo el pueblo flotó con nosotros.",
-   "voice": "es-MX-JorgeNeural",
-   "pause": 0.8,
-   "style": "town",
-   "scene": "cap22"
-  },
-  {
-   "line": "Menos el alcalde. Él nunca entiende los chistes.",
+   "line": "Y los niños del pueblo… ahora me dicen loco a mí.",
    "voice": "es-MX-JorgeNeural",
    "pause": 0.3,
    "style": "town",
-   "scene": "cap22"
+   "scene": "cap24"
   }
  ]
 }
