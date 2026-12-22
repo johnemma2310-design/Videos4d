@@ -766,3 +766,9 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 - Cap. 22 hecho sobre la base del Cap. 21 (mismo pueblo, Mía y Doña Ofelia), con utilería nueva en la escena: globos,
   cuerda del panadero, escalera de bomberos, pastel y crema, huellas en el techo y Sticky de niño para el recuerdo.
 - Guion y ficha en `docs/guiones/capitulo22.md`.
+
+### 2026-12-22 — Caps. 23 y 24 en la nube (3 palabras; el faro)
+- Encargo del dueño para martes 22 y miércoles 23 (títulos, ganchos y giros dados por él).
+- Cap. 23 sobre la calle del pueblo: letrero por puerta («HOY: N»), contador «PALABRAS: N» en el overlay, camión del pan hecho con cajas.
+- Cap. 24 en el lago: faro nuevo (galería, foco, haces giratorios), bote de remos, niebla con `neblina` y luz `bruma`/`noche`.
+- Guiones y fichas en `docs/guiones/capitulo23.md` y `capitulo24.md`.
