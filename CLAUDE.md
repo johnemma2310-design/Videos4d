@@ -332,3 +332,8 @@ Los 3 proyectos de videos de este PC (stick3DD, STICK 3D y animacion Stick) comp
   `powershell -ExecutionPolicy Bypass -File C:\Users\cit\Audio-Compartido\sincronizar_audio.ps1`. El script lo copia a los otros proyectos sin sobrescribir nada.
   Luego describe en `C:\Users\cit\Audio-Compartido\CATALOGO.md` para qué sirve, de dónde salió y su licencia, vuelve a ejecutar el script y haz commit y push de la carpeta de audio.
 - **Dónde buscar audio nuevo:** genéralo con código (`tools/make_sfx.py` y `tools/make_music.py` de stick3DD), o usa YouTube Audio Library, Pixabay o Freesound (solo CC0). Incompetech es CC-BY y hay que dar crédito. **Nunca** uses música comercial ni sonidos "trending" de TikTok.
+
+## Auditor de fin de video (obligatorio, pedido de John 22 dic 2026)
+Cada capítulo terminado pasa por el auditor del repo 2D antes de entregarse:
+`python3 /home/user/animacion-stick/tools/auditor.py --3d roblox-shorts --video <mp4>` (escribe `roblox-shorts/out/auditoria.md`).
+Con algún ❌ no se entrega. Revisa gancho (la primera frase cumple la promesa del título y la segunda abre una pregunta), algo nuevo cada 8 s, preguntas abiertas, que el final no se anuncie y cierre con gancho, que no haya frases genéricas de IA, y la parte técnica (1080x1920, 60–100 s, -14 LUFS, sin negros ni silencios). Al entregar, decir la nota y lo corregido.
