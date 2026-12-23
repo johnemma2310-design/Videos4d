@@ -336,4 +336,5 @@ Los 3 proyectos de videos de este PC (stick3DD, STICK 3D y animacion Stick) comp
 ## Auditor de fin de video (obligatorio, pedido de John 22 dic 2026)
 Cada capítulo terminado pasa por el auditor del repo 2D antes de entregarse:
 `python3 /home/user/animacion-stick/tools/auditor.py --3d roblox-shorts --video <mp4>` (escribe `roblox-shorts/out/auditoria.md`).
+**El guion va primero** (pedido de John, 23 dic 2026): después de generar la voz y antes de `render.mjs video`, `python3 /home/user/animacion-stick/tools/auditor.py --3d roblox-shorts --guion` y corregir el guion hasta 0 ❌ y 0 ⚠️ (el corte seco emocional del final se acepta si deja algo pendiente).
 Con algún ❌ no se entrega. Revisa gancho (la primera frase cumple la promesa del título y la segunda abre una pregunta), algo nuevo cada 8 s, preguntas abiertas, que el final no se anuncie y cierre con gancho, que no haya frases genéricas de IA, y la parte técnica (1080x1920, 60–100 s, -14 LUFS, sin negros ni silencios). Al entregar, decir la nota y lo corregido.

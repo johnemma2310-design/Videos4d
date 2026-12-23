@@ -772,3 +772,10 @@ Historial compartido entre dispositivos y sesiones de Claude. **Agrega una entra
 - Cap. 23 sobre la calle del pueblo: letrero por puerta («HOY: N»), contador «PALABRAS: N» en el overlay, camión del pan hecho con cajas.
 - Cap. 24 en el lago: faro nuevo (galería, foco, haces giratorios), bote de remos, niebla con `neblina` y luz `bruma`/`noche`.
 - Guiones y fichas en `docs/guiones/capitulo23.md` y `capitulo24.md`.
+
+### 2026-12-23 — Caps. 25 y 26 en la nube (todo se arregla; naces con 90)
+- Encargo del dueño para jueves 24 y viernes 25 (títulos y ganchos dados por él; giro emocional).
+- Cap. 25 en la calle: fachadas de Sticky y Toño, ventana con vidrio estrellado, maceta en 4 pedazos que se arma sola y versión pegada con grietas.
+- Cap. 26 en el cuarto y la calle: cuna, pastel «89», silla de ruedas nueva, Sticky en tres edades y el papá en cuatro (viejo, niño, más pequeño, bebé).
+- Guiones y fichas en `docs/guiones/capitulo25.md` y `capitulo26.md`. Ambos pasan por `tools/auditor.py --3d` antes de entregarse.
+
