@@ -1,6 +1,6 @@
 # Capítulo 26: EN ESTE PUEBLO NACES CON 90 AÑOS Y VAS REJUVENECIENDO
 
-**Estado: EN RENDER (2026-12-23), guion 100/100 en el auditor, motor de cine (`roblox-shorts/scenes/cap26.js`, `roblox-shorts-personajes/hacer_cap26.py`).**
+**Estado: TERMINADO (2026-12-23), auditor 100/100, motor de cine (`roblox-shorts/scenes/cap26.js`, `roblox-shorts-personajes/hacer_cap26.py`).**
 Voces: narrador y Sticky adulto es-MX-JorgeNeural, Sticky viejo es-ES-AlvaroNeural (−12 Hz), papá es-MX-JorgeNeural (−18 Hz), papá niño es-MX-DaliaNeural (+30 Hz).
 
 ## Pedido del dueño (2026-12-23)
