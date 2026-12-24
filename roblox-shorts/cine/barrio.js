@@ -84,7 +84,7 @@ export function barrio(scene, { semilla = 5 } = {}) {
   const g = new T.Group(); scene.add(g); const R = rnd(semilla)
   const cielo3 = cielo(scene)
   // suelo
-  const pasto = new T.Mesh(new T.PlaneGeometry(1400, 1400), Mt('#86c86c')); pasto.rotation.x = -Math.PI / 2; pasto.position.y = -0.02; pasto.receiveShadow = true; g.add(pasto)
+  const pasto = new T.Mesh(new T.PlaneGeometry(1400, 1400), Mt('#86c86c')); pasto.rotation.x = -Math.PI / 2; pasto.position.y = -0.1; pasto.receiveShadow = true; g.add(pasto)
   const asf = lienzo(512, 256, (c, w, h) => { c.fillStyle = '#8e8c98'; c.fillRect(0, 0, w, h); c.fillStyle = '#f4d23a'; c.fillRect(0, 118, w, 7); c.fillRect(0, 131, w, 7); c.fillStyle = '#f4f4f0'; c.fillRect(0, 4, w, 6); c.fillRect(0, h - 10, w, 6) }); asf.wrapS = T.RepeatWrapping; asf.repeat.set(120, 1); asf.anisotropy = 8
   const calle = new T.Mesh(new T.PlaneGeometry(1200, 8), Mt('#ffffff', { map: asf })); calle.rotation.x = -Math.PI / 2; calle.position.set(0, 0, 4); calle.receiveShadow = true; g.add(calle)
   const raya = lienzo(256, 32, (c, w, h) => { c.fillStyle = 'rgba(0,0,0,0)'; c.clearRect(0, 0, w, h); c.fillStyle = '#f4f4f0'; c.fillRect(0, 12, 140, 8) }); raya.wrapS = T.RepeatWrapping; raya.repeat.set(200, 1)

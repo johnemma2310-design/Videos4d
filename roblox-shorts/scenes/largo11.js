@@ -10,7 +10,7 @@ import { recorte, STICKY, LUPE, GESTOS, extra, cabeza } from '../cine/recorte.js
 import { revisar } from '../cine/revisor.js'
 
 const R = Math.PI / 180, A = Z.aceraA, D = -400                       // D: el departamento vive lejos del barrio
-const QUIEN = 'NNNSSSNLSNNLNSNLSLNNSNNSNLNLSNLSNLSLSNNSNNSNLNSNSLSNLNSNNSLNNSLNSLSNLNSLNNLSNNNLNSNSNLSNNSLSNNLSNNLSLSNNNSLNNSLSLNNNSSNNSLLNSNSLSLNNNSN'
+const QUIEN = 'NNNSSSNLSSNNLNSNLSLNNSNNSNLNLSNLSNLSLSNNSNNSNLNSNSLSNLNSNNSLNNSLNSLSNLNSLNNLSNNNLNSNSNLSNNSLSNNLSNNLSLSNNNSLNNSLSLNNNSSNNSLLNSNSLSLNNNSN'
 const K = (de, a, mira, miraA, fov = 50, fovA, o = {}) => ({ de, a: a ?? de, mira, miraA: miraA ?? mira, fov, fovA: fovA ?? fov, ...o })
 const d = (x, z) => [x + D, z]
 // cámara en polar alrededor de un punto p=[x,z]: a = ángulo desde +z (grados), d = distancia, h = alto, lh = alto que mira
@@ -78,6 +78,11 @@ const LINEAS = [
   ] },
   { tomas: [{ cam: K([7.4, 0.7, -0.3], [7.4, 0.75, -0.7], [7.4, 1.35, A], null, 52, 48), hz: (S) => { CALLE(S); S.st = st([8.3, A], 'cansado'); S.lu = lu([6.5, A - 0.1], 'sospecha', GESTOS.cruzado(), 1) } }] },
   { tomas: [{ cam: cu([8.3, A], { a: -20 }), hz: (S) => { CALLE(S); S.st = st([8.3, A], 'presumido'); S.lu = lu([6.5, A - 0.1], 'sospecha', GESTOS.cruzado(), 1) }, sfx: [{ s: 'pop_drive', gain: -10 }] }] },
+  // 9 · el saludo de Sticky (después del segundo 30)
+  { tomas: [
+    { cam: bajo([8.3, A], { a: -20 }), hz: (S, u) => { CALLE(S); S.st = st([8.3, A], 'presumido', GESTOS.saluda(u)); S.lu = lu([6.5, A - 0.1], 'sospecha', GESTOS.cruzado(), 1) }, rotulo: ['STICKY', 'EL QUE NO DUERME'] },
+    { on: 'rompo', zoom: 1, cam: cu([8.3, A], { a: -25 }), hz: (S) => { CALLE(S); S.st = st([8.3, A], 'loco', TAZA) }, sfx: [{ s: 'boing', gain: -12 }] },
+  ] },
   // 9-11 · el récord
   { tomas: [
     { cam: dos([6.5, A], [8.3, A], { a: 25 }), hz: (S) => { CALLE(S); S.st = st([8.3, A], 'asombro'); S.lu = lu([6.5, A - 0.1], 'calma', habla(0), 1) } },
@@ -258,7 +263,7 @@ const LINEAS = [
   { dia: 6, tomas: [{ cam: bajo(SILLA, { a: 0, s: true }), hz: (S) => mesa(S, 'loco', { ...TAZA, brazoI: [140, 0] }, null, null, { tazas: 20 }), sfx: [{ s: 'sorbo', gain: -6 }] }] },
   { dia: 6, tomas: [
     { cam: cu(LUMESA, { a: -20 }), hz: (S, u) => mesa(S, 'cansado', {}, 'decidido', habla(u), { tazas: 10, pecera: true }) },
-    { on: 'treinta', cam: alto(d(1.6, -1.8), {}), hz: (S) => mesa(S, 'cansado', {}, 'normal', {}, { tazas: 10 }), sfx: [{ s: 'reloj_tictac', gain: -8 }] },
+    { on: 'treinta', cam: ancho(CENTRO, { a: 20 }), hz: (S) => mesa(S, 'cansado', {}, 'normal', {}, { tazas: 10 }), sfx: [{ s: 'reloj_tictac', gain: -8 }] },
   ] },
   { dia: 6, tomas: [
     { cam: cu(SILLA, { a: 5, s: true }), hz: (S, u) => mesa(S, 'cansado', habla(u), 'normal', {}, { tazas: 0 }) },
@@ -372,9 +377,9 @@ const LINEAS = [
 ]
 
 // dónde está cada línea en el reto (día) y su hora para el reloj de arriba
-const DIAS = [[19, 1], [37, 2], [47, 3], [55, 4], [72, 5], [78, 6], [87, 7], [97, 8], [103, 9], [108, 10], [114, 11], [130, 0]]
+const DIAS = [[20, 1], [38, 2], [48, 3], [56, 4], [73, 5], [79, 6], [88, 7], [98, 8], [104, 9], [109, 10], [115, 11], [131, 0]]
 const diaDe = (i) => { let dd = null; for (const [k, v] of DIAS) if (i >= k) dd = v; return dd }
-const horaDe = (i) => { for (let j = i; j >= 0; j--) if (LINEAS[j].hora) { if (diaDe(j) !== diaDe(i)) break; return LINEAS[j].hora } const dd = diaDe(i); if (!dd) return null; const ini = DIAS.find((x) => x[1] === dd)[0], fin = (DIAS.find((x) => x[1] === dd + 1) ?? [130])[0]; return (dd - 1) * 24 + 8 + Math.round((i - ini) / Math.max(1, fin - ini) * 14) }
+const horaDe = (i) => { for (let j = i; j >= 0; j--) if (LINEAS[j].hora) { if (diaDe(j) !== diaDe(i)) break; return LINEAS[j].hora } const dd = diaDe(i); if (!dd) return null; const ini = DIAS.find((x) => x[1] === dd)[0], fin = (DIAS.find((x) => x[1] === dd + 1) ?? [131])[0]; return (dd - 1) * 24 + 8 + Math.round((i - ini) / Math.max(1, fin - ini) * 14) }
 
 const llano = (w) => w.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '')
 const COLOR = { once: '#8dff5a', cuatro: '#8dff5a', senal: '#ff6a5a', cerebro: '#ff9ad0', lunes: '#8fd8ff', calculadora: '#ffd23a', tercio: '#ffd23a', dormido: '#ff5a5a', cerrados: '#ff5a5a', gratis: '#8dff5a', lupe: '#8fd8ff', sueno: '#8fd8ff', diez: '#ffd23a', funciona: '#ff6a5a',
@@ -454,8 +459,8 @@ function tele(tx, modo, t) {
 export default {
   async create({ scene, camera }) {
     for (const u of ['/cine/fuentes/Anton-Regular.ttf', '/fonts/Anton-Regular.ttf']) try { const f = new FontFace('Anton', `url(${u})`); await f.load(); document.fonts.add(f); break } catch { }
-    camera.far = 2500; camera.updateProjectionMatrix()
-    const S = { b: barrio(scene), luz: sol(scene), e: {} }
+    camera.far = 900; camera.near = Math.max(camera.near, 0.08); camera.updateProjectionMatrix()
+    const antes = new Set(scene.children), S = { b: barrio(scene) }; S.calle = scene.children.filter((o) => !antes.has(o) && !o.isLight); S.luz = sol(scene); S.e = {}
     S.dp = depa(scene); S.dp.obj.position.x = D
     const fr = new T.Group(); fr.position.x = D; scene.add(fr); caja(fr, 22, 5, 0.3, '#f0cf98', 0, 0, 6.4, { borde: false }); caja(fr, 22, 0.25, 0.1, '#c9925a', 0, 0, 6.2, { borde: false })
     caja(fr, 1.3, 2.7, 0.12, '#b8743e', 3.2, 0, 6.2); for (const [x, c] of [[-2.5, '#5a9a6a'], [8.0, '#3a8ad8'], [0.6, '#f2b230']]) caja(fr, 1.2, 0.9, 0.08, c, x, 2.0, 6.22)
@@ -510,6 +515,7 @@ export default {
     camera.updateMatrixWorld(true)
     // luz: calle de día o atardecer; depa de día, mañana, noche o gris (día 7)
     const enDepa = S.lugar === 'depa'
+    S.calle.forEach((o) => (o.visible = !enDepa))
     S.luz.en(enDepa ? D + 1 : camera.position.x, enDepa ? -1 : Math.min(camera.position.z, 0) - 4)
     const [hc, hi, dc, di, cielo] = E.noche ? ['#6a7ac0', 1.0, '#a8b8ff', 0.8, '#1a2350'] : E.gris ? ['#c8c8d8', 1.0, '#e0e0e8', 1.4, '#b8b8c8'] : E.manana ? ['#fff0d8', 1.35, '#ffe0b0', 2.6, '#ffd8b0'] : S.atardecer ? ['#ffb8a0', 1.0, '#ffb070', 2.0, '#f2b4a4'] : enDepa ? ['#fff0d8', 1.4, '#fff0d8', 1.9, '#f3d6a4'] : ['#e8e0ff', 1.25, '#fff0d8', 2.4, '#f2d4c4']
     S.luz.h.color.set(hc); S.luz.h.intensity = hi; S.luz.d.color.set(dc); S.luz.d.intensity = di; env.scene.fog.color.set(cielo)
