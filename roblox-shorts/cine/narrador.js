@@ -39,11 +39,11 @@ const pov = (p) => K([p[0] + 0.1, 1.55, p[1] + 0.1], [p[0] + 0.12, 1.5, p[1] + 0
 const D = -400   // el depa vive lejos del barrio; los demás interiores, a la derecha
 const SALAS = { tienda: 400, banco: 800, comisaria: 1200, casa_mama: 1600 }
 const MARCAS = {
-  calle: { S: [0, A], L: [1.6, A - 0.1], B: [-1.6, A + 0.1], P: [1.8, A + 0.2], R: [-3.3, A - 0.1], M: [3.4, A] },
+  calle: { S: [0, A], L: [1.6, A - 0.1], B: [-1.6, A + 0.1], P: [1.8, A + 0.2], R: [-0.9, A + 0.9], M: [3.4, A] },
   depa: { S: [D - 1.4, 0.7], L: [D + 0.5, 0.9], P: [D + 0.6, 1.0], B: [D - 3.2, 0.9], M: [D + 0.5, 0.9], R: [D + 2.3, 1.0] },
   cuarto: { S: [D - 1.4, 0.7], L: [D + 0.6, 1.2], P: [D + 0.6, 1.2] },
   tienda: { S: [400 - 0.6, -0.6], R: [400 + 1.3, -3.3], B: [400 - 2.4, -0.4], L: [400 - 2.4, -0.4], P: [400 - 2.4, -0.4] },
-  banco: { S: [800 - 0.5, -0.5], L: [800 + 1.3, -3.3], P: [800 - 2.4, -0.3] },
+  banco: { S: [800 - 1.1, -0.5], L: [800 + 1.5, -3.3], P: [800 - 2.4, -0.3] },
   comisaria: { S: [1200 - 1.2, -0.4], P: [1200 + 1.0, -0.8], L: [1200 - 3.0, -0.2] },
   casa_mama: { S: [1600 - 0.6, -0.4], M: [1600 + 1.3, -0.9], B: [1600 - 2.4, -0.3], L: [1600 + 3.0, -0.6], P: [1600 - 3.6, -0.2], R: [1600 + 3.2, -0.5] },
 }
@@ -87,7 +87,7 @@ function sala(scene, x0, tipo) {
     for (const x of [-6, 6]) cil(g, 0.35, 0.35, 5, '#eef2f6', x, 0, -4.4)
     S.maquina = new T.Group(); g.add(S.maquina); caja(S.maquina, 0.7, 0.45, 0.5, '#2a2a34', 0.6, 1.18, -2.45); S.luzM = caja(S.maquina, 0.4, 0.14, 0.04, '#40ff80', 0.6, 1.45, -2.19, { borde: false })
     esfera(g, 0.06, '#ff2a2a', 2.1, 1.2, -2.1)
-    S.maletas = new T.Group(); g.add(S.maletas); for (const [x, c] of [[-1.5, '#2a6ad8'], [-2.1, '#d8322c']]) { caja(S.maletas, 0.5, 0.75, 0.3, c, x, 0.05, 0.3); cil(S.maletas, 0.05, 0.05, 0.5, '#222', x, 0.8, 0.3) }
+    S.maletas = new T.Group(); g.add(S.maletas); for (const [x, c] of [[-2.4, '#2a6ad8'], [-3.0, '#d8322c']]) { caja(S.maletas, 0.5, 0.75, 0.3, c, x, 0.05, 0.3); cil(S.maletas, 0.05, 0.05, 0.5, '#222', x, 0.8, 0.3) }
     S.maletas.userData.solido = 'maletas'
     planta(g, -7.4, -3.8, 1.1)
   } else if (tipo === 'comisaria') {
@@ -224,14 +224,14 @@ export function narrador(DATOS, o = {}) {
       if (v.ins) tm = { ini, tipo: 'ins' }
       else if (v.cel && !ps.includes('S')) tm = { ini, tipo: 'cel2d' }
       else if (v.cel && (n === cortes.length - 1)) tm = { ini, tipo: 'pov' }
-      else if (!ps.length) tm = { ini, tipo: 'vacio', a: (rnd(i, n) - 0.5) * 50 }
+      else if (!ps.length) tm = { ini, tipo: 'vacio', a: (n % 2 ? 1 : -1) * (22 + rnd(i, n) * 18) }
       else if (n === 0 && nuevoLugar) tm = { ini, tipo: 'ancho', foco: habla, a: (rnd(i, 9) - 0.5) * 40 }
       else {
         const pool = ps.length > 1 ? ['cu', 'med', 'ots', 'dos', 'cu', 'bajo', 'med', 'ots', 'ancho'] : ['cu', 'med', 'bajo', 'cu', 'med', 'ancho']
         const prev = n ? tomas[n - 1].tipo : ultimo; let tipo, k = 0
         do { tipo = pool[Math.floor(rnd(i, n * 31 + k) * pool.length)]; k++ } while (tipo === prev && k < 12)
         const otro = ps.find((x) => x !== habla), foco = (tipo === 'cu' || tipo === 'bajo') && v.quien === 'N' && otro && n % 2 ? otro : habla
-        tm = { ini, tipo, foco, a: (rnd(i, n * 7 + 3) - 0.5) * (tipo === 'alto' ? 120 : 64), whip: n > 0 && rnd(i, n * 13) < 0.2 ? (rnd(i, n) < 0.5 ? -1 : 1) : 0 }
+        tm = { ini, tipo, foco, a: (rnd(i, n * 7 + 3) - 0.5) * (tipo === 'alto' ? 120 : 64), whip: n > 0 && v.quien === 'N' && rnd(i, n * 13) < 0.25 ? (rnd(i, n) < 0.5 ? -1 : 1) : 0 }
       }
       tomas.push(tm)
     })
@@ -244,7 +244,7 @@ export function narrador(DATOS, o = {}) {
       for (const u of ['/cine/fuentes/Anton-Regular.ttf', '/fonts/Anton-Regular.ttf']) try { const f = new FontFace('Anton', `url(${u})`); await f.load(); document.fonts.add(f); break } catch { }
       camera.far = 900; camera.near = Math.max(camera.near, 0.08); camera.updateProjectionMatrix()
       const antes = new Set(scene.children), S = { b: barrio(scene) }; S.calle = scene.children.filter((x) => !antes.has(x) && !x.isLight); S.luz = sol(scene)
-      S.dp = depa(scene); S.dp.obj.position.x = D; S.dp.obj.userData.solido = 'mueble del depa'; S.dp.silla.userData.solido = 'silla'; S.dp.sofa.userData.solido = 'sofá'
+      S.dp = depa(scene); S.dp.obj.position.x = D; S.dp.obj.userData.solido = 'mueble del depa'; S.dp.silla.userData.solido = 'silla'; S.dp.sofa.userData.solido = 'sofá'; S.dp.reloj.obj.visible = false; S.dp.escribe('MI DINERO', '× 2')
       S.salas = {}; for (const [k, x] of Object.entries(SALAS)) S.salas[k] = sala(scene, x, k)
       scene.background = new T.Color('#f3d8c8'); scene.fog = new T.Fog('#f2d4c4', 70, 320)
       S.pj = {}; for (const [k, [, d]] of Object.entries(ELENCO)) { S.pj[k] = recorte(T, d); scene.add(S.pj[k].obj) }
@@ -296,7 +296,7 @@ export function narrador(DATOS, o = {}) {
       const [hc, hi, dc, di, cielo] = noche ? ['#6a7ac0', 1.0, '#a8b8ff', 0.8, '#1a2350'] : v.fx === 'lluvia' ? ['#b8c0d8', 1.1, '#d0d8e8', 1.3, '#a8b0c0'] : interior ? ['#fff0d8', 1.4, '#fff0d8', 1.9, '#f3d6a4'] : ['#e8e0ff', 1.25, '#fff0d8', 2.4, '#f2d4c4']
       S.luz.h.color.set(hc); S.luz.h.intensity = hi; S.luz.d.color.set(dc); S.luz.d.intensity = di; env.scene.fog.color.set(cielo)
       S.b.trafico(t); S.b.cielo_en(camera)
-      S.dp.estado({ n_tazas: 0, hora: [noche ? 23 : 9, (t * 8) % 60], suena: 0, lampara: noche, t }); teleTx(S.dp.tv, v.tele ?? 'off', t)
+      if (v.d !== S.pizD) { S.pizD = v.d; S.dp.escribe(v.d ? `DÍA ${v.d}` : 'MI DINERO', '× 2') } S.dp.estado({ n_tazas: 0, hora: [noche ? 23 : 9, (t * 8) % 60], suena: 0, lampara: noche, t }); teleTx(S.dp.tv, v.tele ?? 'off', t)
       const sb = S.salas.banco; sb.luzM.material.color.set(v.maquina === 2 && Math.sin(t * 18) > 0 ? '#ff3a3a' : '#40ff80'); sb.maletas.visible = lugar === 'banco' && ps.includes('S')
       S.montana.pon(din, (v.d ?? 99) < 15, enterrado ? [D - 1.4, 0.4] : [D - 1.0, -2.9]); S.evid.pon(lugar === 'comisaria' ? v.din ?? 0 : 0, false)
       const cc = CENTRO[lugar] ?? [0, 0]; S.lluvia.pon(!!v.billetes, cc[0], cc[1], t)
