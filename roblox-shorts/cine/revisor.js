@@ -53,7 +53,7 @@ export function revisar(env, { personajes = [], textos = [], pantallas = [], tom
   for (const p of vivos) {
     const o = p.obj.position, alto = p.alto ?? 1.85, base = o.y, sentado = !!p.sentado
     const cuerpo = new T.Box3(new T.Vector3(o.x - 0.2, base + 0.08, o.z - 0.2), new T.Vector3(o.x + 0.2, base + alto * 0.92, o.z + 0.2))
-    const choques = new Set(); for (const s of solidos) if (s.b.max.y > base + 0.4 && s.b.intersectsBox(cuerpo) && !(sentado && s.n === 'silla')) choques.add(s.n)
+    const choques = new Set(); for (const s of solidos) if (s.b.max.y > base + 0.4 && s.b.intersectsBox(cuerpo) && !(sentado && (s.n === 'silla' || s.n === p.sobre))) choques.add(s.n)
     for (const n of choques) add('❌', 'atraviesa', `${p.nombre} atraviesa: ${n}`, caraEn(p, pantalla, camera, alto))
     for (const q of vivos) if (q !== p && q.nombre > p.nombre && Math.hypot(q.obj.position.x - o.x, q.obj.position.z - o.z) < 0.55) add('⚠️', 'encimados', `${p.nombre} y ${q.nombre} están encimados`)
     const cabeza = new T.Vector3(o.x, base + alto * 0.8, o.z), dc = cabeza.distanceTo(cam), sp = pantalla(cabeza)
