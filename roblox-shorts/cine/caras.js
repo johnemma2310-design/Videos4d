@@ -1,11 +1,11 @@
 // stick3DD: caras de cine (ojos blancos redondos con pupila, dientes) para los muñecos de bloques. Se dibujan por código.
 // cara(personaje, 'terror', { piel: '#f4f4f4', habla: 0..1, mira: [x, y] })
-// Nombres: normal, calma, terror, miedo, falsa (sonrisa forzada), triste, llanto, enojo, grito, feliz, asombro, dormido, sospecha, decidido
+// Nombres: cansado (ojos a media asta), normal, calma, terror, miedo, falsa (sonrisa forzada), triste, llanto, enojo, grito, feliz, asombro, dormido, sospecha, decidido
 import { T } from '../lib/blocky/index.js'
 const CARAS = {  //        ojo alto, pupila, cejas (giro, altura), boca, extra
   normal: { o: 1, p: 0.5, c: [0, 0], b: 'linea' }, calma: { o: 0.9, p: 0.55, c: [0, 0], b: 'sonrisa' }, terror: { o: 1.35, p: 0.2, c: [-18, 8], b: 'dientes' }, miedo: { o: 1.15, p: 0.3, c: [-16, 4], b: 'ondas' },
   falsa: { o: 1.2, p: 0.24, c: [-16, 5], b: 'sonrisota', sudor: 1 }, triste: { o: 0.95, p: 0.5, c: [-20, 2], b: 'triste' }, llanto: { o: 1, p: 0.45, c: [-24, 3], b: 'ondas', lagrimas: 1 }, enojo: { o: 0.8, p: 0.4, c: [22, -5], b: 'dientes' },
-  grito: { o: 1.4, p: 0.18, c: [-14, 10], b: 'grito' }, feliz: { o: 1, p: 0.6, c: [0, 5], b: 'abierta' }, asombro: { o: 1.25, p: 0.34, c: [0, 9], b: 'o' }, dormido: { o: 0, p: 0, c: [0, 0], b: 'linea' }, sospecha: { o: 0.5, p: 0.5, c: [8, -5], b: 'lado' }, decidido: { o: 0.85, p: 0.42, c: [15, -3], b: 'linea' },
+  grito: { o: 1.4, p: 0.18, c: [-14, 10], b: 'grito' }, feliz: { o: 1, p: 0.6, c: [0, 5], b: 'abierta' }, asombro: { o: 1.25, p: 0.34, c: [0, 9], b: 'o' }, cansado: { o: 0.42, p: 0.62, c: [-10, -6], b: 'linea' }, dormido: { o: 0, p: 0, c: [0, 0], b: 'linea' }, sospecha: { o: 0.5, p: 0.5, c: [8, -5], b: 'lado' }, decidido: { o: 0.85, p: 0.42, c: [15, -3], b: 'linea' },
 }
 export const NOMBRES_CARAS = Object.keys(CARAS)
 const TX = new Map(), PX = { R: 0.62, H: 1.2 }   // medidas de la cabeza en classic.js

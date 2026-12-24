@@ -163,7 +163,7 @@ export function subtitulo(env, color = '#ffffff', y = 0.69) {
   const { ctx, W, H, words, raw } = env; let w = null; for (const x of words) if (raw >= x.start - 0.03) w = x
   if (!w || raw > w.end + 0.45) return
   const s = w.word.replace(/[.,!?¡¿"“”…:;]/g, '').toLowerCase(), k = cl((raw - w.start + 0.03) / 0.08); if (!s) return
-  let z = W * 0.082 * (0.9 + 0.1 * k)
+  let z = Math.min(W, H) * 0.082 * (0.9 + 0.1 * k)   // min(W,H): igual en vertical, proporcionado en horizontal
   ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.font = `700 ${z}px Montserrat`
   const an = ctx.measureText(s).width; if (an > W * 0.76) { z *= W * 0.76 / an; ctx.font = `700 ${z}px Montserrat` }
   ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = z * 0.2; ctx.strokeStyle = '#0a0708'; ctx.lineWidth = z * 0.2; ctx.strokeText(s, W / 2, H * y)
