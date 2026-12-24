@@ -39,8 +39,11 @@ const pov = (p) => K([p[0] + 0.1, 1.55, p[1] + 0.1], [p[0] + 0.12, 1.5, p[1] + 0
 
 // ------------------------------------------------------------------ lugares
 const D = -400   // el depa vive lejos del barrio; los demás interiores, a la derecha
-const SALAS = { tienda: 400, banco: 800, comisaria: 1200, casa_mama: 1600, laboratorio: 2000, museo: 2400, aula: 2800, profes: 3200 }
+const SALAS = { tienda: 400, banco: 800, comisaria: 1200, casa_mama: 1600, laboratorio: 2000, museo: 2400, aula: 2800, profes: 3200, hospital: 3600, consultorio: 4000, cuarto_h: 4400 }
 const MARCAS = {
+  hospital: { S: [3600 - 0.4, -0.2], V: [3600 + 1.6, -0.6], U: [3600 - 2.4, -0.4], C: [3600 + 3.0, -0.3], I: [3600 - 3.8, -0.2], E: [3600 + 4.2, -0.6] },
+  consultorio: { S: [4000 + 0.6, -1.0], U: [4000 - 1.4, -2.2], E: [4000 - 1.4, -2.2], V: [4000 + 2.6, -0.9], I: [4000 - 3.4, -0.6], C: [4000 + 3.6, -0.6] },
+  cuarto_h: { S: [4400 + 1.0, -1.0], I: [4400 - 0.2, -1.6], C: [4400 + 2.6, -1.4], V: [4400 + 3.4, -0.8], U: [4400 - 3.5, -0.6] },
   aula: { S: [2800 + 0.2, -2.5], O: [2800 + 2.8, -2.2], M: [2800 - 3.4, -2.4], B: [2800 - 3.3, 1.5], L: [2800 - 1.05, 1.5], F: [2800 + 1.25, 1.5], T: [2800 + 3.6, 1.5], J: [2800 + 4.2, -2.0] },
   profes: { S: [3200 - 0.6, -0.6], J: [3200 + 1.4, -0.9], O: [3200 - 2.6, -0.6], M: [3200 + 3.0, -0.6] },
   museo: { S: [2400 - 0.6, -0.8], A: [2400 + 1.0, -1.0], L: [2400 + 2.4, -0.6], B: [2400 - 2.4, -0.6], P: [2400 + 2.6, -0.4], M: [2400 - 2.6, -0.4], R: [2400 + 3.2, -0.6] },
@@ -53,7 +56,7 @@ const MARCAS = {
   comisaria: { S: [1200 - 1.2, -0.4], P: [1200 + 1.0, -0.8], L: [1200 - 3.0, -0.2] },
   casa_mama: { S: [1600 - 0.6, -0.4], M: [1600 + 1.3, -0.9], B: [1600 - 2.4, -0.3], L: [1600 + 3.0, -0.6], P: [1600 - 3.6, -0.2], R: [1600 + 3.2, -0.5], A: [1600 - 4.0, -2.6] },
 }
-const CENTRO = { calle: [0.5, A], depa: [D - 0.4, 0.8], cuarto: [D - 0.4, 0.8], tienda: [400, -1.8], banco: [800, -1.8], comisaria: [1200, -1.4], laboratorio: [2000, -1.2], museo: [2400, -1.0], aula: [2800, -1.0], profes: [3200, -1.0], casa_mama: [1600, -0.8] }
+const CENTRO = { calle: [0.5, A], depa: [D - 0.4, 0.8], cuarto: [D - 0.4, 0.8], tienda: [400, -1.8], banco: [800, -1.8], comisaria: [1200, -1.4], laboratorio: [2000, -1.2], museo: [2400, -1.0], aula: [2800, -1.0], profes: [3200, -1.0], hospital: [3600, -0.8], consultorio: [4000, -1.2], cuarto_h: [4400, -1.2], casa_mama: [1600, -0.8] }
 
 function texto(ctx, s, x, y, px, color = '#fff', o = {}) {
   ctx.save(); ctx.font = `${px}px "Anton"`; ctx.textAlign = o.al ?? 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'
@@ -71,7 +74,7 @@ const billeteTex = (color = '#7ac08a', serie = 'AB 123456') => lienzo(256, 120, 
 // un interior de caricatura con frente abierto (+z): piso, fondo, paredes y la utilería del tipo
 function sala(scene, x0, tipo) {
   const g = new T.Group(); g.position.x = x0; scene.add(g)
-  const col = { tienda: ['#f6e3b4', '#e9cf94', '#b98a5a'], banco: ['#dfe8ef', '#c8d6e2', '#8a96a8'], comisaria: ['#cfd8c8', '#b8c4b0', '#6a6a72'], casa_mama: ['#f8d8d0', '#f0c4b8', '#c98a54'], laboratorio: ['#e8f4f4', '#d0e8ea', '#9aa8b0'], museo: ['#3a2a3a', '#4a3444', '#6a4a3a'], aula: ['#f2eccc', '#e6dcb0', '#b8865a'], profes: ['#dce8e0', '#c8dccf', '#8a7a6a'] }[tipo]
+  const col = { tienda: ['#f6e3b4', '#e9cf94', '#b98a5a'], banco: ['#dfe8ef', '#c8d6e2', '#8a96a8'], comisaria: ['#cfd8c8', '#b8c4b0', '#6a6a72'], casa_mama: ['#f8d8d0', '#f0c4b8', '#c98a54'], laboratorio: ['#e8f4f4', '#d0e8ea', '#9aa8b0'], museo: ['#3a2a3a', '#4a3444', '#6a4a3a'], aula: ['#f2eccc', '#e6dcb0', '#b8865a'], profes: ['#dce8e0', '#c8dccf', '#8a7a6a'], hospital: ['#bfe4d8', '#a8d4c6', '#6a7a8a'], consultorio: ['#d8e4f4', '#c4d4ec', '#7a8aa0'], cuarto_h: ['#e8d8f0', '#d8c4e8', '#6a5a7a'] }[tipo]
   const pared = lienzo(512, 256, (c) => { c.fillStyle = col[0]; c.fillRect(0, 0, 512, 256); c.fillStyle = col[1]; for (let i = 0; i < 512; i += 64) c.fillRect(i, 0, 30, 256) }); pared.wrapS = pared.wrapT = T.RepeatWrapping; pared.repeat.set(4, 1)
   const piso = lienzo(256, 256, (c) => { c.fillStyle = col[2]; c.fillRect(0, 0, 256, 256); c.strokeStyle = 'rgba(0,0,0,0.18)'; c.lineWidth = 4; for (let i = 0; i <= 256; i += 64) { c.beginPath(); c.moveTo(0, i); c.lineTo(256, i); c.stroke(); c.beginPath(); c.moveTo(i, 0); c.lineTo(i, 256); c.stroke() } }); piso.wrapS = piso.wrapT = T.RepeatWrapping; piso.repeat.set(6, 5)
   caja(g, 18, 0.1, 14, '#ffffff', 0, -0.1, 0, { map: piso, borde: false })
@@ -134,6 +137,25 @@ function sala(scene, x0, tipo) {
     for (let i = 0; i < 5; i++) { caja(g, 0.75, 2.4, 0.55, ['#5a8ad0', '#4a7ac0'][i % 2], 2.6 + i * 0.8, 0, -4.6); cil(g, 0.03, 0.03, 0.12, '#222', 2.85 + i * 0.8, 1.3, -4.3, { borde: false }) }
     letrero('SALA DE PROFESORES', 4.6, 4.0, '#2a6a4a', '#ffffff', -1.8)
     planta(g, -7.4, -3.8, 1.2)
+  } else if (tipo === 'hospital') {
+    letrero('URGENCIAS DE MONSTRUOS', 5.4, 4.0, '#d8322c', '#ffffff', 0)
+    const ca = solido(new T.Group(), 'camillas'); g.add(ca); for (const x of [-6.2, 6.2]) { caja(ca, 1.0, 0.7, 2.2, '#c8d0d8', x, 0, -3.6); caja(ca, 1.0, 0.14, 2.2, '#ffffff', x, 0.7, -3.6); caja(ca, 0.9, 0.2, 0.5, '#bfe8ff', x, 0.84, -4.4) }
+    for (const x of [-4.8, 4.8]) { cil(g, 0.03, 0.03, 1.9, '#8a8a94', x, 0, -4.4, { borde: false }); caja(g, 0.3, 0.45, 0.12, '#8dff5a', x, 1.75, -4.4); cil(g, 0.3, 0.3, 0.05, '#4a4a52', x, 0, -4.4) }
+    for (let i = 0; i < 3; i++) cartel(g, 0.9, 1.2, lienzo(150, 200, (c) => { c.fillStyle = ['#ffd23a', '#8dd0ff', '#ff9ad0'][i]; c.fillRect(0, 0, 150, 200); c.fillStyle = '#2a2a3a'; c.font = '30px "Anton"'; c.textAlign = 'center'; c.fillText(['¡LÁVATE', 'NO MUERDAS', 'SILENCIO'][i], 75, 50); c.fillText(['LOS TENTÁCULOS!', 'AL MÉDICO', 'SE DUERME'][i], 75, 90); c.beginPath(); c.arc(75, 150, 30, 0, 7); c.fill() }), -2.6 + i * 1.6, 2.4, -4.95)
+    const me = solido(new T.Group(), 'mesa de la cafetería'); g.add(me); caja(me, 2.0, 0.75, 0.9, '#7a6a5a', 2.6, 0, -3.2); caja(me, 2.1, 0.06, 1.0, '#9a8a7a', 2.6, 0.75, -3.2)
+    for (let i = 0; i < 3; i++) { cil(g, 0.22, 0.22, 0.04, '#ffffff', 2.0 + i * 0.6, 0.82, -3.2); for (let j = 0; j < 3; j++) caja(g, 0.05, 0.05, 0.16, '#8a8a94', 1.94 + i * 0.6 + j * 0.06, 0.86, -3.2, { borde: false }) }
+    S.luzH = []; for (const x of [-4, 0, 4]) { const l = caja(g, 1.6, 0.06, 0.4, '#f4fff8', x, 4.6, -2.0, { borde: false }); S.luzH.push(l) }
+  } else if (tipo === 'consultorio') {
+    const cm = solido(new T.Group(), 'camilla'); g.add(cm); caja(cm, 2.0, 0.75, 0.9, '#5a8ad0', -1.4, 0, -3.3); caja(cm, 2.0, 0.12, 0.9, '#e8eef4', -1.4, 0.75, -3.3)
+    const ar = solido(new T.Group(), 'vitrina'); g.add(ar); caja(ar, 1.6, 2.4, 0.6, '#f4f4f0', 4.6, 0, -4.5); for (let i = 0; i < 3; i++) for (let j = 0; j < 4; j++) cil(ar, 0.08, 0.08, 0.28, ['#ff7ab0', '#5ac8ff', '#8dff5a', '#ffd23a'][j], 4.1 + j * 0.32, 0.5 + i * 0.7, -4.4)
+    cartel(g, 1.4, 1.9, lienzo(200, 270, (c) => { c.fillStyle = '#1a2a4a'; c.fillRect(0, 0, 200, 270); c.strokeStyle = '#e8eef4'; c.lineWidth = 6; for (let k = 0; k < 3; k++) { c.beginPath(); c.arc(100, 60 + k * 70, 26, 0, 7); c.stroke() } c.font = '22px "Anton"'; c.fillStyle = '#8dff5a'; c.textAlign = 'center'; c.fillText('RAYOS X: 3 CORAZONES', 100, 258) }), 1.4, 2.4, -4.95)
+    caja(g, 0.9, 0.06, 0.6, '#a8a8b4', 2.4, 1.2, -4.6); cil(g, 0.03, 0.03, 1.2, '#8a8a94', 2.4, 0, -4.6, { borde: false })
+    letrero('CONSULTORIO 3', 3.2, 4.0, '#2a6ad8', '#ffffff', -1.4); planta(g, 7.4, -3.8, 1.0)
+  } else if (tipo === 'cuarto_h') {
+    const ca = solido(new T.Group(), 'cama'); g.add(ca); caja(ca, 1.6, 0.6, 2.4, '#c8d0d8', -1.3, 0, -3.5); caja(ca, 1.6, 0.25, 2.4, '#ff9ad0', -1.3, 0.6, -3.5); caja(ca, 1.4, 0.2, 0.5, '#ffffff', -1.3, 0.85, -4.4); caja(ca, 1.6, 1.4, 0.12, '#8a8a94', -1.3, 0, -4.75)
+    caja(g, 2.4, 1.7, 0.08, '#2a2a5a', 2.6, 1.9, -4.95); S.lunaH = esfera(g, 0.32, '#fff2b0', 3.2, 3.1, -4.9); for (let i = 0; i < 6; i++) esfera(g, 0.04, '#ffffff', 1.7 + i * 0.3, 2.3 + (i % 3) * 0.3, -4.9)
+    caja(g, 2.5, 0.1, 0.25, '#e8e2d4', 2.6, 1.85, -4.85); caja(g, 0.6, 0.55, 0.5, '#e8e2d4', 0.4, 0, -4.4); esfera(g, 0.16, '#ffd23a', 0.4, 0.75, -4.4)
+    for (let i = 0; i < 4; i++) cartel(g, 0.55, 0.45, lienzo(110, 90, (c) => { c.fillStyle = '#fffdf4'; c.fillRect(0, 0, 110, 90); c.strokeStyle = ['#3a8ad8', '#d8322c', '#3ab04a', '#8a3ad8'][i]; c.lineWidth = 6; c.beginPath(); c.arc(55, 45, 24, 0, 7); c.stroke(); c.beginPath(); c.arc(45, 40, 5, 0, 7); c.arc(65, 40, 5, 0, 7); c.stroke() }), -6.4 + i * 0.7, 2.6 + (i % 2) * 0.5, -4.95)
   } else if (tipo === 'casa_mama') {
     const so = solido(new T.Group(), 'sofá'); g.add(so); caja(so, 2.8, 0.5, 1.0, '#6a8ad0', -4.6, 0, -3.9); caja(so, 2.8, 1.0, 0.3, '#5a7ac0', -4.6, 0.5, -4.35); for (const s of [-1, 1]) caja(so, 0.3, 0.75, 1.0, '#5a7ac0', -4.6 + s * 1.4, 0, -3.9)
     const me = solido(new T.Group(), 'mesa'); g.add(me); caja(me, 1.8, 0.08, 1.0, '#b27a48', 3.2, 0.82, -3.0); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) caja(me, 0.08, 0.82, 0.08, '#8a5a34', 3.2 + a * 0.8, 0, -3.0 + b * 0.42)

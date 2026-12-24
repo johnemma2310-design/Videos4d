@@ -70,6 +70,7 @@ export function extra(i, mas = {}) {
 
 /** Dibuja al personaje d en el contexto c (origen = entre los pies). s: estado {mira, cara, P (pose), habla, parpadeo, pupila, giro} */
 export function dibujaPersonaje(c, d, s, t = 0) {
+  if (d.camaleon) d.piel = d.mano = { miedo: `hsl(${(t * 220) % 360},75%,58%)`, grito: `hsl(${(t * 300) % 360},80%,55%)`, calma: '#5a8ad8', feliz: '#ff9ab8', triste: '#e8eef4', normal: '#e8eef4', sospecha: '#e8eef4', presumido: '#e8eef4', asombro: '#f2c230' }[s.cara] ?? '#e8eef4'
   const P = s.P, A = d.alto ?? 1, W = d.ancho ?? 1, sen = P.sentado
   LADO = s.mira
   c.save(); c.scale(s.mira, 1)
@@ -132,8 +133,14 @@ export function cabeza(c, d, s, t) {
   if (d.pelo === 'cola') forma(c, suave([[-R0 * 0.7, cy - R0 * 0.2], [-R0 * 1.25, cy + R0 * 0.1], [-R0 * 1.35, cy + R0 * 0.9], [-R0 * 1.0, cy + R0 * 1.15], [-R0 * 0.8, cy + R0 * 0.5]]), d.pelo_color, { sombra: [0.3, 0] })
   if (!d.gafas || d.pelo) for (const sg of [-1, 1]) forma(c, elipse(sg * R0 * 0.98 + g * 0.3, cy + 10, 20 * k, 28 * k), d.piel, { sombra: [0.3, 0], brillo: false, linea: 0.9 })
   forma(c, suave([[0, cy - R0], [R0 * 0.78, cy - R0 * 0.72], [R0 * 1.02, cy], [R0 * 0.84, cy + R0 * 0.7], [0, cy + R0 * 0.96], [-R0 * 0.84, cy + R0 * 0.7], [-R0 * 1.02, cy], [-R0 * 0.78, cy - R0 * 0.72]]), d.piel, { sombra: [0.2, 0], k: 0.09 })
+  if (d.manchas) for (const [mx, my, mr] of [[-0.45, -0.45, 0.16], [0.5, -0.3, 0.12], [0.62, 0.3, 0.1], [-0.6, 0.25, 0.09]]) forma(c, elipse(mx * R0 + g * 0.5, cy + my * R0, mr * R0, mr * R0 * 0.8), d.manchas, { sombra: null, brillo: false, linea: 0.5 })
   if (d.pelo) pelo(c, d, R0, cy, g)
+  if (d.cuernos) for (const sg of [-1, 1]) forma(c, suave([[sg * R0 * 0.35, cy - R0 * 0.86], [sg * R0 * (0.5 + 0.25 * d.cuernos), cy - R0 * (1.05 + 0.4 * d.cuernos)], [sg * R0 * 0.62, cy - R0 * 0.72]]), d.cuerno_color ?? '#f2e6c8', { sombra: [0.3, 0], linea: 0.9 })
+  if (d.antenas) for (const sg of [-1, 1]) { const ax = sg * R0 * 0.62 + Math.sin(t * 3 + sg) * 6, ay = cy - R0 * 1.45; trazo(c, [[sg * R0 * 0.3, cy - R0 * 0.9], [sg * R0 * 0.48, cy - R0 * 1.2], [ax, ay]], 7, TINTA); forma(c, elipse(ax, ay, 15, 15), d.antena_color ?? '#ffe04a', { sombra: [0.3, 0], linea: 0.8 }) }
+  if (d.orejas) for (const sg of [-1, 1]) forma(c, poli([[sg * R0 * 0.95, cy - R0 * 0.05], [sg * R0 * 1.38, cy - R0 * 0.5], [sg * R0 * 0.98, cy + R0 * 0.3]]), d.piel, { sombra: [0.3, 0], linea: 0.9 })
   if (!s.espalda) cara(c, d, s, R0, cy, g, t)
+  if (!s.espalda && d.ojo3) { forma(c, elipse(g * 1.05, cy - R0 * 0.52, 24 * k, 26 * k), '#ffffff', { sombra: null, brillo: false, linea: 0.8 }); const cerr = s.cara === 'dormido' && d.ojo3 !== 'abierto' ? 0 : 1; if (cerr) forma(c, elipse(g * 1.05 + (s.pupila?.[0] ?? 0) * 6, cy - R0 * 0.52, 11 * k, 12 * k), '#141216', { sombra: null, brillo: false, linea: 0 }) }
+  if (!s.espalda && d.colmillos) for (const sg of [-1, 1]) forma(c, poli([[g * 1.05 + sg * 10 * k, cy + 60 * k], [g * 1.05 + sg * 24 * k, cy + 60 * k], [g * 1.05 + sg * 17 * k, cy + 84 * k]]), '#ffffff', { sombra: null, brillo: false, linea: 0.6 })
 }
 function pelo(c, d, R0, cy, g) {
   if (d.pelo === 'corto' || d.pelo === 'cola') {
