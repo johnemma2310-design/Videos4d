@@ -15,6 +15,8 @@ export const MAMA = { nombre: 'mama', piel: '#e8b890', cuerpo: '#c8506a', pantal
 export const BRUNO = { ...CHICO, nombre: 'bruno' }
 export const POLICIA = { nombre: 'policia', piel: '#a86a44', cuerpo: '#1f3a6a', pantalon: '#16243e', zapato: '#0c0c10', pelo: 'corto', pelo_color: '#1a1a1a', alto: 1.06, ancho: 1.1 }
 export const RAMON = { nombre: 'ramon', piel: '#c98d5e', cuerpo: '#e8e2d4', bata: true, pantalon: '#3a3a3a', pelo: 'corto', pelo_color: '#8a8a8a', alto: 1.0, ancho: 1.15 }
+export const ABUELA = { nombre: 'abuela', piel: '#e2b48c', cuerpo: '#8a4a9a', pantalon: '#5a3a5a', pelo: 'cola', pelo_color: '#e4e4ea', gafas: true, alto: 0.88 }
+export const DOCTOR = { nombre: 'doctor', piel: '#d8a47a', cuerpo: '#eef2f6', bata: true, pantalon: '#2a3440', pelo: 'corto', pelo_color: '#2a2a2a', gafas: true }
 const ELENCO = { S: ['Sticky', STICKY], L: ['Lupe', LUPE], M: ['Mamá', MAMA], B: ['Bruno', BRUNO], P: ['Capitán', POLICIA], R: ['Don Ramón', RAMON] }
 
 // ------------------------------------------------------------------ cámaras (polar alrededor de p = [x, z]; a = grados desde +z)
@@ -37,17 +39,18 @@ const pov = (p) => K([p[0] + 0.1, 1.55, p[1] + 0.1], [p[0] + 0.12, 1.5, p[1] + 0
 
 // ------------------------------------------------------------------ lugares
 const D = -400   // el depa vive lejos del barrio; los demás interiores, a la derecha
-const SALAS = { tienda: 400, banco: 800, comisaria: 1200, casa_mama: 1600 }
+const SALAS = { tienda: 400, banco: 800, comisaria: 1200, casa_mama: 1600, laboratorio: 2000 }
 const MARCAS = {
-  calle: { S: [0, A], L: [1.6, A - 0.1], B: [-1.6, A + 0.1], P: [1.8, A + 0.2], R: [-0.9, A + 0.9], M: [3.4, A] },
-  depa: { S: [D - 1.4, 0.7], L: [D + 0.5, 0.9], P: [D + 0.6, 1.0], B: [D - 3.2, 0.9], M: [D + 0.5, 0.9], R: [D + 2.3, 1.0] },
+  laboratorio: { S: [2000 - 0.4, -1.2], L: [2000 + 1.6, -1.0], P: [2000 - 2.2, -1.0], A: [2000 + 3.0, -0.6], M: [2000 + 2.6, -0.8], B: [2000 - 3.2, -0.6] },
+  calle: { S: [0, A], L: [1.6, A - 0.1], B: [-1.6, A + 0.1], P: [1.8, A + 0.2], R: [-0.9, A + 0.9], M: [3.4, A], A: [2.4, A + 0.5] },
+  depa: { S: [D - 1.4, 0.7], L: [D + 0.5, 0.9], P: [D + 0.6, 1.0], B: [D - 3.2, 0.9], M: [D + 0.5, 0.9], R: [D + 2.3, 1.0], A: [D + 2.3, 1.0] },
   cuarto: { S: [D - 1.4, 0.7], L: [D + 0.6, 1.2], P: [D + 0.6, 1.2] },
-  tienda: { S: [400 - 0.6, -0.6], R: [400 + 1.3, -3.3], B: [400 - 2.4, -0.4], L: [400 - 2.4, -0.4], P: [400 - 2.4, -0.4] },
+  tienda: { A: [400 - 3.4, -0.2], M: [400 - 3.4, -0.2], S: [400 - 0.6, -0.6], R: [400 + 1.3, -3.3], B: [400 - 2.4, -0.4], L: [400 - 2.4, -0.4], P: [400 - 2.4, -0.4] },
   banco: { S: [800 - 1.1, -0.5], L: [800 + 1.5, -3.3], P: [800 - 2.4, -0.3] },
   comisaria: { S: [1200 - 1.2, -0.4], P: [1200 + 1.0, -0.8], L: [1200 - 3.0, -0.2] },
-  casa_mama: { S: [1600 - 0.6, -0.4], M: [1600 + 1.3, -0.9], B: [1600 - 2.4, -0.3], L: [1600 + 3.0, -0.6], P: [1600 - 3.6, -0.2], R: [1600 + 3.2, -0.5] },
+  casa_mama: { S: [1600 - 0.6, -0.4], M: [1600 + 1.3, -0.9], B: [1600 - 2.4, -0.3], L: [1600 + 3.0, -0.6], P: [1600 - 3.6, -0.2], R: [1600 + 3.2, -0.5], A: [1600 - 4.0, -2.6] },
 }
-const CENTRO = { calle: [0.5, A], depa: [D - 0.4, 0.8], cuarto: [D - 0.4, 0.8], tienda: [400, -1.8], banco: [800, -1.8], comisaria: [1200, -1.4], casa_mama: [1600, -0.8] }
+const CENTRO = { calle: [0.5, A], depa: [D - 0.4, 0.8], cuarto: [D - 0.4, 0.8], tienda: [400, -1.8], banco: [800, -1.8], comisaria: [1200, -1.4], laboratorio: [2000, -1.2], casa_mama: [1600, -0.8] }
 
 function texto(ctx, s, x, y, px, color = '#fff', o = {}) {
   ctx.save(); ctx.font = `${px}px "Anton"`; ctx.textAlign = o.al ?? 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'
@@ -65,7 +68,7 @@ const billeteTex = (color = '#7ac08a', serie = 'AB 123456') => lienzo(256, 120, 
 // un interior de caricatura con frente abierto (+z): piso, fondo, paredes y la utilería del tipo
 function sala(scene, x0, tipo) {
   const g = new T.Group(); g.position.x = x0; scene.add(g)
-  const col = { tienda: ['#f6e3b4', '#e9cf94', '#b98a5a'], banco: ['#dfe8ef', '#c8d6e2', '#8a96a8'], comisaria: ['#cfd8c8', '#b8c4b0', '#6a6a72'], casa_mama: ['#f8d8d0', '#f0c4b8', '#c98a54'] }[tipo]
+  const col = { tienda: ['#f6e3b4', '#e9cf94', '#b98a5a'], banco: ['#dfe8ef', '#c8d6e2', '#8a96a8'], comisaria: ['#cfd8c8', '#b8c4b0', '#6a6a72'], casa_mama: ['#f8d8d0', '#f0c4b8', '#c98a54'], laboratorio: ['#e8f4f4', '#d0e8ea', '#9aa8b0'] }[tipo]
   const pared = lienzo(512, 256, (c) => { c.fillStyle = col[0]; c.fillRect(0, 0, 512, 256); c.fillStyle = col[1]; for (let i = 0; i < 512; i += 64) c.fillRect(i, 0, 30, 256) }); pared.wrapS = pared.wrapT = T.RepeatWrapping; pared.repeat.set(4, 1)
   const piso = lienzo(256, 256, (c) => { c.fillStyle = col[2]; c.fillRect(0, 0, 256, 256); c.strokeStyle = 'rgba(0,0,0,0.18)'; c.lineWidth = 4; for (let i = 0; i <= 256; i += 64) { c.beginPath(); c.moveTo(0, i); c.lineTo(256, i); c.stroke(); c.beginPath(); c.moveTo(i, 0); c.lineTo(i, 256); c.stroke() } }); piso.wrapS = piso.wrapT = T.RepeatWrapping; piso.repeat.set(6, 5)
   caja(g, 18, 0.1, 14, '#ffffff', 0, -0.1, 0, { map: piso, borde: false })
@@ -96,10 +99,20 @@ function sala(scene, x0, tipo) {
     letrero('POLICÍA', 3.2, 4.0, '#1f3a6a', '#ffffff', 0.8)
     for (let i = 0; i < 4; i++) cartel(g, 0.6, 0.8, lienzo(128, 170, (c) => { c.fillStyle = '#f4ead0'; c.fillRect(0, 0, 128, 170); c.font = '22px "Anton"'; c.textAlign = 'center'; c.fillStyle = '#c8322c'; c.fillText('SE BUSCA', 64, 26); c.fillStyle = '#5a4a3a'; c.beginPath(); c.arc(64, 90, 34, 0, 7); c.fill() }), -6.6 + i * 0.8, 2.4, -4.95)
     caja(g, 1.6, 2.9, 0.15, '#6a6a72', -3.0, 0, -4.9); cartel(g, 1.3, 0.3, lienzo(256, 60, (c) => { c.fillStyle = '#222'; c.fillRect(0, 0, 256, 60); c.font = '34px "Anton"'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = '#ffd23a'; c.fillText('EVIDENCIAS', 128, 32) }), -3.0, 3.2, -4.8)
+  } else if (tipo === 'laboratorio') {
+    const cm = solido(new T.Group(), 'camilla'); g.add(cm); caja(cm, 2.2, 0.75, 0.9, '#c8d0d8', -0.4, 0, -3.4); caja(cm, 2.2, 0.16, 0.9, '#ffffff', -0.4, 0.75, -3.4)
+    const mq = solido(new T.Group(), 'máquinas'); g.add(mq)
+    for (const [x, h, c] of [[-5.6, 2.2, '#5a6a7a'], [-4.4, 1.6, '#4a5a6a'], [4.4, 1.9, '#5a6a7a'], [5.6, 2.4, '#3a4a5a']]) { caja(mq, 1.0, h, 0.8, c, x, 0, -4.4); caja(mq, 0.7, 0.4, 0.03, '#40ff9a', x, h - 0.7, -3.99, { borde: false }) }
+    S.tubo = cil(g, 0.55, 0.55, 2.4, '#bfe8ff', 2.6, 0, -4.2); S.tubo.material.transparent = true; S.tubo.material.opacity = 0.45; solido(S.tubo, 'tubo de vidrio')
+    esfera(g, 0.22, '#ff7ab0', 2.6, 1.4, -4.2).scale.set(1, 0.6, 1)
+    letrero('LABORATORIO', 4.0, 4.0, '#1a6a7a', '#ffffff', 0)
   } else if (tipo === 'casa_mama') {
     const so = solido(new T.Group(), 'sofá'); g.add(so); caja(so, 2.8, 0.5, 1.0, '#6a8ad0', -4.6, 0, -3.9); caja(so, 2.8, 1.0, 0.3, '#5a7ac0', -4.6, 0.5, -4.35); for (const s of [-1, 1]) caja(so, 0.3, 0.75, 1.0, '#5a7ac0', -4.6 + s * 1.4, 0, -3.9)
     const me = solido(new T.Group(), 'mesa'); g.add(me); caja(me, 1.8, 0.08, 1.0, '#b27a48', 3.2, 0.82, -3.0); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) caja(me, 0.08, 0.82, 0.08, '#8a5a34', 3.2 + a * 0.8, 0, -3.0 + b * 0.42)
     cil(g, 0.25, 0.22, 0.22, '#b8b8c0', 3.0, 0.9, -3.0); planta(g, 6.8, -4.0, 1.2); planta(g, -7.4, -4.0, 1.0)
+    S.fiesta = new T.Group(); g.add(S.fiesta); cil(S.fiesta, 0.45, 0.45, 0.32, '#f4d0e0', 3.2, 0.86, -3.0); cil(S.fiesta, 0.47, 0.47, 0.06, '#c8506a', 3.2, 1.18, -3.0, { borde: false })
+    S.llamas = []; for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI * 2; cil(S.fiesta, 0.02, 0.02, 0.16, ['#3a8ad8', '#f2c230', '#6ab04a'][i % 3], 3.2 + Math.cos(a) * 0.3, 1.2, -3.0 + Math.sin(a) * 0.3, { borde: false }); S.llamas.push(esfera(S.fiesta, 0.035, '#ffb030', 3.2 + Math.cos(a) * 0.3, 1.4, -3.0 + Math.sin(a) * 0.3)) }
+    for (const [x, c] of [[-2.2, '#d8322c'], [-1.6, '#3a8ad8'], [5.4, '#f2c230'], [6.0, '#6ab04a']]) { esfera(S.fiesta, 0.3, c, x, 3.3 + (x % 2) * 0.2, -4.6).scale.set(1, 1.2, 1); cil(S.fiesta, 0.008, 0.008, 1.6, '#ffffff', x, 1.7, -4.6, { borde: false }) }
     caja(g, 1.3, 2.7, 0.12, '#b8743e', 0.6, 0, -4.98); esfera(g, 0.07, '#f2c230', 1.05, 1.3, -4.88)
     cartel(g, 1.2, 0.9, lienzo(256, 192, (c) => { c.fillStyle = '#fff4dc'; c.fillRect(0, 0, 256, 192); c.fillStyle = '#c8506a'; c.beginPath(); c.arc(90, 100, 34, 0, 7); c.fill(); c.fillStyle = '#f7f5f0'; c.beginPath(); c.arc(166, 110, 26, 0, 7); c.fill(); c.strokeStyle = '#9a6a40'; c.lineWidth = 14; c.strokeRect(0, 0, 256, 192) }), -2.2, 2.6, -4.95)
   }
@@ -209,7 +222,7 @@ function rnd(i, j) { let s = (i * 7919 + j * 104729 + 17) % 2147483647; s = (s *
 
 /** Arma la escena. DATOS: las líneas. o: { etiqueta, colores: { palabra: color }, dinero: (día) => monto } */
 export function narrador(DATOS, o = {}) {
-  const COLOR = o.colores ?? {}, planes = new Map()
+  const COLOR = o.colores ?? {}, planes = new Map(), EL = { ...ELENCO, ...(o.elenco ?? {}) }, INS = { ...INSERTOS, ...(o.insertos ?? {}) }
   // los cortes y los planos de una línea (una vez, con las palabras de la voz)
   function plan(env) {
     if (planes.has(env.index)) return planes.get(env.index)
@@ -244,10 +257,11 @@ export function narrador(DATOS, o = {}) {
       for (const u of ['/cine/fuentes/Anton-Regular.ttf', '/fonts/Anton-Regular.ttf']) try { const f = new FontFace('Anton', `url(${u})`); await f.load(); document.fonts.add(f); break } catch { }
       camera.far = 900; camera.near = Math.max(camera.near, 0.08); camera.updateProjectionMatrix()
       const antes = new Set(scene.children), S = { b: barrio(scene) }; S.calle = scene.children.filter((x) => !antes.has(x) && !x.isLight); S.luz = sol(scene)
-      S.dp = depa(scene); S.dp.obj.position.x = D; S.dp.obj.userData.solido = 'mueble del depa'; S.dp.silla.userData.solido = 'silla'; S.dp.sofa.userData.solido = 'sofá'; S.dp.reloj.obj.visible = false; S.dp.escribe('MI DINERO', '× 2')
+      S.dp = depa(scene); S.dp.obj.position.x = D; S.dp.obj.userData.solido = 'mueble del depa'; S.dp.silla.userData.solido = 'silla'; S.dp.sofa.userData.solido = 'sofá'; S.dp.reloj.obj.visible = false; S.dp.escribe(...(o.pizarra ? o.pizarra({}) : ['MI DINERO', '× 2']))
       S.salas = {}; for (const [k, x] of Object.entries(SALAS)) S.salas[k] = sala(scene, x, k)
       scene.background = new T.Color('#f3d8c8'); scene.fog = new T.Fog('#f2d4c4', 70, 320)
-      S.pj = {}; for (const [k, [, d]] of Object.entries(ELENCO)) { S.pj[k] = recorte(T, d); scene.add(S.pj[k].obj) }
+      S.pj = {}; for (const [k, [, d]] of Object.entries(EL)) { S.pj[k] = recorte(T, d); scene.add(S.pj[k].obj) }
+      if (o.viejo) { S.viejo = recorte(T, { ...STICKY, nombre: 'sticky_viejo', pelo: 'puntas', pelo_color: '#d4d4da' }); scene.add(S.viejo.obj) }
       S.gente = [0, 1, 2, 3, 4, 5].map((i) => { const p = recorte(T, extra(i + 3)); scene.add(p.obj); return p })
       S.montana = montana(scene, [D - 1.4, 0.4]); S.evid = montana(scene, [1200 - 3.0, -3.6]); S.lluvia = lluviaBilletes(scene)
       S.patrulla = carro('#f4f6f8', 0); scene.add(S.patrulla); S.patrulla.userData.solido = 'patrulla'
@@ -296,7 +310,8 @@ export function narrador(DATOS, o = {}) {
       const [hc, hi, dc, di, cielo] = noche ? ['#6a7ac0', 1.0, '#a8b8ff', 0.8, '#1a2350'] : v.fx === 'lluvia' ? ['#b8c0d8', 1.1, '#d0d8e8', 1.3, '#a8b0c0'] : interior ? ['#fff0d8', 1.4, '#fff0d8', 1.9, '#f3d6a4'] : ['#e8e0ff', 1.25, '#fff0d8', 2.4, '#f2d4c4']
       S.luz.h.color.set(hc); S.luz.h.intensity = hi; S.luz.d.color.set(dc); S.luz.d.intensity = di; env.scene.fog.color.set(cielo)
       S.b.trafico(t); S.b.cielo_en(camera)
-      if (v.d !== S.pizD) { S.pizD = v.d; S.dp.escribe(v.d ? `DÍA ${v.d}` : 'MI DINERO', '× 2') } S.dp.estado({ n_tazas: 0, hora: [noche ? 23 : 9, (t * 8) % 60], suena: 0, lampara: noche, t }); teleTx(S.dp.tv, v.tele ?? 'off', t)
+      if (v.d !== S.pizD) { S.pizD = v.d; S.dp.escribe(...(o.pizarra ? o.pizarra(v) : [v.d ? `DÍA ${v.d}` : 'MI DINERO', '× 2'])) } S.dp.estado({ n_tazas: 0, hora: [noche ? 23 : 9, (t * 8) % 60], suena: 0, lampara: noche, t }); teleTx(S.dp.tv, v.tele ?? 'off', t)
+      const sf = S.salas.casa_mama; sf.fiesta.visible = !!v.fiesta; sf.llamas.forEach((q, j) => { q.visible = !v.sopla; q.scale.setScalar(1 + 0.25 * Math.sin(t * 17 + j)) })
       const sb = S.salas.banco; sb.luzM.material.color.set(v.maquina === 2 && Math.sin(t * 18) > 0 ? '#ff3a3a' : '#40ff80'); sb.maletas.visible = lugar === 'banco' && ps.includes('S')
       S.montana.pon(din, (v.d ?? 99) < 15, enterrado ? [D - 1.4, 0.4] : [D - 1.0, -2.9]); S.evid.pon(lugar === 'comisaria' ? v.din ?? 0 : 0, false)
       const cc = CENTRO[lugar] ?? [0, 0]; S.lluvia.pon(!!v.billetes, cc[0], cc[1], t)
@@ -305,8 +320,10 @@ export function narrador(DATOS, o = {}) {
       // personajes
       const f = S.boca ? S.boca.frames[Math.min(S.boca.frames.length - 1, Math.floor(t * S.boca.fps))] : null, hb = f ? f[0] : 0
       const cen = ps.length ? ps.reduce((a, k) => a + pos[k][0], 0) / ps.length : 0
-      for (const [k, pj] of Object.entries(S.pj)) {
+      if (S.viejo) S.viejo.obj.visible = false
+      for (let [k, pj] of Object.entries(S.pj)) {
         if (!pos[k]) { pj.obj.visible = false; continue }
+        if (k === 'S' && S.viejo && v.viejo) { pj.obj.visible = false; pj = S.viejo }
         const cara = v.pers[k], hk = v.quien === k
         const ges = cara === 'explica' ? GESTOS.explica(t) : cara === 'grito' ? GESTOS.grita(t) : cara === 'feliz' && hk ? GESTOS.brazos(t * 0.6) : hk ? GESTOS.explica(t * 0.8) : cara === 'enojo' || cara === 'sospecha' ? GESTOS.cruzado() : {}
         const sent = k === 'S' && enterrado, mira = ps.length > 1 ? (pos[k][0] <= cen ? 1 : -1) : 1
@@ -327,14 +344,17 @@ export function narrador(DATOS, o = {}) {
     overlay(env) {
       const { ctx, W, H, state: S } = env, v = DATOS[env.index], { tm, u, n } = S.q, t = env.globalT, cajas = []
       globalThis.FK_SCENE_CAPTIONS = true
-      if (S.inserto === 'ins') { (INSERTOS[v.ins[0]] ?? INSERTOS.siguiente)(ctx, W, H, u, t); if (v.ins[1]) cajas.push({ tipo: 'título del inserto', ...texto(ctx, v.ins[1], W / 2, H * 0.11, H * 0.08, '#ffd23a') }) }
+      if (S.inserto === 'ins') { (INS[v.ins[0]] ?? INS.siguiente)(ctx, W, H, u, t); if (v.ins[1]) cajas.push({ tipo: 'título del inserto', ...texto(ctx, v.ins[1], W / 2, H * 0.11, H * 0.08, '#ffd23a') }) }
       if (S.inserto === 'cel2d') { fondo(ctx, W, H, '#16161c', '#2a2a3a', t); const [a, b, c2] = v.cel === 'calc' ? ['', '× 2', ''] : v.cel; texto(ctx, a, W / 2, H * 0.25, H * 0.08, '#ffffff'); texto(ctx, b, W / 2, H * 0.48, H * 0.15, '#ffd23a'); texto(ctx, c2, W / 2, H * 0.66, H * 0.06, '#ffffff') }
       if (v.fx === 'brillo') { const k = 0.5 + 0.5 * Math.sin(t * 6); const g = ctx.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, H); g.addColorStop(0, `rgba(255,220,90,${0.25 + 0.15 * k})`); g.addColorStop(1, 'rgba(255,200,60,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H) }
       if (v.fx === 'sirena') { ctx.fillStyle = Math.sin(t * 9) > 0 ? 'rgba(255,40,40,0.12)' : 'rgba(40,80,255,0.12)'; ctx.fillRect(0, 0, W, H) }
       if (v.fx === 'lluvia' && !S.inserto) { ctx.strokeStyle = 'rgba(220,235,255,0.5)'; ctx.lineWidth = 2; for (let j = 0; j < 90; j++) { const x = (j * 137.7 + t * 300) % W, y = (j * 91.3 + t * 900) % H; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 6, y + 22); ctx.stroke() } }
       if (tm.whip && u < 0.24) { const k = 1 - u / 0.24; ctx.save(); ctx.globalAlpha = 0.35 * k; ctx.fillStyle = '#ffffff'; for (let j = 0; j < 26; j++) { const y = ((j * 97) % 100) / 100 * H, l = W * (0.3 + ((j * 37) % 50) / 100); ctx.fillRect(((j * 53) % 100) / 100 * W - l / 2, y, l, 2 + (j % 3) * 2) } ctx.restore() }
       // contador del día
-      if (v.d != null && !S.inserto) {
+      if (o.contador && v.d != null && !S.inserto) {
+        const [a, b] = o.contador(v), x = W * 0.025, y = H * 0.035, w = H * 0.36, h = H * 0.11; ctx.fillStyle = '#16161c'; ctx.strokeStyle = '#3a3a44'; ctx.lineWidth = 4; ctx.beginPath(); ctx.roundRect(x, y, w, h, h * 0.18); ctx.fill(); ctx.stroke(); cajas.push({ tipo: 'contador', x, y, w, h })
+        texto(ctx, a, x + w / 2, y + h * 0.24, h * 0.24, '#ffffff', { borde: 0 }); texto(ctx, b, x + w / 2, y + h * 0.66, h * 0.42, '#8dff5a', { borde: 0 })
+      } else if (v.d != null && !S.inserto) {
         const x = W * 0.025, y = H * 0.035, w = H * 0.36, h = H * 0.11; ctx.fillStyle = '#16161c'; ctx.strokeStyle = '#3a3a44'; ctx.lineWidth = 4; ctx.beginPath(); ctx.roundRect(x, y, w, h, h * 0.18); ctx.fill(); ctx.stroke(); cajas.push({ tipo: 'contador', x, y, w, h })
         const sm = fmt(o.dinero ? o.dinero(v.d) : 0); ctx.save(); ctx.font = `${h * 0.42}px "Anton"`; const mw = ctx.measureText(sm).width; ctx.restore()
         texto(ctx, `DÍA ${v.d}`, x + w / 2, y + h * 0.24, h * 0.24, '#ffffff', { borde: 0 }); texto(ctx, sm, x + w / 2, y + h * 0.66, h * 0.42 * Math.min(1, w * 0.9 / mw), '#8dff5a', { borde: 0 })
@@ -353,7 +373,7 @@ export function narrador(DATOS, o = {}) {
         if (s.trim()) cajas.push({ tipo: 'subtítulo', ...texto(ctx, s, W / 2, H * 0.875, H * 0.085 * (0.85 + 0.15 * k), col, { borde: 0.22 }) })
       }
       revisar(env, {
-        personajes: Object.entries(S.pj ?? {}).filter(([k]) => S.pos?.[k] && !S.inserto).map(([k, pj]) => ({ nombre: ELENCO[k][0], obj: pj.obj, habla: v.quien === k, principal: true, sentado: k === 'S' && S.enterrado, sobre: k === 'S' && S.enterrado ? 'montaña de billetes' : undefined })).concat(S.inserto ? [] : S.gente.map((g, j) => ({ nombre: `peatón ${j + 1}`, obj: g.obj }))),
+        personajes: Object.entries(S.pj ?? {}).filter(([k]) => S.pos?.[k] && !S.inserto).map(([k, pj]) => ({ nombre: EL[k][0], obj: (k === 'S' && S.viejo && v.viejo ? S.viejo : pj).obj, habla: v.quien === k, principal: true, sentado: k === 'S' && S.enterrado, sobre: k === 'S' && S.enterrado ? 'montaña de billetes' : undefined })).concat(S.inserto ? [] : S.gente.map((g, j) => ({ nombre: `peatón ${j + 1}`, obj: g.obj }))),
         textos: cajas, pantallas: [{ nombre: 'celular', obj: S.pant }], toma: S.inserto ? null : `${env.index}:${n}`,
       })
     },
@@ -372,3 +392,4 @@ function sonidosDe(n, tm, v) {
   if (n === 0 && v.cap) s.push({ s: 'riser', gain: -14 })
   return s
 }
+export { fondo, texto, persona, flecha, tele, TINTA }
