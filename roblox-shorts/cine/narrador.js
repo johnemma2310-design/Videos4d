@@ -39,10 +39,11 @@ const pov = (p) => K([p[0] + 0.1, 1.55, p[1] + 0.1], [p[0] + 0.12, 1.5, p[1] + 0
 
 // ------------------------------------------------------------------ lugares
 const D = -400   // el depa vive lejos del barrio; los demás interiores, a la derecha
-const SALAS = { tienda: 400, banco: 800, comisaria: 1200, casa_mama: 1600, laboratorio: 2000 }
+const SALAS = { tienda: 400, banco: 800, comisaria: 1200, casa_mama: 1600, laboratorio: 2000, museo: 2400 }
 const MARCAS = {
+  museo: { S: [2400 - 0.6, -0.8], A: [2400 + 1.0, -1.0], L: [2400 + 2.4, -0.6], B: [2400 - 2.4, -0.6], P: [2400 + 2.6, -0.4], M: [2400 - 2.6, -0.4], R: [2400 + 3.2, -0.6] },
   laboratorio: { S: [2000 - 0.4, -1.2], L: [2000 + 1.6, -1.0], P: [2000 - 2.2, -1.0], A: [2000 + 3.0, -0.6], M: [2000 + 2.6, -0.8], B: [2000 - 3.2, -0.6] },
-  calle: { S: [0, A], L: [1.6, A - 0.1], B: [-1.6, A + 0.1], P: [1.8, A + 0.2], R: [-0.9, A + 0.9], M: [3.4, A], A: [2.4, A + 0.5] },
+  calle: { S: [0, A], L: [1.6, A - 0.1], B: [-1.6, A + 0.1], P: [3.7, A + 0.2], R: [-0.9, A + 0.9], M: [3.4, A], A: [2.1, A + 0.6] },
   depa: { S: [D - 1.4, 0.7], L: [D + 0.5, 0.9], P: [D + 0.6, 1.0], B: [D - 3.2, 0.9], M: [D + 0.5, 0.9], R: [D + 2.3, 1.0], A: [D + 2.3, 1.0] },
   cuarto: { S: [D - 1.4, 0.7], L: [D + 0.6, 1.2], P: [D + 0.6, 1.2] },
   tienda: { A: [400 - 3.4, -0.2], M: [400 - 3.4, -0.2], S: [400 - 0.6, -0.6], R: [400 + 1.3, -3.3], B: [400 - 2.4, -0.4], L: [400 - 2.4, -0.4], P: [400 - 2.4, -0.4] },
@@ -50,7 +51,7 @@ const MARCAS = {
   comisaria: { S: [1200 - 1.2, -0.4], P: [1200 + 1.0, -0.8], L: [1200 - 3.0, -0.2] },
   casa_mama: { S: [1600 - 0.6, -0.4], M: [1600 + 1.3, -0.9], B: [1600 - 2.4, -0.3], L: [1600 + 3.0, -0.6], P: [1600 - 3.6, -0.2], R: [1600 + 3.2, -0.5], A: [1600 - 4.0, -2.6] },
 }
-const CENTRO = { calle: [0.5, A], depa: [D - 0.4, 0.8], cuarto: [D - 0.4, 0.8], tienda: [400, -1.8], banco: [800, -1.8], comisaria: [1200, -1.4], laboratorio: [2000, -1.2], casa_mama: [1600, -0.8] }
+const CENTRO = { calle: [0.5, A], depa: [D - 0.4, 0.8], cuarto: [D - 0.4, 0.8], tienda: [400, -1.8], banco: [800, -1.8], comisaria: [1200, -1.4], laboratorio: [2000, -1.2], museo: [2400, -1.0], casa_mama: [1600, -0.8] }
 
 function texto(ctx, s, x, y, px, color = '#fff', o = {}) {
   ctx.save(); ctx.font = `${px}px "Anton"`; ctx.textAlign = o.al ?? 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'
@@ -68,7 +69,7 @@ const billeteTex = (color = '#7ac08a', serie = 'AB 123456') => lienzo(256, 120, 
 // un interior de caricatura con frente abierto (+z): piso, fondo, paredes y la utilería del tipo
 function sala(scene, x0, tipo) {
   const g = new T.Group(); g.position.x = x0; scene.add(g)
-  const col = { tienda: ['#f6e3b4', '#e9cf94', '#b98a5a'], banco: ['#dfe8ef', '#c8d6e2', '#8a96a8'], comisaria: ['#cfd8c8', '#b8c4b0', '#6a6a72'], casa_mama: ['#f8d8d0', '#f0c4b8', '#c98a54'], laboratorio: ['#e8f4f4', '#d0e8ea', '#9aa8b0'] }[tipo]
+  const col = { tienda: ['#f6e3b4', '#e9cf94', '#b98a5a'], banco: ['#dfe8ef', '#c8d6e2', '#8a96a8'], comisaria: ['#cfd8c8', '#b8c4b0', '#6a6a72'], casa_mama: ['#f8d8d0', '#f0c4b8', '#c98a54'], laboratorio: ['#e8f4f4', '#d0e8ea', '#9aa8b0'], museo: ['#3a2a3a', '#4a3444', '#6a4a3a'] }[tipo]
   const pared = lienzo(512, 256, (c) => { c.fillStyle = col[0]; c.fillRect(0, 0, 512, 256); c.fillStyle = col[1]; for (let i = 0; i < 512; i += 64) c.fillRect(i, 0, 30, 256) }); pared.wrapS = pared.wrapT = T.RepeatWrapping; pared.repeat.set(4, 1)
   const piso = lienzo(256, 256, (c) => { c.fillStyle = col[2]; c.fillRect(0, 0, 256, 256); c.strokeStyle = 'rgba(0,0,0,0.18)'; c.lineWidth = 4; for (let i = 0; i <= 256; i += 64) { c.beginPath(); c.moveTo(0, i); c.lineTo(256, i); c.stroke(); c.beginPath(); c.moveTo(i, 0); c.lineTo(i, 256); c.stroke() } }); piso.wrapS = piso.wrapT = T.RepeatWrapping; piso.repeat.set(6, 5)
   caja(g, 18, 0.1, 14, '#ffffff', 0, -0.1, 0, { map: piso, borde: false })
@@ -106,6 +107,12 @@ function sala(scene, x0, tipo) {
     S.tubo = cil(g, 0.55, 0.55, 2.4, '#bfe8ff', 2.6, 0, -4.2); S.tubo.material.transparent = true; S.tubo.material.opacity = 0.45; solido(S.tubo, 'tubo de vidrio')
     esfera(g, 0.22, '#ff7ab0', 2.6, 1.4, -4.2).scale.set(1, 0.6, 1)
     letrero('LABORATORIO', 4.0, 4.0, '#1a6a7a', '#ffffff', 0)
+  } else if (tipo === 'museo') {
+    const pu = solido(new T.Group(), 'puerta de la bóveda'); g.add(pu); cil(pu, 1.7, 1.7, 0.35, '#8a8a94', 0, 1.9, -4.85, { rx: Math.PI / 2 }); cil(pu, 1.2, 1.2, 0.1, '#a8a8b4', 0, 1.9, -4.6, { rx: Math.PI / 2 })
+    for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2; cil(pu, 0.06, 0.06, 1.0, '#5a5a64', Math.cos(a) * 0.5, 1.9 + Math.sin(a) * 0.5, -4.5, { rz: a, borde: false }) }
+    for (const [x, c] of [[-5.6, '#5a6a3a'], [-3.4, '#3a4a6a'], [3.4, '#6a4a3a'], [5.6, '#6a5a2a']]) { caja(g, 1.4, 1.7, 0.08, '#c8a03a', x, 1.6, -4.95); caja(g, 1.15, 1.42, 0.05, c, x, 1.74, -4.9, { borde: false }) }
+    const pe = solido(new T.Group(), 'pedestal'); g.add(pe); caja(pe, 0.7, 1.0, 0.7, '#e8e2d4', 2.2, 0, -3.0); S.cuadro = caja(pe, 0.55, 0.7, 0.06, '#2a2a34', 2.2, 1.0, -3.0)
+    for (const x of [-1.6, 1.6]) { cil(g, 0.05, 0.05, 0.9, '#c8a03a', x, 0, -2.2); esfera(g, 0.08, '#c8a03a', x, 0.95, -2.2) } cil(g, 0.035, 0.035, 3.2, '#b0202a', 0, 0.82, -2.2, { rz: Math.PI / 2, borde: false })
   } else if (tipo === 'casa_mama') {
     const so = solido(new T.Group(), 'sofá'); g.add(so); caja(so, 2.8, 0.5, 1.0, '#6a8ad0', -4.6, 0, -3.9); caja(so, 2.8, 1.0, 0.3, '#5a7ac0', -4.6, 0.5, -4.35); for (const s of [-1, 1]) caja(so, 0.3, 0.75, 1.0, '#5a7ac0', -4.6 + s * 1.4, 0, -3.9)
     const me = solido(new T.Group(), 'mesa'); g.add(me); caja(me, 1.8, 0.08, 1.0, '#b27a48', 3.2, 0.82, -3.0); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) caja(me, 0.08, 0.82, 0.08, '#8a5a34', 3.2 + a * 0.8, 0, -3.0 + b * 0.42)
