@@ -39,11 +39,13 @@ const pov = (p) => K([p[0] + 0.1, 1.55, p[1] + 0.1], [p[0] + 0.12, 1.5, p[1] + 0
 
 // ------------------------------------------------------------------ lugares
 const D = -400   // el depa vive lejos del barrio; los demás interiores, a la derecha
-const SALAS = { tienda: 400, banco: 800, comisaria: 1200, casa_mama: 1600, laboratorio: 2000, museo: 2400 }
+const SALAS = { tienda: 400, banco: 800, comisaria: 1200, casa_mama: 1600, laboratorio: 2000, museo: 2400, aula: 2800, profes: 3200 }
 const MARCAS = {
+  aula: { S: [2800 + 0.2, -2.5], O: [2800 + 2.8, -2.2], M: [2800 - 3.4, -2.4], B: [2800 - 3.3, 1.5], L: [2800 - 1.05, 1.5], F: [2800 + 1.25, 1.5], T: [2800 + 3.6, 1.5], J: [2800 + 4.2, -2.0] },
+  profes: { S: [3200 - 0.6, -0.6], J: [3200 + 1.4, -0.9], O: [3200 - 2.6, -0.6], M: [3200 + 3.0, -0.6] },
   museo: { S: [2400 - 0.6, -0.8], A: [2400 + 1.0, -1.0], L: [2400 + 2.4, -0.6], B: [2400 - 2.4, -0.6], P: [2400 + 2.6, -0.4], M: [2400 - 2.6, -0.4], R: [2400 + 3.2, -0.6] },
-  laboratorio: { S: [2000 - 0.4, -1.2], L: [2000 + 1.6, -1.0], P: [2000 - 2.2, -1.0], A: [2000 + 3.0, -0.6], M: [2000 + 2.6, -0.8], B: [2000 - 3.2, -0.6] },
-  calle: { S: [0, A], L: [1.6, A - 0.1], B: [-1.6, A + 0.1], P: [3.7, A + 0.2], R: [-0.9, A + 0.9], M: [3.4, A], A: [2.1, A + 0.6] },
+  laboratorio: { D: [2000 + 1.9, -0.9], S: [2000 - 0.4, -1.2], L: [2000 + 1.6, -1.0], P: [2000 - 2.2, -1.0], A: [2000 + 3.0, -0.6], M: [2000 + 2.6, -0.8], B: [2000 - 3.2, -0.6] },
+  calle: { K: [2.6, A - 0.1], S: [0, A], L: [1.6, A - 0.1], B: [-1.6, A + 0.1], F: [3.0, A + 0.3], T: [-3.0, A + 0.4], O: [2.2, A + 0.6], J: [-2.4, A + 0.7], P: [3.7, A + 0.2], R: [-0.9, A + 0.9], M: [3.4, A], A: [2.1, A + 0.6] },
   depa: { S: [D - 1.4, 0.7], L: [D + 0.5, 0.9], P: [D + 0.6, 1.0], B: [D - 3.2, 0.9], M: [D + 0.5, 0.9], R: [D + 2.3, 1.0], A: [D + 2.3, 1.0] },
   cuarto: { S: [D - 1.4, 0.7], L: [D + 0.6, 1.2], P: [D + 0.6, 1.2] },
   tienda: { A: [400 - 3.4, -0.2], M: [400 - 3.4, -0.2], S: [400 - 0.6, -0.6], R: [400 + 1.3, -3.3], B: [400 - 2.4, -0.4], L: [400 - 2.4, -0.4], P: [400 - 2.4, -0.4] },
@@ -51,7 +53,7 @@ const MARCAS = {
   comisaria: { S: [1200 - 1.2, -0.4], P: [1200 + 1.0, -0.8], L: [1200 - 3.0, -0.2] },
   casa_mama: { S: [1600 - 0.6, -0.4], M: [1600 + 1.3, -0.9], B: [1600 - 2.4, -0.3], L: [1600 + 3.0, -0.6], P: [1600 - 3.6, -0.2], R: [1600 + 3.2, -0.5], A: [1600 - 4.0, -2.6] },
 }
-const CENTRO = { calle: [0.5, A], depa: [D - 0.4, 0.8], cuarto: [D - 0.4, 0.8], tienda: [400, -1.8], banco: [800, -1.8], comisaria: [1200, -1.4], laboratorio: [2000, -1.2], museo: [2400, -1.0], casa_mama: [1600, -0.8] }
+const CENTRO = { calle: [0.5, A], depa: [D - 0.4, 0.8], cuarto: [D - 0.4, 0.8], tienda: [400, -1.8], banco: [800, -1.8], comisaria: [1200, -1.4], laboratorio: [2000, -1.2], museo: [2400, -1.0], aula: [2800, -1.0], profes: [3200, -1.0], casa_mama: [1600, -0.8] }
 
 function texto(ctx, s, x, y, px, color = '#fff', o = {}) {
   ctx.save(); ctx.font = `${px}px "Anton"`; ctx.textAlign = o.al ?? 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'
@@ -69,7 +71,7 @@ const billeteTex = (color = '#7ac08a', serie = 'AB 123456') => lienzo(256, 120, 
 // un interior de caricatura con frente abierto (+z): piso, fondo, paredes y la utilería del tipo
 function sala(scene, x0, tipo) {
   const g = new T.Group(); g.position.x = x0; scene.add(g)
-  const col = { tienda: ['#f6e3b4', '#e9cf94', '#b98a5a'], banco: ['#dfe8ef', '#c8d6e2', '#8a96a8'], comisaria: ['#cfd8c8', '#b8c4b0', '#6a6a72'], casa_mama: ['#f8d8d0', '#f0c4b8', '#c98a54'], laboratorio: ['#e8f4f4', '#d0e8ea', '#9aa8b0'], museo: ['#3a2a3a', '#4a3444', '#6a4a3a'] }[tipo]
+  const col = { tienda: ['#f6e3b4', '#e9cf94', '#b98a5a'], banco: ['#dfe8ef', '#c8d6e2', '#8a96a8'], comisaria: ['#cfd8c8', '#b8c4b0', '#6a6a72'], casa_mama: ['#f8d8d0', '#f0c4b8', '#c98a54'], laboratorio: ['#e8f4f4', '#d0e8ea', '#9aa8b0'], museo: ['#3a2a3a', '#4a3444', '#6a4a3a'], aula: ['#f2eccc', '#e6dcb0', '#b8865a'], profes: ['#dce8e0', '#c8dccf', '#8a7a6a'] }[tipo]
   const pared = lienzo(512, 256, (c) => { c.fillStyle = col[0]; c.fillRect(0, 0, 512, 256); c.fillStyle = col[1]; for (let i = 0; i < 512; i += 64) c.fillRect(i, 0, 30, 256) }); pared.wrapS = pared.wrapT = T.RepeatWrapping; pared.repeat.set(4, 1)
   const piso = lienzo(256, 256, (c) => { c.fillStyle = col[2]; c.fillRect(0, 0, 256, 256); c.strokeStyle = 'rgba(0,0,0,0.18)'; c.lineWidth = 4; for (let i = 0; i <= 256; i += 64) { c.beginPath(); c.moveTo(0, i); c.lineTo(256, i); c.stroke(); c.beginPath(); c.moveTo(i, 0); c.lineTo(i, 256); c.stroke() } }); piso.wrapS = piso.wrapT = T.RepeatWrapping; piso.repeat.set(6, 5)
   caja(g, 18, 0.1, 14, '#ffffff', 0, -0.1, 0, { map: piso, borde: false })
@@ -113,6 +115,25 @@ function sala(scene, x0, tipo) {
     for (const [x, c] of [[-5.6, '#5a6a3a'], [-3.4, '#3a4a6a'], [3.4, '#6a4a3a'], [5.6, '#6a5a2a']]) { caja(g, 1.4, 1.7, 0.08, '#c8a03a', x, 1.6, -4.95); caja(g, 1.15, 1.42, 0.05, c, x, 1.74, -4.9, { borde: false }) }
     const pe = solido(new T.Group(), 'pedestal'); g.add(pe); caja(pe, 0.7, 1.0, 0.7, '#e8e2d4', 2.2, 0, -3.0); S.cuadro = caja(pe, 0.55, 0.7, 0.06, '#2a2a34', 2.2, 1.0, -3.0)
     for (const x of [-1.6, 1.6]) { cil(g, 0.05, 0.05, 0.9, '#c8a03a', x, 0, -2.2); esfera(g, 0.08, '#c8a03a', x, 0.95, -2.2) } cil(g, 0.035, 0.035, 3.2, '#b0202a', 0, 0.82, -2.2, { rz: Math.PI / 2, borde: false })
+  } else if (tipo === 'aula') {
+    caja(g, 5.6, 2.2, 0.12, '#7a5a3a', 0, 1.3, -4.95); S.piz = lienzo(512, 200, (c) => {}); cartel(g, 5.3, 1.95, S.piz, 0, 2.4, -4.86)
+    caja(g, 5.0, 0.08, 0.2, '#9a7a5a', 0, 1.28, -4.8, { borde: false })
+    const es = solido(new T.Group(), 'escritorio del profe'); g.add(es); caja(es, 2.2, 0.85, 0.9, '#8a5a34', 1.6, 0, -3.5); caja(es, 2.3, 0.07, 1.0, '#a8784a', 1.6, 0.85, -3.5)
+    for (let i = 0; i < 5; i++) caja(g, 0.5, 0.06 + i * 0.03, 0.36, ['#e05a3a', '#3a8ad8', '#f2b230', '#6ab04a', '#b05ad0'][i], 1.1 + (i % 2) * 0.05, 0.92 + i * 0.07, -3.5)
+    esfera(g, 0.16, '#d8322c', 2.3, 1.05, -3.5)
+    for (const x of [-4.4, -2.2, 0.1, 2.4]) { const pu = solido(new T.Group(), 'pupitre'); g.add(pu); caja(pu, 1.2, 0.72, 0.6, '#c89a5a', x, 0, 1.0); caja(pu, 1.25, 0.05, 0.65, '#e0b878', x, 0.72, 1.0); caja(pu, 0.62, 0.42, 0.45, '#3a6ad8', x, 0, 1.65) }
+    for (const x of [-7.2, 7.2]) { caja(g, 0.1, 1.8, 1.8, '#bfe8ff', x * 1.2, 1.4, -1.0, { borde: false }) }
+    for (let i = 0; i < 6; i++) cartel(g, 0.7, 0.5, lienzo(128, 90, (c) => { c.fillStyle = ['#ffd23a', '#8dd0ff', '#ff9ad0', '#a8f08a', '#ffb070', '#d8b0ff'][i]; c.fillRect(0, 0, 128, 90); c.fillStyle = '#3a2a1a'; c.font = '40px "Anton"'; c.textAlign = 'center'; c.fillText(['A', 'B', 'C', '1', '2', '3'][i], 64, 62) }), -7.6 + i * 0.85, 3.9, -4.95)
+    caja(g, 0.5, 0.5, 0.06, '#ffffff', 4.6, 3.6, -4.95); cil(g, 0.03, 0.03, 0.2, '#222', 4.6, 3.6, -4.9, { rz: 1, borde: false })
+    planta(g, 7.4, -3.8, 1.0)
+  } else if (tipo === 'profes') {
+    const me = solido(new T.Group(), 'mesa de profes'); g.add(me); caja(me, 3.4, 0.8, 1.3, '#8a6a4a', 0, 0, -3.0); caja(me, 3.5, 0.07, 1.4, '#a88a6a', 0, 0.8, -3.0)
+    for (let i = 0; i < 6; i++) caja(g, 0.55, 0.04, 0.4, '#f4f4f0', -1.2 + (i % 3) * 0.8, 0.9 + Math.floor(i / 3) * 0.05, -3.1 + Math.floor(i / 3) * 0.3)
+    const mi = solido(new T.Group(), 'microondas'); g.add(mi); caja(mi, 2.4, 1.0, 0.7, '#e8e2d4', -4.4, 0, -4.4); caja(mi, 0.8, 0.5, 0.55, '#3a3a44', -4.8, 1.0, -4.4); caja(mi, 0.5, 0.32, 0.03, '#202028', -4.9, 1.1, -4.12, { borde: false })
+    cil(g, 0.13, 0.11, 0.3, '#ffffff', -3.8, 1.0, -4.4); cil(g, 0.13, 0.11, 0.3, '#c8506a', -3.4, 1.0, -4.4)
+    for (let i = 0; i < 5; i++) { caja(g, 0.75, 2.4, 0.55, ['#5a8ad0', '#4a7ac0'][i % 2], 2.6 + i * 0.8, 0, -4.6); cil(g, 0.03, 0.03, 0.12, '#222', 2.85 + i * 0.8, 1.3, -4.3, { borde: false }) }
+    letrero('SALA DE PROFESORES', 4.6, 4.0, '#2a6a4a', '#ffffff', -1.8)
+    planta(g, -7.4, -3.8, 1.2)
   } else if (tipo === 'casa_mama') {
     const so = solido(new T.Group(), 'sofá'); g.add(so); caja(so, 2.8, 0.5, 1.0, '#6a8ad0', -4.6, 0, -3.9); caja(so, 2.8, 1.0, 0.3, '#5a7ac0', -4.6, 0.5, -4.35); for (const s of [-1, 1]) caja(so, 0.3, 0.75, 1.0, '#5a7ac0', -4.6 + s * 1.4, 0, -3.9)
     const me = solido(new T.Group(), 'mesa'); g.add(me); caja(me, 1.8, 0.08, 1.0, '#b27a48', 3.2, 0.82, -3.0); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) caja(me, 0.08, 0.82, 0.08, '#8a5a34', 3.2 + a * 0.8, 0, -3.0 + b * 0.42)
@@ -268,7 +289,7 @@ export function narrador(DATOS, o = {}) {
       S.salas = {}; for (const [k, x] of Object.entries(SALAS)) S.salas[k] = sala(scene, x, k)
       scene.background = new T.Color('#f3d8c8'); scene.fog = new T.Fog('#f2d4c4', 70, 320)
       S.pj = {}; for (const [k, [, d]] of Object.entries(EL)) { S.pj[k] = recorte(T, d); scene.add(S.pj[k].obj) }
-      if (o.viejo) { S.viejo = recorte(T, { ...STICKY, nombre: 'sticky_viejo', pelo: 'puntas', pelo_color: '#d4d4da' }); scene.add(S.viejo.obj) }
+      if (o.viejo) { S.viejo = recorte(T, { ...STICKY, nombre: 'sticky_viejo', ...(o.viejo === true ? { pelo: 'puntas', pelo_color: '#d4d4da' } : o.viejo) }); scene.add(S.viejo.obj) }   // o.viejo: true (canas) o un def parcial (p. ej. corbata)
       S.gente = [0, 1, 2, 3, 4, 5].map((i) => { const p = recorte(T, extra(i + 3)); scene.add(p.obj); return p })
       S.montana = montana(scene, [D - 1.4, 0.4]); S.evid = montana(scene, [1200 - 3.0, -3.6]); S.lluvia = lluviaBilletes(scene)
       S.patrulla = carro('#f4f6f8', 0); scene.add(S.patrulla); S.patrulla.userData.solido = 'patrulla'
@@ -318,6 +339,7 @@ export function narrador(DATOS, o = {}) {
       S.luz.h.color.set(hc); S.luz.h.intensity = hi; S.luz.d.color.set(dc); S.luz.d.intensity = di; env.scene.fog.color.set(cielo)
       S.b.trafico(t); S.b.cielo_en(camera)
       if (v.d !== S.pizD) { S.pizD = v.d; S.dp.escribe(...(o.pizarra ? o.pizarra(v) : [v.d ? `DÍA ${v.d}` : 'MI DINERO', '× 2'])) } S.dp.estado({ n_tazas: 0, hora: [noche ? 23 : 9, (t * 8) % 60], suena: 0, lampara: noche, t }); teleTx(S.dp.tv, v.tele ?? 'off', t)
+      const au = S.salas.aula, pz = (o.pizarra2 ? o.pizarra2(v) : ['', '']).join('|'); if (au.pizT !== pz) { au.pizT = pz; const c = au.piz.userData.c, [a1, a2] = pz.split('|'); c.fillStyle = '#2f5a3e'; c.fillRect(0, 0, 512, 200); c.fillStyle = 'rgba(255,255,255,0.08)'; c.fillRect(20, 150, 140, 12); texto(c, a1, 256, 62, 52, '#f4f4ee', { borde: 0 }); texto(c, a2, 256, 140, 44, '#ffe27a', { borde: 0 }); au.piz.needsUpdate = true }
       const sf = S.salas.casa_mama; sf.fiesta.visible = !!v.fiesta; sf.llamas.forEach((q, j) => { q.visible = !v.sopla; q.scale.setScalar(1 + 0.25 * Math.sin(t * 17 + j)) })
       const sb = S.salas.banco; sb.luzM.material.color.set(v.maquina === 2 && Math.sin(t * 18) > 0 ? '#ff3a3a' : '#40ff80'); sb.maletas.visible = lugar === 'banco' && ps.includes('S')
       S.montana.pon(din, (v.d ?? 99) < 15, enterrado ? [D - 1.4, 0.4] : [D - 1.0, -2.9]); S.evid.pon(lugar === 'comisaria' ? v.din ?? 0 : 0, false)
@@ -335,6 +357,11 @@ export function narrador(DATOS, o = {}) {
         const ges = cara === 'explica' ? GESTOS.explica(t) : cara === 'grito' ? GESTOS.grita(t) : cara === 'feliz' && hk ? GESTOS.brazos(t * 0.6) : hk ? GESTOS.explica(t * 0.8) : cara === 'enojo' || cara === 'sospecha' ? GESTOS.cruzado() : {}
         const sent = k === 'S' && enterrado, mira = ps.length > 1 ? (pos[k][0] <= cen ? 1 : -1) : 1
         pj.pon(pos[k][0], pos[k][1], { y: sent ? din - 1.15 : 0, mira, cara: cara === 'explica' ? 'feliz' : cara, pose: { alza: Math.abs(Math.sin(t * 1.6 + k.charCodeAt(0))) * 3, ...ges }, habla: hk ? hb : 0, parpadeo: cara !== 'dormido' && ((t * 0.9 + k.charCodeAt(0) * 0.37) % 4) < 0.12 ? 1 : 0, sinSombra: sent })
+        if (pj.nariz) {   // v.nariz = {clave: cm}; crece en 0,7 s cuando cambia
+          const cm = v.nariz?.[k] ?? 0, L = cm > 0 ? Math.min(2.6, 0.08 + 0.035 * Math.pow(cm, 0.8)) : 0, nzS = (S.nzS ??= {}), e = (nzS[k] ??= { de: L, a: L, t0: -9 })
+          if (e.a !== L) { e.de = e.de + (e.a - e.de) * Math.min(1, (t - e.t0) / 0.7); e.a = L; e.t0 = t }
+          const f = Math.min(1, (t - e.t0) / 0.7); pj.nariz(e.de + (e.a - e.de) * (f < 1 ? f * f * (3 - 2 * f) : 1))
+        }
         pj.dibuja(t, camera)
       }
       const ng = lugar === 'calle' ? (v.gente ?? 0) : 0, sx = (pos.S ?? cc)[0]
@@ -351,7 +378,7 @@ export function narrador(DATOS, o = {}) {
     overlay(env) {
       const { ctx, W, H, state: S } = env, v = DATOS[env.index], { tm, u, n } = S.q, t = env.globalT, cajas = []
       globalThis.FK_SCENE_CAPTIONS = true
-      if (S.inserto === 'ins') { (INS[v.ins[0]] ?? INS.siguiente)(ctx, W, H, u, t); if (v.ins[1]) cajas.push({ tipo: 'título del inserto', ...texto(ctx, v.ins[1], W / 2, H * 0.11, H * 0.08, '#ffd23a') }) }
+      if (S.inserto === 'ins') { (INS[v.ins[0]] ?? INS.siguiente)(ctx, W, H, u, t, ...v.ins.slice(2)); if (v.ins[1]) cajas.push({ tipo: 'título del inserto', ...texto(ctx, v.ins[1], W / 2, H * 0.11, H * 0.08, '#ffd23a') }) }
       if (S.inserto === 'cel2d') { fondo(ctx, W, H, '#16161c', '#2a2a3a', t); const [a, b, c2] = v.cel === 'calc' ? ['', '× 2', ''] : v.cel; texto(ctx, a, W / 2, H * 0.25, H * 0.08, '#ffffff'); texto(ctx, b, W / 2, H * 0.48, H * 0.15, '#ffd23a'); texto(ctx, c2, W / 2, H * 0.66, H * 0.06, '#ffffff') }
       if (v.fx === 'brillo') { const k = 0.5 + 0.5 * Math.sin(t * 6); const g = ctx.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, H); g.addColorStop(0, `rgba(255,220,90,${0.25 + 0.15 * k})`); g.addColorStop(1, 'rgba(255,200,60,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H) }
       if (v.fx === 'sirena') { ctx.fillStyle = Math.sin(t * 9) > 0 ? 'rgba(255,40,40,0.12)' : 'rgba(40,80,255,0.12)'; ctx.fillRect(0, 0, W, H) }

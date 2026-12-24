@@ -119,6 +119,7 @@ function torso(c, d, cadY, homY, A, W) {
     for (let i = 0; i < 5; i++) c.fillRect(-150, homY + 40 + i * 30 * A, 300, 10 * A)
     c.restore(); c.beginPath(); suave(pts).p(c); c.strokeStyle = TINTA; c.lineWidth = GROSOR; c.stroke()
   }
+  if (d.corbata) { forma(c, poli([[-14, homY - 4], [14, homY - 4], [0, homY + 14]]), '#f4f4f0', { sombra: null, brillo: false, linea: 0.6 }); forma(c, poli([[-7, homY + 6], [7, homY + 6], [12, homY + 96], [0, homY + 116], [-12, homY + 96]]), d.corbata, { sombra: null, linea: 0.7 }) }
 }
 function bufanda(c, d, homY, W, t) {
   const col = d.bufanda, y = homY - 4, o = Math.sin(t * 3) * 4
@@ -226,6 +227,22 @@ export function recorte(THREE, d, { alto = 1.85, px = 1.15 } = {}) {
       if (camera) { const dx = camera.position.x - obj.position.x, dz = camera.position.z - obj.position.z, dy = camera.position.y - obj.position.y - 1.0; plano.rotation.order = 'YXZ'; plano.rotation.y = Math.atan2(dx, dz) - obj.rotation.y; plano.rotation.x = dy > 0 ? -Math.min(0.6, Math.atan2(dy, Math.hypot(dx, dz)) * 0.65) : 0 }
       return api
     },
+  }
+  // nariz 3D (ep022): largo en unidades del mundo; sale de la cara hacia donde mira, dentro del plano que gira hacia la cámara
+  let nz = null
+  api.nariz = (largo = 0) => {
+    if (!largo || s.espalda) { if (nz) nz.visible = false; return api }
+    if (!nz) {
+      const geo = new THREE.CylinderGeometry(0.03, 0.065, 1, 18); geo.rotateZ(-Math.PI / 2); geo.translate(0.5, 0, 0)
+      nz = new THREE.Group(); const borde = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: '#241a17', side: THREE.BackSide })); borde.scale.set(1.02, 1.3, 1.3)
+      const piel = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: d.piel ?? '#f7f5f0' })); const punta = new THREE.Mesh(new THREE.SphereGeometry(0.034, 14, 10), piel.material); punta.position.x = 1
+      nz.add(borde, piel); nz.userData.punta = punta; plano.add(nz); plano.add(punta)
+    }
+    const A = d.alto ?? 1, k = d.cabeza ?? 1, u = alto / 562
+    nz.visible = nz.userData.punta.visible = true
+    nz.position.set(s.mira * 40 * k * u, (310 * A + 2 + 92 * k + (s.P.alza || 0)) * u - plano.position.y, 0.03); nz.scale.set(s.mira * largo, 1, 1)
+    nz.userData.punta.position.set(nz.position.x + s.mira * largo, nz.position.y, 0.03)
+    return api
   }
   obj.visible = false
   return api
