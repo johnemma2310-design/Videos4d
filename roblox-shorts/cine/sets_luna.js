@@ -12,7 +12,9 @@ const basico = (tex, o = {}) => new T.MeshBasicMaterial({ map: tex, transparent:
 
 // cielo de fondo: cilindro abierto que rodea el set por detrás (la cámara mira a -z)
 function ciclo(g, tex, { r = 16, h = 18, y = -2, z = 0 } = {}) {
-  const m = new T.Mesh(new T.CylinderGeometry(r, r, h, 72, 1, true, Math.PI - 2.1, 4.2), basico(tex, { lado: T.BackSide })); m.position.set(0, y + h / 2, z); g.add(m); return m
+  const m = new T.Mesh(new T.CylinderGeometry(r, r, h, 72, 1, true, Math.PI - 2.1, 4.2), basico(tex, { lado: T.BackSide })); m.position.set(0, y + h / 2, z); g.add(m)
+  let col = '#050a24'; try { const d = tex.image.getContext('2d').getImageData(8, 2, 1, 1).data; col = `rgb(${d[0]},${d[1]},${d[2]})` } catch (e) {}
+  const tapa = new T.Mesh(new T.CircleGeometry(r * 1.02, 72), new T.MeshBasicMaterial({ color: col, side: T.DoubleSide, fog: false })); tapa.rotation.x = Math.PI / 2; tapa.position.y = h / 2 - 0.05; m.add(tapa); return m
 }
 function cieloNoche(semilla, { arriba = '#050a24', abajo = '#1c2a6a', via = false, horizonte = '#2a3a8a', estrellas = 700 } = {}) {
   return lienzo(2048, 1024, (c, w, h) => {
@@ -230,6 +232,7 @@ export const SETS_LUNA = {
   // ---------------------------------------------------------------- cuarto de Sticky (estrellas en el techo, Pancha, el cohete)
   cuarto: {
     x: 7200, marcas: { S: [7200 + 0.3, -0.8] }, centro: [7200, -1.1],
+    cama: { cab: [7200 - 3.0, 0.8, -4.25], dir: [0, 1], cam: [7200 - 3.0 + 2.7, 1.55, -2.9], mira: [7200 - 3.0, 0.9, -3.7], color: '#f2c230' },
     crea(scene, x0) {
       const g = new T.Group(); g.position.x = x0; scene.add(g); const S = { g }
       const al = lienzo(256, 256, (c) => { c.fillStyle = '#5a6ab8'; c.fillRect(0, 0, 256, 256); c.fillStyle = '#4a5aa8'; for (let i = 0; i < 256; i += 16) c.fillRect(0, i, 256, 3) }); al.wrapS = al.wrapT = T.RepeatWrapping; al.repeat.set(6, 5)
@@ -238,7 +241,7 @@ export const SETS_LUNA = {
       caja(g, 18, 5, 0.3, '#ffffff', 0, 0, -5.15, { map: pa, borde: false }); caja(g, 0.3, 5, 14, '#202a5a', -8.9, 0, 0, { borde: false }); caja(g, 0.3, 5, 14, '#202a5a', 8.9, 0, 0, { borde: false })
       const ca = sol(new T.Group(), 'cama'); g.add(ca); caja(ca, 1.8, 0.5, 2.4, '#8a5a3a', -3.0, 0, -3.6); caja(ca, 1.7, 0.25, 2.3, '#f2c230', -3.0, 0.5, -3.6); caja(ca, 1.3, 0.2, 0.45, '#ffffff', -3.0, 0.75, -4.45); caja(ca, 1.8, 1.3, 0.12, '#6a4a2a', -3.0, 0, -4.8)
       // Pancha, la tortuga de peluche
-      const pt = new T.Group(); pt.position.set(-2.6, 0.82, -3.3); g.add(pt); const ca2 = esfera(pt, 0.22, '#3a9a4a', 0, 0.06, 0); ca2.scale.set(1.2, 0.6, 1.0); esfera(pt, 0.09, '#9ad86a', 0.27, 0.06, 0.02); for (const [a, b] of [[0.16, 0.14], [-0.16, 0.14], [0.16, -0.14], [-0.16, -0.14]]) esfera(pt, 0.05, '#9ad86a', a, 0, b)
+      const pt = new T.Group(); pt.position.set(-2.35, 0.86, -4.05); g.add(pt); const ca2 = esfera(pt, 0.22, '#3a9a4a', 0, 0.06, 0); ca2.scale.set(1.2, 0.6, 1.0); esfera(pt, 0.09, '#9ad86a', 0.27, 0.06, 0.02); for (const [a, b] of [[0.16, 0.14], [-0.16, 0.14], [0.16, -0.14], [-0.16, -0.14]]) esfera(pt, 0.05, '#9ad86a', a, 0, b)
       // ventana de noche, póster del cohete y escritorio con el cuaderno
       const ve = lienzo(256, 256, (c, w, h) => { c.fillStyle = '#0a1240'; c.fillRect(0, 0, w, h); const R = rnd(14); for (let i = 0; i < 70; i++) { c.fillStyle = '#fff'; c.fillRect(R() * w, R() * h, 2, 2) } c.fillStyle = '#1a2050'; for (let i = 0; i < 6; i++) c.fillRect(i * 46, h - 40 - (i % 3) * 30, 40, 200); c.fillStyle = '#ffd88a'; for (let i = 0; i < 20; i++) c.fillRect(6 + (i % 6) * 46 + (i % 2) * 14, h - 30 - Math.floor(i / 6) * 22, 8, 8); c.strokeStyle = '#e8e2d4'; c.lineWidth = 14; c.strokeRect(7, 7, w - 14, h - 14); c.beginPath(); c.moveTo(w / 2, 0); c.lineTo(w / 2, h); c.stroke() })
       cartel(g, 1.8, 1.8, ve, 2.4, 2.6, -4.97, { basica: true })
@@ -262,7 +265,7 @@ export const SETS_LUNA = {
       S.cupula = new T.Mesh(new T.SphereGeometry(11, 64, 32, 0, Math.PI * 2, 0, Math.PI / 2), basico(cieloNoche(41, { arriba: '#0a0620', abajo: '#1e1450', via: true, horizonte: '#3a2a7a', estrellas: 1500 }), { lado: T.BackSide })); S.cupula.position.set(0, -0.6, -1); g.add(S.cupula)
       for (const r of [2.2, 3.4]) { const an = new T.Mesh(new T.RingGeometry(r, r + 0.06, 64), new T.MeshBasicMaterial({ color: '#5ac8ff', transparent: true, opacity: 0.55 })); an.rotation.x = -Math.PI / 2; an.position.set(0, 0.01, -1.2); g.add(an) }
       const as = sol(new T.Group(), 'butacas'); g.add(as); for (const sg of [-1, 1]) for (let f = 0; f < 2; f++) for (let k = 0; k < 4; k++) { const q = new T.Group(); q.position.set(sg * (5.4 + f * 1.3), 0, -3.6 + k * 1.0); q.rotation.y = sg * 1.2; as.add(q); caja(q, 0.7, 0.45, 0.7, '#c8322c', 0, 0, 0); caja(q, 0.7, 0.8, 0.14, '#a82a24', 0, 0.45, -0.3) }
-      const pr = sol(new T.Group(), 'proyector'); g.add(pr); cil(pr, 0.3, 0.45, 1.1, '#2a2a3a', -3.0, 0, -3.2); S.proy = esfera(pr, 0.48, '#3a3a52', -3.0, 1.55, -3.2); for (let i = 0; i < 14; i++) { const a = i * 2.4, b = (i % 5) * 0.5 - 1; esfera(S.proy, 0.06, '#fff6c8', Math.cos(a) * Math.cos(b) * 0.47, Math.sin(b) * 0.47, Math.sin(a) * Math.cos(b) * 0.47, { brilla: '#ffe9a0', borde: false }) }
+      const pr = sol(new T.Group(), 'proyector'); g.add(pr); cil(pr, 0.22, 0.4, 1.1, '#8a92ac', -3.0, 0, -3.2); cil(pr, 0.5, 0.55, 0.12, '#6a7290', -3.0, 0, -3.2); S.proy = esfera(pr, 0.42, '#c4ccdc', -3.0, 1.5, -3.2); caja(pr, 1.0, 0.06, 0.06, '#8a92ac', -3.0, 1.47, -3.2, { borde: false }); for (let i = 0; i < 36; i++) { const a = i * 2.39996, b = Math.asin(1 - 2 * (i + 0.5) / 36); esfera(S.proy, 0.028, '#7ad8ff', Math.cos(a) * Math.cos(b) * 0.42, Math.sin(b) * 0.42, Math.sin(a) * Math.cos(b) * 0.42, { brilla: '#7ad8ff', borde: false }) }
       const or = sol(new T.Group(), 'maqueta'); or.position.set(2.8, 0, -3.4); g.add(or); cil(or, 0.5, 0.6, 0.15, '#3a3a52', 0, 0, 0); cil(or, 0.05, 0.05, 1.6, '#c8c8d8', 0, 0.15, 0); esfera(or, 0.38, '#ffd23a', 0, 1.9, 0, { brilla: '#ff9a2a' })
       S.brazo = new T.Group(); S.brazo.position.y = 1.9; or.add(S.brazo); caja(S.brazo, 1.7, 0.04, 0.04, '#c8c8d8', 0.85, -0.02, 0, { borde: false }); S.tie = new T.Group(); S.tie.position.x = 1.7; S.brazo.add(S.tie); esfera(S.tie, 0.17, '#2a7ad8', 0, 0, 0); esfera(S.tie, 0.1, '#4aa84a', 0.07, 0.05, 0.1, { borde: false })
       S.lunita = esfera(S.tie, 0.06, '#e8e4d4', 0.42, 0, 0); S.aro = new T.Mesh(new T.TorusGeometry(0.42, 0.008, 6, 48), new T.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.4 })); S.aro.rotation.x = Math.PI / 2; S.tie.add(S.aro)

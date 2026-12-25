@@ -274,10 +274,16 @@ function rnd(i, j) { let s = (i * 7919 + j * 104729 + 17) % 2147483647; s = (s *
 export function narrador(DATOS, o = {}) {
   const COLOR = o.colores ?? {}, planes = new Map(), EL = { ...ELENCO, ...(o.elenco ?? {}) }, INS = { ...INSERTOS, ...(o.insertos ?? {}) }
   // o.sets = { clave: { x, marcas, centro, crea(scene, x) → objeto, luz?(v) → [hemi, int, dir, int, niebla], cada?(set, v, t, env) } }: escenarios propios del episodio
-  const SETS = o.sets ?? {}; for (const [k, d] of Object.entries(SETS)) { SALAS[k] = d.x; MARCAS[k] = d.marcas; CENTRO[k] = d.centro }
+  const SETS = o.sets ?? {}
+  // camas donde un personaje puede estar acostado: cab = cabeza (borde de la cama que mira a la cámara), dir = de la cabeza a los pies, cam/mira = toma lateral
+  const CAMAS = { depa: { cab: [D - 7.25, 0.95, -2.78], dir: [1, 0], cam: [D - 6.2, 1.55, 0.4], mira: [D - 6.4, 0.95, -2.8], color: '#4a7ad0' }, ...(o.camas ?? {}) }
+  for (const [k, d] of Object.entries(SETS)) if (d.cama) CAMAS[k] = d.cama
+; for (const [k, d] of Object.entries(SETS)) { SALAS[k] = d.x; MARCAS[k] = d.marcas; CENTRO[k] = d.centro }
   // los cortes y los planos de una línea (una vez, con las palabras de la voz)
   function plan(env) {
     if (planes.has(env.index)) return planes.get(env.index)
+    // el render reparte el video entre varias páginas: la toma anterior se planea igual en todas (si no, una página que empieza a mitad de frase elige otra toma → plano relámpago)
+    if (env.index > 0 && !planes.has(env.index - 1) && globalThis.BEATS?.[env.index - 1]) { const B = globalThis.BEATS[env.index - 1]; plan({ index: env.index - 1, words: B.words, dur: B.dur }) }
     const i = env.index, v = DATOS[i], ws = env.words, dur = env.dur, cortes = [0]
     let t = 0
     for (;;) { const obj = t + 1.5 + rnd(i, cortes.length) * 1.1; const w = ws.find((x) => x.start - 0.06 >= obj - 0.25 && x.start - 0.06 > t + 1.2); if (!w || w.start > dur - 0.9 || v.ins) break; t = w.start - 0.06; cortes.push(t) }
@@ -292,11 +298,14 @@ export function narrador(DATOS, o = {}) {
       else if (!ps.length) tm = { ini, tipo: 'vacio', a: (n % 2 ? 1 : -1) * (22 + rnd(i, n) * 18) }
       else if (n === 0 && nuevoLugar) tm = { ini, tipo: 'ancho', foco: habla, a: (rnd(i, 9) - 0.5) * 40 }
       else {
-        const pool = ps.length > 1 ? ['cu', 'med', 'ots', 'dos', 'cu', 'bajo', 'med', 'ots', 'ancho'] : ['cu', 'med', 'bajo', 'cu', 'med', 'ancho']
+        const visible = v.mano || (v.accion && Object.values(v.accion).some((x) => x !== 'acostado'))   // objeto en la mano o acción: plano que muestre el cuerpo
+        const pool = visible ? (ps.length > 1 ? ['med', 'dos', 'med', 'ancho'] : ['med', 'med', 'ancho']) : ps.length > 1 ? ['cu', 'med', 'ots', 'dos', 'cu', 'bajo', 'med', 'ots', 'ancho'] : ['cu', 'med', 'bajo', 'cu', 'med', 'ancho']
         const prev = n ? tomas[n - 1].tipo : ultimo; let tipo, k = 0
         do { tipo = pool[Math.floor(rnd(i, n * 31 + k) * pool.length)]; k++ } while (tipo === prev && k < 12)
         const otro = ps.find((x) => x !== habla), foco = (tipo === 'cu' || tipo === 'bajo') && v.quien === 'N' && otro && n % 2 ? otro : habla
-        tm = { ini, tipo, foco, a: (rnd(i, n * 7 + 3) - 0.5) * (tipo === 'alto' ? 120 : 64), whip: n > 0 && v.quien === 'N' && rnd(i, n * 13) < 0.25 ? (rnd(i, n) < 0.5 ? -1 : 1) : 0 }
+        let ang = (rnd(i, n * 7 + 3) - 0.5) * (tipo === 'alto' ? 120 : 64); const pt = n ? tomas[n - 1] : planes.get(i - 1)?.tomas.at(-1)
+        if (pt && pt.foco === foco && Number.isFinite(pt.a)) { ang = -Math.sign(pt.a || 1) * Math.max(20, Math.abs(ang)) }   // mismo personaje: la toma nueva cambia de lado (sin salto de corte)
+        tm = { ini, tipo, foco, a: ang, whip: 0 }
       }
       tomas.push(tm)
     })
@@ -326,6 +335,10 @@ export function narrador(DATOS, o = {}) {
       mano.add(new T.Mesh(new T.SphereGeometry(0.054, 20, 14), new T.MeshBasicMaterial({ color: '#241a17', side: T.BackSide })))
       const manga = new T.Mesh(new T.CylinderGeometry(0.05, 0.06, 0.35, 16), new T.MeshToonMaterial({ color: '#1f2b5c' })); manga.position.set(0.09, -0.26, -0.06); manga.rotation.z = 0.35; manga.rotation.x = 0.5; cel.add(manga)
       Object.assign(S, { cel, ptx, pant })
+      S.cobija = new T.Mesh(new T.CapsuleGeometry(0.5, 1, 6, 16).rotateZ(Math.PI / 2), new T.MeshToonMaterial({ color: '#4a7ad0' })); S.cobija.visible = false; scene.add(S.cobija)
+      S.cobija.add(new T.Mesh(new T.CapsuleGeometry(0.52, 1, 6, 16).rotateZ(Math.PI / 2), new T.MeshBasicMaterial({ color: '#241a17', side: T.BackSide })))
+      const cz = document.createElement('canvas'); cz.width = cz.height = 128; const gz = cz.getContext('2d'); gz.font = 'bold 110px Anton, sans-serif'; gz.textAlign = 'center'; gz.lineWidth = 12; gz.strokeStyle = '#241a17'; gz.strokeText('Z', 64, 108); gz.fillStyle = '#ffffff'; gz.fillText('Z', 64, 108)
+      const tz = new T.CanvasTexture(cz); tz.colorSpace = T.SRGBColorSpace; S.zetas = [0, 1, 2].map(() => { const z = new T.Sprite(new T.SpriteMaterial({ map: tz, transparent: true, depthWrite: false })); z.visible = false; scene.add(z); return z })
       try { S.boca = await (await fetch('voice/mouth.json')).json() } catch { S.boca = null }
       return S
     },
@@ -348,11 +361,24 @@ export function narrador(DATOS, o = {}) {
       else if (tm.tipo === 'ots') c = ots(foco, pos[ps.find((k) => k !== tm.foco)], s)
       else if (tm.tipo === 'ancho' && lugar !== 'calle') c = PLANOS.ancho(CENTRO[lugar], tm.a * 0.6)
       else c = PLANOS[tm.tipo](foco, tm.a, s)
+      const cen0 = ps.length ? ps.reduce((q, k) => q + (pos[k]?.[0] ?? 0), 0) / ps.length : 0
+      const acost = ps.filter((k) => v.accion?.[k] === 'acostado' && CAMAS[lugar])
+      if (acost.length && !['pov'].includes(tm.tipo)) {
+        const cm = CAMAS[lugar], hd = cm.cab, cerca = tm.tipo === 'cu' || tm.tipo === 'bajo', fw0 = [cm.cam[0] - hd[0], cm.cam[2] - hd[2]], fn = Math.hypot(...fw0), hc = [hd[0] + cm.dir[0] * 0.28, hd[1] + 0.02, hd[2] + cm.dir[1] * 0.28], de = cerca ? [hc[0] + fw0[0] / fn * 1.7 + cm.dir[0] * 0.25, hd[1] + 0.5, hc[2] + fw0[1] / fn * 1.7 + cm.dir[1] * 0.25] : cm.cam
+        const mi = cerca ? [hc[0] + cm.dir[0] * 0.25, hc[1], hc[2] + cm.dir[1] * 0.25] : cm.mira
+        c = { de, a: de.map((x, j) => x + (mi[j] - x) * 0.04), mira: mi, fov: cerca ? 34 : 42 }
+      }
+      const desm = ps.find((k) => v.accion?.[k] === 'desmayado' || (v.accion?.[k] === 'acostado' && !CAMAS[lugar]))
+      if (desm && !['pov'].includes(tm.tipo)) {   // alguien tirado en el piso: la cámara baja y lo encuadra entero
+        const lado = ps.length > 1 && pos[desm][0] > cen0 ? 1 : -1, cx = pos[desm][0] - lado * 0.86, cz = pos[desm][1], cerca = tm.tipo === 'cu' || tm.tipo === 'bajo'
+        const de = cerca ? [cx + 0.3, 1.05, cz + 1.9] : [cx + 0.6, 1.7, cz + 3.4]
+        c = { de, a: de, mira: [cx, 0.2, cz], fov: cerca ? 38 : 44 }
+      }
       if (v.fx === 'temblor') { const k = Math.max(0.15, 1 - u * 1.2); c.de = c.de.map((x, j) => x + Math.sin(t * (41 + j * 7)) * 0.05 * k); c.a = c.a.map((x, j) => x + Math.sin(t * (37 + j * 5)) * 0.05 * k) }
       camara(camera, c, p, t)
       camera.position.x += Math.sin(t * 1.7) * 0.012; camera.position.y += Math.sin(t * 2.3 + 1) * 0.01
       if (tm.whip && u < 0.24) camera.rotateY(tm.whip * 0.75 * (1 - suave(u / 0.24)) ** 2)
-      if (v.fx === 'zoom' && n === 0) { camera.fov = c.fov * (1 + 0.9 * (1 - suave(cl(u / 0.22)))); camera.updateProjectionMatrix() }
+      if (v.fx === 'zoom' && n === 0) { camera.fov = c.fov * (1 + 0.45 * (1 - suave(cl(u / 0.6)))); camera.updateProjectionMatrix() }
       camera.updateMatrixWorld(true)
       // luz
       const interior = lugar !== 'calle', noche = v.fx === 'noche'
@@ -362,7 +388,7 @@ export function narrador(DATOS, o = {}) {
       const [hc, hi, dc, di, cielo] = noche ? ['#6a7ac0', 1.0, '#a8b8ff', 0.8, '#1a2350'] : v.fx === 'lluvia' ? ['#b8c0d8', 1.1, '#d0d8e8', 1.3, '#a8b0c0'] : interior ? ['#fff0d8', 1.4, '#fff0d8', 1.9, '#f3d6a4'] : ['#e8e0ff', 1.25, '#fff0d8', 2.4, '#f2d4c4']
       const lz = SETS[lugar]?.luz?.(v); if (lz) { S.luz.h.color.set(lz[0]); S.luz.h.intensity = lz[1]; S.luz.d.color.set(lz[2]); S.luz.d.intensity = lz[3]; env.scene.fog.color.set(lz[4]) } else { S.luz.h.color.set(hc); S.luz.h.intensity = hi; S.luz.d.color.set(dc); S.luz.d.intensity = di; env.scene.fog.color.set(cielo) }
       for (const [k, d] of Object.entries(SETS)) d.cada?.(S.salas[k], v, t, env, lugar === k)
-      S.b.trafico(t); S.b.cielo_en(camera)
+      S.b.trafico(t, camera); S.b.cielo_en(camera)
       if (v.d !== S.pizD) { S.pizD = v.d; S.dp.escribe(...(o.pizarra ? o.pizarra(v) : [v.d ? `DÍA ${v.d}` : 'MI DINERO', '× 2'])) } S.dp.estado({ n_tazas: 0, hora: [noche ? 23 : 9, (t * 8) % 60], suena: 0, lampara: noche, t }); teleTx(S.dp.tv, v.tele ?? 'off', t)
       const au = S.salas.aula, pz = (o.pizarra2 ? o.pizarra2(v) : ['', '']).join('|'); if (au.pizT !== pz) { au.pizT = pz; const c = au.piz.userData.c, [a1, a2] = pz.split('|'); c.fillStyle = '#2f5a3e'; c.fillRect(0, 0, 512, 200); c.fillStyle = 'rgba(255,255,255,0.08)'; c.fillRect(20, 150, 140, 12); texto(c, a1, 256, 62, 52, '#f4f4ee', { borde: 0 }); texto(c, a2, 256, 140, 44, '#ffe27a', { borde: 0 }); au.piz.needsUpdate = true }
       const sf = S.salas.casa_mama; sf.fiesta.visible = !!v.fiesta; sf.llamas.forEach((q, j) => { q.visible = !v.sopla; q.scale.setScalar(1 + 0.25 * Math.sin(t * 17 + j)) })
@@ -375,11 +401,28 @@ export function narrador(DATOS, o = {}) {
       const f = S.boca ? S.boca.frames[Math.min(S.boca.frames.length - 1, Math.floor(t * S.boca.fps))] : null, hb = f ? f[0] : 0
       const cen = ps.length ? ps.reduce((a, k) => a + pos[k][0], 0) / ps.length : 0
       if (S.viejo) S.viejo.obj.visible = false
+      S.cobija.visible = false; S.zetas.forEach((z) => (z.visible = false))
       for (let [k, pj] of Object.entries(S.pj)) {
         if (!pos[k]) { pj.obj.visible = false; continue }
         if (k === 'S' && S.viejo && v.viejo) { pj.obj.visible = false; pj = S.viejo }
         const cara = v.pers[k], hk = v.quien === k
-        const ges = cara === 'explica' ? GESTOS.explica(t) : cara === 'grito' ? GESTOS.grita(t) : cara === 'feliz' && hk ? GESTOS.brazos(t * 0.6) : hk ? GESTOS.explica(t * 0.8) : cara === 'enojo' || cara === 'sospecha' ? GESTOS.cruzado() : {}
+        const ac = v.accion?.[k], AG = { come: GESTOS.come, señala: GESTOS.señala, saluda: GESTOS.saluda, cabeza: GESTOS.cabeza, brazos: GESTOS.brazos, muestra: GESTOS.muestra, rie: GESTOS.rie, grita: GESTOS.grita, corre: (u) => GESTOS.camina(u * 2.2, 34) }
+        const ges0 = cara === 'explica' ? GESTOS.explica(t) : cara === 'grito' ? GESTOS.grita(t) : cara === 'feliz' && hk ? GESTOS.brazos(t * 0.6) : hk ? GESTOS.explica(t * 0.8) : cara === 'enojo' || cara === 'sospecha' ? GESTOS.cruzado() : {}
+        const ges = { ...(AG[ac] ? AG[ac](t) : ges0), ...(v.mano?.[k] ? { objeto: v.mano[k] } : {}) }
+        if (v.accion?.[k] === 'acostado' && CAMAS[lugar]) {
+          const cm = CAMAS[lugar], L = 1.72, fx = cm.cab[0] + cm.dir[0] * L, fz = cm.cab[2] + cm.dir[1] * L
+          const fw = [cm.mira[0] - cm.cam[0], cm.mira[2] - cm.cam[2]], der = [-fw[1], fw[0]], lado = cm.dir[0] * der[0] + cm.dir[1] * der[1] > 0 ? 1 : -1
+          pj.pon(fx, fz, { y: cm.cab[1], cara, acostado: lado, mira: lado, pose: {}, habla: cara === 'dormido' ? 0 : (hk ? hb : 0), sinSombra: true }); pj.nariz?.(0); pj.dibuja(t, camera)
+          const cb = S.cobija; cb.visible = true; cb.material.color.set(cm.color ?? '#4a7ad0'); cb.scale.set(0.42, 0.5, 0.24); cb.rotation.y = -Math.atan2(cm.dir[1], cm.dir[0])
+          const tf = [der[0] * 0.07 / Math.hypot(...der), der[1] * 0.07 / Math.hypot(...der)], cc = [fx - cm.dir[0] * 0.32, fz - cm.dir[1] * 0.32]
+          const hacia = [cm.cam[0] - cc[0], cm.cam[2] - cc[1]], hn = Math.hypot(...hacia); cb.position.set(cc[0] + hacia[0] / hn * 0.08, cm.cab[1] + 0.05, cc[1] + hacia[1] / hn * 0.08)
+          if (cara === 'dormido') S.zetas.forEach((z, j) => { const f = (t * 0.45 + j / 3) % 1; z.visible = true; z.material.opacity = Math.sin(f * Math.PI); z.scale.setScalar(0.12 + f * 0.14); z.position.set(cm.cab[0] - cm.dir[0] * 0.1 + f * 0.25, cm.cab[1] + 0.35 + f * 0.6, cm.cab[2] - cm.dir[1] * 0.1 + 0.1) })
+          continue
+        }
+        if (ac === 'desmayado' || (ac === 'acostado' && !CAMAS[lugar])) {
+          const lado = ps.length > 1 && pos[k][0] > cen ? 1 : -1
+          pj.pon(pos[k][0], pos[k][1], { y: 0.02, cara: cara || 'dormido', acostado: lado, mira: lado, pose: {}, habla: 0, sinSombra: true }); pj.nariz?.(0); pj.dibuja(t, camera); continue
+        }
         const sent = k === 'S' && enterrado, mira = ps.length > 1 ? (pos[k][0] <= cen ? 1 : -1) : 1
         pj.pon(pos[k][0], pos[k][1], { y: sent ? din - 1.15 : 0, mira, cara: cara === 'explica' ? 'feliz' : cara, pose: { alza: Math.abs(Math.sin(t * 1.6 + k.charCodeAt(0))) * 3, ...ges }, habla: hk ? hb : 0, parpadeo: cara !== 'dormido' && ((t * 0.9 + k.charCodeAt(0) * 0.37) % 4) < 0.12 ? 1 : 0, sinSombra: sent })
         if (pj.nariz) {   // v.nariz = {clave: cm}; crece en 0,7 s cuando cambia

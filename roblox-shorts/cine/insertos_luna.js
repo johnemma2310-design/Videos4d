@@ -99,10 +99,10 @@ export const INSERTOS_LUNA = {
   },
   // la oscuridad: el bosque con Luna y sin Luna (÷400.000)
   oscuro: (ctx, W, H, u, t, modo = 0) => {
-    const k = modo === 2 ? 1 : modo === 1 ? 0 : suave(cl((u - 0.8) / 1.2)); cieloN(ctx, W, H, t, `rgb(${lerp(26, 2, k) | 0},${lerp(40, 4, k) | 0},${lerp(90, 12, k) | 0})`, `rgb(${lerp(60, 4, k) | 0},${lerp(80, 6, k) | 0},${lerp(150, 18, k) | 0})`, 120)
+    const k = modo === 2 ? 1 : modo === 1 ? 0 : suave(cl((u - 0.8) / 1.2)); cieloN(ctx, W, H, t, `rgb(${lerp(26, 10, k) | 0},${lerp(40, 16, k) | 0},${lerp(90, 44, k) | 0})`, `rgb(${lerp(60, 20, k) | 0},${lerp(80, 28, k) | 0},${lerp(150, 70, k) | 0})`, 120)
     luna(ctx, W * 0.75, H * 0.22, H * 0.09, { alfa: 1 - k })
     for (let i = 0; i < 14; i++) arbolSil(ctx, W * (i / 13), H * (0.95 + R(i, 90) * 0.05), H * (0.45 + R(i, 91) * 0.3), `rgb(${lerp(20, 2, k) | 0},${lerp(44, 4, k) | 0},${lerp(40, 6, k) | 0})`)
-    ctx.fillStyle = `rgba(0,0,0,${k * 0.85})`; ctx.fillRect(0, 0, W, H)
+    ctx.fillStyle = `rgba(4,8,24,${k * 0.35})`; ctx.fillRect(0, 0, W, H)
     if (modo === 1) contador(ctx, W, H, '☀ = 400.000 × ☾', W / 2, H * 0.84)
     if (modo === 2) { ctx.save(); ctx.globalAlpha = 0.08 + 0.05 * Math.sin(t * 2); ctx.fillStyle = '#f0c8a8'; ctx.beginPath(); ctx.ellipse(W * 0.5, H * 0.6, H * 0.12, H * 0.16, 0, 0, 7); ctx.fill(); for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.roundRect(W * 0.5 - H * 0.1 + i * H * 0.06, H * 0.32, H * 0.045, H * 0.2, 10); ctx.fill() } ctx.restore() }
   },

@@ -136,7 +136,7 @@ export function barrio(scene, { semilla = 5 } = {}) {
   const estacionados = []; for (const x of [-26, 7.5, 34, 58]) { const c = carro(coloresCarro[(x * 7 & 7) % 7]); c.position.set(x, 0, 7.0); g.add(c); estacionados.push(c) }
   return {
     obj: g, cielo: cielo3, senal: sen, autos, estacionados,
-    trafico(t) { for (const a of autos) { const L = 260; let x = ((a.x0 + a.v * t + 130) % L + L) % L - 130; a.obj.position.set(x, 0, a.z); a.obj.rotation.y = a.v > 0 ? 0 : Math.PI } },
+    trafico(t, cam) { const lejos = (x, z) => !cam || Math.hypot(x - cam.position.x, z - cam.position.z) > 5.5; for (const a of autos) { const L = 260; let x = ((a.x0 + a.v * t + 130) % L + L) % L - 130; a.obj.position.set(x, 0, a.z); a.obj.rotation.y = a.v > 0 ? 0 : Math.PI; a.obj.visible = lejos(x, a.z) } for (const c of estacionados) c.visible = lejos(c.position.x, c.position.z) },
     cielo_en(cam) { cielo3.position.copy(cam.position) },
   }
 }

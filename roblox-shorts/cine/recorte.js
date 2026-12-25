@@ -83,6 +83,7 @@ export function dibujaPersonaje(c, d, s, t = 0) {
   if (d.bufanda) bufanda(c, d, homY, W, t)
   const mD = brazo(c, d, 1, homY, P.brazoD, A, W, false)
   if (P.taza && !s.espalda) tazaMano(c, mD[0], mD[1], t)
+  if (P.objeto && !s.espalda) objetoMano(c, mD[0], mD[1], P.objeto, t)
   c.save(); c.translate(0, homY - 8); c.rotate((P.cabeza || 0) * R); cabeza(c, d, s, t); c.restore()
   c.restore(); c.restore(); LADO = 1
 }
@@ -105,6 +106,27 @@ function tazaMano(c, x, y, t) {
   forma(c, elipse(x + 30, y - 8, 16, 20), '#fbf3e4', { sombra: null, brillo: false, linea: 0.8 }); forma(c, cajaR(x - 26, y - 44, 52, 64, 12), '#fbf3e4', { sombra: [0.3, 0] })
   forma(c, elipse(x, y - 42, 22, 7), '#6a3a1c', { sombra: null, brillo: false, linea: 0.6 })
   c.save(); c.globalAlpha = 0.55; for (const k of [-1, 1]) { c.beginPath(); for (let i = 0; i <= 10; i++) { const yy = y - 54 - i * 6; c.lineTo(x + k * 9 + Math.sin(i * 0.8 + t * 4 + k) * 6, yy) } c.strokeStyle = '#ffffff'; c.lineWidth = 6; c.lineCap = 'round'; c.stroke() } c.restore()
+}
+// objetos en la mano (v.mano = {clave: 'pan'}): mismo trazo que el personaje, sin texto (el dibujo se espeja con mira)
+function objetoMano(c, x, y, tipo, t) {
+  const F = (p, col, o) => forma(c, p, col, o ?? { sombra: [0.3, 0] })
+  switch (tipo) {
+    case 'pan': F(elipse(x, y - 18, 40, 26), '#e0a456'); c.save(); c.strokeStyle = '#a8662a'; c.lineWidth = 5; c.lineCap = 'round'; for (const k of [-16, 0, 16]) { c.beginPath(); c.moveTo(x + k - 6, y - 32); c.lineTo(x + k + 6, y - 6); c.stroke() } c.restore(); break
+    case 'plato': F(elipse(x, y - 6, 64, 18), '#f4f4f0'); F(elipse(x, y - 10, 40, 10), '#7ab84a', { sombra: null, brillo: false, linea: 0.6 })
+      for (let i = 0; i < 4; i++) { const a = t * 3 + i * 1.7; F(elipse(x - 24 + i * 16, y - 16 + Math.sin(a) * 5, 8, 6), '#4a8a2a', { sombra: null, brillo: false, linea: 0.5 }) } break
+    case 'tornillo': c.save(); c.translate(x, y - 20); c.rotate(-0.5); F(cajaR(-10, -10, 20, 60, 6), '#b8bcc4'); F(cajaR(-22, -24, 44, 18, 6), '#9aa0aa'); c.strokeStyle = '#6a7078'; c.lineWidth = 4; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(-10, i * 10); c.lineTo(10, i * 10 + 6); c.stroke() } c.restore(); break
+    case 'pastel': F(cajaR(x - 36, y - 46, 72, 46, 8), '#8a8a92'); F(cajaR(x - 36, y - 54, 72, 14, 7), '#b0b0b8'); F(elipse(x + 6, y - 60, 10, 8), '#d04848'); break
+    case 'celular': F(cajaR(x - 22, y - 70, 44, 80, 10), '#1c1c24'); F(cajaR(x - 16, y - 62, 32, 60, 5), '#5ab0ff', { sombra: null, brillo: true, linea: 0.4 }); break
+    case 'curita': c.save(); c.translate(x, y - 16); c.rotate(-0.35); F(cajaR(-40, -12, 80, 24, 12), '#f0c090'); F(cajaR(-12, -10, 24, 20, 5), '#f8e0c0', { sombra: null, brillo: false, linea: 0.5 }); c.restore(); break
+    case 'gota': F(elipse(x, y - 30, 12, 12), '#e02020', { sombra: null, brillo: true, linea: 0.7 }); break
+    case 'gota_azul': F(elipse(x, y - 30, 12, 12), '#2a7aff', { sombra: null, brillo: true, linea: 0.7 }); break
+    case 'reloj': F(elipse(x, y - 30, 34, 34), '#f2d04a'); F(elipse(x, y - 30, 26, 26), '#fffdf4', { sombra: null, brillo: false, linea: 0.6 }); c.save(); c.strokeStyle = '#241a17'; c.lineWidth = 5; c.lineCap = 'round'; c.beginPath(); c.moveTo(x, y - 30); c.lineTo(x, y - 48); c.moveTo(x, y - 30); c.lineTo(x + 12, y - 30); c.stroke(); c.restore(); break
+    case 'cuaderno': F(cajaR(x - 34, y - 66, 68, 84, 6), '#e8503a'); F(cajaR(x - 26, y - 58, 52, 68, 4), '#fff8ea', { sombra: null, brillo: false, linea: 0.5 }); c.save(); c.strokeStyle = '#9ab8e0'; c.lineWidth = 3; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(x - 20, y - 46 + i * 12); c.lineTo(x + 20, y - 46 + i * 12); c.stroke() } c.restore(); break
+    case 'estetoscopio': c.save(); c.strokeStyle = '#3a3a44'; c.lineWidth = 8; c.lineCap = 'round'; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x - 40, y + 40, x - 10, y + 70); c.stroke(); c.restore(); F(elipse(x - 10, y + 76, 16, 16), '#c8ccd4'); break
+    case 'brazo': c.save(); c.translate(x, y - 10); c.rotate(-0.9); F(cajaR(-16, -10, 120, 32, 16), '#7cc04a'); F(elipse(112, 6, 22, 20), '#7cc04a'); c.restore(); break
+    case 'peluche': F(elipse(x, y - 30, 40, 30), '#4a9a4a'); F(elipse(x + 38, y - 40, 16, 14), '#6ab86a'); F(elipse(x - 6, y - 36, 24, 18), '#3a7a3a', { sombra: null, brillo: false, linea: 0.5 }); break
+    case 'carta': F(cajaR(x - 40, y - 54, 80, 54, 4), '#fbf3e4'); c.save(); c.strokeStyle = '#241a17'; c.lineWidth = 4; c.beginPath(); c.moveTo(x - 40, y - 54); c.lineTo(x, y - 24); c.lineTo(x + 40, y - 54); c.stroke(); c.restore(); break
+  }
 }
 function torso(c, d, cadY, homY, A, W) {
   const wh = 96 * W, wc = 82 * W
@@ -202,7 +224,7 @@ export const GESTOS = {
   explica: (u) => { const s = Math.sin(u * 5); return { brazoD: [60 + 25 * s, 40], cabeza: 4 * s } },
   brazos: (u) => { const s = Math.sin(u * 5); return { brazoI: [140 + 15 * s, 10], brazoD: [140 - 15 * s, 10], alza: Math.abs(s) * 18 } },
   señala: () => ({ brazoD: [95, 0] }), cruzado: () => ({ brazoI: [50, 110], brazoD: [50, 110] }), cabeza: () => ({ brazoD: [150, 60], brazoI: [150, 60] }),
-  taza: () => ({ brazoD: [30, 110], taza: true }), saluda: (u) => ({ brazoD: [160 + 15 * Math.sin(u * 9), 10] }),
+  taza: () => ({ brazoD: [30, 110], taza: true }), come: (u) => ({ brazoD: [40 + 22 * Math.max(0, Math.sin(u * 4)), 125], cabeza: 3 * Math.sin(u * 8) }), muestra: () => ({ brazoD: [70, 40] }), rie: (u) => { const s = Math.sin(u * 14); return { brazoI: [20, 60], brazoD: [20, 60], torso: 4 * s, alza: Math.abs(s) * 8, cabeza: 5 * s } }, saluda: (u) => ({ brazoD: [160 + 15 * Math.sin(u * 9), 10] }),
   grita: (u) => { const s = Math.sin(u * 5); return { brazoI: [120, -10], brazoD: [120, -10], torso: -6, alza: Math.abs(s) * 10 } },
   camina: (u, amp = 24) => { const s = Math.sin(u * 6); return { piernaI: [-s * amp + 2, Math.max(0, s) * amp * 0.9], piernaD: [s * amp + 2, Math.max(0, -s) * amp * 0.9], brazoI: [10 + s * amp * 0.8, 14], brazoD: [10 - s * amp * 0.8, 14], alza: Math.abs(Math.cos(u * 6)) * 10 } },
 }
@@ -216,6 +238,7 @@ export function recorte(THREE, d, { alto = 1.85, px = 1.15 } = {}) {
   const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, alphaTest: 0.35, side: THREE.DoubleSide, depthWrite: true })
   const plano = new THREE.Mesh(new THREE.PlaneGeometry(ancho, CH / (562 * px) * alto), mat)
   plano.position.y = CH / (562 * px) * alto / 2 - (30 / (562 * px)) * alto
+  const Y0 = plano.position.y
   const sombra = new THREE.Mesh(new THREE.CircleGeometry(0.42, 24), new THREE.MeshBasicMaterial({ color: 0x1a1020, transparent: true, opacity: 0.28, depthWrite: false }))
   sombra.rotation.x = -Math.PI / 2; sombra.position.y = 0.012; sombra.scale.set(1, 0.55, 1)
   const obj = new THREE.Group(); obj.userData.personaje = d.nombre ?? 'extra'; obj.add(plano, sombra)
@@ -225,30 +248,50 @@ export function recorte(THREE, d, { alto = 1.85, px = 1.15 } = {}) {
     pon(x, z, o = {}) {
       obj.visible = true; obj.position.set(x, o.y ?? 0, z); obj.scale.setScalar(o.esc ?? 1)
       s.mira = o.mira ?? 1; s.cara = o.cara ?? 'normal'; s.P = { ...POSE0(), ...(o.pose ?? {}) }; s.habla = o.habla ?? 0; s.rot = o.rot ?? 0
-      s.espalda = !!o.espalda; s.giro = o.giro ?? 0; s.parpadeo = o.parpadeo ?? 0; s.pupila = o.pupila ?? [0, 0]; sombra.visible = !o.sinSombra && !s.P.sentado; return api
+      s.espalda = !!o.espalda; s.acostado = o.acostado ?? 0; s.giro = o.giro ?? 0; s.parpadeo = o.parpadeo ?? 0; s.pupila = o.pupila ?? [0, 0]; sombra.visible = !o.sinSombra && !s.P.sentado; return api
     },
     pose(p) { Object.assign(s.P, p); return api },
     dibuja(t, camera) {
       ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, CW, CH)
       ctx.translate(CW / 2, CH - 30); ctx.scale(px, px); ctx.rotate(s.rot * R * s.mira); dibujaPersonaje(ctx, d, s, t); tex.needsUpdate = true
-      if (camera) { const dx = camera.position.x - obj.position.x, dz = camera.position.z - obj.position.z, dy = camera.position.y - obj.position.y - 1.0; plano.rotation.order = 'YXZ'; plano.rotation.y = Math.atan2(dx, dz) - obj.rotation.y; plano.rotation.x = dy > 0 ? -Math.min(0.6, Math.atan2(dy, Math.hypot(dx, dz)) * 0.65) : 0 }
+      if (camera) { const dx = camera.position.x - obj.position.x, dz = camera.position.z - obj.position.z, dy = camera.position.y - obj.position.y - 1.0; plano.rotation.order = 'YXZ'; plano.rotation.y = Math.atan2(dx, dz) - obj.rotation.y; plano.rotation.x = dy > 0 ? -Math.min(0.6, Math.atan2(dy, Math.hypot(dx, dz)) * 0.65) : 0
+        // acostado (±1: la cabeza a la izquierda o a la derecha de la pantalla): el plano gira 90° sobre los pies
+        const ac = s.acostado || 0, fy = plano.geometry.parameters.height / 2 - (30 / (562 * px)) * alto
+        if (ac) { const fi = plano.rotation.y; plano.rotation.x = 0; plano.rotation.z = ac * Math.PI / 2; plano.position.set(-ac * fy * Math.cos(fi), 0, ac * fy * Math.sin(fi)) }
+        else { plano.rotation.z = 0; plano.position.set(0, Y0, 0) }
+      }
       return api
     },
   }
-  // nariz 3D (ep022): largo en unidades del mundo; sale de la cara hacia donde mira, dentro del plano que gira hacia la cámara
+  // nariz (ep022): dibujada en 2D con el mismo trazo del personaje (contorno grueso, luz arriba, sombra abajo, punta redonda)
+  // largo en unidades del mundo; sale del centro de la cara hacia donde mira. Se redibuja solo cuando cambia el largo.
   let nz = null
   api.nariz = (largo = 0) => {
-    if (!largo || s.espalda) { if (nz) nz.visible = false; return api }
+    largo = Number.isFinite(largo) ? Math.max(0, largo) : 0
+    if (!largo || s.espalda || s.acostado) { if (nz) nz.visible = false; return api }
+    const k = d.cabeza ?? 1, A = d.alto ?? 1, u = alto / 562, piel = d.piel ?? '#f7f5f0'
+    const grueso = Math.max(0.09, 0.115 * k), L = largo + grueso * 0.75, PXU = Math.min(420, 2000 / L)
     if (!nz) {
-      const geo = new THREE.CylinderGeometry(0.03, 0.065, 1, 18); geo.rotateZ(-Math.PI / 2); geo.translate(0.5, 0, 0)
-      nz = new THREE.Group(); const borde = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: '#241a17', side: THREE.BackSide })); borde.scale.set(1.02, 1.3, 1.3)
-      const piel = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: d.piel ?? '#f7f5f0' })); const punta = new THREE.Mesh(new THREE.SphereGeometry(0.034, 14, 10), piel.material); punta.position.x = 1
-      nz.add(borde, piel); nz.userData.punta = punta; plano.add(nz); plano.add(punta)
+      const c = document.createElement('canvas'), t2 = new THREE.CanvasTexture(c); t2.colorSpace = THREE.SRGBColorSpace; t2.anisotropy = 4
+      const g = new THREE.PlaneGeometry(1, 1); g.translate(0.5, 0, 0)
+      nz = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: t2, transparent: true, alphaTest: 0.3, side: THREE.DoubleSide })); nz.userData = { c, t2, L: -1 }; plano.add(nz)
     }
-    const A = d.alto ?? 1, k = d.cabeza ?? 1, u = alto / 562
-    nz.visible = nz.userData.punta.visible = true
-    nz.position.set(s.mira * 40 * k * u, (310 * A + 2 + 92 * k + (s.P.alza || 0)) * u - plano.position.y, 0.03); nz.scale.set(s.mira * largo, 1, 1)
-    nz.userData.punta.position.set(nz.position.x + s.mira * largo, nz.position.y, 0.03)
+    if (Math.abs(nz.userData.L - L) > 0.004) {
+      const c = nz.userData.c, H = Math.round(grueso * 2.2 * PXU), W = Math.max(H, Math.round(L * PXU)); c.width = W; c.height = H
+      const x = c.getContext('2d'), lw = Math.max(3, H * 0.07), cy = H / 2, rb = H * 0.34, rt = Math.max(H * 0.17, rb * 0.5), xb = rb + lw, xt = Math.max(xb, W - rt - lw)
+      x.clearRect(0, 0, W, H); x.lineJoin = 'round'
+      // cono redondeado: círculo de la base, círculo de la punta y las dos tangentes
+      const dd = xt - xb, al = dd > rb - rt ? Math.asin((rb - rt) / Math.max(dd, 1e-3)) : 0
+      const forma = () => { x.beginPath(); if (dd < 1) { x.arc(xb, cy, rb, 0, 7); return } x.arc(xb, cy, rb, Math.PI / 2 + al, Math.PI * 1.5 - al); x.arc(xt, cy, rt, -Math.PI / 2 - al, Math.PI / 2 + al); x.closePath() }
+      forma(); x.lineWidth = lw * 2; x.strokeStyle = '#241a17'; x.stroke()
+      const gr = x.createLinearGradient(0, cy - rb, 0, cy + rb); gr.addColorStop(0, '#ffffff'); gr.addColorStop(0.5, piel); gr.addColorStop(1, '#d6cabe'); forma(); x.fillStyle = gr; x.fill()
+      x.save(); forma(); x.clip(); x.fillStyle = 'rgba(255,255,255,0.8)'; x.beginPath(); x.ellipse((xb + xt) / 2, cy - rb * 0.45, Math.max(rb * 0.4, dd * 0.42), Math.max(1.5, H * 0.045), -al, 0, 7); x.fill()
+      x.fillStyle = 'rgba(255,130,130,0.32)'; x.beginPath(); x.arc(xt, cy + rt * 0.15, rt * 0.75, 0, 7); x.fill(); x.restore()
+      nz.userData.t2.needsUpdate = true; nz.userData.L = L; nz.userData.H = H / PXU
+    }
+    nz.visible = true
+    nz.position.set(s.mira * 10 * k * u, (310 * A + 2 + 84 * k + (s.P.alza || 0)) * u - (plano.position.y || 0), 0.02)
+    nz.scale.set(s.mira * L, nz.userData.H, 1)
     return api
   }
   obj.visible = false
