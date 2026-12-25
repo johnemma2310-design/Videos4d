@@ -5,7 +5,7 @@ import { narrador, ABUELA, DOCTOR } from '../cine/narrador.js'
 import { Group as THREE_Group } from 'three'
 import { LUPE } from '../cine/recorte.js'
 import { INSERTOS_NARIZ } from '../cine/insertos_nariz.js'
-import { SETS_LUNA } from '../cine/sets_luna.js'
+import { SETS_LUNA, COCINA_NARIZ } from '../cine/sets_luna.js'
 import { caja, esfera, cil } from '../cine/toon.js'
 
 // cocina de la casa (la del remaster de la Luna, recolor no hace falta: aquí la usa mamá) con el perro de la familia
@@ -13,7 +13,7 @@ const COCINA = {
   ...SETS_LUNA.cocina,
   marcas: { M: [6800 + 1.2, -0.9], S: [6800 - 0.7, -0.6] },
   crea(scene, x0) {
-    const S = SETS_LUNA.cocina.crea(scene, x0)
+    const S = SETS_LUNA.cocina.crea(scene, x0, COCINA_NARIZ)
     const pe = new THREE_Group(); pe.position.set(2.6, 0, -0.2); pe.rotation.y = -0.6; S.g.add(pe)
     const cuerpo = esfera(pe, 0.26, '#c8843a', 0, 0.3, 0); cuerpo.scale.set(1.5, 0.95, 1.0)
     for (const [a, b] of [[0.22, 0.12], [0.22, -0.12], [-0.22, 0.12], [-0.22, -0.12]]) cil(pe, 0.06, 0.06, 0.22, '#c8843a', a, 0, b)

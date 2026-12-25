@@ -71,6 +71,9 @@ function telescopio(g, x, z, color = '#e8e8f0') {
 }
 const tablas = (c, w, h, a, b) => { c.fillStyle = a; c.fillRect(0, 0, w, h); for (let y = 0; y < h; y += h / 8) { c.fillStyle = b; c.fillRect(0, y, w, 3); for (let x = (y / 7) % 90; x < w; x += 140) c.fillRect(x, y, 3, h / 8) } }
 
+// paletas de la cocina: la de la abuela en la Luna (terracota y azul) y la original, que usa ep022 (scenes/nariz22.js)
+export const COCINA_LUNA = { t1: '#b0503a', t2: '#f6ead8', p1: '#c4ecc0', p2: '#acdca6', la: '#9cd096', m1: '#c8783a', m2: '#d8884a', te: '#eef2fa' }
+export const COCINA_NARIZ = { t1: '#3a8a8a', t2: '#f4f0e4', p1: '#ffd98a', p2: '#ffcf70', la: '#f4c868', m1: '#3a8a7a', m2: '#4a9a8a', te: '#f4e8c8' }
 export const SETS_LUNA = {
   // ---------------------------------------------------------------- balcón de Sticky, de noche, sobre la ciudad
   balcon: {
@@ -208,13 +211,13 @@ export const SETS_LUNA = {
   // ---------------------------------------------------------------- cocina de la abuela con el calendario de lunas
   cocina: {
     x: 6800, marcas: { A: [6800 + 1.2, -0.9], S: [6800 - 0.7, -0.6] }, centro: [6800, -1.0],
-    crea(scene, x0) {
+    crea(scene, x0, P = COCINA_LUNA) {   // P: paleta (ep022 usa la suya para no parecerse)
       const g = new T.Group(); g.position.x = x0; scene.add(g); const S = { g }
-      const ba = lienzo(256, 256, (c) => { c.fillStyle = '#f4f0e4'; c.fillRect(0, 0, 256, 256); for (let y = 0; y < 256; y += 32) for (let x = 0; x < 256; x += 32) { c.fillStyle = (x + y) % 64 ? '#3a8a8a' : '#f4f0e4'; c.fillRect(x + 2, y + 2, 28, 28) } }); ba.wrapS = ba.wrapT = T.RepeatWrapping; ba.repeat.set(7, 5)
+      const ba = lienzo(256, 256, (c) => { c.fillStyle = P.t2; c.fillRect(0, 0, 256, 256); for (let y = 0; y < 256; y += 32) for (let x = 0; x < 256; x += 32) { c.fillStyle = (x + y) % 64 ? P.t1 : P.t2; c.fillRect(x + 2, y + 2, 28, 28) } }); ba.wrapS = ba.wrapT = T.RepeatWrapping; ba.repeat.set(7, 5)
       caja(g, 18, 0.1, 14, '#ffffff', 0, -0.1, 0, { map: ba, borde: false })
-      const pa = lienzo(512, 256, (c) => { c.fillStyle = '#ffd98a'; c.fillRect(0, 0, 512, 256); c.fillStyle = '#ffcf70'; for (let i = 0; i < 512; i += 40) c.fillRect(i, 0, 18, 256); c.fillStyle = '#e8f0f0'; c.fillRect(0, 150, 512, 106); c.fillStyle = '#c8dcdc'; for (let x = 0; x < 512; x += 32) for (let y = 150; y < 256; y += 32) c.fillRect(x, y, 2, 106) })
-      caja(g, 18, 5, 0.3, '#ffffff', 0, 0, -5.15, { map: pa, borde: false }); caja(g, 0.3, 5, 14, '#f4c868', -8.9, 0, 0, { borde: false }); caja(g, 0.3, 5, 14, '#f4c868', 8.9, 0, 0, { borde: false })
-      const mu = sol(new T.Group(), 'mueble de cocina'); g.add(mu); caja(mu, 7, 0.9, 0.8, '#3a8a7a', -2.0, 0, -4.55); caja(mu, 7.1, 0.08, 0.86, '#e8e2d4', -2.0, 0.9, -4.55); for (let i = 0; i < 6; i++) caja(mu, 0.9, 0.6, 0.03, '#4a9a8a', -4.9 + i * 1.15, 0.15, -4.13)
+      const pa = lienzo(512, 256, (c) => { c.fillStyle = P.p1; c.fillRect(0, 0, 512, 256); c.fillStyle = P.p2; for (let i = 0; i < 512; i += 40) c.fillRect(i, 0, 18, 256); c.fillStyle = '#e8f0f0'; c.fillRect(0, 150, 512, 106); c.fillStyle = '#c8dcdc'; for (let x = 0; x < 512; x += 32) for (let y = 150; y < 256; y += 32) c.fillRect(x, y, 2, 106) })
+      caja(g, 18, 5, 0.3, '#ffffff', 0, 0, -5.15, { map: pa, borde: false }); caja(g, 0.3, 5, 14, P.la, -8.9, 0, 0, { borde: false }); caja(g, 0.3, 5, 14, P.la, 8.9, 0, 0, { borde: false })
+      const mu = sol(new T.Group(), 'mueble de cocina'); g.add(mu); caja(mu, 7, 0.9, 0.8, P.m1, -2.0, 0, -4.55); caja(mu, 7.1, 0.08, 0.86, '#e8e2d4', -2.0, 0.9, -4.55); for (let i = 0; i < 6; i++) caja(mu, 0.9, 0.6, 0.03, P.m2, -4.9 + i * 1.15, 0.15, -4.13)
       caja(mu, 1.1, 1.0, 0.8, '#e8e8ec', 3.2, 0, -4.55); for (const [a, b] of [[-0.25, -0.2], [0.25, -0.2], [-0.25, 0.2], [0.25, 0.2]]) cil(mu, 0.13, 0.13, 0.02, '#2a2a30', 3.2 + a, 1.0, -4.55 + b)
       const ol = cil(g, 0.22, 0.2, 0.3, '#c8502a', 3.0, 1.03, -4.7); cil(g, 0.23, 0.23, 0.04, '#a8401a', 3.0, 1.33, -4.7)
       const ne = sol(new T.Group(), 'nevera'); g.add(ne); caja(ne, 1.2, 2.4, 0.9, '#f4f4f8', 5.2, 0, -4.4); caja(ne, 0.06, 0.6, 0.06, '#9a9aa4', 4.7, 1.2, -3.93)
@@ -225,7 +228,7 @@ export const SETS_LUNA = {
       cartel(g, 0.9, 1.12, cal, 1.4, 2.7, -4.97); cil(g, 0.04, 0.04, 0.02, '#c8322c', 1.4, 3.3, -4.95)
       const me = sol(new T.Group(), 'mesa'); g.add(me); caja(me, 1.6, 0.07, 1.0, '#c88a50', -5.2, 0.78, -2.2); for (const [a, b] of [[-0.7, -0.4], [0.7, -0.4], [-0.7, 0.4], [0.7, 0.4]]) caja(me, 0.07, 0.78, 0.07, '#9a6a3a', -5.2 + a, 0, -2.2 + b); cil(me, 0.12, 0.1, 0.14, '#ffffff', -5.0, 0.85, -2.2)
       for (let i = 0; i < 4; i++) { const sa = cil(g, 0.18, 0.18, 0.04, '#5a5a64', -6.8 + i * 0.45, 3.6, -4.85); sa.rotation.x = Math.PI / 2 }
-      caja(g, 18, 0.2, 14, '#f4e8c8', 0, 5, 0, { borde: false }); return S
+      caja(g, 18, 0.2, 14, P.te, 0, 5, 0, { borde: false }); return S
     },
     luz: () => ['#fff0d0', 1.35, '#fff0d8', 1.9, '#f6dca8'],
   },
