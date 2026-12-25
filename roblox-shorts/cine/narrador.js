@@ -48,7 +48,7 @@ const MARCAS = {
   profes: { S: [3200 - 0.6, -0.6], J: [3200 + 1.4, -0.9], O: [3200 - 2.6, -0.6], M: [3200 + 3.0, -0.6] },
   museo: { S: [2400 - 0.6, -0.8], A: [2400 + 1.0, -1.0], L: [2400 + 2.4, -0.6], B: [2400 - 2.4, -0.6], P: [2400 + 2.6, -0.4], M: [2400 - 2.6, -0.4], R: [2400 + 3.2, -0.6] },
   laboratorio: { D: [2000 + 1.9, -0.9], S: [2000 - 0.4, -1.2], L: [2000 + 1.6, -1.0], P: [2000 - 2.2, -1.0], A: [2000 + 3.0, -0.6], M: [2000 + 2.6, -0.8], B: [2000 - 3.2, -0.6] },
-  calle: { K: [2.6, A - 0.1], S: [0, A], L: [1.6, A - 0.1], B: [-1.6, A + 0.1], F: [3.0, A + 0.3], T: [-3.0, A + 0.4], O: [2.2, A + 0.6], J: [-2.4, A + 0.7], P: [3.7, A + 0.2], R: [-0.9, A + 0.9], M: [3.4, A], A: [2.1, A + 0.6] },
+  calle: { K: [2.6, A - 0.1], S: [0, A], L: [1.6, A - 0.1], B: [-1.6, A + 0.1], F: [3.0, A + 0.3], T: [-3.0, A + 0.4], O: [2.2, A + 0.6], J: [-2.4, A + 0.7], P: [3.7, A + 0.2], R: [-0.9, A + 0.9], M: [3.4, A], A: [2.1, A + 0.6], Q: [1.45, A + 0.05] },
   depa: { S: [D - 1.4, 0.7], L: [D + 0.5, 0.9], P: [D + 0.6, 1.0], B: [D - 3.2, 0.9], M: [D + 0.5, 0.9], R: [D + 2.3, 1.0], A: [D + 2.3, 1.0] },
   cuarto: { S: [D - 1.4, 0.7], L: [D + 0.6, 1.2], P: [D + 0.6, 1.2] },
   tienda: { A: [400 - 3.4, -0.2], M: [400 - 3.4, -0.2], S: [400 - 0.6, -0.6], R: [400 + 1.3, -3.3], B: [400 - 2.4, -0.4], L: [400 - 2.4, -0.4], P: [400 - 2.4, -0.4] },
@@ -282,14 +282,12 @@ export function narrador(DATOS, o = {}) {
   // los cortes y los planos de una línea (una vez, con las palabras de la voz)
   function plan(env) {
     if (planes.has(env.index)) return planes.get(env.index)
-    // el render reparte el video entre varias páginas: la toma anterior se planea igual en todas (si no, una página que empieza a mitad de frase elige otra toma → plano relámpago)
-    if (env.index > 0 && !planes.has(env.index - 1) && globalThis.BEATS?.[env.index - 1]) { const B = globalThis.BEATS[env.index - 1]; plan({ index: env.index - 1, words: B.words, dur: B.dur }) }
     const i = env.index, v = DATOS[i], ws = env.words, dur = env.dur, cortes = [0]
     let t = 0
     for (;;) { const obj = t + 1.5 + rnd(i, cortes.length) * 1.1; const w = ws.find((x) => x.start - 0.06 >= obj - 0.25 && x.start - 0.06 > t + 1.2); if (!w || w.start > dur - 0.9 || v.ins) break; t = w.start - 0.06; cortes.push(t) }
     const antes = DATOS[i - 1], nuevoLugar = !antes || antes.lugar !== v.lugar || !!antes.ins
     const ps = Object.keys(v.pers ?? {}), habla = v.quien !== 'N' && ps.includes(v.quien) ? v.quien : ps.includes('S') ? 'S' : ps[0]
-    const ultimo = planes.get(i - 1)?.tomas.at(-1)?.tipo, tomas = []
+    const ultimo = null, tomas = []   // nada depende de la línea anterior: cada página del render (piezas de 10 s) planea igual (antes: plano relámpago al empezar cada pieza)
     cortes.forEach((ini, n) => {
       let tm
       if (v.ins) tm = { ini, tipo: 'ins' }
@@ -302,16 +300,19 @@ export function narrador(DATOS, o = {}) {
         const pool = visible ? (ps.length > 1 ? ['med', 'dos', 'med', 'ancho'] : ['med', 'med', 'ancho']) : ps.length > 1 ? ['cu', 'med', 'ots', 'dos', 'cu', 'bajo', 'med', 'ots', 'ancho'] : ['cu', 'med', 'bajo', 'cu', 'med', 'ancho']
         const prev = n ? tomas[n - 1].tipo : ultimo; let tipo, k = 0
         do { tipo = pool[Math.floor(rnd(i, n * 31 + k) * pool.length)]; k++ } while (tipo === prev && k < 12)
-        const otro = ps.find((x) => x !== habla), foco = (tipo === 'cu' || tipo === 'bajo') && v.quien === 'N' && otro && n % 2 ? otro : habla
-        let ang = (rnd(i, n * 7 + 3) - 0.5) * (tipo === 'alto' ? 120 : 64); const pt = n ? tomas[n - 1] : planes.get(i - 1)?.tomas.at(-1)
-        if (pt && pt.foco === foco && Number.isFinite(pt.a)) { ang = -Math.sign(pt.a || 1) * Math.max(20, Math.abs(ang)) }   // mismo personaje: la toma nueva cambia de lado (sin salto de corte)
+        const otro = ps.find((x) => x !== habla), hace = [...Object.keys(v.accion ?? {}), ...Object.keys(v.mano ?? {})].find((k) => k !== 'S' && ps.includes(k))   // quien ríe o lleva algo va al centro
+        const foco = hace && tipo !== 'ancho' ? hace : (tipo === 'cu' || tipo === 'bajo') && v.quien === 'N' && otro && n % 2 ? otro : habla
+        let ang = (rnd(i, n * 7 + 3) - 0.5) * (tipo === 'alto' ? 120 : 64); const pt = n ? tomas[n - 1] : null
+        if (pt && pt.foco === foco && Number.isFinite(pt.a)) ang = -Math.sign(pt.a || 1) * Math.max(20, Math.abs(ang))
+        else if (!pt) ang = (i % 2 ? 1 : -1) * Math.max(20, Math.abs(ang))   // al empezar línea, lados alternados   // mismo personaje: la toma nueva cambia de lado (sin salto de corte)
         tm = { ini, tipo, foco, a: ang, whip: 0 }
       }
       tomas.push(tm)
     })
     const r = { tomas }; planes.set(i, r); return r
   }
-  const marca = (lugar, k) => (MARCAS[lugar] ?? MARCAS.calle)[k] ?? CENTRO[lugar]
+  // sin marca propia: al lado del centro, nunca encima de Sticky
+  const marca = (lugar, k) => (MARCAS[lugar] ?? MARCAS.calle)[k] ?? (CENTRO[lugar] ? [CENTRO[lugar][0] + 1.5 * (k.charCodeAt(0) % 2 ? 1 : -1), CENTRO[lugar][1] + 0.1] : CENTRO[lugar])
 
   return {
     async create({ scene, camera }) {

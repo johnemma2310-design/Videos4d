@@ -117,6 +117,10 @@ function objetoMano(c, x, y, tipo, t) {
     case 'tornillo': c.save(); c.translate(x, y - 20); c.rotate(-0.5); F(cajaR(-10, -10, 20, 60, 6), '#b8bcc4'); F(cajaR(-22, -24, 44, 18, 6), '#9aa0aa'); c.strokeStyle = '#6a7078'; c.lineWidth = 4; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(-10, i * 10); c.lineTo(10, i * 10 + 6); c.stroke() } c.restore(); break
     case 'pastel': F(cajaR(x - 36, y - 46, 72, 46, 8), '#8a8a92'); F(cajaR(x - 36, y - 54, 72, 14, 7), '#b0b0b8'); F(elipse(x + 6, y - 60, 10, 8), '#d04848'); break
     case 'celular': F(cajaR(x - 22, y - 70, 44, 80, 10), '#1c1c24'); F(cajaR(x - 16, y - 62, 32, 60, 5), '#5ab0ff', { sombra: null, brillo: true, linea: 0.4 }); break
+    case 'vaso': c.save(); c.strokeStyle = '#ff5a7a'; c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); c.moveTo(x + 6, y - 60); c.lineTo(x + 6, y - 92); c.lineTo(x + 46, y - 96); c.stroke(); c.restore()
+      F(cajaR(x - 24, y - 64, 48, 62, 8), '#bfe6ff'); F(cajaR(x - 20, y - 40, 40, 36, 6), '#ff9a2a', { sombra: null, brillo: false, linea: 0.5 }); break
+    case 'sopa': F(elipse(x, y - 10, 58, 24), '#f4f4f0'); F(elipse(x, y - 18, 46, 12), '#e8a040', { sombra: null, brillo: false, linea: 0.6 })
+      c.save(); c.strokeStyle = 'rgba(255,255,255,0.75)'; c.lineWidth = 5; c.lineCap = 'round'; for (const k of [-18, 0, 18]) { c.beginPath(); for (let j = 0; j <= 8; j++) { const yy = y - 30 - j * 7, xx = x + k + Math.sin(j * 0.9 + t * 3 + k) * 6; j ? c.lineTo(xx, yy) : c.moveTo(xx, yy) } c.stroke() } c.restore(); break
     case 'curita': c.save(); c.translate(x, y - 16); c.rotate(-0.35); F(cajaR(-40, -12, 80, 24, 12), '#f0c090'); F(cajaR(-12, -10, 24, 20, 5), '#f8e0c0', { sombra: null, brillo: false, linea: 0.5 }); c.restore(); break
     case 'gota': F(elipse(x, y - 30, 12, 12), '#e02020', { sombra: null, brillo: true, linea: 0.7 }); break
     case 'gota_azul': F(elipse(x, y - 30, 12, 12), '#2a7aff', { sombra: null, brillo: true, linea: 0.7 }); break
