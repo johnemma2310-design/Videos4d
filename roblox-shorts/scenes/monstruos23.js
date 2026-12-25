@@ -17,4 +17,5 @@ export default narrador(DATOS, {
   elenco: { U: ['Bubo', BUBO], C: ['Moco', MOCO], I: ['Pipo', PIPO], V: ['Dra. Noctis', NOCTIS], E: ['Sepia', SEPIA] },
   insertos: INSERTOS_MONSTRUOS,
   viejo: { cuerpo: '#3ab0a0', rayas: null },
+  camas: { cuarto_h: { cab: [4400 - 1.3, 1.0, -3.9], dir: [0, 1], cam: [4400 - 1.3 + 2.6, 1.55, -2.9], mira: [4400 - 1.3, 0.95, -3.4], color: '#ff9ad0' } },   // la cama de Pipo
 })

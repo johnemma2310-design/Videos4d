@@ -21,15 +21,16 @@ const ELENCO = { S: ['Sticky', STICKY], L: ['Lupe', LUPE], M: ['Mamá', MAMA], B
 
 // ------------------------------------------------------------------ cámaras (polar alrededor de p = [x, z]; a = grados desde +z)
 const K = (de, a, mira, miraA, fov = 50, fovA, o = {}) => ({ de, a: a ?? de, mira, miraA: miraA ?? mira, fov, fovA: fovA ?? fov, ...o })
-function cam(p, { a = 0, a2, d = 2.4, d2, h = 1.2, h2, lh = 1.35, lh2, fov = 48, fov2 } = {}) {
+function cam(p, { a = 0, a2, d = 2.4, d2, h = 1.2, h2, lh = 1.35, lh2, fov = 48, fov2, of = 0 } = {}) {
   const pos = (aa, r, hh) => [p[0] + Math.sin(aa * R) * r, hh, p[1] + Math.cos(aa * R) * r]
-  return K(pos(a, d, h), pos(a2 ?? a, d2 ?? d, h2 ?? h), [p[0], lh, p[1]], [p[0], lh2 ?? lh, p[1]], fov, fov2 ?? fov)
+  const m = [p[0] + Math.cos(a * R) * of, p[1] - Math.sin(a * R) * of]   // of: corre el punto de mira de lado (el personaje queda en un tercio)
+  return K(pos(a, d, h), pos(a2 ?? a, d2 ?? d, h2 ?? h), [m[0], lh, m[1]], [m[0], lh2 ?? lh, m[1]], fov, fov2 ?? fov)
 }
 const PLANOS = {
-  cu: (p, a, s) => cam(p, { a, a2: a + 4, d: 1.35, d2: 1.18, h: 1.6 - s, lh: 1.55 - s, fov: 50 }),
-  med: (p, a, s) => cam(p, { a, a2: a - 5, d: 2.5, d2: 2.2, h: 1.25 - s * 0.8, lh: 1.3 - s, fov: 48 }),
-  bajo: (p, a, s) => cam(p, { a, a2: a + 6, d: 1.75, d2: 1.6, h: 0.55 + s, lh: 1.45 - s, fov: 54 }),
-  ancho: (p, a) => cam(p, { a, a2: a + 8, d: 6.4, d2: 5.7, h: 2.8, h2: 2.5, lh: 1.0, fov: 52 }),
+  cu: (p, a, s, of = 0) => cam(p, { a, a2: a + 4, d: 1.35, d2: 1.18, h: 1.6 - s, lh: 1.55 - s, fov: 50, of: of * 0.2 }),
+  med: (p, a, s, of = 0) => cam(p, { a, a2: a - 5, d: 2.5, d2: 2.2, h: 1.25 - s * 0.8, lh: 1.3 - s, fov: 48, of: of * 0.42 }),
+  bajo: (p, a, s, of = 0) => cam(p, { a, a2: a + 6, d: 1.75, d2: 1.6, h: 0.55 + s, lh: 1.45 - s, fov: 54, of: of * 0.3 }),
+  ancho: (p, a, s, of = 0) => cam(p, { a, a2: a + 8, d: 6.4, d2: 5.7, h: 2.8, h2: 2.5, lh: 1.0, fov: 52, of: of * 0.9 }),
   alto: (p, a) => cam(p, { a, a2: a + 18, d: 1.3, h: 6.0, h2: 5.4, lh: 0.5, fov: 50 }),
 }
 const dos = (p1, p2, a) => { const d = Math.max(3.0, Math.hypot(p1[0] - p2[0], p1[1] - p2[1]) * 1.25 + 1.6); return cam([(p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2], { a, a2: a + 3, d, d2: d * 0.92, h: 1.2, lh: 1.3, fov: 50 }) }
@@ -299,13 +300,15 @@ export function narrador(DATOS, o = {}) {
         const visible = v.mano || (v.accion && Object.values(v.accion).some((x) => x !== 'acostado'))   // objeto en la mano o acción: plano que muestre el cuerpo
         const pool = visible ? (ps.length > 1 ? ['med', 'dos', 'med', 'ancho'] : ['med', 'med', 'ancho']) : ps.length > 1 ? ['cu', 'med', 'ots', 'dos', 'cu', 'bajo', 'med', 'ots', 'ancho'] : ['cu', 'med', 'bajo', 'cu', 'med', 'ancho']
         const prev = n ? tomas[n - 1].tipo : ultimo; let tipo, k = 0
-        do { tipo = pool[Math.floor(rnd(i, n * 31 + k) * pool.length)]; k++ } while (tipo === prev && k < 12)
+        const cerca = (x) => x === 'cu' || x === 'bajo', quiere = n === 0 || n === cortes.length - 1 ? (i % 2 === 1) : null   // líneas impares empiezan y terminan cerca, pares lejos: entre dos líneas nunca quedan dos tomas del mismo tamaño
+        const sirve = (x) => quiere === null || !pool.some((y) => cerca(y) === quiere) || cerca(x) === quiere
+        do { tipo = pool[Math.floor(rnd(i, n * 31 + k) * pool.length)]; k++ } while ((tipo === prev || !sirve(tipo)) && k < 40)
         const otro = ps.find((x) => x !== habla), hace = [...Object.keys(v.accion ?? {}), ...Object.keys(v.mano ?? {})].find((k) => k !== 'S' && ps.includes(k))   // quien ríe o lleva algo va al centro
         const foco = hace && tipo !== 'ancho' ? hace : (tipo === 'cu' || tipo === 'bajo') && v.quien === 'N' && otro && n % 2 ? otro : habla
         let ang = (rnd(i, n * 7 + 3) - 0.5) * (tipo === 'alto' ? 120 : 64); const pt = n ? tomas[n - 1] : null
         if (pt && pt.foco === foco && Number.isFinite(pt.a)) ang = -Math.sign(pt.a || 1) * Math.max(20, Math.abs(ang))
         else if (!pt) ang = (i % 2 ? 1 : -1) * Math.max(20, Math.abs(ang))   // al empezar línea, lados alternados   // mismo personaje: la toma nueva cambia de lado (sin salto de corte)
-        tm = { ini, tipo, foco, a: ang, whip: 0 }
+        tm = { ini, tipo, foco, a: ang, whip: 0, of: Math.sign(ang || 1) }   // el lado de la cámara decide el tercio: cambiar de lado mueve al personaje de tercio
       }
       tomas.push(tm)
     })
@@ -361,7 +364,7 @@ export function narrador(DATOS, o = {}) {
       else if (tm.tipo === 'dos') { const [a, b] = ps.slice(0, 2).map((k) => pos[k]); c = dos(a, b, tm.a * 0.6) }
       else if (tm.tipo === 'ots') c = ots(foco, pos[ps.find((k) => k !== tm.foco)], s)
       else if (tm.tipo === 'ancho' && lugar !== 'calle') c = PLANOS.ancho(CENTRO[lugar], tm.a * 0.6)
-      else c = PLANOS[tm.tipo](foco, tm.a, s)
+      else c = PLANOS[tm.tipo](foco, tm.a, s, tm.of ?? 0)
       const cen0 = ps.length ? ps.reduce((q, k) => q + (pos[k]?.[0] ?? 0), 0) / ps.length : 0
       const acost = ps.filter((k) => v.accion?.[k] === 'acostado' && CAMAS[lugar])
       if (acost.length && !['pov'].includes(tm.tipo)) {
@@ -411,11 +414,11 @@ export function narrador(DATOS, o = {}) {
         const ges0 = cara === 'explica' ? GESTOS.explica(t) : cara === 'grito' ? GESTOS.grita(t) : cara === 'feliz' && hk ? GESTOS.brazos(t * 0.6) : hk ? GESTOS.explica(t * 0.8) : cara === 'enojo' || cara === 'sospecha' ? GESTOS.cruzado() : {}
         const ges = { ...(AG[ac] ? AG[ac](t) : ges0), ...(v.mano?.[k] ? { objeto: v.mano[k] } : {}) }
         if (v.accion?.[k] === 'acostado' && CAMAS[lugar]) {
-          const cm = CAMAS[lugar], L = 1.72, fx = cm.cab[0] + cm.dir[0] * L, fz = cm.cab[2] + cm.dir[1] * L
+          const al = (EL[k]?.[1]?.alto ?? 1), cm = CAMAS[lugar], L = 1.72 * al, fx = cm.cab[0] + cm.dir[0] * L, fz = cm.cab[2] + cm.dir[1] * L
           const fw = [cm.mira[0] - cm.cam[0], cm.mira[2] - cm.cam[2]], der = [-fw[1], fw[0]], lado = cm.dir[0] * der[0] + cm.dir[1] * der[1] > 0 ? 1 : -1
           pj.pon(fx, fz, { y: cm.cab[1], cara, acostado: lado, mira: lado, pose: {}, habla: cara === 'dormido' ? 0 : (hk ? hb : 0), sinSombra: true }); pj.nariz?.(0); pj.dibuja(t, camera)
-          const cb = S.cobija; cb.visible = true; cb.material.color.set(cm.color ?? '#4a7ad0'); cb.scale.set(0.42, 0.5, 0.24); cb.rotation.y = -Math.atan2(cm.dir[1], cm.dir[0])
-          const tf = [der[0] * 0.07 / Math.hypot(...der), der[1] * 0.07 / Math.hypot(...der)], cc = [fx - cm.dir[0] * 0.32, fz - cm.dir[1] * 0.32]
+          const cb = S.cobija; cb.visible = true; cb.material.color.set(cm.color ?? '#4a7ad0'); cb.scale.set(0.42 * al, 0.5, 0.24); cb.rotation.y = -Math.atan2(cm.dir[1], cm.dir[0])
+          const tf = [der[0] * 0.07 / Math.hypot(...der), der[1] * 0.07 / Math.hypot(...der)], cc = [fx - cm.dir[0] * 0.32 * al, fz - cm.dir[1] * 0.32 * al]
           const hacia = [cm.cam[0] - cc[0], cm.cam[2] - cc[1]], hn = Math.hypot(...hacia); cb.position.set(cc[0] + hacia[0] / hn * 0.08, cm.cab[1] + 0.05, cc[1] + hacia[1] / hn * 0.08)
           if (cara === 'dormido') S.zetas.forEach((z, j) => { const f = (t * 0.45 + j / 3) % 1; z.visible = true; z.material.opacity = Math.sin(f * Math.PI); z.scale.setScalar(0.12 + f * 0.14); z.position.set(cm.cab[0] - cm.dir[0] * 0.1 + f * 0.25, cm.cab[1] + 0.35 + f * 0.6, cm.cab[2] - cm.dir[1] * 0.1 + 0.1) })
           continue

@@ -121,6 +121,7 @@ function objetoMano(c, x, y, tipo, t) {
       F(cajaR(x - 24, y - 64, 48, 62, 8), '#bfe6ff'); F(cajaR(x - 20, y - 40, 40, 36, 6), '#ff9a2a', { sombra: null, brillo: false, linea: 0.5 }); break
     case 'sopa': F(elipse(x, y - 10, 58, 24), '#f4f4f0'); F(elipse(x, y - 18, 46, 12), '#e8a040', { sombra: null, brillo: false, linea: 0.6 })
       c.save(); c.strokeStyle = 'rgba(255,255,255,0.75)'; c.lineWidth = 5; c.lineCap = 'round'; for (const k of [-18, 0, 18]) { c.beginPath(); for (let j = 0; j <= 8; j++) { const yy = y - 30 - j * 7, xx = x + k + Math.sin(j * 0.9 + t * 3 + k) * 6; j ? c.lineTo(xx, yy) : c.moveTo(xx, yy) } c.stroke() } c.restore(); break
+    case 'pastel': F(poli([[x - 40, y - 4], [x + 40, y - 4], [x + 40, y - 34], [x - 40, y - 46]]), '#8a8a94'); F(poli([[x - 40, y - 46], [x + 40, y - 34], [x + 30, y - 44], [x - 44, y - 54]]), '#a8a8b4', { sombra: null, brillo: false, linea: 0.6 }); for (const [a, b] of [[-20, -20], [8, -16], [24, -26]]) F(elipse(x + a, y + b, 5, 4), '#6a6a74', { sombra: null, brillo: false, linea: 0.4 }); break
     case 'curita': c.save(); c.translate(x, y - 16); c.rotate(-0.35); F(cajaR(-40, -12, 80, 24, 12), '#f0c090'); F(cajaR(-12, -10, 24, 20, 5), '#f8e0c0', { sombra: null, brillo: false, linea: 0.5 }); c.restore(); break
     case 'gota': F(elipse(x, y - 30, 12, 12), '#e02020', { sombra: null, brillo: true, linea: 0.7 }); break
     case 'gota_azul': F(elipse(x, y - 30, 12, 12), '#2a7aff', { sombra: null, brillo: true, linea: 0.7 }); break
