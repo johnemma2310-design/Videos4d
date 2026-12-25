@@ -273,6 +273,8 @@ function rnd(i, j) { let s = (i * 7919 + j * 104729 + 17) % 2147483647; s = (s *
 /** Arma la escena. DATOS: las líneas. o: { etiqueta, colores: { palabra: color }, dinero: (día) => monto } */
 export function narrador(DATOS, o = {}) {
   const COLOR = o.colores ?? {}, planes = new Map(), EL = { ...ELENCO, ...(o.elenco ?? {}) }, INS = { ...INSERTOS, ...(o.insertos ?? {}) }
+  // o.sets = { clave: { x, marcas, centro, crea(scene, x) → objeto, luz?(v) → [hemi, int, dir, int, niebla], cada?(set, v, t, env) } }: escenarios propios del episodio
+  const SETS = o.sets ?? {}; for (const [k, d] of Object.entries(SETS)) { SALAS[k] = d.x; MARCAS[k] = d.marcas; CENTRO[k] = d.centro }
   // los cortes y los planos de una línea (una vez, con las palabras de la voz)
   function plan(env) {
     if (planes.has(env.index)) return planes.get(env.index)
@@ -308,7 +310,7 @@ export function narrador(DATOS, o = {}) {
       camera.far = 900; camera.near = Math.max(camera.near, 0.08); camera.updateProjectionMatrix()
       const antes = new Set(scene.children), S = { b: barrio(scene) }; S.calle = scene.children.filter((x) => !antes.has(x) && !x.isLight); S.luz = sol(scene)
       S.dp = depa(scene); S.dp.obj.position.x = D; S.dp.obj.userData.solido = 'mueble del depa'; S.dp.silla.userData.solido = 'silla'; S.dp.sofa.userData.solido = 'sofá'; S.dp.reloj.obj.visible = false; S.dp.escribe(...(o.pizarra ? o.pizarra({}) : ['MI DINERO', '× 2']))
-      S.salas = {}; for (const [k, x] of Object.entries(SALAS)) S.salas[k] = sala(scene, x, k)
+      S.salas = {}; for (const [k, x] of Object.entries(SALAS)) S.salas[k] = SETS[k] ? SETS[k].crea(scene, x) : sala(scene, x, k)
       scene.background = new T.Color('#f3d8c8'); scene.fog = new T.Fog('#f2d4c4', 70, 320)
       S.pj = {}; for (const [k, [, d]] of Object.entries(EL)) { S.pj[k] = recorte(T, d); scene.add(S.pj[k].obj) }
       if (o.viejo) { S.viejo = recorte(T, { ...STICKY, nombre: 'sticky_viejo', ...(o.viejo === true ? { pelo: 'puntas', pelo_color: '#d4d4da' } : o.viejo) }); scene.add(S.viejo.obj) }   // o.viejo: true (canas) o un def parcial (p. ej. corbata)
@@ -358,7 +360,8 @@ export function narrador(DATOS, o = {}) {
       const cx = interior ? (lugar === 'depa' || lugar === 'cuarto' ? D : SALAS[lugar]) : camera.position.x
       S.luz.en(cx + 1, interior ? -1 : Math.min(camera.position.z, 0) - 4)
       const [hc, hi, dc, di, cielo] = noche ? ['#6a7ac0', 1.0, '#a8b8ff', 0.8, '#1a2350'] : v.fx === 'lluvia' ? ['#b8c0d8', 1.1, '#d0d8e8', 1.3, '#a8b0c0'] : interior ? ['#fff0d8', 1.4, '#fff0d8', 1.9, '#f3d6a4'] : ['#e8e0ff', 1.25, '#fff0d8', 2.4, '#f2d4c4']
-      S.luz.h.color.set(hc); S.luz.h.intensity = hi; S.luz.d.color.set(dc); S.luz.d.intensity = di; env.scene.fog.color.set(cielo)
+      const lz = SETS[lugar]?.luz?.(v); if (lz) { S.luz.h.color.set(lz[0]); S.luz.h.intensity = lz[1]; S.luz.d.color.set(lz[2]); S.luz.d.intensity = lz[3]; env.scene.fog.color.set(lz[4]) } else { S.luz.h.color.set(hc); S.luz.h.intensity = hi; S.luz.d.color.set(dc); S.luz.d.intensity = di; env.scene.fog.color.set(cielo) }
+      for (const [k, d] of Object.entries(SETS)) d.cada?.(S.salas[k], v, t, env, lugar === k)
       S.b.trafico(t); S.b.cielo_en(camera)
       if (v.d !== S.pizD) { S.pizD = v.d; S.dp.escribe(...(o.pizarra ? o.pizarra(v) : [v.d ? `DÍA ${v.d}` : 'MI DINERO', '× 2'])) } S.dp.estado({ n_tazas: 0, hora: [noche ? 23 : 9, (t * 8) % 60], suena: 0, lampara: noche, t }); teleTx(S.dp.tv, v.tele ?? 'off', t)
       const au = S.salas.aula, pz = (o.pizarra2 ? o.pizarra2(v) : ['', '']).join('|'); if (au.pizT !== pz) { au.pizT = pz; const c = au.piz.userData.c, [a1, a2] = pz.split('|'); c.fillStyle = '#2f5a3e'; c.fillRect(0, 0, 512, 200); c.fillStyle = 'rgba(255,255,255,0.08)'; c.fillRect(20, 150, 140, 12); texto(c, a1, 256, 62, 52, '#f4f4ee', { borde: 0 }); texto(c, a2, 256, 140, 44, '#ffe27a', { borde: 0 }); au.piz.needsUpdate = true }
