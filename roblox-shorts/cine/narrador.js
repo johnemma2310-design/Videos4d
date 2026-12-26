@@ -368,15 +368,15 @@ export function narrador(DATOS, o = {}) {
       const cen0 = ps.length ? ps.reduce((q, k) => q + (pos[k]?.[0] ?? 0), 0) / ps.length : 0
       const acost = ps.filter((k) => v.accion?.[k] === 'acostado' && CAMAS[lugar])
       if (acost.length && !['pov'].includes(tm.tipo)) {
-        const cm = CAMAS[lugar], hd = cm.cab, cerca = tm.tipo === 'cu' || tm.tipo === 'bajo', fw0 = [cm.cam[0] - hd[0], cm.cam[2] - hd[2]], fn = Math.hypot(...fw0), hc = [hd[0] + cm.dir[0] * 0.28, hd[1] + 0.02, hd[2] + cm.dir[1] * 0.28], de = cerca ? cm.cam.map((x, j) => x + (cm.mira[j] - x) * 0.4) : cm.cam   /* de cerca: el mismo ángulo de la toma lateral, más cerca (otro ángulo dejaba la cara de canto) */
-        const mi = cm.mira
+        const cm = CAMAS[lugar], hd = cm.cab, cerca = tm.tipo === 'cu' || tm.tipo === 'bajo', fw0 = [cm.cam[0] - hd[0], cm.cam[2] - hd[2]], fn = Math.hypot(...fw0), hc = [hd[0] + cm.dir[0] * 0.28, hd[1] + 0.02, hd[2] + cm.dir[1] * 0.28], d0 = cerca ? cm.cam.map((x, j) => x + (cm.mira[j] - x) * 0.22) : cm.cam, vw = [cm.mira[0] - cm.cam[0], cm.mira[2] - cm.cam[2]], vn = Math.hypot(...vw), sl = (tm.of || 1) * (cerca ? 0.35 : 0.7) * (tm.tipo === 'ancho' ? 1.6 : 1), de = [d0[0] - vw[1] / vn * sl, d0[1] + (tm.tipo === 'ancho' ? 0.5 : 0), d0[2] + vw[0] / vn * sl]   /* cada corte cambia de lado: sin saltos */   /* de cerca: el mismo ángulo de la toma lateral, más cerca (otro ángulo dejaba la cara de canto) */
+        const mi = cerca ? [cm.mira[0], cm.mira[1] + 0.18, cm.mira[2]] : cm.mira   /* de cerca, la cabeza entera en cuadro */
         c = { de, a: de.map((x, j) => x + (mi[j] - x) * 0.04), mira: mi, fov: cerca ? 34 : 42 }
       }
       const desm = ps.find((k) => v.accion?.[k] === 'desmayado' || (v.accion?.[k] === 'acostado' && !CAMAS[lugar]))
       if (desm && !['pov'].includes(tm.tipo)) {   // alguien tirado en el piso: la cámara baja y lo encuadra entero
         const lado = ps.length > 1 && pos[desm][0] > cen0 ? 1 : -1, cx = pos[desm][0] - lado * 0.86, cz = pos[desm][1], cerca = tm.tipo === 'cu' || tm.tipo === 'bajo'
         const sg = tm.of || 1, de = cerca ? [cx + 0.3 * sg, 1.05, cz + 1.9] : tm.tipo === 'ancho' ? [cx + 1.6 * sg, 2.6, cz + 4.6] : tm.tipo === 'dos' || tm.tipo === 'ots' ? [cx - 1.2 * sg, 1.25, cz + 2.4] : [cx + 0.6 * sg, 1.7, cz + 3.4]   /* cada tamaño de toma con su encuadre: dos cortes seguidos nunca quedan iguales */
-        c = { de, a: de, mira: [cx, 0.2, cz], fov: cerca ? 38 : 44 }
+        c = { de, a: de, mira: [cx, ps.length > 1 ? 0.5 : 0.2, cz], fov: cerca ? 40 : 48 }   /* con alguien de pie al lado, mirar más alto para no cortarle la cabeza */
       }
       if (v.fx === 'temblor') { const k = Math.max(0.15, 1 - u * 1.2); c.de = c.de.map((x, j) => x + Math.sin(t * (41 + j * 7)) * 0.05 * k); c.a = c.a.map((x, j) => x + Math.sin(t * (37 + j * 5)) * 0.05 * k) }
       camara(camera, c, p, t)
