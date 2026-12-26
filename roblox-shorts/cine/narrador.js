@@ -302,7 +302,7 @@ export function narrador(DATOS, o = {}) {
         const prev = n ? tomas[n - 1].tipo : ultimo; let tipo, k = 0
         const cerca = (x) => x === 'cu' || x === 'bajo', quiere = n === 0 || n === cortes.length - 1 ? (i % 2 === 1) : null   // líneas impares empiezan y terminan cerca, pares lejos: entre dos líneas nunca quedan dos tomas del mismo tamaño
         const sirve = (x) => quiere === null || !pool.some((y) => cerca(y) === quiere) || cerca(x) === quiere
-        do { tipo = pool[Math.floor(rnd(i, n * 31 + k) * pool.length)]; k++ } while ((tipo === prev || !sirve(tipo)) && k < 40)
+        do { tipo = pool[Math.floor(rnd(i, n * 31 + k) * pool.length)]; k++ } while ((tipo === prev || (visible && ['med', 'dos'].includes(tipo) && ['med', 'dos'].includes(prev)) || !sirve(tipo)) && k < 40)   // con los dos juntos, med y dos se ven iguales
         const otro = ps.find((x) => x !== habla), hace = [...Object.keys(v.accion ?? {}), ...Object.keys(v.mano ?? {})].find((k) => k !== 'S' && ps.includes(k))   // quien ríe o lleva algo va al centro
         const foco = hace && tipo !== 'ancho' ? hace : (tipo === 'cu' || tipo === 'bajo') && v.quien === 'N' && otro && n % 2 ? otro : habla
         let ang = (rnd(i, n * 7 + 3) - 0.5) * (tipo === 'alto' ? 120 : 64); const pt = n ? tomas[n - 1] : null
@@ -368,14 +368,14 @@ export function narrador(DATOS, o = {}) {
       const cen0 = ps.length ? ps.reduce((q, k) => q + (pos[k]?.[0] ?? 0), 0) / ps.length : 0
       const acost = ps.filter((k) => v.accion?.[k] === 'acostado' && CAMAS[lugar])
       if (acost.length && !['pov'].includes(tm.tipo)) {
-        const cm = CAMAS[lugar], hd = cm.cab, cerca = tm.tipo === 'cu' || tm.tipo === 'bajo', fw0 = [cm.cam[0] - hd[0], cm.cam[2] - hd[2]], fn = Math.hypot(...fw0), hc = [hd[0] + cm.dir[0] * 0.28, hd[1] + 0.02, hd[2] + cm.dir[1] * 0.28], de = cerca ? [hc[0] + fw0[0] / fn * 1.7 + cm.dir[0] * 0.25, hd[1] + 0.5, hc[2] + fw0[1] / fn * 1.7 + cm.dir[1] * 0.25] : cm.cam
-        const mi = cerca ? [hc[0] + cm.dir[0] * 0.25, hc[1], hc[2] + cm.dir[1] * 0.25] : cm.mira
+        const cm = CAMAS[lugar], hd = cm.cab, cerca = tm.tipo === 'cu' || tm.tipo === 'bajo', fw0 = [cm.cam[0] - hd[0], cm.cam[2] - hd[2]], fn = Math.hypot(...fw0), hc = [hd[0] + cm.dir[0] * 0.28, hd[1] + 0.02, hd[2] + cm.dir[1] * 0.28], de = cerca ? cm.cam.map((x, j) => x + (cm.mira[j] - x) * 0.4) : cm.cam   /* de cerca: el mismo ángulo de la toma lateral, más cerca (otro ángulo dejaba la cara de canto) */
+        const mi = cm.mira
         c = { de, a: de.map((x, j) => x + (mi[j] - x) * 0.04), mira: mi, fov: cerca ? 34 : 42 }
       }
       const desm = ps.find((k) => v.accion?.[k] === 'desmayado' || (v.accion?.[k] === 'acostado' && !CAMAS[lugar]))
       if (desm && !['pov'].includes(tm.tipo)) {   // alguien tirado en el piso: la cámara baja y lo encuadra entero
         const lado = ps.length > 1 && pos[desm][0] > cen0 ? 1 : -1, cx = pos[desm][0] - lado * 0.86, cz = pos[desm][1], cerca = tm.tipo === 'cu' || tm.tipo === 'bajo'
-        const de = cerca ? [cx + 0.3, 1.05, cz + 1.9] : [cx + 0.6, 1.7, cz + 3.4]
+        const sg = tm.of || 1, de = cerca ? [cx + 0.3 * sg, 1.05, cz + 1.9] : tm.tipo === 'ancho' ? [cx + 1.6 * sg, 2.6, cz + 4.6] : tm.tipo === 'dos' || tm.tipo === 'ots' ? [cx - 1.2 * sg, 1.25, cz + 2.4] : [cx + 0.6 * sg, 1.7, cz + 3.4]   /* cada tamaño de toma con su encuadre: dos cortes seguidos nunca quedan iguales */
         c = { de, a: de, mira: [cx, 0.2, cz], fov: cerca ? 38 : 44 }
       }
       if (v.fx === 'temblor') { const k = Math.max(0.15, 1 - u * 1.2); c.de = c.de.map((x, j) => x + Math.sin(t * (41 + j * 7)) * 0.05 * k); c.a = c.a.map((x, j) => x + Math.sin(t * (37 + j * 5)) * 0.05 * k) }
