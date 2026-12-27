@@ -300,7 +300,7 @@ export function narrador(DATOS, o = {}) {
         const visible = v.mano || (v.accion && Object.values(v.accion).some((x) => x !== 'acostado'))   // objeto en la mano o acción: plano que muestre el cuerpo
         const pool = visible ? (ps.length > 1 ? ['med', 'dos', 'med', 'ancho'] : ['med', 'med', 'ancho']) : ps.length > 1 ? ['cu', 'med', 'ots', 'dos', 'cu', 'bajo', 'med', 'ots', 'ancho'] : ['cu', 'med', 'bajo', 'cu', 'med', 'ancho']
         const prev = n ? tomas[n - 1].tipo : ultimo; let tipo, k = 0
-        const cerca = (x) => x === 'cu' || x === 'bajo', quiere = n === 0 || n === cortes.length - 1 ? (i % 2 === 1) : null   // líneas impares empiezan y terminan cerca, pares lejos: entre dos líneas nunca quedan dos tomas del mismo tamaño
+        const cerca = (x) => x === 'cu' || x === 'bajo' || (visible && x === 'med'), quiere = n === 0 || n === cortes.length - 1 ? (i % 2 === 1) : null   // líneas impares empiezan y terminan cerca, pares lejos: entre dos líneas nunca quedan dos tomas del mismo tamaño
         const sirve = (x) => quiere === null || !pool.some((y) => cerca(y) === quiere) || cerca(x) === quiere
         do { tipo = pool[Math.floor(rnd(i, n * 31 + k) * pool.length)]; k++ } while ((tipo === prev || (visible && ['med', 'dos'].includes(tipo) && ['med', 'dos'].includes(prev)) || !sirve(tipo)) && k < 40)   // con los dos juntos, med y dos se ven iguales
         const otro = ps.find((x) => x !== habla), hace = [...Object.keys(v.accion ?? {}), ...Object.keys(v.mano ?? {})].find((k) => k !== 'S' && ps.includes(k))   // quien ríe o lleva algo va al centro
@@ -308,6 +308,7 @@ export function narrador(DATOS, o = {}) {
         let ang = (rnd(i, n * 7 + 3) - 0.5) * (tipo === 'alto' ? 120 : 64); const pt = n ? tomas[n - 1] : null
         if (pt && pt.foco === foco && Number.isFinite(pt.a)) ang = -Math.sign(pt.a || 1) * Math.max(20, Math.abs(ang))
         else if (!pt) ang = (i % 2 ? 1 : -1) * Math.max(20, Math.abs(ang))   // al empezar línea, lados alternados   // mismo personaje: la toma nueva cambia de lado (sin salto de corte)
+        if (n && n === cortes.length - 1) ang = (i % 2 ? 1 : -1) * Math.max(20, Math.abs(ang))   // la última toma queda del lado contrario a la primera de la línea siguiente: sin salto entre líneas
         tm = { ini, tipo, foco, a: ang, whip: 0, of: Math.sign(ang || 1) }   // el lado de la cámara decide el tercio: cambiar de lado mueve al personaje de tercio
       }
       tomas.push(tm)
