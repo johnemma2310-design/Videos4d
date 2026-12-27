@@ -302,13 +302,13 @@ export function narrador(DATOS, o = {}) {
         const prev = n ? tomas[n - 1].tipo : ultimo; let tipo, k = 0
         const cerca = (x) => x === 'cu' || x === 'bajo' || (visible && x === 'med'), quiere = n === 0 || n === cortes.length - 1 ? (i % 2 === 1) : null   // líneas impares empiezan y terminan cerca, pares lejos: entre dos líneas nunca quedan dos tomas del mismo tamaño
         const sirve = (x) => quiere === null || !pool.some((y) => cerca(y) === quiere) || cerca(x) === quiere
-        do { tipo = pool[Math.floor(rnd(i, n * 31 + k) * pool.length)]; k++ } while ((tipo === prev || (visible && ['med', 'dos'].includes(tipo) && ['med', 'dos'].includes(prev)) || !sirve(tipo)) && k < 40)   // con los dos juntos, med y dos se ven iguales
+        do { tipo = pool[Math.floor(rnd(i, n * 31 + k) * pool.length)]; k++ } while ((tipo === prev || (visible && ['med', 'dos'].includes(tipo) && ['med', 'dos'].includes(prev)) || (['cu', 'bajo'].includes(tipo) && ['cu', 'bajo'].includes(prev)) || !sirve(tipo)) && k < 40)   // con los dos juntos, med y dos se ven iguales
         const otro = ps.find((x) => x !== habla), hace = [...Object.keys(v.accion ?? {}), ...Object.keys(v.mano ?? {})].find((k) => k !== 'S' && ps.includes(k))   // quien ríe o lleva algo va al centro
         const foco = hace && tipo !== 'ancho' ? hace : (tipo === 'cu' || tipo === 'bajo') && v.quien === 'N' && otro && n % 2 ? otro : habla
         let ang = (rnd(i, n * 7 + 3) - 0.5) * (tipo === 'alto' ? 120 : 64); const pt = n ? tomas[n - 1] : null
         if (pt && pt.foco === foco && Number.isFinite(pt.a)) ang = -Math.sign(pt.a || 1) * Math.max(20, Math.abs(ang))
         else if (!pt) ang = (i % 2 ? 1 : -1) * Math.max(20, Math.abs(ang))   // al empezar línea, lados alternados   // mismo personaje: la toma nueva cambia de lado (sin salto de corte)
-        if (n && n === cortes.length - 1) ang = (i % 2 ? 1 : -1) * Math.max(20, Math.abs(ang))   // la última toma queda del lado contrario a la primera de la línea siguiente: sin salto entre líneas
+        if (n && n === cortes.length - 1) { ang = (i % 2 ? 1 : -1) * Math.max(20, Math.abs(ang)); if (pt && pt.foco === foco && Math.sign(pt.a) === Math.sign(ang)) return }   // la última toma queda del lado contrario a la primera de la línea siguiente; si quedaría igual a la anterior, sigue la anterior (sin corte)
         tm = { ini, tipo, foco, a: ang, whip: 0, of: Math.sign(ang || 1) }   // el lado de la cámara decide el tercio: cambiar de lado mueve al personaje de tercio
       }
       tomas.push(tm)
@@ -369,7 +369,7 @@ export function narrador(DATOS, o = {}) {
       const cen0 = ps.length ? ps.reduce((q, k) => q + (pos[k]?.[0] ?? 0), 0) / ps.length : 0
       const acost = ps.filter((k) => v.accion?.[k] === 'acostado' && CAMAS[lugar])
       if (acost.length && !['pov'].includes(tm.tipo)) {
-        const cm = CAMAS[lugar], hd = cm.cab, cerca = tm.tipo === 'cu' || tm.tipo === 'bajo', fw0 = [cm.cam[0] - hd[0], cm.cam[2] - hd[2]], fn = Math.hypot(...fw0), hc = [hd[0] + cm.dir[0] * 0.28, hd[1] + 0.02, hd[2] + cm.dir[1] * 0.28], d0 = cerca ? cm.cam.map((x, j) => x + (cm.mira[j] - x) * 0.22) : cm.cam, vw = [cm.mira[0] - cm.cam[0], cm.mira[2] - cm.cam[2]], vn = Math.hypot(...vw), sl = (tm.of || 1) * (cerca ? 0.35 : 0.7) * (tm.tipo === 'ancho' ? 1.6 : 1), de = [d0[0] - vw[1] / vn * sl, d0[1] + (tm.tipo === 'ancho' ? 0.5 : 0), d0[2] + vw[0] / vn * sl]   /* cada corte cambia de lado: sin saltos */   /* de cerca: el mismo ángulo de la toma lateral, más cerca (otro ángulo dejaba la cara de canto) */
+        const cm = CAMAS[lugar], hd = cm.cab, cerca = tm.tipo === 'cu' || tm.tipo === 'bajo', fw0 = [cm.cam[0] - hd[0], cm.cam[2] - hd[2]], fn = Math.hypot(...fw0), hc = [hd[0] + cm.dir[0] * 0.28, hd[1] + 0.02, hd[2] + cm.dir[1] * 0.28], d0 = cerca ? cm.cam.map((x, j) => x + (cm.mira[j] - x) * 0.22) : cm.cam, vw = [cm.mira[0] - cm.cam[0], cm.mira[2] - cm.cam[2]], vn = Math.hypot(...vw), sl = (tm.of || 1) * (cerca ? 0.8 : 0.7) * (cerca && tm.of < 0 ? 1.4 : 1) * (tm.tipo === 'ancho' ? 1.6 : 1), de = [d0[0] - vw[1] / vn * sl, d0[1] + (tm.tipo === 'ancho' ? 0.5 : cerca ? 0.55 : 0), d0[2] + vw[0] / vn * sl]   /* cada corte cambia de lado: sin saltos */   /* de cerca: el mismo ángulo de la toma lateral, más cerca (otro ángulo dejaba la cara de canto) */
         const mi = cerca ? [cm.mira[0], cm.mira[1] + 0.18, cm.mira[2]] : cm.mira   /* de cerca, la cabeza entera en cuadro */
         c = { de, a: de.map((x, j) => x + (mi[j] - x) * 0.04), mira: mi, fov: cerca ? 34 : 42 }
       }
