@@ -3,6 +3,7 @@
 import { setThree, Classic, loadFonts, T } from '../lib/blocky/index.js'
 import { luces, ponerLuz, pintar, tomaDe, camara, sonidos, subtitulo, precargar, suave, M, caja, cl } from '../cine/nucleo.js'
 import { cara } from '../cine/caras.js'
+import { revisarCamara } from '../cine/camara_rev.js'
 
 const R = Math.PI / 180, NAR = '#ffffff', STK = '#ffd23a', CH = [0, 0.02, 2.6]   // CH: el charco de pintura
 const pon = (c, x, z, giro = 0, f = 'normal', y = 0) => { c.root.visible = true; c.root.rotation.order = 'YXZ'; c.root.position.set(x, y, z); c.root.rotation.set(0, giro * R, 0); cara(c, f); c.pose({ armL: [0, 5], armR: [0, 5], legL: [0], legR: [0], head: [0, 0, 0], torso: [0, 0, 0] }) }
@@ -35,18 +36,30 @@ function charco() {
     gotas.forEach((d) => { const q = salto - 0.05; d.visible = q > 0 && q < 0.8; if (!d.visible) return; const [vx, vy, vz] = d.userData.v; d.position.set(vx * q, Math.max(0.05, vy * q - 4.9 * q * q), vz * q) }) } }
 }
 
+// Tomas como CusterBloxy / GELO: cámara a la altura del pecho, planos enteros y medios, corte cada ~2 s, fondo legible.
+const PZ = { apertura: 0.0022, blur: 0.009 }   // desenfoque suave: el fondo se lee
+const cuerpo = (x, z, lado = 0, d = 12.5, fov = 40) => ({ de: [x + Math.sin(lado * R) * d, 2.9, z + Math.cos(lado * R) * d], mira: [x, 2.55, z], fov, foco: d, ...PZ })
+const medio = (x, z, lado = 0, d = 8.4, fov = 38) => ({ de: [x + Math.sin(lado * R) * d, 3.9, z + Math.cos(lado * R) * d], mira: [x, 3.5, z], fov, foco: d, ...PZ })
+const PIN = [6.5, -3.5]   // el pintor
 const lineas = [
-  { color: NAR, tomas: [   // Sticky caminaba feliz por la plaza…
-    { luz: 'pro', alcance: 22, cam: { de: [2.2, 1.0, 9.6], a: [1.8, 0.95, 8.8], mira: [0, 1.6, 1.0], fov: 38, foco: 7.6, apertura: 0.006, blur: 0.02 },
-      haz(S, u) { S.ch.g.visible = true; S.ch.pon(1, -1); anda(S.sticky, 0, -3.4, 1.15, u, 0, 'feliz') } }] },
-  { color: NAR, tomas: [   // …hasta que pisó la pintura azul.
-    { luz: 'pro', alcance: 22, cam: { de: [2.0, 1.5, 6.6], a: [1.8, 1.4, 6.2], mira: [0, 0.45, CH[2] - 0.2], fov: 40, foco: 4.4, apertura: 0.008, blur: 0.024 },
-      haz(S, u, p, env) { S.ch.g.visible = true; const pisa = env.words.find((w) => /pis/.test(w.word))?.start ?? 0.4, z = Math.min(CH[2] - 0.5, 0.4 + 1.15 * u)
-        anda(S.sticky, 0, 0.4, 1.15, Math.min(u, (CH[2] - 0.9) / 1.15), 0, u > pisa ? 'asombro' : 'feliz'); if (u > pisa) S.sticky.pose({ legL: [18], legR: [-12] }); S.ch.pon(1, u - pisa) } }] },
+  { color: NAR, tomas: [   // Sticky estrenó botas nuevas y salió a la plaza.
+    { luz: 'pro', alcance: 30, cam: { ...cuerpo(0, -1.5, -20, 12), a: [-3.6, 2.9, 9.6] },
+      haz(S, u) { S.ch.g.visible = true; S.ch.pon(1, -1); anda(S.sticky, 0, -4.2, 1.1, u, 0, 'feliz'); pinta(S, u) } },
+    { on: 'salio', cam: { ...medio(0, -1.2, -25, 9.4), a: [-3.6, 3.9, 6.8] },
+      haz(S, u) { S.ch.g.visible = true; S.ch.pon(1, -1); anda(S.sticky, 0, -2.0, 1.1, u, 0, 'feliz'); S.sticky.pose({ head: [-8, 0, 0] }); pinta(S, u + 2) } }] },
+  { color: NAR, tomas: [   // Nadie le dijo que el piso estaba recién pintado.
+    { luz: 'pro', alcance: 30, cam: { ...medio(PIN[0], PIN[1], 150, 9), a: [PIN[0] + Math.sin(140 * R) * 8.4, 3.9, PIN[1] + Math.cos(140 * R) * 8.4] },
+      haz(S, u) { S.ch.g.visible = true; S.ch.pon(1, -1); anda(S.sticky, 0, -0.6, 1.1, u * 0.4, 0, 'feliz'); pinta(S, u + 4) } },
+    { on: 'piso', cam: { ...cuerpo(0, 1.2, 35, 12.5), mira: [0, 2.0, 1.6] },
+      haz(S, u) { S.ch.g.visible = true; S.ch.pon(1, -1); anda(S.sticky, 0, -0.2, 1.1, Math.min(u, 1.3), 0, 'feliz'); pinta(S, u + 6) } }] },
   { color: STK, tomas: [   // ¡Ay no! ¡Mis botas nuevas!
-    { luz: 'pro', alcance: 22, cam: { de: [1.3, 4.35, 7.0], a: [0.9, 4.3, 6.3], mira: [0, 4.15, CH[2] - 0.9], fov: 30, foco: 5.2, apertura: 0.006, blur: 0.02 },
-      haz(S, u, p, env) { S.ch.g.visible = true; S.ch.pon(1, 2); pon(S.sticky, 0, CH[2] - 0.9, 0, 'asombro'); habla(S.sticky, 'grito', env, u); S.sticky.pose({ armL: [140 + Math.sin(u * 14) * 10, -25], armR: [140 + Math.cos(u * 14) * 10, 25], head: [-12, 0, Math.sin(u * 9) * 6] }) } }] },
+    { luz: 'pro', alcance: 30, cam: { ...cuerpo(0, CH[2] - 0.9, 30, 13.5), mira: [0, 2.9, CH[2] - 0.9] },
+      haz(S, u, p, env) { S.ch.g.visible = true; S.ch.pon(1, u); pon(S.sticky, 0, CH[2] - 0.9, 0, 'asombro'); S.sticky.pose({ armL: [150, -25], armR: [150, 25], legL: [0], legR: [0] }); S.sticky.root.position.y = Math.max(0, Math.sin(Math.PI * Math.min(1, u / 0.45)) * 0.7); habla(S.sticky, 'grito', env, u); pon(S.pintor, PIN[0], PIN[1], -70, 'asombro'); S.pintor.pose({ armR: [70, 0] }) } },
+    { on: 'botas', cam: medio(0, CH[2] - 0.9, 15, 9),
+      haz(S, u, p, env) { S.ch.g.visible = true; S.ch.pon(1, 2); pon(S.sticky, 0, CH[2] - 0.9, 0, 'asombro'); habla(S.sticky, 'grito', env, u); S.sticky.pose({ armL: [140 + Math.sin(u * 14) * 10, -25], armR: [140 + Math.cos(u * 14) * 10, 25], head: [-6, 0, Math.sin(u * 9) * 6] }) } }] },
 ]
+/** El pintor: de espaldas a Sticky, pintando una banca con su brocha. */
+function pinta(S, u) { pon(S.pintor, PIN[0], PIN[1], 120, 'calma'); const b = Math.sin(u * 7); S.pintor.pose({ armR: [70 + b * 18, -8], head: [8, 0, 0] }); S.balde.visible = true }
 
 export default {
   async create({ THREE, scene }) {
@@ -54,13 +67,17 @@ export default {
     const S = { scene, L: luces(scene), P: plaza(), ch: charco() }
     S.ch.g.position.set(...CH)
     S.sticky = Classic({ name: 'sticky', pro: true, skin: '#f4f4f4', skinKeep: true, hair: { style: 'none' }, top: { kind: 'plaid', color: '#c8242c' }, pants: { kind: 'plain', color: '#a3262a', shoes: '#6a3a22', sole: '#3a2014', bota: true }, wear: [['nerd', '#111111'], ['scarf', '#2a7af2']] })
-    scene.add(S.P, S.ch.g, S.sticky.root); return S
+    S.pintor = Classic({ name: 'pintor', pro: true, skin: '#e0b088', skinKeep: true, hair: { style: 'short', color: '#3a2418' }, top: { kind: 'tee', color: '#f4f4f0' }, pants: { kind: 'plain', color: '#3a64c8', shoes: '#f2f2f2', sole: '#cfcfcf' } })
+    S.balde = new T.Group(); const bm = new T.Mesh(new T.CylinderGeometry(0.42, 0.36, 0.8, 24), M('#d8dce4', { rug: 0.35, metal: 0.3 })); bm.position.y = 0.4; bm.castShadow = true; const pt = new T.Mesh(new T.CylinderGeometry(0.4, 0.4, 0.02, 24), M('#b4c6ff', { rug: 0.1 })); pt.position.y = 0.78; S.balde.add(bm, pt); S.balde.position.set(PIN[0] + 1.3, 0, PIN[1] + 0.9)
+    const mad = M('#c8783a', { tex: 'wood', rug: 0.5 }), fierro = M('#2a2a30', { rug: 0.4, metal: 0.5 }); S.banca = new T.Group(); for (const [y, z] of [[1.3, 0], [1.3, 0.45], [1.3, -0.45], [2.0, -0.62], [2.5, -0.62]]) caja(S.banca, 3.6, 0.14, 0.36, mad, 0, y, z, 3); for (const x of [-1.5, 1.5]) caja(S.banca, 0.16, 1.3, 1.2, fierro, x, 0, 0); S.banca.position.set(PIN[0] + Math.sin(120 * R) * 2.2, 0, PIN[1] + Math.cos(120 * R) * 2.2); S.banca.rotation.y = 120 * R + Math.PI
+    scene.add(S.P, S.ch.g, S.sticky.root, S.pintor.root, S.balde, S.banca); return S
   },
   update(env) {
     const { state: S, scene, camera } = env, q = tomaDe(lineas, env), c = q.toma.cam, m = c.miraA ?? c.mira
-    S.sticky.root.visible = false; S.q = q; S.foco = c.foco; S.ap = c.apertura; S.bl = c.blur; S.t = env.globalT
+    S.sticky.root.visible = false; S.pintor.root.visible = false; S.balde.visible = false; S.q = q; S.foco = c.foco; S.ap = c.apertura; S.bl = c.blur; S.t = env.globalT
     camara(camera, c, q.p, env.globalT); q.toma.haz(S, q.u, q.p, env)
     S.luz = ponerLuz(S.L, scene, camera, q.toma.luz ?? 'pro', [m[0], 0, m[2]], q.toma.alcance ?? 30)
+    revisarCamara(env, camera, [S.sticky, S.pintor], q)
     window.FK_SHOT = `${env.index}:${q.n}`; sonidos(env, q)
   },
   render({ renderer, scene, camera, state: S }) { pintar({ renderer, scene, camera, L: S.luz, t: S.t, foco: S.foco, apertura: S.ap, blur: S.bl }) },
