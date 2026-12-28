@@ -73,6 +73,8 @@ export const LUCES = {
   bruma: { cielo: ['#9fb0c2', '#d3dde6'], hemi: ['#dfe8f0', '#7c8288', 1.25], sol: ['#fff4e4', 1.7, [30, 52, 34]], niebla: ['#c9d4de', 16, 92], exp: 0.98, sat: 1.06, con: 1.1, tinte: [0.97, 1, 1.03], vin: 0.4, farol: 8, ventana: 0.5 },
   bruma_roja: { cielo: ['#0a0410', '#4a1016'], hemi: ['#b06a78', '#1a0c16', 0.75], sol: ['#ff9a80', 1.3, [-30, 52, 34]], niebla: ['#3a0f18', 14, 88], exp: 0.95, sat: 1.0, con: 1.14, tinte: [1.03, 0.97, 0.99], vin: 0.6, farol: 5, ventana: 1.4 },
   interior_rojo: { cielo: ['#12040a', '#5a1016'], hemi: ['#a86a70', '#24101a', 0.75], sol: ['#ff5a3c', 3.4, [-5, 19, -32]], niebla: ['#4a1018', 30, 120], exp: 1.08, sat: 1.1, con: 1.12, tinte: [1.04, 0.97, 0.98], vin: 0.5, farol: 0, ventana: 0 },
+  // pro: el look nuevo (día brillante, colores muy saturados, sombras suaves y poca viñeta)
+  pro: { cielo: ['#3a8ef0', '#d6efff'], hemi: ['#e4f0ff', '#b8a888', 1.85], sol: ['#fff4e0', 2.5, [30, 58, 40]], niebla: ['#cfe8ff', 90, 420], exp: 0.97, bloom: 0.07, sat: 1.32, con: 1.04, tinte: [1.02, 1, 0.98], vin: 0.1, farol: 0, ventana: 0 },
   recuerdo: { cielo: ['#8a6a48', '#e8c89a'], hemi: ['#ffe2b8', '#6a5038', 1.3], sol: ['#ffdca8', 2.4, [38, 50, 34]], niebla: ['#d8b88a', 60, 240], exp: 0.98, sat: 0.42, con: 1.06, tinte: [1.16, 1.0, 0.78], vin: 0.5, farol: 0, ventana: 0.3 },
 }
 const CIELOS = {}
@@ -113,7 +115,7 @@ const Color = {
   float n=fract(sin(dot(v*vec2(1080.,1920.)+t,vec2(12.9898,78.233)))*43758.5453); c+=(n-.5)*.012; gl_FragColor=vec4(clamp(c,0.,1.),1.); }`,
 }
 let CMP = null
-export function pintar({ renderer, scene, camera, L, t = 0, foco = null }) {
+export function pintar({ renderer, scene, camera, L, t = 0, foco = null, apertura = 0.0012, blur = 0.008 }) {
   renderer.toneMapping = T.NeutralToneMapping; renderer.toneMappingExposure = L.exp
   const z = renderer.getDrawingBufferSize(new T.Vector2())
   if (!CMP) {
@@ -125,8 +127,8 @@ export function pintar({ renderer, scene, camera, L, t = 0, foco = null }) {
     for (const p of [rp, ao, bk, bl, new OutputPass(), co]) c.addPass(p)
     CMP = { c, rp, ao, bk, bl, co }
   }
-  CMP.bk.enabled = foco != null
-  if (foco != null) { const u = CMP.bk.uniforms; u.focus.value = foco; u.nearClip.value = camera.near; u.farClip.value = camera.far; u.aspect.value = camera.aspect }
+  CMP.bk.enabled = foco != null; CMP.bl.strength = L.bloom ?? 0.28
+  if (foco != null) { const u = CMP.bk.uniforms; u.focus.value = foco; u.aperture.value = apertura; u.maxblur.value = blur; u.nearClip.value = camera.near; u.farClip.value = camera.far; u.aspect.value = camera.aspect }
   const u = CMP.co.uniforms; u.sat.value = L.sat; u.con.value = L.con; u.vin.value = L.vin; u.tinte.value = new T.Vector3(...L.tinte); u.t.value = (t * 60) % 97
   CMP.c.render()
 }

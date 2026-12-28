@@ -217,5 +217,14 @@ const RANK = { impact: 4, transition: 3, soft: 2, kit: 1.5, subtle: 1 }""",
     print(f"  efectos: {n} (verdes y amarillos) en {sfx.relative_to(ROOT)}; rojos excluidos: {', '.join(sorted(ROJOS))}")
 
 
+def look_pro():
+    """17. Look nuevo 3D (John, 28 dic 2026): Classic({ pro: true }) con ropa de tela, costuras, cuadros y botas.
+    Los cambios viven en tools/look_pro_classic.json (pares [antes, después]) porque lib/ no se sube al repo."""
+    import json
+    for viejo, nuevo in json.loads((ROOT / "tools" / "look_pro_classic.json").read_text(encoding="utf-8")):
+        parche("lib/blocky/classic.js", viejo, nuevo, nuevo)
+
+
 if __name__ == "__main__":
     main()
+    look_pro()
