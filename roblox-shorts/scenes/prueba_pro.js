@@ -1,9 +1,11 @@
 // Prueba del look nuevo (pedido de John, 28 dic 2026): ropa de tela con costuras, luz de día brillante y suave,
 // planos enteros a la altura del pecho como CusterBloxy y GELO, plaza llena de detalles. Personajes nuestros (Sticky).
 import { setThree, Classic, loadFonts, T } from '../lib/blocky/index.js'
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js'
 import { luces, ponerLuz, pintar, tomaDe, camara, sonidos, subtitulo, precargar, suave, M, caja, cl } from '../cine/nucleo.js'
 import { cara } from '../cine/caras.js'
 import { revisarCamara } from '../cine/camara_rev.js'
+import { Curvo } from '../cine/curvo.js'
 
 const R = Math.PI / 180, NAR = '#ffffff', STK = '#ffd23a', CH = [0, 0.02, 2.6]   // CH: el charco de pintura
 const pon = (c, x, z, giro = 0, f = 'normal', y = 0) => { c.root.visible = true; c.root.rotation.order = 'YXZ'; c.root.position.set(x, y, z); c.root.rotation.set(0, giro * R, 0); cara(c, f); c.pose({ armL: [0, 5], armR: [0, 5], legL: [0], legR: [0], head: [0, 0, 0], torso: [0, 0, 0] }) }
@@ -148,10 +150,10 @@ export default {
     setThree(THREE); await loadFonts(); await precargar(['leafygrass', 'wood'])
     const S = { scene, L: luces(scene), P: plaza(), ch: charco(), rod: rodillo() }
     S.piso = new T.Mesh(new T.BoxGeometry(5.2, 0.03, 4.8), pintura()); S.piso.position.set(0.8, 0.015, 3.6); S.piso.receiveShadow = true
-    S.sticky = Classic({ name: 'sticky', pro: true, skin: '#f4f4f4', skinKeep: true, hair: { style: 'none' }, top: { kind: 'plaid', color: '#c8242c' }, pants: { kind: 'plain', color: '#a3262a', shoes: '#f5b301', sole: '#d99a06', bota: true }, wear: [['nerd', '#111111'], ['scarf', '#2a7af2']] })
-    S.pintor = Classic({ name: 'pintor', pro: true, skin: '#e0b088', skinKeep: true, hair: { style: 'short', color: '#3a2418' }, top: { kind: 'tee', color: '#f4f4f0' }, pants: { kind: 'plain', color: '#3a64c8', shoes: '#f2f2f2', sole: '#cfcfcf' }, wear: [['cap', '#f4f4f0']] })
+    S.sticky = Curvo({ name: 'sticky', pro: true, skin: '#f4f4f4', skinKeep: true, hair: { style: 'none' }, top: { kind: 'plaid', color: '#c8242c' }, pants: { kind: 'plain', color: '#a3262a', shoes: '#f5b301', sole: '#d99a06', bota: true }, wear: [['nerd', '#111111'], ['scarf', '#2a7af2']] })
+    S.pintor = Curvo({ name: 'pintor', pro: true, skin: '#e0b088', skinKeep: true, hair: { style: 'short', color: '#3a2418' }, top: { kind: 'tee', color: '#f4f4f0' }, pants: { kind: 'plain', color: '#3a64c8', shoes: '#f2f2f2', sole: '#cfcfcf' }, wear: [['cap', '#f4f4f0']] })
     S.balde = new T.Group(); const bm = new T.Mesh(new T.CylinderGeometry(0.45, 0.38, 0.85, 24), M('#d8dce4', { rug: 0.35, metal: 0.3 })); bm.position.y = 0.425; bm.castShadow = true; const pt = new T.Mesh(new T.CylinderGeometry(0.42, 0.42, 0.02, 24), pintura()); pt.position.y = 0.83; const ch = new T.Mesh(new T.BoxGeometry(0.9, 0.06, 0.04), pintura()); ch.position.set(0, 0.86, 0.42); S.balde.add(bm, pt, ch); S.balde.position.set(PIN[0] + 0.6, 0, PIN[1] + 2.0)
-    S.manch = []; for (const k of ['legL', 'legR']) { const l = S.sticky.parts[k]; l.geometry.computeBoundingBox(); const bb = l.geometry.boundingBox, w = (bb.max.x - bb.min.x) * 1.04, d = (bb.max.z - bb.min.z) * 1.04; const m = new T.Mesh(new T.BoxGeometry(w, 0.42, d), pintura()); m.position.set((bb.max.x + bb.min.x) / 2, bb.min.y + 0.2, (bb.max.z + bb.min.z) / 2); l.add(m); S.manch.push(m) }
+    S.manch = []; for (const k of ['shinL', 'shinR']) { const r = S.sticky.parts[k].parent, lw = S.sticky.parts[k].geometry.parameters.width; const m = new T.Mesh(new RoundedBoxGeometry(lw * 1.0, 0.3, lw * 1.38, 5, 0.12), pintura()); m.position.set(0, -0.88, 0.14 * lw / 0.92); r.add(m); S.manch.push(m) }
     S.ch.g.position.set(0, 0.03, PASO + 0.25)
     S.somb = [sombraPie(), sombraPie()]
     scene.add(S.P, S.piso, S.ch.g, S.sticky.root, S.pintor.root, S.balde, S.rod.g, ...S.somb); return S
