@@ -332,7 +332,7 @@ export function narrador(DATOS, o = {}) {
       S.montana = montana(scene, [D - 1.4, 0.4]); S.evid = montana(scene, [1200 - 3.0, -3.6]); S.lluvia = lluviaBilletes(scene)
       S.patrulla = carro('#f4f6f8', 0); scene.add(S.patrulla); S.patrulla.userData.solido = 'patrulla'
       S.giro = [caja(S.patrulla, 0.35, 0.16, 0.3, '#ff2a2a', 0.3, 1.55, 0, { borde: false }), caja(S.patrulla, 0.35, 0.16, 0.3, '#2a5aff', -0.3, 1.55, 0, { borde: false })]
-      const cel = new T.Group(); scene.add(cel); cel.visible = false
+      const cel = new T.Group(); scene.add(cel); cel.visible = false; cel.userData.noSolido = true   // celular pegado a la cámara: no es un mueble
       cel.add(new T.Mesh(new T.BoxGeometry(0.12, 0.23, 0.012), new T.MeshBasicMaterial({ color: '#1a1a20' })))
       const c2 = document.createElement('canvas'); c2.width = 256; c2.height = 512; const ptx = new T.CanvasTexture(c2); ptx.colorSpace = T.SRGBColorSpace; ptx.userData.c = c2.getContext('2d')
       const pant = new T.Mesh(new T.PlaneGeometry(0.105, 0.21), new T.MeshBasicMaterial({ map: ptx })); pant.position.z = 0.0065; cel.add(pant)
@@ -382,6 +382,7 @@ export function narrador(DATOS, o = {}) {
       if (v.fx === 'temblor') { const k = Math.max(0.15, 1 - u * 1.2); c.de = c.de.map((x, j) => x + Math.sin(t * (41 + j * 7)) * 0.05 * k); c.a = c.a.map((x, j) => x + Math.sin(t * (37 + j * 5)) * 0.05 * k) }
       camara(camera, c, p, t)
       camera.position.x += Math.sin(t * 1.7) * 0.012; camera.position.y += Math.sin(t * 2.3 + 1) * 0.01
+      sacaCamara(env.scene, camera, c.mira, S)   // nunca dentro de un mueble, pared o escritorio: se adelanta hacia lo que mira
       if (tm.whip && u < 0.24) camera.rotateY(tm.whip * 0.75 * (1 - suave(u / 0.24)) ** 2)
       if (v.fx === 'zoom' && n === 0) { camera.fov = c.fov * (1 + 0.45 * (1 - suave(cl(u / 0.6)))); camera.updateProjectionMatrix() }
       camera.updateMatrixWorld(true)
@@ -480,7 +481,7 @@ export function narrador(DATOS, o = {}) {
         if (s.trim()) cajas.push({ tipo: 'subtítulo', ...texto(ctx, s, W / 2, H * 0.875, H * 0.085 * (0.85 + 0.15 * k), col, { borde: 0.22 }) })
       }
       revisar(env, {
-        personajes: Object.entries(S.pj ?? {}).filter(([k]) => S.pos?.[k] && !S.inserto).map(([k, pj]) => ({ nombre: EL[k][0], obj: (k === 'S' && S.viejo && v.viejo ? S.viejo : pj).obj, habla: v.quien === k, principal: true, sentado: k === 'S' && S.enterrado, sobre: k === 'S' && S.enterrado ? 'montaña de billetes' : undefined })).concat(S.inserto ? [] : S.gente.map((g, j) => ({ nombre: `peatón ${j + 1}`, obj: g.obj }))),
+        personajes: Object.entries(S.pj ?? {}).filter(([k]) => S.pos?.[k] && !S.inserto).map(([k, pj]) => ({ nombre: EL[k][0], obj: (k === 'S' && S.viejo && v.viejo ? S.viejo : pj).obj, habla: v.quien === k, principal: true, acostado: ['acostado', 'desmayado'].includes(v.accion?.[k]), sentado: (k === 'S' && S.enterrado) || v.accion?.[k] === 'sentado', sobre: k === 'S' && S.enterrado ? 'montaña de billetes' : undefined })).concat(S.inserto ? [] : S.gente.map((g, j) => ({ nombre: `peatón ${j + 1}`, obj: g.obj }))),
         textos: cajas, pantallas: [{ nombre: 'celular', obj: S.pant }], toma: S.inserto ? null : `${env.index}:${n}`,
       })
     },
@@ -498,5 +499,38 @@ function sonidosDe(n, tm, v) {
   if (tm.whip) s.push({ s: 'transicion_caricatura', gain: -16 })
   if (n === 0 && v.cap) s.push({ s: 'riser', gain: -14 })
   return s
+}
+
+// ---------------------------------------------------------------- la cámara nunca dentro de un objeto (28 dic, pedido de John)
+// Si la toma calculada deja la cámara dentro de cualquier malla sólida (mueble, escritorio, pared, cama…), se adelanta por la
+// línea de la mirada hasta salir; si no sale, sube por encima del objeto. Si algo bajo tapa la mirada, la cámara sube.
+function sacaCamara(scene, camera, mira, S) {
+  const pj = new Set(); for (const q of Object.values(S.pj ?? {})) q?.obj?.traverse((x) => pj.add(x))
+  const cam = camera.position, M = new T.Vector3(...mira), cajas = [], todas = []
+  scene.traverse((o) => {
+    if (!o.isMesh || pj.has(o) || o.material?.side === T.BackSide) return
+    let q = o; while (q) { if (!q.visible || q.userData?.noSolido) return; q = q.parent }
+    const b = new T.Box3().setFromObject(o)   // cada cuadro: hay cosas que se mueven (gente, autos, billetes)
+    if (b.isEmpty()) return
+    const sx = b.max.x - b.min.x, sy = b.max.y - b.min.y, sz = b.max.z - b.min.z
+    if (sy < 0.15 || Math.min(sx, sz) > 4 || sy > 30) return
+    todas.push(b); if (b.distanceToPoint(cam) < 0.2) cajas.push(b)
+  })
+  if (cajas.length) {
+  const dentro = (v) => cajas.some((b) => b.clone().expandByScalar(0.22).containsPoint(v))
+  const d = M.clone().sub(cam), L = d.length(); d.normalize()
+  let fuera = false
+  const top = Math.max(...cajas.map((b) => b.max.y))
+  if (top < 1.6 && top < M.y + 0.3) { cam.y = top + 0.25; camera.lookAt(M); fuera = true }   // mueble bajo: subir, no acercarse
+  if (!fuera) for (let k = 0.1; k < L * 0.8; k += 0.1) { const v = cam.clone().addScaledVector(d, k); if (!dentro(v)) { cam.copy(v); fuera = true; break } }
+  if (!fuera) { cam.y = Math.max(...cajas.map((b) => b.max.y)) + 0.25; camera.lookAt(M) }
+  camera.updateMatrixWorld(true) }
+  // algo bajo (escritorio, mostrador, cama) entre la cámara y lo que mira: la cámara sube por encima
+  const ray = new T.Ray(cam.clone(), M.clone().sub(cam).normalize()), L2 = cam.distanceTo(M), pt = new T.Vector3()
+  for (const b of todas) {
+    if (b.containsPoint(M) || !ray.intersectBox(b, pt)) continue
+    const dd = pt.distanceTo(cam); if (dd > L2 - 0.3) continue
+    if (b.max.y < M.y + 0.05 && b.max.y < 1.6) { cam.y = Math.max(cam.y, b.max.y + 0.2); camera.lookAt(M); camera.updateMatrixWorld(true); ray.origin.copy(cam); ray.direction.copy(M.clone().sub(cam).normalize()) }
+  }
 }
 export { fondo, texto, persona, flecha, tele, TINTA }
