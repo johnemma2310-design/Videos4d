@@ -61,6 +61,8 @@ const CENTRO = { calle: [0.5, A], depa: [D - 0.4, 0.8], cuarto: [D - 0.4, 0.8], 
 
 function texto(ctx, s, x, y, px, color = '#fff', o = {}) {
   ctx.save(); ctx.font = `${px}px "Anton"`; ctx.textAlign = o.al ?? 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'
+  const mx = o.max ?? ((o.al ?? 'center') === 'center' ? ctx.canvas.width * 0.8 : Infinity), w0 = ctx.measureText(s).width * (1 + (o.borde ?? 0.2) * 0.3)
+  if (w0 > mx) { px *= mx / w0; ctx.font = `${px}px "Anton"` }   // nunca toca el 10 % de los lados (en vertical, una palabra larga se achica)
   if (o.borde !== 0) { ctx.lineWidth = px * (o.borde ?? 0.2); ctx.strokeStyle = '#111'; ctx.strokeText(s, x, y) }
   ctx.fillStyle = color; ctx.fillText(s, x, y); const w = ctx.measureText(s).width; ctx.restore()
   const al = o.al ?? 'center'; return { x: al === 'center' ? x - w / 2 : al === 'left' ? x : x - w, y: y - px * 0.6, w, h: px * 1.2 }
@@ -382,6 +384,9 @@ export function narrador(DATOS, o = {}) {
       if (v.fx === 'temblor') { const k = Math.max(0.15, 1 - u * 1.2); c.de = c.de.map((x, j) => x + Math.sin(t * (41 + j * 7)) * 0.05 * k); c.a = c.a.map((x, j) => x + Math.sin(t * (37 + j * 5)) * 0.05 * k) }
       camara(camera, c, p, t)
       camera.position.x += Math.sin(t * 1.7) * 0.012; camera.position.y += Math.sin(t * 2.3 + 1) * 0.01
+      const cs = SETS[lugar]?.camara?.(S.salas[lugar], camera, v, tm, p, t, env)   // el set puede mover la cámara en tomas suyas (un techo, el agua, una estatua): devuelve adónde mira
+      if (cs) c.mira = cs
+      else if (env.H > env.W && c.mira?.length === 3) { const m = new T.Vector3(...c.mira), dv = camera.getWorldDirection(new T.Vector3()); camera.position.addScaledVector(dv, -camera.position.distanceTo(m) * 0.55) }   // Short vertical: la toma se aleja para que quepa lo mismo de ancho
       sacaCamara(env.scene, camera, c.mira, S)   // nunca dentro de un mueble, pared o escritorio: se adelanta hacia lo que mira
       if (tm.whip && u < 0.24) camera.rotateY(tm.whip * 0.75 * (1 - suave(u / 0.24)) ** 2)
       if (v.fx === 'zoom' && n === 0) { camera.fov = c.fov * (1 + 0.45 * (1 - suave(cl(u / 0.6)))); camera.updateProjectionMatrix() }
@@ -432,6 +437,7 @@ export function narrador(DATOS, o = {}) {
         const sent = k === 'S' && enterrado, mira = ps.length > 1 ? (pos[k][0] <= cen ? 1 : -1) : 1
         pj.pon(pos[k][0], pos[k][1], { y: sent ? din - 1.15 : 0, mira, cara: cara === 'explica' ? 'feliz' : cara, pose: { alza: Math.abs(Math.sin(t * 1.6 + k.charCodeAt(0))) * 3, ...ges }, habla: hk ? hb : 0, parpadeo: cara !== 'dormido' && ((t * 0.9 + k.charCodeAt(0) * 0.37) % 4) < 0.12 ? 1 : 0, sinSombra: sent })
         if (!sent) aPiso(env.scene, S, pj.obj)   // los pies sobre la acera, la tarima o el piso que haya debajo, nunca hundidos
+        { const aj = SETS[lugar]?.ajusta; pj.obj.userData.rev = aj ? aj(S.salas[lugar], k, pj, v, t, env) ?? null : null }   // el set acomoda a quien va en el bote, en un techo o bajo el agua
         if (pj.nariz) {   // v.nariz = {clave: cm}; crece en 0,7 s cuando cambia
           const cm = v.nariz?.[k] ?? 0, L = cm > 0 ? Math.min(2.6, 0.08 + 0.035 * Math.pow(cm, 0.8)) : 0, nzS = (S.nzS ??= {}), e = (nzS[k] ??= { de: L, a: L, t0: -9 })
           if (e.a !== L) { e.de = e.de + (e.a - e.de) * Math.min(1, (t - e.t0) / 0.7); e.a = L; e.t0 = t }
@@ -479,10 +485,10 @@ export function narrador(DATOS, o = {}) {
         ws.forEach((w, j) => { g.push(j); if (g.length === 2 || /[.,!?…:;]$/.test(w.word) || llano(w.word).length > 8) { grupos.push(g); g = [] } }); if (g.length) grupos.push(g)
         const gr = grupos.find((x) => x.includes(i)), s = gr.map((j) => ws[j].word.replace(/[.,!?¡¿"“”…:;]/g, '')).join(' ').toUpperCase()
         const col = gr.map((j) => COLOR[llano(ws[j].word)]).find(Boolean) ?? '#ffffff', k = suave(cl((raw - ws[gr[0]].start) / 0.09))
-        if (s.trim()) cajas.push({ tipo: 'subtítulo', ...texto(ctx, s, W / 2, H * 0.875, H * 0.085 * (0.85 + 0.15 * k), col, { borde: 0.22 }) })
+        if (s.trim() && !globalThis.location?.search?.includes('sinsub')) cajas.push({ tipo: 'subtítulo', ...texto(ctx, s, W / 2, H * (H > W ? 0.7 : 0.875), H * 0.085 * (0.85 + 0.15 * k), col, { borde: 0.22 }) })
       }
       revisar(env, {
-        personajes: Object.entries(S.pj ?? {}).filter(([k]) => S.pos?.[k] && !S.inserto).map(([k, pj]) => ({ nombre: EL[k][0], obj: (k === 'S' && S.viejo && v.viejo ? S.viejo : pj).obj, habla: v.quien === k, principal: true, sinPiso: k === 'S' && S.enterrado, acostado: ['acostado', 'desmayado'].includes(v.accion?.[k]), sentado: (k === 'S' && S.enterrado) || v.accion?.[k] === 'sentado', sobre: k === 'S' && S.enterrado ? 'montaña de billetes' : undefined })).concat(S.inserto ? [] : S.gente.map((g, j) => ({ nombre: `peatón ${j + 1}`, obj: g.obj }))),
+        personajes: Object.entries(S.pj ?? {}).filter(([k]) => S.pos?.[k] && !S.inserto).map(([k, pj]) => ({ nombre: EL[k][0], obj: (k === 'S' && S.viejo && v.viejo ? S.viejo : pj).obj, habla: v.quien === k, principal: true, sinPiso: k === 'S' && S.enterrado, ...((k === 'S' && S.viejo && v.viejo ? S.viejo : pj).obj.userData.rev ?? {}), acostado: ['acostado', 'desmayado'].includes(v.accion?.[k]), sentado: (k === 'S' && S.enterrado) || v.accion?.[k] === 'sentado', sobre: k === 'S' && S.enterrado ? 'montaña de billetes' : undefined })).concat(S.inserto ? [] : S.gente.map((g, j) => ({ nombre: `peatón ${j + 1}`, obj: g.obj }))),
         textos: cajas, pantallas: [{ nombre: 'celular', obj: S.pant }], toma: S.inserto ? null : `${env.index}:${n}`,
       })
     },
@@ -540,7 +546,8 @@ function sacaCamara(scene, camera, mira, S) {
 function aPiso(scene, S, obj) {
   if (!S.pisos) {
     const pj = new Set(); for (const q of [...Object.values(S.pj ?? {}), ...(S.gente ?? [])]) q?.obj?.traverse((x) => pj.add(x))
-    S.pisos = []; scene.traverse((o) => { if (!o.isMesh || pj.has(o) || o.material?.side === T.BackSide) return; const b = new T.Box3().setFromObject(o); if (!b.isEmpty() && b.max.y > 0.02 && b.max.y <= 0.5 && b.max.y - b.min.y < 0.5) S.pisos.push(o) })
+    S.pisos = []; scene.traverse((o) => { if (!o.isMesh || pj.has(o) || o.material?.side === T.BackSide) return; for (let q = o; q; q = q.parent) if (q.userData?.noSolido) return;   // el agua, un bote o lo que flota no es piso
+    const b = new T.Box3().setFromObject(o); if (!b.isEmpty() && b.max.y > 0.02 && b.max.y <= 0.5 && b.max.y - b.min.y < 0.5) S.pisos.push(o) })
   }
   const p = obj.position, r = (aPiso.r ??= new T.Raycaster()); r.set(new T.Vector3(p.x, 0.6, p.z), new T.Vector3(0, -1, 0)); r.far = 0.7
   const h = r.intersectObjects(S.pisos, false).find((x) => x.object.visible); if (h && h.point.y > p.y + 0.01) p.y = h.point.y
