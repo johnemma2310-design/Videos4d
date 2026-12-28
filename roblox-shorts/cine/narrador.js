@@ -190,7 +190,7 @@ function montana(scene, [cx, cz]) {
   }
 }
 function lluviaBilletes(scene) {
-  const mat = new T.MeshBasicMaterial({ map: billeteTex(), side: T.DoubleSide }), g = new T.Group(); scene.add(g)
+  const mat = new T.MeshBasicMaterial({ map: billeteTex(), side: T.DoubleSide }), g = new T.Group(); scene.add(g); g.userData.noSolido = true   // billetes que caen: pasan por delante de la gente, no son un mueble
   const bs = Array.from({ length: 70 }, () => { const m = new T.Mesh(new T.PlaneGeometry(0.34, 0.16), mat); g.add(m); return m })
   return { pon(on, cx, cz, t) { g.visible = on; if (!on) return; bs.forEach((m, i) => { const k = (t * 0.25 + i * 0.137) % 1; m.position.set(cx - 5 + (i * 0.713 % 10) + Math.sin(t * 2 + i) * 0.3, 6 - k * 6.2, cz - 1.5 + (i * 0.371 % 4)); m.rotation.set(t * 2 + i, t * 1.3 + i * 2, 0) }) } }
 }
@@ -431,6 +431,7 @@ export function narrador(DATOS, o = {}) {
         }
         const sent = k === 'S' && enterrado, mira = ps.length > 1 ? (pos[k][0] <= cen ? 1 : -1) : 1
         pj.pon(pos[k][0], pos[k][1], { y: sent ? din - 1.15 : 0, mira, cara: cara === 'explica' ? 'feliz' : cara, pose: { alza: Math.abs(Math.sin(t * 1.6 + k.charCodeAt(0))) * 3, ...ges }, habla: hk ? hb : 0, parpadeo: cara !== 'dormido' && ((t * 0.9 + k.charCodeAt(0) * 0.37) % 4) < 0.12 ? 1 : 0, sinSombra: sent })
+        if (!sent) aPiso(env.scene, S, pj.obj)   // los pies sobre la acera, la tarima o el piso que haya debajo, nunca hundidos
         if (pj.nariz) {   // v.nariz = {clave: cm}; crece en 0,7 s cuando cambia
           const cm = v.nariz?.[k] ?? 0, L = cm > 0 ? Math.min(2.6, 0.08 + 0.035 * Math.pow(cm, 0.8)) : 0, nzS = (S.nzS ??= {}), e = (nzS[k] ??= { de: L, a: L, t0: -9 })
           if (e.a !== L) { e.de = e.de + (e.a - e.de) * Math.min(1, (t - e.t0) / 0.7); e.a = L; e.t0 = t }
@@ -441,9 +442,9 @@ export function narrador(DATOS, o = {}) {
       const ng = lugar === 'calle' ? (v.gente ?? 0) : 0, sx = (pos.S ?? cc)[0]
       S.gente.forEach((g, j) => {
         if (interior) { g.obj.visible = false; return }
-        if (j < ng) { const x = sx + (j % 2 ? 1 : -1) * (3.4 + Math.floor(j / 2) * 1.2); g.pon(x, A + 0.7 + (j % 3) * 0.35, { cara: v.billetes ? 'feliz' : 'asombro', pose: v.billetes ? GESTOS.brazos(t + j) : {}, mira: x > sx ? -1 : 1 }); g.dibuja(t, camera); return }
+        if (j < ng) { const x = sx + (j % 2 ? 1 : -1) * (3.4 + Math.floor(j / 2) * 1.2); g.pon(x, A + 0.7 + (j % 3) * 0.35, { cara: v.billetes ? 'feliz' : 'asombro', pose: v.billetes ? GESTOS.brazos(t + j) : {}, mira: x > sx ? -1 : 1 }); aPiso(env.scene, S, g.obj); g.dibuja(t, camera); return }
         const vv = j % 2 ? -1.3 : 1.2, x = ((j * 23 + vv * t + camera.position.x + 60) % 120 + 120) % 120 + camera.position.x - 60
-        g.pon(x, Z.aceraB + (j % 2 ? 0.1 : -0.6), { cara: 'normal', pose: GESTOS.camina(t * 1.3 + j), mira: vv > 0 ? 1 : -1 }); g.dibuja(t, camera)
+        g.pon(x, Z.aceraB + (j % 2 ? 0.1 : -0.6), { cara: 'normal', pose: GESTOS.camina(t * 1.3 + j), mira: vv > 0 ? 1 : -1 }); aPiso(env.scene, S, g.obj); g.dibuja(t, camera)
       })
       S.cel.visible = tm.tipo === 'pov'
       if (tm.tipo === 'pov') { pantallaCel(S.ptx, v.cel, u); S.cel.position.copy(camera.localToWorld(new T.Vector3(-0.02 + Math.sin(t * 1.3) * 0.008, -0.03 + Math.sin(t * 1.7) * 0.008, -0.85))); S.cel.scale.setScalar(2.6); S.cel.quaternion.copy(camera.quaternion); S.cel.rotateX(0.12); S.cel.rotateZ(-0.06) }
@@ -481,7 +482,7 @@ export function narrador(DATOS, o = {}) {
         if (s.trim()) cajas.push({ tipo: 'subtítulo', ...texto(ctx, s, W / 2, H * 0.875, H * 0.085 * (0.85 + 0.15 * k), col, { borde: 0.22 }) })
       }
       revisar(env, {
-        personajes: Object.entries(S.pj ?? {}).filter(([k]) => S.pos?.[k] && !S.inserto).map(([k, pj]) => ({ nombre: EL[k][0], obj: (k === 'S' && S.viejo && v.viejo ? S.viejo : pj).obj, habla: v.quien === k, principal: true, acostado: ['acostado', 'desmayado'].includes(v.accion?.[k]), sentado: (k === 'S' && S.enterrado) || v.accion?.[k] === 'sentado', sobre: k === 'S' && S.enterrado ? 'montaña de billetes' : undefined })).concat(S.inserto ? [] : S.gente.map((g, j) => ({ nombre: `peatón ${j + 1}`, obj: g.obj }))),
+        personajes: Object.entries(S.pj ?? {}).filter(([k]) => S.pos?.[k] && !S.inserto).map(([k, pj]) => ({ nombre: EL[k][0], obj: (k === 'S' && S.viejo && v.viejo ? S.viejo : pj).obj, habla: v.quien === k, principal: true, sinPiso: k === 'S' && S.enterrado, acostado: ['acostado', 'desmayado'].includes(v.accion?.[k]), sentado: (k === 'S' && S.enterrado) || v.accion?.[k] === 'sentado', sobre: k === 'S' && S.enterrado ? 'montaña de billetes' : undefined })).concat(S.inserto ? [] : S.gente.map((g, j) => ({ nombre: `peatón ${j + 1}`, obj: g.obj }))),
         textos: cajas, pantallas: [{ nombre: 'celular', obj: S.pant }], toma: S.inserto ? null : `${env.index}:${n}`,
       })
     },
@@ -532,5 +533,16 @@ function sacaCamara(scene, camera, mira, S) {
     const dd = pt.distanceTo(cam); if (dd > L2 - 0.3) continue
     if (b.max.y < M.y + 0.05 && b.max.y < 1.6) { cam.y = Math.max(cam.y, b.max.y + 0.2); camera.lookAt(M); camera.updateMatrixWorld(true); ray.origin.copy(cam); ray.direction.copy(M.clone().sub(cam).normalize()) }
   }
+}
+
+// ---------------------------------------------------------------- pies sobre el piso (28 dic): acera de 15 cm, tarimas, alfombras gruesas
+// Rayo hacia abajo desde medio metro: si debajo hay una superficie baja (acera, escalón, tarima de hasta 50 cm), el personaje sube a ella.
+function aPiso(scene, S, obj) {
+  if (!S.pisos) {
+    const pj = new Set(); for (const q of [...Object.values(S.pj ?? {}), ...(S.gente ?? [])]) q?.obj?.traverse((x) => pj.add(x))
+    S.pisos = []; scene.traverse((o) => { if (!o.isMesh || pj.has(o) || o.material?.side === T.BackSide) return; const b = new T.Box3().setFromObject(o); if (!b.isEmpty() && b.max.y > 0.02 && b.max.y <= 0.5 && b.max.y - b.min.y < 0.5) S.pisos.push(o) })
+  }
+  const p = obj.position, r = (aPiso.r ??= new T.Raycaster()); r.set(new T.Vector3(p.x, 0.6, p.z), new T.Vector3(0, -1, 0)); r.far = 0.7
+  const h = r.intersectObjects(S.pisos, false).find((x) => x.object.visible); if (h && h.point.y > p.y + 0.01) p.y = h.point.y
 }
 export { fondo, texto, persona, flecha, tele, TINTA }
