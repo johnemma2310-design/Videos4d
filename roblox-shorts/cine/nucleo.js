@@ -74,7 +74,7 @@ export const LUCES = {
   bruma_roja: { cielo: ['#0a0410', '#4a1016'], hemi: ['#b06a78', '#1a0c16', 0.75], sol: ['#ff9a80', 1.3, [-30, 52, 34]], niebla: ['#3a0f18', 14, 88], exp: 0.95, sat: 1.0, con: 1.14, tinte: [1.03, 0.97, 0.99], vin: 0.6, farol: 5, ventana: 1.4 },
   interior_rojo: { cielo: ['#12040a', '#5a1016'], hemi: ['#a86a70', '#24101a', 0.75], sol: ['#ff5a3c', 3.4, [-5, 19, -32]], niebla: ['#4a1018', 30, 120], exp: 1.08, sat: 1.1, con: 1.12, tinte: [1.04, 0.97, 0.98], vin: 0.5, farol: 0, ventana: 0 },
   // pro: el look nuevo (día brillante, colores muy saturados, sombras suaves y poca viñeta)
-  pro: { cielo: ['#3a8ef0', '#d6efff'], hemi: ['#e4f0ff', '#b8a888', 1.85], sol: ['#fff4e0', 2.5, [30, 58, 40]], niebla: ['#cfe8ff', 90, 420], exp: 0.97, bloom: 0.07, sat: 1.32, con: 1.04, tinte: [1.02, 1, 0.98], vin: 0.1, farol: 0, ventana: 0 },
+  pro: { cielo: ['#3a8ef0', '#d6efff'], hemi: ['#dcebff', '#d8c098', 1.8], sol: ['#fff1dc', 2.55, [30, 58, 40]], niebla: ['#cfe8ff', 90, 420], exp: 0.93, bloom: 0.12, sat: 1.22, con: 1.05, tinte: [1.035, 1, 0.965], vin: 0.1, farol: 0, ventana: 0 },
   recuerdo: { cielo: ['#8a6a48', '#e8c89a'], hemi: ['#ffe2b8', '#6a5038', 1.3], sol: ['#ffdca8', 2.4, [38, 50, 34]], niebla: ['#d8b88a', 60, 240], exp: 0.98, sat: 0.42, con: 1.06, tinte: [1.16, 1.0, 0.78], vin: 0.5, farol: 0, ventana: 0.3 },
 }
 const CIELOS = {}
