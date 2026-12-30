@@ -90,6 +90,14 @@ export function dibujaPersonaje(c, d, s, t = 0) {
 function pierna(c, d, x, y, a, rod, A) {
   const L1 = 78 * A, L2 = 74 * A, ax = x + Math.sin(a * R) * L1, ay = y + Math.cos(a * R) * L1, b = a - rod
   const bx = ax + Math.sin(b * R) * L2, by = ay + Math.cos(b * R) * L2, pts = [[x, y], [ax, ay], [bx, by]]
+  if (d.short) {   // pantaloneta: el muslo lleva la tela; la canilla y el pie, piel (descalzo)
+    const mx = x + (ax - x) * 0.62, my = y + (ay - y) * 0.62
+    lineas(c, [[ax, ay], [bx, by]], 40 + GROSOR * 2, TINTA); lineas(c, [[ax, ay], [bx, by]], 40, d.piel); lineas(c, [[ax + 9, ay], [bx + 7, by]], 12, oscuro(d.piel, 0.14))
+    lineas(c, [[x, y], [mx, my]], 52 + GROSOR * 2, TINTA); lineas(c, [[x, y], [mx, my]], 52, d.pantalon); lineas(c, [[x + 11, y], [mx + 11, my]], 15, oscuro(d.pantalon, 0.18))
+    if (d.guarda) lineas(c, [[mx - (ax - x) * 0.08, my - 6], [mx, my]], 52, d.guarda)
+    lineas(c, [[mx, my], [ax, ay]], 40 + GROSOR * 2, TINTA); lineas(c, [[mx, my], [ax, ay]], 40, d.piel)
+    forma(c, cajaR(bx - 22, by - 12, 54, 24, 12), d.piel, { sombra: [0, -0.3], linea: 0.9 }); return
+  }
   lineas(c, pts, 46 + GROSOR * 2, TINTA); lineas(c, pts, 46, d.pantalon); lineas(c, [[x + 10, y], [ax + 10, ay], [bx + 8, by]], 14, oscuro(d.pantalon, 0.18))
   forma(c, cajaR(bx - 26, by - 16, 62, 30, 14), d.zapato ?? '#1c1614', { sombra: [0, -0.3], linea: 0.9 })
 }
@@ -146,6 +154,17 @@ function torso(c, d, cadY, homY, A, W) {
     c.save(); c.beginPath(); suave(pts).p(c); c.clip(); c.fillStyle = d.rayas
     for (let i = 0; i < 5; i++) c.fillRect(-150, homY + 40 + i * 30 * A, 300, 10 * A)
     c.restore(); c.beginPath(); suave(pts).p(c); c.strokeStyle = TINTA; c.lineWidth = GROSOR; c.stroke()
+  }
+  if (d.short) {   // la pretina de la pantaloneta con su guarda (zigzag) y el cuchillo al cinto
+    const y0 = cadY - 34 * A, pb = [[-wc - 6, y0], [wc + 6, y0], [wc + 8, cadY + 16], [0, cadY + 24], [-wc - 8, cadY + 16]]
+    forma(c, poli(pb), d.pantalon, { sombra: [0.3, 0], linea: 0.9 })
+    if (d.guarda) { c.save(); c.beginPath(); poli(pb).p(c); c.clip(); c.strokeStyle = d.guarda; c.lineWidth = 7; c.beginPath(); for (let i = 0; i <= 12; i++) { const xx = -wc - 6 + i * (2 * wc + 12) / 12; c.lineTo(xx, y0 + 16 + (i % 2 ? 12 : 0)) } c.stroke(); c.restore() }
+    if (d.cuchillo) { forma(c, cajaR(wc * 0.35, y0 + 6, 22, 58, 6), '#7a4a22', { sombra: null, linea: 0.8 }); forma(c, cajaR(wc * 0.35 + 3, y0 - 12, 16, 22, 4), '#3a2414', { sombra: null, linea: 0.8 }) }
+  }
+  if (d.collar) {   // collar de hilo con un colmillo
+    c.save(); c.strokeStyle = TINTA; c.lineWidth = 9; c.beginPath(); c.moveTo(-40 * W, homY + 4); c.quadraticCurveTo(0, homY + 70 * A, 40 * W, homY + 4); c.stroke(); c.strokeStyle = d.collar; c.lineWidth = 5; c.stroke(); c.restore()
+    for (let i = -3; i <= 3; i++) if (i) { const u = (i + 3) / 6, xx = -40 * W + u * 80 * W, yy = homY + 4 + (1 - Math.pow(2 * u - 1, 2)) * 33 * A; forma(c, elipse(xx, yy, 6, 6), i % 2 ? '#e84a3a' : '#f2c230', { sombra: null, brillo: false, linea: 0.6 }) }
+    forma(c, poli([[-10, homY + 36 * A], [10, homY + 36 * A], [0, homY + 76 * A]]), '#f4ecd8', { sombra: [0.2, 0], linea: 0.8 })
   }
   if (d.corbata) { forma(c, poli([[-14, homY - 4], [14, homY - 4], [0, homY + 14]]), '#f4f4f0', { sombra: null, brillo: false, linea: 0.6 }); forma(c, poli([[-7, homY + 6], [7, homY + 6], [12, homY + 96], [0, homY + 116], [-12, homY + 96]]), d.corbata, { sombra: null, linea: 0.7 }) }
 }
